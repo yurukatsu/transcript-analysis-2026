@@ -1,0 +1,75 @@
+{
+    "EventId": 16634739,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Paycom Software Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T09:26:20.067000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "3C24BA79-E6FE-4B36-A2F8-F0B647A75FE2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Paycom Software Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PAYC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "829388",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "323A4267-B4B2-4931-8BD2-BDD8BFA721C1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "54BC455B-F5CD-41AC-A6F2-AB2CDECF91C9"
+    },
+    "Transcript": {
+        "TranscriptId": "5E39435D-B01B-40A9-8488-34646F8B4F26",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

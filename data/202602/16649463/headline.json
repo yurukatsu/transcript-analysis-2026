@@ -1,0 +1,64 @@
+{
+    "EventId": 16649463,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 GoDaddy Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T04:20:31.823000",
+    "Duration": {
+        "StartDateTime": "2026-02-24T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-24T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F43D9FBB-0E18-4442-8ABF-2D8D9E726C77",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "GoDaddy Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GDDY.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A186F9C7-594F-4C2D-A6B6-26A009CE5808"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B60A0B6E-228B-4972-B488-F7603F0E3A85"
+    },
+    "Transcript": {
+        "TranscriptId": "603C9E37-7101-4A10-AD89-FE89980E2BDE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

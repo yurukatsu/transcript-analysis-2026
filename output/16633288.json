@@ -1,0 +1,44 @@
+{
+    "company": "Teradata Corp",
+    "date": "2026-02-10 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Stephen Mcmillan (organizer)",
+            "quote": "As we look ahead, we believe enterprises of the future will be shaped by those who harness agentic AI systems... We remain focused on helping organizations activate the intelligence in their enterprise... with our Autonomous AI and Knowledge Platform.",
+            "interpretation": "Management frames agentic/generative AI as a major market/platform opportunity and central to product strategy, not as a threat to jobs or the business model."
+        },
+        {
+            "speaker": "Stephen Mcmillan (organizer)",
+            "quote": "Throughout 2025, we saw customer engagement across all regions and industries shift towards AI and elastic compute... Our forward deployed engineers and AI services consultants executed more than 150 engagements with customers, helping them operationalize AI...",
+            "interpretation": "AI is described as driving customer demand and services engagements (commercial opportunity), with no job-displacement or workforce-threat language."
+        },
+        {
+            "speaker": "Stephen Mcmillan (organizer)",
+            "quote": "We see our potential and capability in terms of delivering AI solutions on-prem as something that's going to be a key growth driver... our next generation of our hardware platform will actually have GPUs built right in.",
+            "interpretation": "Concrete product/infrastructure investments tied to AI growth; again no indication of workforce reduction or disruption threat."
+        },
+        {
+            "speaker": "John Ederer (organizer)",
+            "quote": "What we expect to take the place of that is the AI services. And so we are starting to ramp that up this year...",
+            "interpretation": "AI is positioned as a replacement growth driver for services demand (from migrations), not as a risk to headcount."
+        },
+        {
+            "speaker": "Stephen Mcmillan (organizer)",
+            "quote": "We took the steps to actually refocus investment in current sales head dollars and expense towards... the forward deployed engineering model.",
+            "interpretation": "Workforce structure change is discussed as a reallocation toward AI-related roles, but not framed as AI eliminating jobs or driving layoffs."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

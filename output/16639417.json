@@ -1,0 +1,39 @@
+{
+    "company": "Pegasystems Inc",
+    "date": "2026-02-11 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Kenneth Stillwell (organizer)",
+            "quote": "\"our company-wide commitment to Rule of 40, supported by robust internal adoption of AI built natively in our platform\"",
+            "interpretation": "Management frames AI as a positive internal lever supporting profitability/efficiency (opportunity framing, not job-threat language)."
+        },
+        {
+            "speaker": "Kenneth Stillwell (organizer)",
+            "quote": "\"as AI reshapes how Pega as partners deliver solutions with Blueprint, we intentionally reduced our professional services billable head count and increased our reliance on partners for delivery\"",
+            "interpretation": "Explicit workforce-structure impact tied to AI-driven delivery changes (headcount reduction and shift to partners), signaling meaningful job/workforce implications."
+        },
+        {
+            "speaker": "Alan Trefler (organizer)",
+            "quote": "\"I think that we've seen a massive acceleration or improvement in the training time for new staff.\"",
+            "interpretation": "AI/Blueprint is described as changing workforce enablement (faster ramp), implying role/process redesign rather than direct displacement, but still a material workforce signal."
+        },
+        {
+            "speaker": "Alan Trefler (organizer)",
+            "quote": "\"Blueprint has completely changed... things that used to happen on whiteboards and sets over weeks to something where you're right on the system collaborating\"",
+            "interpretation": "Describes an AI-first delivery model as a core operational change, indicating a serious, strategic response centered on AI-enabled delivery transformation."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

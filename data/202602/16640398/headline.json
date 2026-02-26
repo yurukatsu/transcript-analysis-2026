@@ -1,0 +1,64 @@
+{
+    "EventId": 16640398,
+    "EventType": "ConferencePresentations",
+    "Name": "Intercontinental Exchange Inc at Bank of America Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T22:15:40.003000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E54D6F8E-27C6-41FD-A588-7422ACE711A2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Intercontinental Exchange Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ICE.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D2983078-9390-4CCF-9640-C831BC9B8681"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B688E736-E0D4-40AD-980C-9C446A6A9F2F"
+    },
+    "Transcript": {
+        "TranscriptId": "12E65919-F7D3-486B-AEF3-053E9B14A285",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,49 @@
+{
+    "company": "monday.com Ltd",
+    "date": "2026-02-09 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Roy Mann (organizer)",
+            "quote": "\"...we continued to meaningfully improve the entire customer buying process, leveraging AI agents to improve conversion, adoption, and engagement of all our customers.\"",
+            "interpretation": "Management frames AI (agents) as an internal enablement lever to improve go-to-market effectiveness, not as a business model threat."
+        },
+        {
+            "speaker": "Eran Zinman (organizer)",
+            "quote": "\"...AI agents... allow customers to create an on-demand workforce of AI agents... effectively enabling businesses to scale output without scaling headcount.\"",
+            "interpretation": "Explicit statement that AI can change customers\u2019 workforce scaling needs (productivity replacing incremental hiring). This signals possible workforce implications, but it is presented as customer value/opportunity rather than as a threat to monday.com\u2019s own jobs."
+        },
+        {
+            "speaker": "Eran Zinman (organizer)",
+            "quote": "\"Today, monday.com is evolving into an AI-powered work execution platform...\"",
+            "interpretation": "AI is a major strategic theme and core product direction, indicating high management seriousness."
+        },
+        {
+            "speaker": "Eran Zinman (organizer)",
+            "quote": "\"I think we all agree that the future of software will change over time with agents.\"",
+            "interpretation": "Acknowledges industry change from agents; however, management positions monday.com as advantaged rather than threatened."
+        },
+        {
+            "speaker": "Eran Zinman (organizer)",
+            "quote": "\"...we don't see any impact currently from any AI company...\"",
+            "interpretation": "Management explicitly downplays competitive displacement risk from AI-native firms at present."
+        },
+        {
+            "speaker": "Eliran Glazer (organizer)",
+            "quote": "\"We also prioritize investment in the SLG motion and AI...\"",
+            "interpretation": "Shows structured, prioritized investment\u2014AI is treated as a strategic pillar with resource allocation."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

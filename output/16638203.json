@@ -1,0 +1,44 @@
+{
+    "company": "New Mountain Finance Corp",
+    "date": "2026-02-25 16:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Steven Klinsky (organizer)",
+            "quote": "I have lived through multiple technology shifts including the introduction of personal computers, the Internet, the cloud and now AI.",
+            "interpretation": "AI is explicitly acknowledged as a current technology shift relevant to their investing context, but not framed as a jobs/workforce threat."
+        },
+        {
+            "speaker": "Steven Klinsky (organizer)",
+            "quote": "We have experienced successfully adding AI and machine learning to the product offerings of the businesses we own.",
+            "interpretation": "Frames AI as a product enhancement/opportunity in portfolio companies, rather than a threat to the firm\u2019s workforce."
+        },
+        {
+            "speaker": "John Kline (organizer)",
+            "quote": "UniTek can be an AI winner with good execution in 2026 and '27.",
+            "interpretation": "Explicitly positions AI as a potential competitive upside for a portfolio company (opportunity framing)."
+        },
+        {
+            "speaker": "John Kline (organizer)",
+            "quote": "we acknowledge that there is an increased level of risk across various sectors related to AI, but there will also be great opportunities for well-informed lenders.",
+            "interpretation": "Balanced framing: AI creates sector disruption risk (business-model risk for borrowers) alongside opportunities; not discussed as internal job displacement."
+        },
+        {
+            "speaker": "John Kline (organizer)",
+            "quote": "we have had a firm-wide task force ... in place since the early days of ChatGPT. Within the credit business, we have a standardized system for evaluating new investments and existing portfolio companies for AI-driven disruption.",
+            "interpretation": "Shows a structured management response focused on underwriting/risk management of AI-driven disruption (seriousness), not workforce restructuring."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,2354 @@
+{
+    "event_id": "16606640",
+    "last_edited": "2026-02-04T19:25:12",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138683487994\nEvent Name: Q4 2025 CME Group Inc Earnings Call\nEvent Date: 2026-02-04T13:30:00 UTC\n\nP: Operator;;\nC: Adam Minick;CME Group Inc;Executive Director of Investor Relations\nC: Terrence Duffy;CME Group Inc;Executive Chairman of the Board, Chief Executive Officer\nC: Lynne Fitzpatrick;CME Group Inc;Chief Financial Officer\nC: Derek Sammann;CME Group Inc;Senior Managing Director - Global Head of Commodities Markets\nC: Tim Mccourt;CME Group Inc;Senior Managing Director, Global Head of Equity, FX Products, Rates, Financial and OTC Products\nC: Julie Winkler;CME Group Inc;Senior Managing Director - Chief Commercial Officer\nC: Sunil Cutinho;CME Group Inc;Chief Information Officer\nP: Daniel Fannon;Jefferies LLC;Equity Analyst\nP: Patrick Moley;Piper Sandler;Analyst\nP: Benjamin Budish;Barclays Services Corp;Analyst\nP: Craig Siegenthaler;BofA Global Research;Analyst\nP: Brian Bedell;Deutsche Bank AG;Analyst\nP: William Katz;TD Cowan;Analyst\nP: Ashish Sabadra;Rbc Capital Markets;Analyst\nP: Michael Cyprys;Morgan Stanley;Analyst\nP: Kenneth Worthington;JPMorgan Chase & Co;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "adamminick": {
+                "id": "adamminick",
+                "first_name": "Adam",
+                "last_name": "Minick",
+                "company_name": "CME Group Inc",
+                "position": "Executive Director of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "terrenceduffy": {
+                "id": "terrenceduffy",
+                "first_name": "Terrence",
+                "last_name": "Duffy",
+                "company_name": "CME Group Inc",
+                "position": "Executive Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "lynnefitzpatrick": {
+                "id": "lynnefitzpatrick",
+                "first_name": "Lynne",
+                "last_name": "Fitzpatrick",
+                "company_name": "CME Group Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "dereksammann": {
+                "id": "dereksammann",
+                "first_name": "Derek",
+                "last_name": "Sammann",
+                "company_name": "CME Group Inc",
+                "position": "Senior Managing Director - Global Head of Commodities Markets",
+                "identified": true,
+                "organizer": true
+            },
+            "timmccourt": {
+                "id": "timmccourt",
+                "first_name": "Tim",
+                "last_name": "Mccourt",
+                "company_name": "CME Group Inc",
+                "position": "Senior Managing Director, Global Head of Equity, FX Products, Rates, Financial and OTC Products",
+                "identified": true,
+                "organizer": true
+            },
+            "juliewinkler": {
+                "id": "juliewinkler",
+                "first_name": "Julie",
+                "last_name": "Winkler",
+                "company_name": "CME Group Inc",
+                "position": "Senior Managing Director - Chief Commercial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "sunilcutinho": {
+                "id": "sunilcutinho",
+                "first_name": "Sunil",
+                "last_name": "Cutinho",
+                "company_name": "CME Group Inc",
+                "position": "Chief Information Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "danielfannon": {
+                "id": "danielfannon",
+                "first_name": "Daniel",
+                "last_name": "Fannon",
+                "company_name": "Jefferies LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "patrickmoley": {
+                "id": "patrickmoley",
+                "first_name": "Patrick",
+                "last_name": "Moley",
+                "company_name": "Piper Sandler",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "benjaminbudish": {
+                "id": "benjaminbudish",
+                "first_name": "Benjamin",
+                "last_name": "Budish",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "craigsiegenthaler": {
+                "id": "craigsiegenthaler",
+                "first_name": "Craig",
+                "last_name": "Siegenthaler",
+                "company_name": "BofA Global Research",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brianbedell": {
+                "id": "brianbedell",
+                "first_name": "Brian",
+                "last_name": "Bedell",
+                "company_name": "Deutsche Bank AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "williamkatz": {
+                "id": "williamkatz",
+                "first_name": "William",
+                "last_name": "Katz",
+                "company_name": "TD Cowan",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "ashishsabadra": {
+                "id": "ashishsabadra",
+                "first_name": "Ashish",
+                "last_name": "Sabadra",
+                "company_name": "Rbc Capital Markets",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelcyprys": {
+                "id": "michaelcyprys",
+                "first_name": "Michael",
+                "last_name": "Cyprys",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kennethworthington": {
+                "id": "kennethworthington",
+                "first_name": "Kenneth",
+                "last_name": "Worthington",
+                "company_name": "JPMorgan Chase & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:01:51",
+                                    "text": "Welcome to the CME Group Fourth Quarter 2025 Earnings Call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:57",
+                                    "text": "(Operator Instructions) I would now like to turn the call over to Adam Minick."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:02:09",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamminick",
+                            "segments": [
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:02:11",
+                                    "text": "Good morning, and I hope you're all doing well today."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:02:14",
+                                    "text": "We released our earnings commentary earlier this morning, which provides extensive details on the fourth quarter and full year results for 2025."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:22",
+                                    "text": "I will start with the safe harbor language, then I'll turn it over to Terry."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:26",
+                                    "text": "Statements made on this call and in the other reference documents on our website that are not historical facts are forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:02:33",
+                                    "text": "These statements are not guarantees of future performance."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:02:36",
+                                    "text": "They involve risks, uncertainties and assumptions that are difficult to predict."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:41",
+                                    "text": "Therefore, actual outcomes and results may differ materially from what is expressed or implied in any statement."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:47",
+                                    "text": "Detailed information about factors that may affect our performance can be found in the filings with the SEC, which are on our website."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:54",
+                                    "text": "Lastly, in the earnings release, you will see a reconciliation between GAAP and non-GAAP measures following the financial statements."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:03:00",
+                                    "text": "With that, I'll turn the call over to Terry."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:03:03",
+                                    "text": "Thanks, Adam, and thank you all for joining us this morning."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:03:05",
+                                    "text": "I'll keep my opening remarks brief to highlight what was quite simply the most successful year in CME Group's history."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:03:14",
+                                    "text": "Following that, Lynne will provide an overview of our financial results and our 2026 guidance."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:20",
+                                    "text": "In addition to Lynne, we have other members of our management team present to answer questions after the prepared remarks. 2025 marked our fifth consecutive year of record volume, with average daily volume increasing 6% to 28.1 million contracts."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:40",
+                                    "text": "This growth was broad-based, including all-time record in our interest rate, energy, metals, agricultural and crypto complexes."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:50",
+                                    "text": "It was also a record year for our international business, which averaged 8.4 million contracts per day, up 8% from the previous record set in 2024."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:04:01",
+                                    "text": "Global participants continue to choose the deep and liquid markets at CME Group to manage their risk."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:04:08",
+                                    "text": "In addition to our record volume results, we continue to deliver unmatched capital efficiencies for our customers."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:04:16",
+                                    "text": "In the most recent quarter, our customers' average daily margin savings reached $80 billion across all 6 asset classes, representing an increase of approximately $20 billion over the past year."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:29",
+                                    "text": "The ability to offset margin across asset classes isn't just a nice benefit."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:35",
+                                    "text": "It's a necessity for our clients."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:38",
+                                    "text": "Due to the diversity of our asset classes, this offering is a unique benefit for our market participants."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:46",
+                                    "text": "In December, we received approval from the U.S. Securities and Exchange Commission for CME Securities Clearing."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:52",
+                                    "text": "We are on track to launch this new clearing house later this year in advance of the SEC's U.S. Treasury clearing mandate."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:05:00",
+                                    "text": "This, combined with our work to extend CME FICC cross-margining to end-user clients in early 2026, will unlock even more capital efficiencies for the industry."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:13",
+                                    "text": "Innovation continues to accelerate our growth."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:05:16",
+                                    "text": "And in Q4, we expanded our retail footprint throughout the launch of event contracts on financial and commodity products, economic indicators and sports."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:27",
+                                    "text": "This initiative represents the next step in our multiyear strategy to expand our customer base by providing greater access to markets for the next generation of traders."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:37",
+                                    "text": "While still early days, these products are delivering promising initial results and generated traction with previously untapped customer segments."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:46",
+                                    "text": "Over 68 million of these event contracts have traded in the six weeks since launch, including over 7 million markets-related contracts."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:57",
+                                    "text": "Our retail-focused products also drove strong performance in 2025 with micro products up 59% in Q4 to a record 4.4 million contracts per day."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:06:08",
+                                    "text": "The 1-ounce gold contract that we launched last year has been successful with Q4 volume of 66,000 per day."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:19",
+                                    "text": "Next week, we will be launching a 100-ounce silver contract, which will help the retail community manage exposure or invest in that commodity at a time when the precious metals markets are very active."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:31",
+                                    "text": "Finally, in 2025, was a record-breaking year for CME cryptocurrency trading at CME Group."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:37",
+                                    "text": "In the fourth quarter, average daily volume across the complex of $379,000 was up 92% and represented over $13 billion in notional value traded per day."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:49",
+                                    "text": "This strength has continued into 2026."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:52",
+                                    "text": "And next week, we will be expanding our cryptocurrency offering with the launch of Cardano, Chainlink and Stellar futures on February 9."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:01",
+                                    "text": "We'll begin offering 24/7 trading for our entire crypto suite next quarter to enable our customers to hedge exposure to the underlying cash markets for these products, which currently trade throughout the weekend."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:14",
+                                    "text": "As markets continue to evolve, we will strategically evaluate whether other asset classes would also benefit from 24/7."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:23",
+                                    "text": "We've carried the momentum from a record-setting year in 2026 with new volume records in January."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:30",
+                                    "text": "While the macro landscape grows increasingly complex, we remain focused on providing the premier risk management tools our clients need to navigate market shifts."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:42",
+                                    "text": "With that, I'll turn the call over to Lynne to review the financial results in more detail."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lynnefitzpatrick",
+                            "segments": [
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:48",
+                                    "text": "Thanks, Terry, and thank you all for joining us this morning."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:51",
+                                    "text": "In addition to the volume records Terry discussed, we delivered our fourth consecutive year of record revenues and adjusted net income in 2025."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:59",
+                                    "text": "Our revenue of $6.5 billion grew 6% compared to 2024 and included annual revenue records in five out of our six asset classes."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:08",
+                                    "text": "Our market data revenue surpassed $800 million for the first time, up 13% from 2024."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:15",
+                                    "text": "Adjusted annual expenses, excluding license fees, were approximately $1.625 billion, and our adjusted operating margin for the year was 69.4%, up 110 basis points from 2024."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:28",
+                                    "text": "We delivered $4.1 billion in adjusted net income, resulting in 9% adjusted earnings per share growth for the year."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:36",
+                                    "text": "During the fourth quarter, CME Group generated revenue of $1.65 billion, an 8% increase from Q4 '24."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:43",
+                                    "text": "The average rate per contract for the quarter was $0.707, driving clearing and transaction fees of $1.3 billion, up 8% from last year."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:54",
+                                    "text": "Market data reached a new record level, up 15% to $208 million."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:00",
+                                    "text": "Adjusted expenses were $543 million for the quarter and $447 million, excluding license fees."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:09:07",
+                                    "text": "Our adjusted operating income was $1.1 billion or a 67% operating margin for the quarter."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:14",
+                                    "text": "CME Group had an adjusted effective tax rate of 23.7%."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:19",
+                                    "text": "Adjusted net income and adjusted diluted earnings per share came in at $1 billion and $2.77 per share, 10% higher than Q4 2024."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:29",
+                                    "text": "Cash at the end of the quarter was approximately $4.6 billion, including $1.3 billion in remaining OSTTRA proceeds."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:37",
+                                    "text": "Our Board has approved the use of these proceeds towards share repurchases over time."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:42",
+                                    "text": "We repurchased $256 million in shares during the fourth quarter, an additional 276 million in shares thus far in 2026."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:51",
+                                    "text": "CME Group paid dividends of $455 million in the fourth quarter and approximately $3.9 billion in 2025."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:58",
+                                    "text": "As announced last year, the annual variable dividend declaration and payment dates have been aligned with our Q1 regular dividend and will be declared next week."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:07",
+                                    "text": "Earlier this week, we published transaction fee changes, which will be effective April 1."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:12",
+                                    "text": "Taken in aggregate with the market data fee change, which took effect January 1 and incentive program revisions, the fee adjustments would increase total revenue by approximately 1% to 1.5% on similar activity to 2025."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:25",
+                                    "text": "We will be evaluating transaction fees on a regular basis going forward and may make changes as conditions warrant versus aggregating in December as in past years."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:10:35",
+                                    "text": "For 2026 guidance, we expect total adjusted operating expenses, excluding license fees, to be approximately $1.695 billion."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:10:44",
+                                    "text": "This includes our typical core expense growth as well as reinvestment related to the new initiatives ramping up this year, including 24/7 crypto trading, securities clearing and event contracts."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:55",
+                                    "text": "We are dedicated to continuously evolving our product set and offerings, a commitment that requires strategic investment for growth."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:11:03",
+                                    "text": "Total capital expenditures are expected to be approximately $85 million, and the adjusted effective tax rate should come in between 23.5% and 24.5%."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:14",
+                                    "text": "We are proud of the record-breaking results the firm has delivered this year, driving 6% revenue growth and 9% adjusted earnings growth on top of the record set in 2024."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:24",
+                                    "text": "We are encouraged by the strong activity to date in 2026 and remain focused on helping our clients navigate this complex environment."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:11:32",
+                                    "text": "We'd now like to open up the call for your questions."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:11:59",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:12:00",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:12:00",
+                                    "text": "Dan Fannon, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielfannon",
+                            "segments": [
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:12:02",
+                                    "text": "I wanted to talk about just the current environment and activity, the health of your customer base in aggregate as well."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:12:12",
+                                    "text": "Just given some of the volatility, you guys have raised margin requirements, I think, in the metals complex a few times."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:12:18",
+                                    "text": "We've seen really large swings in the underlying."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:12:21",
+                                    "text": "So I was hoping to just get a little bit more context around how you think the customer base is performing through these kind of elevated periods of volatility."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:12:31",
+                                    "text": "Yes, it's Terry Duffy."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:12:32",
+                                    "text": "Thank you for your question."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:12:33",
+                                    "text": "And I think there's a couple of interesting examples to how the customer is looking at."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:12:38",
+                                    "text": "One, it can be a reflection of open positions, as we talk about constantly with the analysts, investors and others."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:12:46",
+                                    "text": "I think we're sitting around 125 million open positions today."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:12:49",
+                                    "text": "But let's specifically talk about one product which you mentioned, which is silver, and I'll ask Derek to chime in."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:54",
+                                    "text": "But when we changed the margins on silver, some thought that the market would sell off."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:13:01",
+                                    "text": "We went to a notional margin regime because of the activity related to silver and just on that particular product."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:13:09",
+                                    "text": "That didn't affect the customer base or the product at all because it went and made a new historic high, not went down the other way."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:13:16",
+                                    "text": "So I would say the customer is healthy because of the market direction in which it went, which would tell you that some of the retail participants, which are traditionally long people and others set new highs in lieu of the way the margins were going forward."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:13:29",
+                                    "text": "So I would say, overall, the customer is very healthy throughout all the different asset classes, but I wanted to call out your example of silver."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:13:37",
+                                    "text": "Do you want to add to that, Derek?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dereksammann",
+                            "segments": [
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:13:38",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:13:38",
+                                    "text": "I think Terry made some good points there."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:40",
+                                    "text": "I mean the important part about the health of that market right now is we're seeing all our client segments grow."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:45",
+                                    "text": "Yes, retail is growing, but our institutional base is growing double digits right now."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:49",
+                                    "text": "I think, Dan, you also look at the quality of the market in terms of open interest."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:53",
+                                    "text": "Open interest is steady to increasing. we're seeing volume increases across all regions as well as futures and options."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:58",
+                                    "text": "So those are kind of indicators of a risk-on environment."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:14:02",
+                                    "text": "I think price up and price down, but we're seeing a healthy ecosystem."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:14:04",
+                                    "text": "I think risk management is one of the reasons why customers choose an institutional customer, specifically to do their business at CME Group."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:14:25",
+                                    "text": "Patrick Moley, Piper Sandler."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "patrickmoley",
+                            "segments": [
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:27",
+                                    "text": "Congrats on the launch of the prediction market offering and the JV with FanDuel."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:32",
+                                    "text": "I was hoping you could talk about what you've seen to date in terms of engagement and inbounds from market makers and institutions who are looking at the prediction market space, both in sports and non-sport contracts."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:44",
+                                    "text": "And then as a second part to that, Terry, would love to get your updated thoughts just on the legal and regulatory landscape around prediction markets and some of the comments that have come out of the CFTC recently, kind of pledging to create clear rules of the road and defend their jurisdiction there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:15:01",
+                                    "text": "Patrick, thank you."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:15:02",
+                                    "text": "I'm going to ask Tim to touch a little bit on the market makers as it relates to the prediction markets and sports and the other things you referenced."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:15:11",
+                                    "text": "I'll touch on the legal and the regulatory."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:15:15",
+                                    "text": "I just met with the new Chairman of the CFTC, which I'll update you on, but I'll let Tim go first."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timmccourt",
+                            "segments": [
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:15:21",
+                                    "text": "Thanks, Terry, and thanks, Patrick, for the question."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:24",
+                                    "text": "I think what's been interesting as we've launched the prediction markets at CME Group, we've not only seen new individual participants come to our market as we look to attract that next generation of trader and get more people to trade all products at CME Group across the traditional markets, the futures-based event contracts or sports, we're also seeing new institutional and market makers reach out to CME Group that are new to CME Group."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:48",
+                                    "text": "So I think when we look at the innovation of the product design, we are pulling market participants from other parts of the ecosystem where they may be more traditionally sports-based, and they're also coming to our market to reach out how they could market make the event contracts at CME Group, how they can take advantage of the liquidity that is existing at CME Group early days here since we launched in December."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:16:09",
+                                    "text": "So we've been pleased with not only the market maker performance that we've seen on screen in providing liquidity to the marketplace, but the number of clients and new clients reaching out, asking how they can get involved."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:16:20",
+                                    "text": "That's a great thing to see for a new market, but also great to see new participants being attracted to our long-standing benchmark products and markets at CME Group as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:16:30",
+                                    "text": "So Patrick, on the regulatory and legal side of this, first, I'll touch on the legal side."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:16:34",
+                                    "text": "The last thing I'm going to have CME Group do is get tied up in a bunch of legal battles in court over sports."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:16:40",
+                                    "text": "That's not traditionally our business."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:42",
+                                    "text": "We are very focused on the market side of this."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:16:45",
+                                    "text": "We have a great relationship with FanDuel."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:47",
+                                    "text": "They are in the sports business."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:48",
+                                    "text": "They're an online gaming company, as you know."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:51",
+                                    "text": "So we thought it was a good marriage."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:16:53",
+                                    "text": "We still believe it's a massively good marriage to distribute our product through FanDuel to touch a whole new customer base to trade our products, which I outlined in my opening remarks about the amount of contracts that are being traded on markets, not sports."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:17:07",
+                                    "text": "So I think that's a very healthy sign for that particular marketplace."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:17:11",
+                                    "text": "So I really don't want to get involved in the legal battles in court between the states, the tribes, the casinos and others about what if it is gaming or not."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:17:19",
+                                    "text": "I think that's not our fight."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:21",
+                                    "text": "So on the regulatory side, I will tell you that I believe that the CFTC looks as these contracts as swaps, as you know, and they are very much wanting to regulate that."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:17:32",
+                                    "text": "I did meet with Chairman Selig."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:17:34",
+                                    "text": "He felt very passionate about that."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:17:36",
+                                    "text": "I -- passionate is my word, not his."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:17:38",
+                                    "text": "I would say that he is committed to overseeing this product."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:17:43",
+                                    "text": "And I do believe he thinks that they are legal swaps under the CFTC's regulation."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:17:48",
+                                    "text": "So that's what I can tell you to date."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:17:51",
+                                    "text": "But again, let me emphasize this."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:17:52",
+                                    "text": "We are not going to get bogged down in a bunch of litigation over whether this is sports gambling or swaps markets."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:18:02",
+                                    "text": "Today, they are called swaps markets, which we participate in, and we will do so."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:18:07",
+                                    "text": "But if, in fact, there's some litigation that we don't like, we will not pursue that particular asset class and tie up our shareholders and others in court cases over this because I think there's enough people in that fight."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:18:17",
+                                    "text": "But we will remain in the business as long as it's overseen by the Commodity Futures Trading Commission, and they deem it to be a legal swap."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:18:32",
+                                    "text": "Benjamin Budish, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "benjaminbudish",
+                            "segments": [
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:18:39",
+                                    "text": "I was wondering if you could address the pricing changes made."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:18:42",
+                                    "text": "I think there was an announcement quite recently."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:18:44",
+                                    "text": "I know market data pricing went into effect earlier in the year."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:18:48",
+                                    "text": "Just curious if there's any other puts and takes by asset class."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:18:51",
+                                    "text": "Obviously, from the release, we saw that the rates -- asset class is not seeing any other changes."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:18:56",
+                                    "text": "But just curious if there's any other context, anything else you could share around the thought process for this year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:19:01",
+                                    "text": "Yes, Ben, thank you."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:19:02",
+                                    "text": "I'm going to ask Julie Winkler, my Chief Commercial Officer, to comment on the market data, not only the pricing, but the business itself, which gives her an opportunity to talk about that because I think it's a really important component of the CME, and then Lynne can address the other part of your question."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:19:16",
+                                    "text": "Julie?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "juliewinkler",
+                            "segments": [
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:19:16",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:19:16",
+                                    "text": "Thanks for your question, Benjamin."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:19:18",
+                                    "text": "We did in January 1, institute a 3.5% rack rate increase across most of our market data products."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:19:28",
+                                    "text": "And this was really a continuation of our price-to-value adjustments in ensuring that our data business certainly remains resilient."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:19:37",
+                                    "text": "And we have proven, given the record $800 million in annual revenue that was referenced earlier in our call."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:19:46",
+                                    "text": "This marks the 31st consecutive quarter of growth for our data business."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:19:50",
+                                    "text": "So Q4, we saw revenue up 15% to $208 million."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:19:57",
+                                    "text": "And just to dig into that a little bit more of talking about the quality of that growth."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:20:03",
+                                    "text": "So our nonrecurring revenue items like the audit and the cash payments were actually lower than the previous quarters, which really just demonstrates that our core subscription revenue is accelerating."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:20:15",
+                                    "text": "And our growth drivers are really kind of balanced across three main pillars."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:20:20",
+                                    "text": "We saw 50% of this revenue growth coming from new user expansion, and we have been successful in really monetizing both the retail growth that you heard us reference, as well as institutional participation in our data products."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:20:36",
+                                    "text": "The second pillar of really around 25% of our growth being driven by product innovation."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:20:41",
+                                    "text": "So our ability to deliver new data sets, our new cloud-based delivery models are really helping us to create more sticky recurring revenue."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:20:50",
+                                    "text": "And lastly is that pricing integrity that I referenced earlier of that's the remaining 25% of our growth in revenue, where we're able to really capture the value of CME data, particularly given our strong benchmark products and liquid products."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:21:07",
+                                    "text": "These really have become the golden source for futures and options and is a huge contributor to that record revenue that we saw this year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:21:15",
+                                    "text": "Lynne?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lynnefitzpatrick",
+                            "segments": [
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:21:16",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:21:16",
+                                    "text": "So Ben, when it comes to the transaction fee changes that we announced, the most impacted for those fee changes would be in the metals complex, particularly around precious metals and the micro complex as well."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:21:29",
+                                    "text": "We also had some changes on the crude oil side."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:21:33",
+                                    "text": "And finally, in the grains complex."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:21:34",
+                                    "text": "I would say those are the three areas you will see the most meaningful impact."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:21:39",
+                                    "text": "You did mention rates, though."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:21:40",
+                                    "text": "One thing to keep in mind, those changes that you saw in that announcement was related to the rack rate fee schedule changes."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:21:47",
+                                    "text": "We also are always looking at our incentive programs."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:21:51",
+                                    "text": "We did make some changes in various programs, including some incentive programs related to the rates complex."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:21:57",
+                                    "text": "We felt those were more appropriate than needing to change the fee schedule rates at this point."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:22:02",
+                                    "text": "So overall, this increase is similar to what we've seen in the past years."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:22:08",
+                                    "text": "One other last note, I did mention this in the opening remarks, but we are going to move away from consolidating these type of transaction fee changes in the December time frame."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:22:19",
+                                    "text": "With the number of new initiatives we have launching and the like, we want to make sure that we are being thoughtful in when we are making these changes."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:22:27",
+                                    "text": "So we may do them at different times during the year versus that consolidated change in the December time frame going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:22:41",
+                                    "text": "Craig Siegenthaler, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:22:48",
+                                    "text": "So we have a follow-up question to Ben's last question on your pricing strategy."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:22:54",
+                                    "text": "We're all programmed to look for an announcement in 4Q, see the changes in 1Q."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:22:59",
+                                    "text": "But going forward, it looks like we're not going to get that same transparency from the CME."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:23:03",
+                                    "text": "So curious what drove the change?"
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:23:07",
+                                    "text": "And does this mean that increases will be smaller in the future?"
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:23:10",
+                                    "text": "Because I thought the old method worked pretty well, and it provided transparency into CME's long-term revenue growth rate."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:23:19",
+                                    "text": "Yes, Craig, it's Terry Duffy."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:23:20",
+                                    "text": "Listen, we think that we need to do pricing changes as we continue to deliver value, and we don't necessarily need to do that in December every year."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:23:31",
+                                    "text": "And so we make changes based on how we're running the business and how we think we can continue to grow that business and where the value is added."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:23:40",
+                                    "text": "So that comes in different parts of the year."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:23:43",
+                                    "text": "Some increases may be smaller, some increases may be larger, some may not be there at all."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:23:49",
+                                    "text": "I think what you're hearing us say is we're running this business on a real-time basis, and we are going to continue to do what's in the best interest of our clients and our shareholders going forward to grow the business."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:23:59",
+                                    "text": "So I don't think there's a pattern that we need to follow in order to facilitate pricing moves one way or another."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:24:20",
+                                    "text": "Brian Bedell, Deutsche Bank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianbedell",
+                            "segments": [
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:24:23",
+                                    "text": "Maybe just back to prediction markets."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:24:27",
+                                    "text": "Can you talk about conversations that you're having with other distribution partners?"
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:24:33",
+                                    "text": "I think you've got a total of like 130 retail partners all in."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:24:38",
+                                    "text": "Maybe just characterize the interest from other potential partners to engage with prediction markets, other retail partners to engage with prediction markets on the CME platform?"
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:24:52",
+                                    "text": "And then also how you're thinking about future product rollout, the potential for you to really broaden the range of the types of contracts."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:25:03",
+                                    "text": "I know you don't want to get into obviously political or culture, but more deeply into, say, financial and company-specific KPIs, something along the lines of fundamental investing, whether you're seeing any demand for that?"
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:25:18",
+                                    "text": "Or is there any interest in launching those types of contracts?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:25:22",
+                                    "text": "Thanks, Brian."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:25:24",
+                                    "text": "Let me touch on a couple of things."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:25:25",
+                                    "text": "You did say something, I'm going to turn it to Tim McCourt in a second, but you touched on political."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:25:29",
+                                    "text": "We're not suggesting that we would not list political contracts."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:25:32",
+                                    "text": "We are suggesting that we would not list certain political contracts."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:25:35",
+                                    "text": "And I think there's a big difference there."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:25:37",
+                                    "text": "When you have a presidential election or who's going to potentially win the House or the Senate, those are large contracts that are very diverse in nature that multiple participants can take an opinion on versus maybe a small congressional race in a district or a state race or something like that."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:25:59",
+                                    "text": "Those are the ones we want to stay away from."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:26:01",
+                                    "text": "But the larger ones, we are not suggesting that we would not take a look at them."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:26:06",
+                                    "text": "But I just want to make sure you understand that we do and are looking at some of the political contracts on the larger scale, but not the smaller scale."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:26:14",
+                                    "text": "On the culture ones, those are a little bit different depending on how you define what the culture of the prediction is."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:26:21",
+                                    "text": "So I would have to see what is being referred to as."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:26:24",
+                                    "text": "If it's around some of the award shows and things like that, entertainment, some of those are a little -- I don't know if I want to get too much involved in those."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:26:33",
+                                    "text": "But the political contracts on the larger scale are fine."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:26:36",
+                                    "text": "There are some unique business contracts that we talk about PPI, CPI, things like that, where we're already doing."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:26:42",
+                                    "text": "Tim?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timmccourt",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:26:43",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:26:43",
+                                    "text": "Thanks, Terry."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:26:44",
+                                    "text": "And Brian, thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:26:45",
+                                    "text": "We do have a few current distribution partners also live where Terry had mentioned the FanDuel Predicts app is up and running."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:26:53",
+                                    "text": "We also have DraftKings Predictions that are connected."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:26:56",
+                                    "text": "And we have a handful of other distribution platforms also offering our event contracts across all the types of products that we have, the traditional futures-based markets, economic indicators, cryptocurrency as well as the sports-based event contracts."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:27:09",
+                                    "text": "We are working with our other 120 to 130 retail distribution partners to understand what it will take for them to be ready to offer this contract."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:27:18",
+                                    "text": "We did turn these contracts on back in December."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:27:20",
+                                    "text": "So we still are early days in working with those partners and making sure they have the technological capabilities to connect, offer and the front end they need to offer these type of swap-based and futures-based event contracts to their participants."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:27:33",
+                                    "text": "I would characterize that pipeline as robust, and we're actively engaged with continuing to onboard those participants."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:27:40",
+                                    "text": "Just to further Terry's comments about the future product pipeline at CME Group, this is something that we approach in a similar way to all of our product development."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:27:49",
+                                    "text": "We'll continue to listen to the marketplace, our clients, our distribution partners and our market makers and liquidity providers to figure out what does make sense in terms of rounding out the event contract offering."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:28:01",
+                                    "text": "But it is important to us that this is more than just the trade of the day or what might be happening in the marketplace."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:28:07",
+                                    "text": "We're really focused on getting these new users to our markets and into the known risk-based contracts of events as a way they could enter markets, and we want to make sure they're also having access to things like event contracts on gold, event contracts on NASDAQ, S&P, economic indicators as well as some of the stuff that we're seeing in the sports and cultural side of the offering."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:28:32",
+                                    "text": "We'll continue to work with them to make sure it makes sense."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:28:36",
+                                    "text": "I think, Brian, about your question around some of the other financial aspects or KPIs, I think those are things that we're hearing from folks, but we have no commitment to look at those products at this time."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:28:47",
+                                    "text": "We'll continue to engage with them."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:28:49",
+                                    "text": "But I think as Terry's comments also suggested, we do need to make sure and make sure everyone is aware that these meet the standards at CME and are also part of the CFTC regulatory framework."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:29:00",
+                                    "text": "Those are the things that we look at to make sure that the contracts we do bring to market, we have the comfort and confidence to make sure that the clients trade them have the consistent experience of trading at CME Group that they've been accustomed over the years."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:29:11",
+                                    "text": "So Brian, let me just finish the prediction comment with one other thing that I said earlier."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:29:16",
+                                    "text": "We are committed to listing these contracts that are deemed swaps."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:29:20",
+                                    "text": "And if they're sports event-related swaps, we will list them."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:29:24",
+                                    "text": "When I said that we don't want to get tied up in legal battles, it doesn't mean that we're going to run away."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:29:28",
+                                    "text": "As long as the federal government calls these swaps, we will participate in them."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:29:33",
+                                    "text": "That's our regulator."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:29:34",
+                                    "text": "And if the states and others have issues with it, they should take it up with the federal government, not that the entities that they approve for these contracts to be traded under DCMs."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:29:43",
+                                    "text": "So that's what I meant about the legal battles."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:29:53",
+                                    "text": "Bill Katz, TD Cowen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "williamkatz",
+                            "segments": [
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:29:58",
+                                    "text": "Maybe if I could sneak a two part question in somewhat disparate, so I apologize in advance."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:30:02",
+                                    "text": "But first, it's great to see you buy back some stock in the fourth quarter and early here into the new year."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:30:09",
+                                    "text": "How do we think about maybe the prospective approach to capital and how much like sort of related to the OSTTRA proceeds and so forth as we should think about maybe the go-forward payout dynamic?"
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:30:21",
+                                    "text": "And then within your market data and information services, it was nice to see the rise quarter-on-quarter."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:30:27",
+                                    "text": "I posit that's probably more of the activity levels."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:30:30",
+                                    "text": "But could you speak to the durability of that given what seems to be a very frenetic change in expectation around sort of subscription and data packages given AI disintermediation risk?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:30:43",
+                                    "text": "Thanks, Bill."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:30:44",
+                                    "text": "Yes, we'll talk about that in -- the AI disintermediation risk is an interesting question."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:30:50",
+                                    "text": "We'll get to that in a second because I think that was your last one."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:30:52",
+                                    "text": "So let's talk about the capital."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:30:55",
+                                    "text": "I'll let Lynne discuss that."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:30:56",
+                                    "text": "And on the market data, was that tied to the AI part of your question?"
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:31:00",
+                                    "text": "Is that a fair way to assess it?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "williamkatz",
+                            "segments": [
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:31:02",
+                                    "text": "Yes, correct."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lynnefitzpatrick",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:31:02",
+                                    "text": "Bill, this is Lynne."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:31:07",
+                                    "text": "So your question on the buyback, we have discussed with our Board, and we'll be using the OSTTRA proceeds towards repurchases."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:31:17",
+                                    "text": "So you've seen us start along that path, and we will continue to be deploying those -- that capital towards repurchases over time."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:31:27",
+                                    "text": "And then, Julie, if you maybe want to address some of the market data questions?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "juliewinkler",
+                            "segments": [
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:31:32",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:31:32",
+                                    "text": "I think the importance of certainly all of 2025 performance was really speaking to the recurring subscription revenue that this business generates."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:31:46",
+                                    "text": "So the uptick in both retail participation and institutional demand for our clients serves as good momentum going into 2026, and that is something that we've seen with the historic growth of the business, up 31 consecutive quarters."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:32:02",
+                                    "text": "In terms of AI, we have been on top of that from the beginning."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:32:07",
+                                    "text": "And I think a key part of thinking about data versus how our clients use data is this is a critical input for them as they back test their trading strategies and deploy those within our marketplace to both provide proper hedging as well as liquidity into our market space."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:32:28",
+                                    "text": "And so while AI is, and the use of data is important there, it does not change how that data is being used by our trading entities."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:32:40",
+                                    "text": "We are very much talking with our customers about how they are using AI to enhance a lot of their trading algorithms, but they still need that core source data, and we do and have been adjusting our policies accordingly as the AI has continued to develop."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:32:56",
+                                    "text": "So Bill, I assume your question was related to around some of our competitors as it relates to mortgage businesses and some of the surveillance businesses that could be potentially disrupted by artificial intelligence."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:33:08",
+                                    "text": "We are not in that situation today, as Julie described."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:33:11",
+                                    "text": "This is proprietary data that people need for risk management protocols and everything else that they do."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:33:16",
+                                    "text": "So we're not in some of those other ancillary businesses that could be potentially disrupted by AI."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:33:21",
+                                    "text": "We actually believe we're in a situation where AI could enhance our customer and enhance our business going forward, not disintermediate or disrupt it."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:33:29",
+                                    "text": "Does that make sense?"
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:33:30",
+                                    "text": "I think that's where your question was going, even though you didn't ask it that way."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "williamkatz",
+                            "segments": [
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:33:34",
+                                    "text": "Well, I was trying to be a little bit more neutral on it, but thank you."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:33:37",
+                                    "text": "Yes, appreciate it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:33:39",
+                                    "text": "Bill, you know me, I'm very -- I kind of get to the point."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:33:43",
+                                    "text": "Ashish Sabadra, RBC Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ashishsabadra",
+                            "segments": [
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:33:52",
+                                    "text": "I just wanted to ask a question on the progress on the Google Cloud migration, and if you can quantify the expense in the fourth quarter and expect it for 2026."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:34:07",
+                                    "text": "So why don't we talk for a second on the migration with Sunil, and then we'll talk real quick on the expenses with Lynne."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:34:13",
+                                    "text": "So Sunil, give a quick update on the migration."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sunilcutinho",
+                            "segments": [
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:34:16",
+                                    "text": "Our migration is going very well to plan."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:34:19",
+                                    "text": "We'll complete our non- ultra-low latency migration in early this year."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:34:24",
+                                    "text": "As far as our ultra-low latency markets are concerned, the purpose-built Chicago region by Google is coming up to plan."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:34:35",
+                                    "text": "It is low latency technology in Google Cloud."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:34:40",
+                                    "text": "It's very novel."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:34:42",
+                                    "text": "So we'll be making that available to clients for testing in 2027."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:34:48",
+                                    "text": "I'll pass it on to Lynne."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lynnefitzpatrick",
+                            "segments": [
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:34:51",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:34:51",
+                                    "text": "So on the -- in the fourth quarter, we had about $29 million in spending related to the cloud environment."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:34:59",
+                                    "text": "The majority of that was in our tech line related to the consumption charges."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:35:03",
+                                    "text": "So our total for the year was right around $100 million related to Google."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:35:09",
+                                    "text": "It's getting harder and harder as we go forward, though, to disaggregate the Google-related charges and our base charges because we've seen so many of the on-premises expenses start to roll off."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:35:20",
+                                    "text": "So I would say going forward, that expense is built into our overall guidance, but it's becoming, I think, less meaningful to separate it out just because you've taken out a lot of those on-premises expenses."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:35:33",
+                                    "text": "So I would just start counting that in the overall expense growth, Ashish, that we guided to, the $1.695 billion, that is inclusive of all the tech-related spend, both Google and the remaining on-premises."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:35:53",
+                                    "text": "Michael Cyprys , Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcyprys",
+                            "segments": [
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:35:59",
+                                    "text": "Just curious how you see the role of tokenized collateral and potential benefits there?"
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:36:04",
+                                    "text": "And more specifically, how do you think about some of the advantages or even disadvantages of stablecoin as collateral versus tokenized deposits versus, say, a tokenized money fund."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:36:15",
+                                    "text": "I guess would you accept all 3?"
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:36:17",
+                                    "text": "Would you treat any of them differently?"
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:36:18",
+                                    "text": "Curious how you think about that?"
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:36:19",
+                                    "text": "And if you can elaborate more broadly on the steps that you're taking this year to tokenize collateral."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:36:26",
+                                    "text": "Michael, thank you, and it's a great question."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:36:27",
+                                    "text": "I don't know if we have enough time to answer all of it because it's pretty deep, but I will try to summarize it for you."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:36:33",
+                                    "text": "As it relates to the tokenized cash, we have an initiative that we're rolling out with Google that will be coming out this year on tokenized cash."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:36:42",
+                                    "text": "And that will be with another depository bank that will help facilitate those transactions."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:36:49",
+                                    "text": "On the tokens and what would we accept going forward, that all depends on who is issuing the token and giving it to us."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:36:58",
+                                    "text": "And it would depend also based on the risk associated with that token, would we haircut it to a point where it's even worth taken or not?"
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:37:05",
+                                    "text": "And what's the entity that's issuing the token to give us for margin."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:37:08",
+                                    "text": "So right now, we are looking at different forms of margin, but we are not going to put the enterprise at risk by taking something that we can't get our arms around on a token."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:37:17",
+                                    "text": "So if you were to give me a token from a systemically important financial institution, I would probably be more comfortable than maybe a third or fourth tier bank trying to issue a token for margin."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:37:28",
+                                    "text": "That's probably something I would not accept."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:37:30",
+                                    "text": "So that's kind of how we're looking at what we'd accept and how we distribute."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:37:34",
+                                    "text": "So not only are we looking at tokenized cash, obviously, we're looking at different initiatives with our own coin that we could potentially put on a decentralized network for other of our industry participants to use."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:37:45",
+                                    "text": "So there's multiple different ways that we're approaching this to create efficiencies for our clients going forward without introducing any additional risk to the system."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:38:03",
+                                    "text": "Ken Worthington of JPMorgan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kennethworthington",
+                            "segments": [
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:38:10",
+                                    "text": "You mentioned that the CFTC approved cross-margining for client accounts you'll be launching shortly."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:38:16",
+                                    "text": "What sort of cross-margining programs are you launching?"
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:38:19",
+                                    "text": "And what sort of adoptions do you anticipate?"
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:38:22",
+                                    "text": "And along the same lines, you also got approval to launch treasury and repo clearing."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:38:27",
+                                    "text": "How would you expect these two initiatives to impact collateral balances over time?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:38:33",
+                                    "text": "Great question, Ken."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:38:34",
+                                    "text": "So I'll ask Sunil to comment on the first part of it."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:38:38",
+                                    "text": "And maybe, Mike, you can touch on the second."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sunilcutinho",
+                            "segments": [
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:38:42",
+                                    "text": "So the CME FICC cross-margining program for clients is operationally ready."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:38:51",
+                                    "text": "That program has been running since 2024."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:38:55",
+                                    "text": "We have 18 firms participating."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:38:59",
+                                    "text": "We generated record savings for those firms of about $1 billion, $1.5 billion."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:39:06",
+                                    "text": "In terms of expanding to clients, while we are operationally ready, we are dependent on the approval from the SEC, which is expected sometime this year."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:39:16",
+                                    "text": "In terms of -- generally, the -- our portfolio margin savings, we are generating about $25 billion in the interest rate complex that includes the $1.5 billion, which includes future swaps and cash products."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:39:33",
+                                    "text": "So Ken, just to be clear, you were referring to our treasury clearing offering and what it could do to deliver value versus what we have today with others."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:39:42",
+                                    "text": "Is that -- just so I'm clear so we can answer it correctly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kennethworthington",
+                            "segments": [
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:39:45",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:39:46",
+                                    "text": "There was two parts to it."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:39:47",
+                                    "text": "One is, I thought you just got approval for client accounts from the CFTC."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:39:52",
+                                    "text": "I know you were waiting for that for a while."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:39:54",
+                                    "text": "I thought that was just approved and that you will be sort of launching those programs sort of imminently."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:40:02",
+                                    "text": "And then the second part was just on the treasury repo side..."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:40:06",
+                                    "text": "Yes, that's one that Sunil just referenced."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:40:08",
+                                    "text": "We are still waiting from the SEC to approve."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:40:10",
+                                    "text": "The CFTC has, the SEC has not yet."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:40:14",
+                                    "text": "We're hoping that comes shortly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kennethworthington",
+                            "segments": [
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:40:17",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:40:18",
+                                    "text": "Okay."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:40:19",
+                                    "text": "And then the other part of your question was around the benefits of CME treasury clearing."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:40:26",
+                                    "text": "Is that right?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kennethworthington",
+                            "segments": [
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:40:26",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:40:27",
+                                    "text": "Like just on your collateral balances, what are you kind of anticipating there?"
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:40:33",
+                                    "text": "When is the big deal?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lynnefitzpatrick",
+                            "segments": [
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:40:35",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:40:36",
+                                    "text": "So it's a little hard to forecast at this point, Ken."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:40:39",
+                                    "text": "But certainly, with things like the mandates potentially coming for broader inclusion in need for clearing of some of these securities going forward, so some of the new types of clients that might need to clear going forward, that could be additive to the -- to that amount of collateral."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:40:59",
+                                    "text": "But I think what's unique and what is important to remember is Sunil talked about these offsets we had within our complex, so the $25 billion a day, that's inclusive of all of our futures and options, the swaps that we're clearing here at CME as well as the offsets with FICC."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:41:16",
+                                    "text": "When we have our treasury clearing offering added to that and potentially the ability to offer additional cross-margining, we are bringing more into that pool of capital and the efficiencies that can be created for clients by using these different pieces of the stool."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:41:33",
+                                    "text": "So it is just further reinforcing the value proposition for clients and freeing up their capital for potentially other uses."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:41:39",
+                                    "text": "So we think it's important that we're addressing all these different pieces."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:41:43",
+                                    "text": "The interesting part about all this, Ken, is our arrangement with FICC, which is critically important to the growth of this company, especially when it comes to clearing and giving offsets going forward in the rates business to make sure that we are the dominant participant to bring your business to."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:42:00",
+                                    "text": "That has upticked at FICC in recent months with new participants coming into it."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:42:06",
+                                    "text": "So we were around $1 billion, I believe, a day with just the FICC offsets."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:42:10",
+                                    "text": "That's uptick several hundred million over the last $500 million or so in the last couple of months, and we see that continuing to grow."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:42:20",
+                                    "text": "So the agreement we have with FICC is growing by the day."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:42:24",
+                                    "text": "That is really the important part of this."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:42:27",
+                                    "text": "Our treasury clearing offering is a nice-to-have."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:42:29",
+                                    "text": "We will continue to roll it out in a methodical way, but the true value that we see right now and today is with DTCC and the FICC clearing organization."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:42:41",
+                                    "text": "That's where the value is at, and that's where we're keeping our minds focused on."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:42:50",
+                                    "text": "And at this time, I will turn the call over to Terry Duffy for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terrenceduffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:42:54",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:42:55",
+                                    "text": "And while 2025 was a landmark year for CME Group, our record performance in January provides a solid foundation as we move into 2026."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:43:06",
+                                    "text": "We are delivering on our strategic road map, launching CME Securities Clearing, expanding our event contracts and introducing 24/7 trading to meet the evolving needs of our clients."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:43:18",
+                                    "text": "These investments reinforce our leadership as the world's premier risk management destination and will drive substantial growth for years to come."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:43:27",
+                                    "text": "Once again, thank you for joining us on our call today."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:43:29",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:43:33",
+                                    "text": "This concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:43:35",
+                                    "text": "You may all disconnect at this time."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

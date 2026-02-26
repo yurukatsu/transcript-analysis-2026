@@ -1,0 +1,2013 @@
+{
+    "event_id": "16652610",
+    "last_edited": "2026-02-20T05:25:31",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   141034649720\nEvent Name: Q4 2025 Weave Communications Inc Earnings Call\nEvent Date: 2026-02-19T21:30:00 UTC\n\nP: Operator;;\nC: Mariah Chilton;Weave Communications Inc;Investor relations\nC: Brett White;Weave Communications Inc;Chief Executive Officer, Director\nC: Jason Christiansen;Weave Communications Inc;Chief Financial Officer\nP: Parker Lane;Analyst;Stifel\nP: Hannah Rudoff;Piper Sandler;Analyst\nP: Mark Chappell;Loop Capital;Analyst\nP: Alexander Sklar;Raymond James;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "mariahchilton": {
+                "id": "mariahchilton",
+                "first_name": "Mariah",
+                "last_name": "Chilton",
+                "company_name": "Weave Communications Inc",
+                "position": "Investor relations",
+                "identified": true,
+                "organizer": true
+            },
+            "brettwhite": {
+                "id": "brettwhite",
+                "first_name": "Brett",
+                "last_name": "White",
+                "company_name": "Weave Communications Inc",
+                "position": "Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "jasonchristiansen": {
+                "id": "jasonchristiansen",
+                "first_name": "Jason",
+                "last_name": "Christiansen",
+                "company_name": "Weave Communications Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "parkerlane": {
+                "id": "parkerlane",
+                "first_name": "Parker",
+                "last_name": "Lane",
+                "company_name": "Analyst",
+                "position": "Stifel",
+                "identified": true,
+                "organizer": false
+            },
+            "hannahrudoff": {
+                "id": "hannahrudoff",
+                "first_name": "Hannah",
+                "last_name": "Rudoff",
+                "company_name": "Piper Sandler",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "markchappell": {
+                "id": "markchappell",
+                "first_name": "Mark",
+                "last_name": "Chappell",
+                "company_name": "Loop Capital",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "alexandersklar": {
+                "id": "alexandersklar",
+                "first_name": "Alexander",
+                "last_name": "Sklar",
+                "company_name": "Raymond James",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:28",
+                                    "text": "Greetings and welcome to Weave's fourth quarter and full year 2025 financial results and conference call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:35",
+                                    "text": "(Operator Instructions) I would now like to turn the conference over to your host [Mariah Chilton], Investor relations."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:46",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:47",
+                                    "text": "You may begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mariahchilton",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:48",
+                                    "text": "Thank you, Kevin."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:50",
+                                    "text": "Good afternoon, everyone, and welcome to Weave's fourth quarter and full year 2025 financial results conference call."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:08",
+                                    "text": "With me on today's call are Brett White, CEO; and Jason Christensen, CFO."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:15",
+                                    "text": "During the course of this conference call, we will make forward-looking statements regarding the anticipated performance of our business."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:21",
+                                    "text": "These forward-looking statements are based on management's current views and expectations, entail certain assumptions made as of today's date."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:29",
+                                    "text": "And are subject to various risks and uncertainties described in our SEC filing."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:34",
+                                    "text": "We disclaim any obligation to update or revise any forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:40",
+                                    "text": "Further, on today's call, we will also discuss certain non-GAAP metrics that we believe aid in the understanding of our financial results."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:47",
+                                    "text": "Unless otherwise noted, all numbers we talk about today will be on a non-GAAP basis, which excludes one-time acquisition-related costs, amortization of acquired intangible assets, and stock-based compensation."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:00",
+                                    "text": "A reconciliation to comparable GAAP metrics can be found in today's earnings release, which is available on our investor relations website and as an exhibit to the Form 8-K furnished with the SEC before this call, as well as the earnings presentation on our investor relations website."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:16",
+                                    "text": "Before I turn the call over to Brett, we want to let you know that we'll be participating in the Raymond James Institutional Investors Conference on March second at the JW Marriott in Orlando, Florida."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:27",
+                                    "text": "And with that, I will now turn the call over to Brett."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brettwhite",
+                            "segments": [
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:31",
+                                    "text": "Thank you, Mariah, and thank you to everyone joining us today."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:35",
+                                    "text": "We've delivered another strong quarter in Q4 with 17% year over year revenue growth, gross margin expanding to a company record of 73.3%, and operating income increasing to $2.3 million our highest level both in dollars and as a percentage of revenue."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:54",
+                                    "text": "This marks the 16 consecutive quarter of meeting or exceeding the high end of our revenue guidance range."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:00",
+                                    "text": "For the full year, we generated 17% revenue growth and 24% growth in free cash flow."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:08",
+                                    "text": "These results demonstrate the strength of our model consistent to light top-line growth, expanding margins, and disciplined cash generation while continuing to advance the platform for our customers."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:19",
+                                    "text": "We're proving we can scale profitably and deliver new capabilities that deepen Weave's value to the practice."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:27",
+                                    "text": "At our core we serve the professionals who care for patients."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:31",
+                                    "text": "Our customers provide care at every stage of life from the first pediatric visits to restorative procedures, chronic care management, and everything in between."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:40",
+                                    "text": "They are trusted professionals delivering essential services in their communities."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:45",
+                                    "text": "Healthcare is fundamentally human."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:47",
+                                    "text": "AI will not replace providers."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:50",
+                                    "text": "It will amplify them."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:52",
+                                    "text": "What it can do and what we are building toward is removing the administrative friction that pulls people away from patients."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:59",
+                                    "text": "Our vision is simple, elevate patient experiences through a unified platform that improves business operations so healthcare professionals can focus on patient care."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:11",
+                                    "text": "This vision is not a slogan."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:13",
+                                    "text": "It guides how we build, invest, and operate."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:18",
+                                    "text": "The healthcare industry is one of the largest and most complex in the world, making it ripe for AI adoption, and SMB practices have historically been slow to embrace digital transformation."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:30",
+                                    "text": "Healthcare professionals navigate increasing administrative burdens like staffing shortages, rising patient demand, and reimbursement complexity."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:39",
+                                    "text": "They require technology solutions to manage growth, communication, schedules, billing, insurance, and payments so they can focus on the patient in front of them while staying competitive in the local markets."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:52",
+                                    "text": "Missed patient calls, scheduling challenges, and shifting insurance dynamics waste time, reduce patient satisfaction, increase burnout, and strain practice revenue and profitability."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:03",
+                                    "text": "These operational inefficiencies create a clear and durable opportunity for automation and value creation."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:10",
+                                    "text": "That's where we've comes in weave is the unified AI powered patient communications and engagement platform purpose built for small and medium sized healthcare practices."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:22",
+                                    "text": "We bring together AI agent and practice staff conversations across voice and text into unified workflows."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:29",
+                                    "text": "Weave is the orchestration layer that helps practices continuously improve patient relationships, proactively assigns tasks for staff follow-up, and delivers insights so practice owners can measure, analyze and optimize."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:44",
+                                    "text": "Weave is a mission critical practice system of work, built at the center of patient interactions 24/7."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:52",
+                                    "text": "All conversations flow through We, creating operational data to drive process continuity inside our platform."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:59",
+                                    "text": "This continuity extends across communication channels."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:02",
+                                    "text": "A patient conversation can begin on the phone, continue over text with an AI agent, and escalate back to a staff member when needed."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:10",
+                                    "text": "Our platform treats this as a single persistent interaction, preserving context end to end so patient requests are addressed sufficiently."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:19",
+                                    "text": "This is coordinated teamwork between the Weave AI platform and the practice staff we support."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:25",
+                                    "text": "Weave is powered by authorized secure integrations with practice management systems, making our platform reliable enough to manage scheduling, insurance verification, billing and payments."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:35",
+                                    "text": "This goes well beyond responding to basic inquiries."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:40",
+                                    "text": "As customers continue to recognize the value of our agentic workflows, we've evolves from a product that practices use to an always on team mate they rely on."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:51",
+                                    "text": "We reduce administrative burden, improve conversion and collections, and free staff to focus on high value patient care."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:59",
+                                    "text": "Most importantly, we strengthen the patient-practice relationship which ultimately drives more revenue and profitability for our customers."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:07",
+                                    "text": "With communication history, automation and real-time performance insights all in weave, practices run smarter, grow faster, and build lasting operational resilience."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:19",
+                                    "text": "Customer reliance on Weave makes our platform indispensable, strengthening customer attention, expanding share of wallet, increasing customer lifetime value as we continuously add value through AI powered solutions and additional products that our customers demand."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:35",
+                                    "text": "We believe that AI will augment software companies that leverage and deliver its value."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:40",
+                                    "text": "This is especially true in vertical, highly regulated markets like healthcare where moats and years of expertise matter."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:47",
+                                    "text": "Weave has spent almost two decades building for the unique needs of SMB healthcare practices."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:53",
+                                    "text": "Healthcare workflows are highly customized."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:55",
+                                    "text": "Scheduling, billing, insurance verification, and patient communication vary by specialty and by location."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:03",
+                                    "text": "Delivering reliable AI powered workflows in these environments requires authorized integrations with systems of record, regulatory compliance, scalability, and predictable execution."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:14",
+                                    "text": "Most importantly, it requires trust with providers and patients."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:18",
+                                    "text": "With almost 40,000 customer locations and billions of patient interactions flowing through our platform annually, we have the data mode at scale that cannot be replicated by horizontal generative AI providers."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:32",
+                                    "text": "Our extensive industry-specific data allows us to deliver high accuracy without exposing PHI."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:39",
+                                    "text": "This domain expertise and trusted data foundation are durable competitive advantages."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:46",
+                                    "text": "Our customers are healthcare providers, not technologists."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:49",
+                                    "text": "Doctor owners are focused on delivering care and running their businesses."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:53",
+                                    "text": "They do not have the time, resources, or desire to build and maintain custom applications, particularly in an industry that has historically lagged in digitization and monetization."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:04",
+                                    "text": "And that is a huge opportunity for weave."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:08",
+                                    "text": "Practices operate within strict privacy, security, and regulatory frameworks."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:13",
+                                    "text": "They look to trusted software partners to navigate that complexity."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:17",
+                                    "text": "We've integrates with the practice management system, utilizes the trusted practice phone number, owns the phone hardware and telephony stack, and is deeply embedded in daily operations."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:29",
+                                    "text": "We have yet to encounter a customer or prospect planning to replace that infrastructure with a homegrown solution."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:35",
+                                    "text": "Instead, practices are seeking greater automation inside the systems that they already rely on."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:42",
+                                    "text": "The acquisition of True Art added an AI receptionist to our offering, embedding genic functionality directly into our platform."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:50",
+                                    "text": "Our capabilities go beyond reactive automation to deliver proactive execution, scheduling appointments, verifying insurance eligibility, collecting payments, identifying coaching opportunities, analyzing outcomes, and escalating to staff for full conversational context is provided, is preserved."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:10",
+                                    "text": "This further establishes weave's role as a system of work inside the practice."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:15",
+                                    "text": "Additionally, we recognize that AI has the potential to disrupt some software rev revenue models such as seat-based licensing."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:22",
+                                    "text": "However, we license per location and based on consumption, not per seat."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:27",
+                                    "text": "In fact, headcount reductions in a practice lead to even higher usage and dependency on the weave platform."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:33",
+                                    "text": "As we add agentic solutions to handle additional workflows, we capture share of wallet from the practice's labor budget historically allocated to administrative staff or call centers."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:43",
+                                    "text": "This simultaneously reduces practice costs and improves ROI."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:49",
+                                    "text": "Adding isolated AI tools does not reduce the cost or complexity of running a healthcare practice."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:10:55",
+                                    "text": "As AI becomes table stakes, the premium shifts to platforms that can act, not just in form Weave is uniquely positioned to be that platform."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:07",
+                                    "text": "Turning to our plans for 2026."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:09",
+                                    "text": "TrueARC is the foundational building block of our AI receptionist capabilities."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:14",
+                                    "text": "True LARC accelerated our roadmap by adding an established tech-based AI agent that handles common FAQs, manages inbound leads, and automates scheduling and rebooking."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:25",
+                                    "text": "The acquisition materially expanded our tamam by extending weave deeper into the front office automation and address directly addressing the single largest component of the practice's cost structure, staffing."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:38",
+                                    "text": "This is both the biggest expense and one of the most operationally complex challenges practice owners face."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:45",
+                                    "text": "One of our largest customers is now booking over 1,200 appointments per month using our AI receptionist, work that would otherwise require full-time front desk staff or just be missed."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:55",
+                                    "text": "As that customer put it, quote, When you're thinking of software cost to cut, it is one of the last things you will ever consider because it is one of the few things that actually is bringing in revenue to the business, end quote."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:08",
+                                    "text": "In Q4 we launched a unified inbox that consolidates true Lark agentic conversations and weaves staff interactions into a single contextual view, removing the need to toggle between systems."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:20",
+                                    "text": "We continued building voice capabilities, enabling the same AI agent to operate across text and phone."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:27",
+                                    "text": "In the first half of 2026, we expect general availability of our omni-channel AI receptionists across all vertical markets."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:35",
+                                    "text": "This enables practices to answer calls 24/7 with an AI agent that can address common questions, request or book appointments, and intelligently hand off more complex interactions to staff when needed."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:49",
+                                    "text": "These conversations are transcribed and posted into our unified inbox, preserving full context across both AI agent and staff interactions."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:59",
+                                    "text": "We've call intelligence then automatically prioritizes important requests and creates follow-up tasks."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:04",
+                                    "text": "In the second half of 2026, we plan to extend beyond scheduling to more autonomous intake and payments, including automated payment requests after claims adjudication and the collection of co-pays and pre-treatment deposits directly within scheduling flows."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:23",
+                                    "text": "This is a deliberate phased rollout with a larger opportunity to expand AI across front and back office workflows."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:30",
+                                    "text": "We are excited about the opportunity ahead in 2026."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:33",
+                                    "text": "Our AI roadmap expands."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:35",
+                                    "text": "Our TAam deepens Weave's role in the practice and leverages our market leading position and scale."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:42",
+                                    "text": "Before Jason dives into the financials, I wanted to recap a couple of additional highlights from our 2025 growth factors."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:49",
+                                    "text": "The specialty medical vertical continues to stand out as one of our most attractive growth opportunities."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:13:55",
+                                    "text": "This space grew to become our second largest vertical by location count in Q225."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:01",
+                                    "text": "That momentum continued, and we added more specialty location, specialty medical locations in Q4 than in any quarter in our history."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:09",
+                                    "text": "Specialty medical comprises 29 specialties and we currently focused on just four primary care, physical and occupational therapy, aesthetics and med spa."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:20",
+                                    "text": "Next, Weave payments grew at more than twice the rate of total revenue in 2025 with strong early adoption of new capabilities like automated automated payment reminders, bulk collections, and surcharging."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:33",
+                                    "text": "Today we announced a partnership agreement with CareCredit, the leading patient financing solution used by over 285,000 health and wellness locations nationwide."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:43",
+                                    "text": "This integration is expected to give Weave customers greater visibility into available patient credit, streamline the credit application process, and improve treatment acceptance rates by making care more accessible."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:57",
+                                    "text": "In conclusion, we've delivered consistent revenue growth, expanded margins, and free cash flow while continuing to invest in innovation."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:15:05",
+                                    "text": "Just as importantly, the customer successes we see today give us confidence that this value creation is repeatable and sustainable."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:13",
+                                    "text": "Weave is defining the intelligent healthcare front office."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:17",
+                                    "text": "We're building a durable, scalable business that delivers on our commitments, and we are excited about the long-term value we can create for both our customers and our shareholders."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:26",
+                                    "text": "Both myself and the Weave management team entered 2026 very excited about not only the opportunity ahead of us, but also our very unique position to capitalize on the opportunities and deliver additional value to our markets."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:40",
+                                    "text": "I want to thank our customers, partners, team members, and shareholders for your continued trust in weave."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:46",
+                                    "text": "The progress we've made gives us strong confidence in the path ahead."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:15:50",
+                                    "text": "With that, I'll turn the call over to Jason for a deeper discussion of our financial performance."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasonchristiansen",
+                            "segments": [
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:15:56",
+                                    "text": "Thanks, Brett."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:15:56",
+                                    "text": "Good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:15:58",
+                                    "text": "It was another solid quarter and a strong finish to the year for Weave, reflecting continued momentum in our growth initiatives and disciplined execution across the business."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:08",
+                                    "text": "The growth in our product suite this year, including the acquisition of TrueArk, expanded our estimated total addressable market by roughly $7 billion to an estimated $22 billion."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:20",
+                                    "text": "We believe there is further TAM expansion on the horizon as we add capabilities to our AI receptionist."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:27",
+                                    "text": "Across our established verticals, we see a meaningful runway for continued growth in dental, our initial market, we are in fewer than 15% of US locations, highlighting the depth of opportunity still ahead."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:16:43",
+                                    "text": "For example, we has recently been selected and endorsed by the American Dental Association as its exclusive patient engagement solution, giving us co-marketing access to their 160,000 members and reinforcing our leadership position in the dental market."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:17:01",
+                                    "text": "Specialty medical is our largest and newest US market opportunity, and we remain in the early stages of penetration with roughly 1% share."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:17:13",
+                                    "text": "We see a clear path to building a significantly larger business with our growing suite of AI powered solutions, expanding market share, and increasing average revenue per location."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:17:26",
+                                    "text": "Moving to our financial results, starting with the fourth quarter, we produced $63.4 million in total revenue, which represents 17% year over year growth driven by payments and the addition of new locations."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:43",
+                                    "text": "Gross margin for the quarter was 73.3%, representing a year over year improvement of 70 basis points."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:17:51",
+                                    "text": "We have delivered sequential gross margin expansion in 15 of the past 16 quarters, including a 30-basis point sequential improvement in Q4."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:18:02",
+                                    "text": "Margin improvement was primarily driven by ongoing efficiencies in our cloud infrastructure and amortization of phone hardware and payment terminals as devices older than 3 years become fully amortized."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:18:16",
+                                    "text": "We also continue to benefit from the growing contribution of higher margin payments revenue."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:18:22",
+                                    "text": "Total operating expenses for Q4 were 70% of revenue."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:18:27",
+                                    "text": "General and administrative expenses were $9.6 million and provided the most year over year operating leverage improvement in our business."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:18:37",
+                                    "text": "General and administrative expenses improved to 15% of revenue from 17% in Q4 2024, a decrease of over 200 basis points."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:18:49",
+                                    "text": "Research and development expenses were $8.9 million or 14% of revenue, which represents a decrease from 15% in Q4 2024."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:01",
+                                    "text": "Sales and marketing expenses totaled $25.6 million or 40% of revenue."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:08",
+                                    "text": "As discussed in previous earnings calls, we made a number of targeted investments in 2025."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:15",
+                                    "text": "We added sales capacity in mid-market."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:19:18",
+                                    "text": "We grew our upsell team to increase product attached rates, including payments through a new dedicated payment sales team, and we built out a channel sales team that focuses exclusively on selling through commercial partnerships."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:19:33",
+                                    "text": "We also increased our marketing program spend."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:19:37",
+                                    "text": "To increase brand awareness and demand in the specialty medical vertical and in promoting our AI receptionists and new products."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:19:46",
+                                    "text": "Mid-market and specialty medical sales accelerated in 2025, and we finished the year with strong sales performance and a healthy pipeline to start 2026 behind these investments."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:20:00",
+                                    "text": "We continue to optimize our sales and marketing efforts and anticipate some improvements in sales and marketing efficiency in the second half of 2026."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:20:11",
+                                    "text": "Operating income for the quarter was $2.3 million an improvement of over $500,000 compared to Q4 2024."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:20:20",
+                                    "text": "This represents an operating margin of 3.6%, a 30 basis points improvement over the prior year and a 90 basis points improvement sequentially."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:20:32",
+                                    "text": "Turning to the balance sheet and cash flow, we continue to see strong liquidity and free cash flow."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:20:38",
+                                    "text": "We ended the quarter with $81.7 million in cash and short-term investments, an increase of $1.4 million sequentially."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:20:47",
+                                    "text": "Cash provided by operating activities in Q4 was $6.2 million and free cash flow was $4.4 million."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:20:56",
+                                    "text": "Free cash flow for the full year was $12.9 million which represents 24% year over year growth."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:21:05",
+                                    "text": "Our net revenue retention rate in Q4 was 93%."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:21:09",
+                                    "text": "Our gross revenue retention rate was 89% and remains very strong for companies serving SMB customers."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:21:18",
+                                    "text": "As a reminder, our reported retention rates are a weighted average of the previous 12 months' retention rates."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:21:25",
+                                    "text": "As such, it can take several quarters for the progress we are currently making to show through our reported retention metrics."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:21:32",
+                                    "text": "I will provide additional one-time metrics in this year and recap, which we believe may be helpful in understanding 2025 retention rate trends."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:21:44",
+                                    "text": "First, when looking at gross retention, we implemented a number of initiatives in 2025 that improved the customer experience, including more tailored onboarding, new products and refined product packaging, which along with greater integration coverage and depth across all verticals, helps ensure customers receive the value they expect."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:22:07",
+                                    "text": "These efforts yielded a steady reduction in churn in the second half of 2025 and Q4 churn returned to our 2023 and 2024 churn levels."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:22:19",
+                                    "text": "We expect gross revenue retention rates to trend back to historical ranges of 91% to 93% over time."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:22:29",
+                                    "text": "Previously, we highlighted how integrations with practice management systems affect churn."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:22:35",
+                                    "text": "Customers who purchase weave products that are not yet integrated with practice management systems or that have basic read-only integrations typically have higher churn initial churn rates."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:22:47",
+                                    "text": "New verticals like specialty medical typically start with higher churn rates, which improve over time as we increase the number and depth of practice management integrations."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:22:58",
+                                    "text": "Additionally, we have seen ongoing trend of single locations being acquired by larger groups."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:23:05",
+                                    "text": "While we may lose single locations to multi-location groups through acquisition, our investments in mid-market and AI combined with high customer satisfaction rates position us to potentially win those businesses back as part of a larger deal."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:23:22",
+                                    "text": "Transitioning to net revenue retention rates, we discussed previously that our net revenue retention rate in the first half of 2025 was bolstered by the effects of a price increase in 2024."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:23:35",
+                                    "text": "Which accounted for approximately 250 basis points of uplift."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:23:40",
+                                    "text": "We lapped the effect of that price increase in the first half, and our net revenue retention rate has subsequently decreased accordingly."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:23:51",
+                                    "text": "It's also important to note that our reported retention metrics are measured on a location basis, not on a customer or logo basis."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:24:00",
+                                    "text": "Approximately 2/3 of our current customer base is single location practices."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:24:06",
+                                    "text": "The addition of another location within a multi-location customer does not improve our net revenue retention rate."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:24:15",
+                                    "text": "Looking solely at multi-location groups on a logo basis, our net revenue retention rate is 102%, while our net revenue retention rate is 93% for single location practices."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:24:30",
+                                    "text": "Multi-locations have a higher net revenue retention rate on a logo basis because of location additions."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:24:39",
+                                    "text": "My final point is that our ability to expand net revenue retention has been limited because customers often adopt most of our products upfront."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:24:50",
+                                    "text": "Customers often consolidate multiple point solutions when they purchase Weave's unified platform."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:24:56",
+                                    "text": "This establishes higher initial revenue capture, though this historically limited our near term upsell opportunities."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:25:03",
+                                    "text": "We have seen this dynamic reflected in average revenue per location growth, which grew 10% over the past two years even as net revenue retention declined over the same period."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:25:17",
+                                    "text": "However, the addition of true Lark and faster product development cycles are now meaningfully expanding the upsell opportunity within our install base."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:25:28",
+                                    "text": "Our insurance eligibility and Tru Lark products drove acceleration of upsells in Q4, and our penetration into the install base for both products is still less than 2%."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:25:40",
+                                    "text": "We ended 2025 with 39,625 active customer locations, an increase of 4,628 locations year over year."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:25:52",
+                                    "text": "Before turning to our outlook, I'll briefly recap for your performance."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:25:58",
+                                    "text": "For 2025, total revenue grew 17% to $239 million."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:26:04",
+                                    "text": "Gross margin for the year expanded to 72.7%, up 80 basis points from 71.9% in the prior year."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:26:15",
+                                    "text": "We delivered full year operating income of $4.1 million representing an operating margin of 1.7% compared to 0.4% last year."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:26:28",
+                                    "text": "This marks another year of progress and profitability and I would like to highlight that this year's improvement came while also making targeted investments in growth initiatives which reflects our ability to balance growth while making investments into our business."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:26:44",
+                                    "text": "We are pleased with our progress this year and would like to thank our team members at Weave, our customers and partners, for their contributions throughout the year."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:26:53",
+                                    "text": "Looking ahead, we remain encouraged by the strengthening foundation of the business and the opportunities in front of us."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:27:01",
+                                    "text": "For the first quarter of 2026, we expect total revenue to be in the range of $64.2 million to $64.8 million."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:27:11",
+                                    "text": "We expect to improve first quarter operating income year over year."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:27:16",
+                                    "text": "And for it to be in the range of $1 million to $2 million."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:27:21",
+                                    "text": "As a reminder, there are seasonal factors that result in a sequential increase in expenses in Q1, including the reset of payroll tax limits, benefit renewals taking effect, and the timing of the annual audit fees, which are weighted more heavily in Q1."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:27:38",
+                                    "text": "We remain committed to delivering improving margins while maintaining our bias toward growth."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:27:44",
+                                    "text": "We are beginning to benefit from the investments made in 2025, such as those made in sales and marketing, and we will be flowing an increased percentage of incremental revenue into operating income in 2026."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:27:58",
+                                    "text": "For the full year 2026, we expect to grow total revenue to be in the range of $273 million to $276 million."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:28:09",
+                                    "text": "With the new products Brett discussed, which will be released throughout the year, we expect the impact of these products to positively impact revenue growth in the latter half of the year."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:28:20",
+                                    "text": "We also expect to improve non-GAAP operating income year over year to be in the range of $8 million to $12 million."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:28:29",
+                                    "text": "We expect our weighted average share count for Q1 to be approximately [78.7 million shares and approximately 79.9 million shares] for the full year."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:28:41",
+                                    "text": "In closing, I share Brett's excitement about our 2026 roadmap and our position in the market."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:28:47",
+                                    "text": "We delivered a strong 2025 marked by solid revenue growth, continued margin expansion, and improving profitability and cash generation."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:28:56",
+                                    "text": "We remain confident in our strategy and our ability to execute as we continue to balance growth and profitability improvements."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:29:04",
+                                    "text": "With that, I'll turn the call over to the operator for Q&A."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:29:07",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:29:07",
+                                    "text": "Parker Lane, Stifel."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "parkerlane",
+                            "segments": [
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:29:26",
+                                    "text": "Hi, this is Matthew Kickert for Parker."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:29:28",
+                                    "text": "Thank you for taking my questions."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:29:37",
+                                    "text": "To start, can you talk a little bit more about the Care Credit integration that you announced this morning?"
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:29:43",
+                                    "text": "Just curious if that's your focus is to drive incremental payments attached rate, more average payments volumes across existing customers or something else."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasonchristiansen",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:29:55",
+                                    "text": "Yeah, great to catch up with you, Matthew."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:30:00",
+                                    "text": "The Care Credit partnership, what that really does is open up another avenue for us to capture volumes that otherwise would flow through Care Credit themselves."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:30:13",
+                                    "text": "They are the largest provider of patient financing solutions in the market and this gives us access through the partnership to some of the volumes that otherwise would flow through them."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:30:27",
+                                    "text": "So, there's work now to be done on the integration and bringing that directly to market."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:30:32",
+                                    "text": "So, today we just announced that we completed the partnership and we'll have more color to provide in the future."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brettwhite",
+                            "segments": [
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:30:43",
+                                    "text": "And I would add, this is kind of just the next step in our payment strategy."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:30:49",
+                                    "text": "So, kind of starting with basic payment processing, then moving into more, additional financial tools, additional financial vehicles, that allow our customers to often their patience."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:31:03",
+                                    "text": "So, it makes our, takes our payment solution."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:31:06",
+                                    "text": "To basically a financial solution and the practices have more tools to offer their patients whether it be financing through CareCredit, financing through themselves, using the weave tools to schedule payments, so it just makes the payment product more attractive, stickier in addition to attaching more volume."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "parkerlane",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:31:29",
+                                    "text": "Okay, and then secondly, for 2026, what are your expectations for growth rates across the different sub verticals?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasonchristiansen",
+                            "segments": [
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:31:41",
+                                    "text": "Yeah, we're starting the year in a great position."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:31:46",
+                                    "text": "We haven't broken out the growth rates for each one of the different, the verticals that we serve, but we continue to anticipate strong growth across the growth vectors that we've talked about around specialty medical."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:32:04",
+                                    "text": "We just talked about how Q4 was our strongest."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:32:08",
+                                    "text": "Strongest quarter, from a, from an addition perspective there."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:32:15",
+                                    "text": "Mid-market grew nicely in 2025."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:32:18",
+                                    "text": "We expect that to continue, and so, not, can't speak to the underlying components, but we do anticipate to continue to see, momentum and growth through those, through the same channels."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brettwhite",
+                            "segments": [
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:32:35",
+                                    "text": "Yeah, and I would add, we expect, especially medical probably will be the strongest grower just because of the opportunities set here and all the work that we've done on adding integrations throughout this year, continue to add them throughout the year."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:32:50",
+                                    "text": "Some of the marketing dollars that you saw that we spent in Q4 is really around developing our brand presence in that sector."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:32:57",
+                                    "text": "So we expect that to grow, continue to be the fastest grower."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:33:00",
+                                    "text": "I expect all of our verticals to grow nicely."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:33:03",
+                                    "text": "The omnichannel."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:33:06",
+                                    "text": "AI receptionists that we're rolling out is really valuable to kind of all verticals and integrated and not."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:33:15",
+                                    "text": "I mean, the tool is quite useful even without a PMS integration."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:33:19",
+                                    "text": "So I think, I expect solid growth in all verticals, but I think especially medical probably lead the pack."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "parkerlane",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:33:27",
+                                    "text": "Terrific."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:33:27",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:33:31",
+                                    "text": "And your next question comes from the line of Alex Glar with Raymond James."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:33:35",
+                                    "text": "Your line is open."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:33:36",
+                                    "text": "Please go ahead."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:33:45",
+                                    "text": "Your line is open."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:33:45",
+                                    "text": "Please go ahead."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:34:00",
+                                    "text": "Hannah Rudoff, Piper Sandler."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hannahrudoff",
+                            "segments": [
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:34:08",
+                                    "text": "Guys, thanks for taking my questions today."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:34:11",
+                                    "text": "It was encouraging to hear that stat about the one customer, I believe you said who scheduled 1,200 appointments using your AI receptionist."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:34:18",
+                                    "text": "I guess longer-term as you think about it and you launch more AI capabilities and you complete the rollout of this unified inbox, how do you think about pricing to capture the value that you're delivering?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brettwhite",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:34:30",
+                                    "text": "Yeah, so we will definitely be able to monetize it."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:34:35",
+                                    "text": "I think still being worked out is it priced as an additional module module or is it priced as, included in a bundle."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:34:45",
+                                    "text": "So for example, you may have standalone Tru Lark now and if you want to go to the Fusion inbox where that brings everything from True Lark and we all together in one place, which is the ultimate destination."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:34:56",
+                                    "text": "Is that a premium product that we price for?"
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:34:59",
+                                    "text": "The really important concept though is that we are now going ability to attach to the labor budget because we can just prove how we save labor and how we Drive revenue."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:35:13",
+                                    "text": "So we're very confident that we can monetize the additional AI omni-channel receptionist functionality and I think we'll work it out over time."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:35:23",
+                                    "text": "I think a really important point is we don't license by seat, we license by location and then consumption and we're confident that these tools will produce a lot of value for the practices and we'll be able to monetize them accordingly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hannahrudoff",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:35:41",
+                                    "text": "Totally makes sense."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:35:42",
+                                    "text": "And then Jason, I really appreciate the additional color you gave this quarter around NRR and and the multi-location NRR you shared."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:35:50",
+                                    "text": "I guess you've talked about churn being higher and average sales prices being lower initially and some of your newer verticals is, you have newer integrations and some of the solutions are non-integrated."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:36:01",
+                                    "text": "I guess, have you seen these metrics stabilize for some of your oldest specialty medical cohorts, or does that take longer than a few years to kind of stabilize an average with historical metrics?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasonchristiansen",
+                            "segments": [
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:36:12",
+                                    "text": "Yeah, thank you for the question."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:36:16",
+                                    "text": "We saw the same phenomenon."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:36:18",
+                                    "text": "I highlighted how we saw churn decrease through the second half of the year and Q4 return to return to 2023, [2024] rates, we saw nice improvement in specialty medical as well in Q4 and so we have already started to see some of the improvements there."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:36:38",
+                                    "text": "We have delivered a number of integrations on that front."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:36:42",
+                                    "text": "We've expanded our coverage on that front, so as those have started to mature, we're encouraged about making that declaration about where churn will trend back towards because we're already starting to see some of the proof points there that we've been talking about."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brettwhite",
+                            "segments": [
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:37:02",
+                                    "text": "Yeah, and I would add, Hannah, you mentioned, does it get better over years, and it's actually happens more quickly than that."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:37:09",
+                                    "text": "We're seeing it improve over quarters, and it's just as you get your, Improve your integrations, depth, breadth, turn rates come down, and not only do turn rates come down, but CC comes down over time as you develop a brand, you have more word of mouth, you're more familiar in the trade shows, so, it's a, it's a virtuous benefit that comes over, trends over time and then if you say, well, how do you know that?"
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:37:41",
+                                    "text": "It's just, from our history, looking through all of our verticals that we enter and that's one of the reasons we do it as a step function as opposed to just, doing a shotgun blast with a lot of verticals because the idea is, you go into initial vertical, ASP is lower, CA is higher, churn is higher, you work through that, ASP comes up, CAC comes down, churn comes down, and then you kind of go into a new vertical and you kind of just stage it that way."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:38:06",
+                                    "text": "And I Been in vertical sass and payments for over a decade and this is the pattern I've seen throughout that entire period."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hannahrudoff",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:38:15",
+                                    "text": "Great, really encouraging to hear."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:38:16",
+                                    "text": "Thank you, guys."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:38:21",
+                                    "text": "And we will come back to Alex Klar for your next question from Raymond James."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:38:25",
+                                    "text": "Your line is open."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:38:26",
+                                    "text": "Please go ahead."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:38:28",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:38:28",
+                                    "text": "Mark Chappell, Loop Capital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markchappell",
+                            "segments": [
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:38:54",
+                                    "text": "Hi, good afternoon."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:38:56",
+                                    "text": "Can you hear me, okay?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brettwhite",
+                            "segments": [
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:38:59",
+                                    "text": "Yes, we can."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markchappell",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:39:00",
+                                    "text": "Okay, great, super."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:39:01",
+                                    "text": "So, thanks for taking my question."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:39:03",
+                                    "text": "Brett, starting with you, I was wondering if you could just kind of walk through your investment priorities and also hiring priorities for the coming year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brettwhite",
+                            "segments": [
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:39:13",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:39:14",
+                                    "text": "So, I think they're the same, our investment priorities and our hiring priorities, so that's good."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:39:22",
+                                    "text": "I think number one on our hiring and investment priorities are product and engineering."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:39:30",
+                                    "text": "We, we've got a really unique advantage with, since we own the telephony stack, we have the practice phone number, we have the data."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:39:41",
+                                    "text": "We are really uniquely positioned to take, the AI receptionist technology from a text experience."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:39:51",
+                                    "text": "To, kind of a native inside of weave and then make it a full voice experience and so we are really leaning hard into that and investing against hiring engineers and product people to make sure that we can execute effectively on that one."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:40:08",
+                                    "text": "I think, invest, other investment priorities are, On the GTM side, go to market side, and we're, we've actually made a couple of changes to our model at the end of this year and into next year, we're actually, we used to go to, we're, we used to have a full-service AE model and now we're kind of moving more to an SDR AE model."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:40:30",
+                                    "text": "It's more efficient, and it seems to be working, so early proof points are good there."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:40:36",
+                                    "text": "And I think those are the big investments we're making certainly in the first half of the year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markchappell",
+                            "segments": [
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:40:46",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:40:46",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:40:47",
+                                    "text": "And then as a follow-up, some of your competitors are also highlighting AI in their products."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:40:53",
+                                    "text": "I was wondering if you could just talk a little bit about how we've, is there differentiating or plans to differentiate its AI automation capabilities from those of your competitors."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brettwhite",
+                            "segments": [
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:41:06",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:41:06",
+                                    "text": "So, we see lots of companies who are, some have some products, some just put AI on their website."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:41:16",
+                                    "text": "I think our unique, well, I know our unique differentiators are, kind of what I started with is we own the telephony stack."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:41:24",
+                                    "text": "We've got the trusted relationships and we own the very specific Complex industry, industry-specific workflows."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:41:35",
+                                    "text": "We're a trusted partner of these businesses and they really, I meet with customers and they'll show me all the products they have, and they say what Which of these can we've do please?"
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:41:47",
+                                    "text": "They really want to consolidate functionality."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:41:49",
+                                    "text": "So, the idea of saying, for example, having an AI chatbot up in one window and weave up in another window and a PM up in another window, it just doesn't work great."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:42:00",
+                                    "text": "And so we have the opportunity to bring all of those workflows together and because we have the full experience we can retain."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:42:09",
+                                    "text": "Context through the whole discussion."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:42:12",
+                                    "text": "So, you may start with a text, or you may start with a call and then the call transitions to text and then the text maybe gets escalated to a specific person in the staff who can handle only specifically handle that question."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:42:28",
+                                    "text": "All of that."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:42:29",
+                                    "text": "Interaction, whether it's voice or text gets retained in one place and it also gets analyzed by our we call intelligence."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:42:37",
+                                    "text": "So then you can create action items, you can create tasks, you can actually perform work, whether it be issuing an invoice, filing an, checking on insurance verification, booking an appointment, rescheduling an appointment."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:42:52",
+                                    "text": "So having, the deep integrations, the deep workflows, the subject matter expertise, the relationships, and the ability to kind of have seamless handoff is a real differentiator."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:43:07",
+                                    "text": "These Highly specific workflows are hard and you have to learn them over time."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:43:15",
+                                    "text": "If you get an appointment wrong, so for example, someone wants a crown done and you book, a 30-minute appointment for a cleaning, that really hurts the practice's day."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:43:27",
+                                    "text": "And so having that knowledge, that experience, we've got billions of these interactions, and we know kind of over time what type of calls result in what type of outcomes, and we can optimize practice operations using that knowledge and that deep expertise."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:43:51",
+                                    "text": "Alex Sklar, Raymond James."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexandersklar",
+                            "segments": [
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:44:00",
+                                    "text": "Yeah, go ahead."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:44:01",
+                                    "text": "You can hear me now."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:44:03",
+                                    "text": "Okay, all right, thanks."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:44:04",
+                                    "text": "Like third, it's like third time's a charm."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:44:06",
+                                    "text": "This is actually John on for Alex."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:44:07",
+                                    "text": "Brett, maybe we'll start with payments here."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:44:09",
+                                    "text": "It's great to hear about the continued strength in payments."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:44:12",
+                                    "text": "It's been a nice growth driver for you."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:44:14",
+                                    "text": "I'm curious though, any comments you can share on growth differences you're seeing by end market and then maybe how we should think about, payments growth and payments attached rate in 2026 and over the medium term and then I have a quick follow-up."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brettwhite",
+                            "segments": [
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:44:28",
+                                    "text": "Right."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:44:28",
+                                    "text": "So I can give you some product growth, highlights and maybe Jason can talk about sectors."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:44:34",
+                                    "text": "So, we released this year a couple of really cool new features, bulk collection, but surcharging."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:44:41",
+                                    "text": "Surcharging, has been very, A very well received."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:44:47",
+                                    "text": "It's a great upsell product and that is actually driving some pretty reasonable, almost significant volume growth from the new customers who adopt it."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:44:57",
+                                    "text": "And of course, surcharging is your ability to charge the patient for the credit card fee and so that gets us not only A better take rate, but more importantly, it just gets us more volume."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:45:11",
+                                    "text": "So, that's in early stages, but we're seeing some very nice green shoots on that one and I'll let Jason talk about sectors or."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasonchristiansen",
+                            "segments": [
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:45:21",
+                                    "text": "Yeah, so, some of the, I think the best, one of the best ways to think about payments in the sectors and how it differentiates for us is When you think about the economics of a practice, the average dentist within a practice will do about a million dollars in gross billings a year, and, about 50% to 60% of that will go through an insurance process."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:45:51",
+                                    "text": "So, the remaining, 40% to 50% is our opportunity to go after that."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:45:57",
+                                    "text": "So when we think about going after the performance in different sectors, what's really important is to understand what the insurance component within each one of the sectors we go after or or that we sell to have and what just the nature of their economics are and so like in specialty medical, when you're dealing with primary care."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:46:20",
+                                    "text": "You are dealing with significantly higher insurance coverage rates and so the payments opportunity for us in that space is not as great as it is in like aesthetics or in veterinary and so we try to align our go to market efforts with the needs of those industries and the opportunity for us to expand revenue per location through them, so."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:46:52",
+                                    "text": "A that, that's how we think about the different specialties and it's a contributing factor."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:46:59",
+                                    "text": "Brett talked about how we approach the different specialties and the next verticals in a step function."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:47:06",
+                                    "text": "We look at the overall economics of those, specialties as we decide what are the next specialties or the next verticals that we open up and it's something we consider there across all the different solutions that we offer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexandersklar",
+                            "segments": [
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:47:23",
+                                    "text": "That was great color there and then and then Jason maybe just to follow-up on the NRR improvements."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:47:28",
+                                    "text": "I know it's been touched on in earlier questions, but specifically I do want to understand how additive you think some of the newer products like the True lark and your organic product expansion can be to NRR growth in 2026 and maybe over the medium term, kind of what's embedded in in the guide there."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:47:43",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasonchristiansen",
+                            "segments": [
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:47:45",
+                                    "text": "Yeah, so, the, what's embedded within the guide, a lot of the growth from the AI receptionist follows the timeline and the roadmap that Brett laid out in his remarks."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:47:58",
+                                    "text": "So, it, it's biased more towards the second half just based on the timeline for when those products roll to general availability."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:48:07",
+                                    "text": "I think the opportunity for growth is really strong, from a net revenue retention perspective, we're still in the early days of selling that."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:48:22",
+                                    "text": "The impact it will have, I guess I'm not ready to provide a lot of color on that today."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:48:27",
+                                    "text": "There is a significant upsell opportunity, but we also know that customers have typically landed heavy whenever we bring these new capabilities which could lead to further average revenue per location expansion without necessarily leading to significant net revenue retention expansion."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:48:49",
+                                    "text": "And so, I guess we'll, I'd like to let the dynamics play out a little bit more as we get more sales experience there, but the opportunity is quite significant and really encouraging."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexandersklar",
+                            "segments": [
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:49:04",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brettwhite",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:49:07",
+                                    "text": "I wanted to add, can I, let me just add a little bit more color to the earlier question about, why we stand out as, having an advantage and as we move to these omni-channel AI receptionists and, there's a bunch of them out there."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:49:25",
+                                    "text": "In addition to the things I mentioned like domain expertise, a really important one is, frankly, our scale and the fact that, because we're a public company, because we have scale, we have to do it right."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:49:41",
+                                    "text": "So, when it comes to data, maintaining the data security, maintaining and ensuring that the data is used properly."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:49:49",
+                                    "text": "Compliance, we've got HIPAA, we've got PHI, we've got, PCI, we've got all these rules and that we have to comply with, and reliability and scalability and security and being able to support the full experience, front to back."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:50:09",
+                                    "text": "These are just a lot of things that buyers are becoming more and more concerned about, especially large, groups that some of these smaller, kind of newer businesses just don't have the scale or the financial ability to comply with or frankly, it's probably not as much of a focus for them, and for us, it's just absolutely table stakes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:50:38",
+                                    "text": "There are no further questions at this time."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:50:40",
+                                    "text": "I will now turn the call back to Brett White for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brettwhite",
+                            "segments": [
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:50:44",
+                                    "text": "Well, thank you all for joining the call."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:50:46",
+                                    "text": "We're super excited about 2026 and thank you again to the entire weave team for posting an incredible 2025."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:50:53",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:50:56",
+                                    "text": "This concludes today's call. (Operator Instructions)"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

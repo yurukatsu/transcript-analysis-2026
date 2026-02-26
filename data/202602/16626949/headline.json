@@ -1,0 +1,71 @@
+{
+    "EventId": 16626949,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Piper Sandler Companies Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T15:54:26.803000",
+    "Duration": {
+        "StartDateTime": "2026-02-06T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-06T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Piper Sandler Companies",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PIPR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003306710",
+        "Password": "3387875",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CBF3BB35-4240-45D1-A426-0884C0720A85"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-07T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C72E4D50-D089-4C7C-8A84-9EEFE9D82CE2"
+    },
+    "Transcript": {
+        "TranscriptId": "51C0FD63-57C7-4937-8832-A06682FB3976",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

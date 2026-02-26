@@ -1,0 +1,49 @@
+{
+    "company": "Workiva Inc",
+    "date": "2026-02-19 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Julie Iskow",
+            "quote": "There's an emerging view that as AI changes how work gets done, traditional SaaS platforms become significantly less valuable and in some cases, obsolete.",
+            "interpretation": "Management explicitly acknowledges a market narrative that AI could undermine/obsolete some SaaS business models (a moderate business-model threat framing, though not directed at Workiva)."
+        },
+        {
+            "speaker": "Julie Iskow",
+            "quote": "Many workflow tools that organize tasks, route information or summarize activity can increasingly be automated or agentized. However, this is not the category Workiva operates in.",
+            "interpretation": "Recognizes AI-driven automation can replace/commoditize certain categories of work/software, but positions Workiva as insulated\u2014threat is discussed, then rebutted."
+        },
+        {
+            "speaker": "Julie Iskow",
+            "quote": "We're not just a series of workflows that can be automated or AI-ed away.",
+            "interpretation": "Directly addresses the risk that AI automation could make parts of software/workflows unnecessary; management argues Workiva is not vulnerable in that way."
+        },
+        {
+            "speaker": "Julie Iskow",
+            "quote": "AI doesn't replace this foundation. It depends on it. And that's why as AI adoption increases, we believe Workiva becomes even more relevant, not less.",
+            "interpretation": "Frames generative AI primarily as a tailwind/opportunity for Workiva\u2019s value proposition (trusted, governed data)."
+        },
+        {
+            "speaker": "Julie Iskow",
+            "quote": "Customer adoption of our AI capabilities continues to grow, and we've accelerated the pace of AI product innovation.",
+            "interpretation": "Shows active, strategic investment in AI capabilities (not exploratory), indicating a serious management response."
+        },
+        {
+            "speaker": "Julie Iskow",
+            "quote": "Newly launched capabilities enable users to automatically ingest, analyze and validate supporting documentation... This transforms manual document intensive tasks into an automated insights-driven process",
+            "interpretation": "Signals internal/user productivity automation, but does not explicitly tie AI to headcount reduction or restructuring; workforce impact remains implicit."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

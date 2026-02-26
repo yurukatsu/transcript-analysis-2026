@@ -1,0 +1,39 @@
+{
+    "company": "Mitek Systems Inc",
+    "date": "2026-02-05 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Edward West (organizer)",
+            "quote": "\"generative AI is accelerating synthetic fraud globally, driving a growing need for our solutions.\"",
+            "interpretation": "AI is discussed explicitly, but as a market tailwind that increases demand for Mitek\u2019s fraud/identity offerings\u2014not as a threat to jobs or the company\u2019s business model."
+        },
+        {
+            "speaker": "Edward West (organizer)",
+            "quote": "\"as fraud accelerates its march towards being democratized as a result of generative AI and attackers become more sophisticated\"",
+            "interpretation": "Frames genAI as enabling attackers (risk environment), which supports Mitek\u2019s value proposition; still no job/workforce displacement framing."
+        },
+        {
+            "speaker": "Edward West (organizer)",
+            "quote": "\"As AI lowers the cost of writing code and accelerates the pace and sophistication of fraud, these attributes become more valuable for us.\"",
+            "interpretation": "Acknowledges AI-driven change in the competitive/technology backdrop, but positions it as increasing the value of Mitek\u2019s trusted, regulated capabilities rather than threatening its model."
+        },
+        {
+            "speaker": "David Lyle (organizer)",
+            "quote": "\"increased automation across finance and administrative workflows\"",
+            "interpretation": "Mentions automation for operational efficiency, but does not connect it to headcount reduction, layoffs, or workforce restructuring."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

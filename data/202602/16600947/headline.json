@@ -1,0 +1,64 @@
+{
+    "EventId": 16600947,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Cboe Global Markets Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T18:05:41.800000",
+    "Duration": {
+        "StartDateTime": "2026-02-06T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-06T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "B57FC8F8-38B8-4DAB-9357-72C545B96D77",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Cboe Global Markets Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CBOE.Z"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "60665087-A217-4795-9125-CCC1139D5F1E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-07T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9F8990C1-5682-46EF-8F3B-D766990C457C"
+    },
+    "Transcript": {
+        "TranscriptId": "6CE25B7C-9F83-4A97-9E20-FBE885DE68B5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

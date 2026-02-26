@@ -1,0 +1,64 @@
+{
+    "EventId": 16642528,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Roku Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T02:00:41.383000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "8D64BC4B-558F-4FAF-9AE8-ADD35E8C0F98",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Roku Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ROKU.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-13T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D66AB8A3-9312-43CF-88F3-4683F3C37B36"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T06:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7BCEF782-21C3-476C-BE98-5BD787C539F1"
+    },
+    "Transcript": {
+        "TranscriptId": "68DCA7D1-9AC4-4DA1-A5AB-8D30EA157A04",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16640021,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Clarivate PLC Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-24T17:21:16.900000",
+    "Duration": {
+        "StartDateTime": "2026-02-24T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-24T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E6F678AE-1E21-48AF-BA8A-4F91C1465269",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "CLARIVATE PLC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CLVT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-24T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "7258454",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-24T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "ADC5C834-7289-4EBF-B2AA-290D9C12E6AF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "31224882-D823-4D7D-88C2-EF9DA0B4E85E"
+    },
+    "Transcript": {
+        "TranscriptId": "70060A1C-BCC0-42B8-9390-B91E647236A3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

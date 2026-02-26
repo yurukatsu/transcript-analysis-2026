@@ -1,0 +1,39 @@
+{
+    "company": "DHI Group Inc",
+    "date": "2026-02-04 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 2,
+        "management_seriousness": 1
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Arthur Zeile (organizer)",
+            "quote": "\"I can tell you that there's obviously a mix of opinions, a range of opinions as to how AI affects the coding community, programmers in the United States. I can tell you that we believe that this is the year that that's going to become very visible.\"",
+            "interpretation": "Management explicitly discusses AI\u2019s potential impact on developers, but frames it as uncertain and emerging rather than a clear threat."
+        },
+        {
+            "speaker": "Arthur Zeile (organizer)",
+            "quote": "\"But I think this is the year that we figure out whether or not AI really is a substitute for, development capacity and for the community at large and tech professionals\"",
+            "interpretation": "Directly raises the possibility that AI could substitute for developer labor (job/workforce risk signal), but stops short of stating it is happening or driving company actions."
+        },
+        {
+            "speaker": "Greg Schippers (organizer)",
+            "quote": "\"the platform is much more efficient now. We can do a lot more development and a lot more enhancements faster with fewer people, and so we took those folks out last year.\"",
+            "interpretation": "States explicit internal workforce reduction tied to efficiency from the new platform; not explicitly attributed to generative AI, but it is a concrete \u201cfewer people\u201d signal in the same broader technology/productivity context."
+        },
+        {
+            "speaker": "Arthur Zeile (organizer)",
+            "quote": "\"A key long-term demand driver across dice and the broader tech labor market continues to be AI related hiring.\"",
+            "interpretation": "Positions AI primarily as a demand driver for hiring and platform differentiation (opportunity framing), offsetting the substitution risk language."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "Medium"
+}

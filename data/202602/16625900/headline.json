@@ -1,0 +1,71 @@
+{
+    "EventId": 16625900,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Commerce.com Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T18:15:58.327000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Commerce.Com Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CMRC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8336341254",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "37348E92-84EC-428A-9EE5-B002AD3CDF2E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "25B023EC-4A64-4892-A343-A87DE1331E39"
+    },
+    "Transcript": {
+        "TranscriptId": "B214EF91-A511-4B68-B021-9B57D627D379",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

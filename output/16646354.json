@@ -1,0 +1,44 @@
+{
+    "company": "EverQuote Inc",
+    "date": "2026-02-23 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Jayme Mendal (organizer)",
+            "quote": "We delivered this growth by scaling our marketplace, launching new products, further integrating AI into our operations... We grew adjusted EBITDA by 62% as we continue to generate efficiency throughout our operations through the use of AI and other technologies.",
+            "interpretation": "Frames AI primarily as an internal efficiency driver and growth enabler; suggests operating leverage, but without explicit threat-to-jobs language."
+        },
+        {
+            "speaker": "Jayme Mendal (organizer)",
+            "quote": "In 2026, EverQuote will accelerate our evolution towards an AI-first future... accelerate our engineering team's path to more fulsome agentic coding and adoption of AI tools and agents throughout our operations to drive further operating efficiency.",
+            "interpretation": "Signals a structured, company-wide push (AI-first, agentic tools) aimed at operational efficiency\u2014an implicit potential to change workforce structure, though not discussed as job cuts."
+        },
+        {
+            "speaker": "Joseph Sanborn (organizer)",
+            "quote": "As we scale and drive top-line growth, we continue to expand operating leverage in our business through the use of AI, other technologies, and disciplined expense management.",
+            "interpretation": "Reinforces AI as part of an operating leverage strategy; still no explicit discussion of displacement or layoffs."
+        },
+        {
+            "speaker": "Jayme Mendal (organizer)",
+            "quote": "I think there is some broad based probably misunderstanding about how exposed our businesses... We believe that we are well positioned to lead and benefit from this shift.",
+            "interpretation": "Acknowledges market concern about AI disruption but positions EverQuote as resilient/advantaged rather than threatened."
+        },
+        {
+            "speaker": "Jayme Mendal (organizer)",
+            "quote": "AI coding tools have really become like a productivity multiplier... we're seeing AI voice... take on more and more customer interactions in an insurance funnel",
+            "interpretation": "Most direct organizer indication of task-level automation (engineering productivity; AI voice handling interactions). Implies possible workforce/task redesign, but no explicit headcount reduction claim."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

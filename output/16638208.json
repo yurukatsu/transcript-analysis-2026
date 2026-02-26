@@ -1,0 +1,44 @@
+{
+    "company": "Kyndryl Holdings Inc",
+    "date": "2026-02-09 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Martin Schroeter (organizer)",
+            "quote": "With the accelerating pace of new AI capabilities being introduced and regulatory uncertainties specifically on data sovereignty, long-term agreements have become more complex, and therefore, sales cycles are taking longer.",
+            "interpretation": "AI is framed as a market dynamic increasing complexity (commercial friction), not as a direct threat to jobs; indicates material business impact but not job displacement language."
+        },
+        {
+            "speaker": "Martin Schroeter (organizer)",
+            "quote": "we're leveraging our Kyndryl Bridge operating platform and building even more agentic AI into how we deliver services to our customers to drive quality enhancements and enterprise efficiency.",
+            "interpretation": "Positions agentic AI as a lever for efficiency/quality; implies potential operating model shifts but does not explicitly tie to headcount reductions."
+        },
+        {
+            "speaker": "Harsh Chugh (organizer)",
+            "quote": "Through Advanced Delivery, powered by Kyndryl Bridge, we continue to drive automation throughout our delivery operations. Kyndryl Bridge incorporates more technology into our offerings, reducing our costs",
+            "interpretation": "Explicit cost-reduction via automation; a mild-to-moderate signal of labor efficiency implications, though no explicit layoffs/headcount reduction are stated."
+        },
+        {
+            "speaker": "Martin Schroeter (organizer)",
+            "quote": "we have been very successful over the last 4 years in freeing up people through automation and then reskilling those people to put them into roles where somebody has left the firm.",
+            "interpretation": "Directly addresses workforce structure: automation frees capacity, but management emphasizes reskilling/redeployment rather than job losses."
+        },
+        {
+            "speaker": "Martin Schroeter (organizer)",
+            "quote": "We're focused on expanding Kyndryl Bridge... continuing to integrate more and more of our agentic AI capabilities into our services as well as into our own operations and the way we run.",
+            "interpretation": "Shows a structured, ongoing integration program (operational + service delivery), indicating serious execution focus; still framed primarily as capability-building."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

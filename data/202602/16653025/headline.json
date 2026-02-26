@@ -1,0 +1,71 @@
+{
+    "EventId": 16653025,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 CSP Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T09:42:15.720000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "CSP Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CSPI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-9735280011",
+        "Password": "482107",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AE34A867-8859-420B-A541-A3991350BE74"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E550C0EA-972B-4D68-8D79-C68D5E0C9BF1"
+    },
+    "Transcript": {
+        "TranscriptId": "51C60A51-708D-4906-86F7-3390BAD1B0D2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

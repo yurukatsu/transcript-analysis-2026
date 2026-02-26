@@ -1,0 +1,75 @@
+{
+    "EventId": 16638827,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Tyler Technologies Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T19:15:59.563000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "56251DE9-7138-4D0A-952F-E8B6BA25C66F",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Tyler Technologies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TYL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-6463071951",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "73FC7FF7-2803-467F-A9CC-2B0AB52C036A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4E49092A-A9B0-4641-83D2-70763D63948F"
+    },
+    "Transcript": {
+        "TranscriptId": "0471E366-EFEF-48EC-A99E-118C0E104C7B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": true
+}

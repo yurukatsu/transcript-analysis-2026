@@ -1,0 +1,44 @@
+{
+    "company": "QuinStreet Inc",
+    "date": "2026-02-05 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Douglas Valenti",
+            "quote": "\"Most prominently, our progress applying AI across the business and thriving in a more AI-driven ecosystem has already been strong, and we are continuing to increase those efforts.\"",
+            "interpretation": "Management explicitly discusses AI use across the business and increasing investment/efforts, framing AI as something they are adapting to proactively (not as a workforce/job threat)."
+        },
+        {
+            "speaker": "Douglas Valenti",
+            "quote": "\"We expect AI to lead to increased opportunities... and we expect to disproportionately benefit from AI...\"",
+            "interpretation": "AI is framed as a tailwind/opportunity and competitive advantage rather than a threat to the business model or jobs."
+        },
+        {
+            "speaker": "Douglas Valenti",
+            "quote": "\"We do not view it as a big threat.\"",
+            "interpretation": "Directly downplays AI disruption/disintermediation risk; indicates low perceived threat intensity."
+        },
+        {
+            "speaker": "Douglas Valenti",
+            "quote": "\"to the extent there are businesses that rely on commodity data... then they are certainly at risk from AI. But that is not what... QuinStreet is or does.\"",
+            "interpretation": "Acknowledges AI can threaten some business models, but asserts QuinStreet is insulated due to proprietary data/integrations\u2014still not job/workforce related."
+        },
+        {
+            "speaker": "Douglas Valenti",
+            "quote": "\"We are not seeing a loss of or difficulty recruiting... not seeing problems attracting or retaining talent...\"",
+            "interpretation": "Only people/talent remark related to AI; does not suggest layoffs or role displacement\u2014no workforce threat signal."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

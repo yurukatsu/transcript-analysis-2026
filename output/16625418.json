@@ -1,0 +1,39 @@
+{
+    "company": "Hamilton Lane Inc",
+    "date": "2026-02-03 16:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Erik Hirsch (organizer)",
+            "quote": "So could you expand on what that looks like at Hamilton Lane and how you see those businesses performing given potential AI risk?",
+            "interpretation": "The organizer addresses an analyst prompt explicitly framed around \u201cAI risk,\u201d confirming AI is discussed in the context of portfolio/company exposure."
+        },
+        {
+            "speaker": "Erik Hirsch (organizer)",
+            "quote": "There's no question that there are some software businesses that were bought sort of pre-COVID... High prices were paid AI was far away when those transactions were done. The impact was not sort of priced in. And there will be certainly some companies that are going to struggle",
+            "interpretation": "Explicitly acknowledges AI-driven disruption risk for some software companies (investment/valuation risk), though not framed as a threat to Hamilton Lane\u2019s own business model or jobs."
+        },
+        {
+            "speaker": "Erik Hirsch (organizer)",
+            "quote": "the notion that every software business is going to suffer hugely negative consequences due to AI, I think, is not true",
+            "interpretation": "Downplays broad-based AI disruption, indicating limited perceived systemic threat."
+        },
+        {
+            "speaker": "Erik Hirsch (organizer)",
+            "quote": "I actually think you could see some mergers and acquisitions that are coming from kind of what we'll think of as new tech versus old tech and that might be a completely fine outcome.",
+            "interpretation": "Frames AI disruption as nuanced and potentially leading to acceptable/neutral market outcomes (e.g., M&A), not as an existential threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": false
+    },
+    "confidence": "High"
+}

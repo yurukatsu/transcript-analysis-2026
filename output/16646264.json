@@ -1,0 +1,44 @@
+{
+    "company": "Five9 Inc",
+    "date": "2026-02-19 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Amit Mathradas (organizer)",
+            "quote": "\"customers will look to Five9 for a unified CX platform that can solve our Agentic and traditional human needs\"",
+            "interpretation": "Frames AI agents and humans co-existing on a unified platform; implies change in workforce structure but not framed as a threat to jobs."
+        },
+        {
+            "speaker": "Michael Burkland (organizer)",
+            "quote": "\"our platform remembers every conversation, whether it was with a human agent or with an AI agent\"",
+            "interpretation": "Explicitly discusses AI agents operating alongside human agents; indicates operational/workforce mix shift without stating job loss risk."
+        },
+        {
+            "speaker": "Andy Dignan (organizer)",
+            "quote": "\"They are doubling down on AI with clear focus on leveraging AI agents to drive meaningful cost savings across the business.\"",
+            "interpretation": "Cost-savings framing is a mild, indirect signal that AI could reduce labor costs or alter staffing needs, but no explicit layoffs/headcount reduction is discussed."
+        },
+        {
+            "speaker": "Michael Burkland (organizer)",
+            "quote": "\"you cannot run a customer service organization on an LLM. LLMs are a foundational technology that we're all leveraging to deliver applications\"",
+            "interpretation": "Pushes back on disintermediation fears and positions LLMs as enabling tech rather than an existential business-model threat."
+        },
+        {
+            "speaker": "Andy Dignan (organizer)",
+            "quote": "\"this is a real joint solution... engineers at Google and Five9 building this joint solution together\"",
+            "interpretation": "Shows an organized, strategic response (partnership + engineering investment) to capitalize on GenAI, not a defensive posture about job loss."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

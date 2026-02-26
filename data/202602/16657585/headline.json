@@ -1,0 +1,64 @@
+{
+    "EventId": 16657585,
+    "EventType": "ConferencePresentations",
+    "Name": "Leidos Holdings Inc at Citi Global Industrial Tech and Mobility Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-19T00:26:02.163000",
+    "Duration": {
+        "StartDateTime": "2026-02-18T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-18T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "30FE18A9-16C9-4C61-AE34-6CB45B05286B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Leidos Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LDOS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "42D80F64-3197-494B-A433-D6CED27646F7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-19T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5A86B2AF-49A5-435A-AE68-F5A3A1BE1595"
+    },
+    "Transcript": {
+        "TranscriptId": "EBBADB44-A5F6-41FB-A3F6-ABF3F7D44954",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

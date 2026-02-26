@@ -1,0 +1,75 @@
+{
+    "EventId": 16640027,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 TKO Group Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-26T01:30:52.230000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "993D4D66-2C4F-45EB-B45C-47A840EFC357",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "TKO Group Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TKO.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "959533",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-26T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E34AE75B-AD50-4096-AF9E-4408B56FE4F6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-26T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3DB6DE26-28EA-4F6C-AE41-E0683E319BDE"
+    },
+    "Transcript": {
+        "TranscriptId": "49FF0FF5-A9EB-4A2E-9225-10E811ED31DE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

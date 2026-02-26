@@ -1,0 +1,49 @@
+{
+    "company": "Liveramp Holdings Inc",
+    "date": "2026-02-05 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Scott Howe (organizer)",
+            "quote": "\"AI is a tailwind for our business since we provide critical foundational infrastructure that allows our partners to utilize AI more effectively.\"",
+            "interpretation": "Management explicitly frames generative AI as beneficial (tailwind), not a threat to the company\u2019s model."
+        },
+        {
+            "speaker": "Scott Howe (organizer)",
+            "quote": "\"AI is streamlining, if not eliminating manual workflows...\"",
+            "interpretation": "Acknowledges AI-driven automation eliminating manual work (workforce/process displacement signal), but discussed in the context of customers\u2019 marketing workflows\u2014not LiveRamp layoffs or direct workforce reduction."
+        },
+        {
+            "speaker": "Scott Howe (organizer)",
+            "quote": "\"our revenue scales with this data activity without a proportional increase in cost.\"",
+            "interpretation": "Signals operating leverage from AI-driven volume/automation; implies efficiency that could affect workforce needs, but no explicit headcount reduction is stated."
+        },
+        {
+            "speaker": "Lauren Dillard (organizer)",
+            "quote": "\"The short answer is we're not [seeing AI impact demand for our products].\"",
+            "interpretation": "Directly rejects AI as a near-term demand/business-model disruption risk for LiveRamp."
+        },
+        {
+            "speaker": "Scott Howe (organizer)",
+            "quote": "\"we don't see a threat here, and we want to make sure our investors understand that this is a tailwind, not a headwind.\"",
+            "interpretation": "Explicitly denies AI as a threat; positions it as a positive driver."
+        },
+        {
+            "speaker": "Scott Howe (organizer)",
+            "quote": "\"We are actively partnering with the AI ecosystem, having signed over 20 AI partners to date.\"",
+            "interpretation": "Shows a structured, ongoing response (partnership program) indicating strategic seriousness."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,1794 @@
+{
+    "event_id": "16634197",
+    "last_edited": "2026-02-06T13:04:25",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140271077829\nEvent Name: Q1 2026 Cerence Inc Earnings Call\nEvent Date: 2026-02-04T21:30:00 UTC\n\nP: Operator;;\nC: Kate Hickman;Cerence Inc;VP, Corporate Communications & Investor Relations\nC: Brian Krzanich;Cerence Inc;President, Chief Executive Officer, Director\nC: Tony Rodriquez;Cerence Inc;Chief Financial Officer\nP: Jeff Van Rhee;Craig-Hallum Capital Group LLC;Analyst\nP: Unidentified Participant;;Analyst\nP: Itay Michaeli;TD Cowen;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "katehickman": {
+                "id": "katehickman",
+                "first_name": "Kate",
+                "last_name": "Hickman",
+                "company_name": "Cerence Inc",
+                "position": "VP, Corporate Communications & Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "briankrzanich": {
+                "id": "briankrzanich",
+                "first_name": "Brian",
+                "last_name": "Krzanich",
+                "company_name": "Cerence Inc",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "tonyrodriquez": {
+                "id": "tonyrodriquez",
+                "first_name": "Tony",
+                "last_name": "Rodriquez",
+                "company_name": "Cerence Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "jeffvanrhee": {
+                "id": "jeffvanrhee",
+                "first_name": "Jeff Van",
+                "last_name": "Rhee",
+                "company_name": "Craig-Hallum Capital Group LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "Analyst",
+                "identified": false,
+                "organizer": false
+            },
+            "itaymichaeli": {
+                "id": "itaymichaeli",
+                "first_name": "Itay",
+                "last_name": "Michaeli",
+                "company_name": "TD Cowen",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Good day and thank you for standing by."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:02",
+                                    "text": "Welcome to the Cerence first quarter 2026 earnings call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:07",
+                                    "text": "(Operator Instructions)."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:07",
+                                    "text": "I would like to hand the conference over to your speaker Kate Hickman, Vice President of Corporate Communications and Investor relations."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:33",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "katehickman",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:36",
+                                    "text": "Hello everyone and welcome to Cerence's first quarter 2026 conference call."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:41",
+                                    "text": "I'm Kate Hickman, VP of Corporate Communications and Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:45",
+                                    "text": "Before we begin, I would like to remind you that this call may involve certain forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:51",
+                                    "text": "Any statements that are not statements of historical fact, including statements related to our expectations, anticipations, intentions, estimates, assumptions, beliefs, outlook, strategies, goals, priorities, objectives, targets, and plans are forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:11",
+                                    "text": "Cerence makes no representations to update those statements after today."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:15",
+                                    "text": "These statements are subject to risks and uncertainties which may cause actual results to differ materially from such statements and expectations as described in our SEC filings, including the Form 8-K with the press release preceding today's call, our most recent Form 10-Q, and our Form 10-K filed on November 20, 2025."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:38",
+                                    "text": "In addition, the company may refer to certain non-GAAP measures, key performance indicators, and proforma financial information during this call."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:47",
+                                    "text": "Please refer to today's press release for further details of the definitions, limitations, and uses of those measures and reconciliations of non-GAAP measures to the closest GAAP equivalent."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:58",
+                                    "text": "The press release is available in the investor section of our website."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:02",
+                                    "text": "Joining me on today's call are Brian Krzanich, CEO, and Tony Rodriquez, CFO."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:07",
+                                    "text": "Please note that slides with further context are available in the investor section of our website."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:13",
+                                    "text": "Before handing the call over to Brian, I would like to mention that we will be participating in the 38th annual Ross conference taking place March 20 to March 24."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:22",
+                                    "text": "Now onto the call, Brian."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "briankrzanich",
+                            "segments": [
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:25",
+                                    "text": "Thank you, Kate."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:26",
+                                    "text": "Good afternoon and welcome, everyone."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:28",
+                                    "text": "I'm excited to speak with you today following another strong quarter of performance for Cerence."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:35",
+                                    "text": "We are pleased with our results this quarter with revenue of $115.1 million and adjusted EBITDA above the high end of guidance at $44.6 million."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:49",
+                                    "text": "And importantly, we generated record quarterly free cash flow of $35.6 million demonstrating continued profitability."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:59",
+                                    "text": "At Tony will provide further details on our Q1 results later in the call."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:07",
+                                    "text": "As I mentioned on last quarter's call."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:10",
+                                    "text": "We have three key priorities for 2026."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:14",
+                                    "text": "They are advancing our business through leading technology including our next gen platform xUI maintaining cost diligence and driving top-line growth."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:29",
+                                    "text": "First, we made important progress in driving our business through continued innovation."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:35",
+                                    "text": "Especially as we geared up for the CES in early January."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:41",
+                                    "text": "On the ground in Vegas, we showcased the latest advancements to Cerin's xUI, highlighting new LLM pilot experiences."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:51",
+                                    "text": "Spanning both edge and cloud."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:55",
+                                    "text": "We demonstrated our calm edge small language model running across multiple chip sets, enabling faster performance, lower latency, and reliable in-car interactions even when connectivity is limited."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:12",
+                                    "text": "And plus we showcased xUI running live in a Geely vehicle, marking the first public demonstration of a near production car powered by xUI."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:25",
+                                    "text": "And we showed off our audio AI suite."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:30",
+                                    "text": "Including advanced multi-speaker and multi-zone capabilities."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:36",
+                                    "text": "Importantly, within Q1, we completed development of several of our new AI agents, which are now fully integrated into xUI but can also be implemented in non-xUI platforms."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:51",
+                                    "text": "At CES for the first time we demonstrated our mobile work agent developed in partnership with Microsoft."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:58",
+                                    "text": "Now this agent turns your car into a trusted device with voice first access to Microsoft's 365 co-pilot Teams, Outlook and OneNote."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:14",
+                                    "text": "This was incredibly well received, and we have significant customer traction and active commercial negotiations coming out of the show with OEMs who want to bring this new agent to their drivers."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:30",
+                                    "text": "We also debuted two new purpose-built AI agents that expand our portfolio beyond the in-vehicle experience."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:39",
+                                    "text": "Into broader areas of the automotive ecosystem."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:43",
+                                    "text": "The new dealer assist agent."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:46",
+                                    "text": "Helps dealerships automate sales and service workflows like lead capture, test drive booking, and service scheduling while integrating with CRM and dealer management systems to improve responsiveness and efficiency."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:05",
+                                    "text": "The ownership companion agent enables OEMs to provide drivers with an always on in-car service companion that supports diagnostics, maintenance guidance, and instant service booking, creating a more connected ownership journey and strengthening brand loyalty."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:28",
+                                    "text": "The introduction of these new agents expands our reach and enables us to deliver an end to end."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:36",
+                                    "text": "Full journey solution from vehicle purchase to regular in car usage to troubleshooting and to service and maintenance."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:48",
+                                    "text": "Overall, feedback from customers, partners, media, and analysts and investors was incredibly positive."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:57",
+                                    "text": "Including Cerence xUI being named [Gizmoto's] Best in Vehicle Assistant in its Best of CES 2026 awards."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:07",
+                                    "text": "We look forward to continuing the conversations we kicked off at the shows."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:13",
+                                    "text": "On our second priority of cost diligence and strategic capital allocation."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:18",
+                                    "text": "In Q1, we paid down $30 million of principal of debt due in 2028 using cash on hand."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:27",
+                                    "text": "While maintaining our cash position to invest in future growth."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:33",
+                                    "text": "In addition, we are continuing our attention to cost management and delivering strong cash performance."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:41",
+                                    "text": "And in Q1 we completed the implementation of the previously mentioned restructuring plan related to certain foreign operations."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:50",
+                                    "text": "Further reducing operating expenses and positioning are for profitable, sustainable future growth."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:58",
+                                    "text": "For the remainder of fiscal '26."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:01",
+                                    "text": "We will remain diligent and maintain our attention to cost management."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:05",
+                                    "text": "And lastly, in terms of our goal of driving topline growth, we believe there are three key areas of focus."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:17",
+                                    "text": "First, increasing adoption of Cerence xUI and driving greater penetration of our stack in existing programs, which we believe will deliver increased PPU."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:28",
+                                    "text": "To give you a sense of how we're progressing with customer adoption of xUI."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:33",
+                                    "text": "As of today, we have now five significant customer programs for xUI."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:40",
+                                    "text": "There's the previously mentioned programs with JLR and a brand within the Volkswagen Group."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:47",
+                                    "text": "At CES we announced our plans with Geely for their cars shipped outside of China."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:54",
+                                    "text": "And in Q1 we received a new award from another major Chinese EV OEM leveraging xUI for their overseas development in five languages."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:06",
+                                    "text": "In Q2 we received an award from a major volume global automaker which we look forward to sharing more about in the future."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:16",
+                                    "text": "These programs are currently on track to hit the road during the calendar year with strong PPU growth."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:25",
+                                    "text": "There are a few important things to note about these deals."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:28",
+                                    "text": "One, that we have a strong win rate for xUI and that these wins have been against big tech competition."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:37",
+                                    "text": "This not only tells us that xUI is needed in the market."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:42",
+                                    "text": "But we believe also serves as a good indicator of how we'll perform in the outstanding RFQs we have on the table."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:49",
+                                    "text": "And two all of these programs have PPUs that are higher than our current run rate."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:57",
+                                    "text": "Demonstrating clear value and OEM willingness to invest."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:02",
+                                    "text": "We continue to see strong customer traction outside of xUI as well."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:07",
+                                    "text": "In Q1, we signed several important deals."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:11",
+                                    "text": "A win that brings our generative AI apps that's Cerence chat Pro and Car Knowledge to additional countries with HKMC."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:22",
+                                    "text": "Audio AI wins with GM, Mercedes-Benz, and Daihatsu."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:28",
+                                    "text": "And an upgrade to our latest neural TTS or Mercedes."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:35",
+                                    "text": "And we contracted development of Slovenian language to help our customers meet regional language requirements, expanding our product offerings."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:46",
+                                    "text": "Importantly, on the GM Audio AI deal."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:49",
+                                    "text": "This was a competitive win back that brings our speech signal enhancement."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:54",
+                                    "text": "One of the highest margin elements of our software stack to GM's next generation infotainment platform across all brands."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:04",
+                                    "text": "This lays out the foundation for potential adoption of additional elements of our audio AI suite with this major North American automaker in the future."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:15",
+                                    "text": "We also saw eight programs start production, including BYD, GWM and HKMC."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:25",
+                                    "text": "Trucking programs with Scania and Ford trucks also went in live this quarter, marking continued strong momentum in adjacent transportation markets and building upon our existing work with Daimler trucks, Volvo trucks, Hakar, and Iveco trucks."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:46",
+                                    "text": "Our second area for potential growth is increasing the number of connected vehicles shipped, resulting in an expansion of our connected service business."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:57",
+                                    "text": "As Tony will detail, we continue to see growth in connected services as customers continue to adopt connected solutions."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:05",
+                                    "text": "And we believe this momentum will continue."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:08",
+                                    "text": "This is a key pillar of our long-term growth strategy."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:11",
+                                    "text": "Providing high-quality, predictable revenue."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:15",
+                                    "text": "And third, we have an opportunity for growth in our non-automotive businesses."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:22",
+                                    "text": "In Q1, we continued to operationalize our strategy and model, and we spent time at CES meeting with new customers and validating our approach to bringing the power of agentic AI and voice."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:38",
+                                    "text": "To new industries, including one of the leading digital signage players worldwide that is interested in integrating our solutions across their portfolio."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:51",
+                                    "text": "And we have good momentum with awards expected through Q2 and beyond."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:57",
+                                    "text": "As a reminder, we believe the impact of our work to expand beyond automotive will be seen in our revenue and profitability starting in late fiscal year 2026 and beyond."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:12",
+                                    "text": "And this is reflected in the fiscal 2026 guidance we provided last quarter."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:18",
+                                    "text": "We believe our IP monetization strategy will continue to yield benefits for."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:25",
+                                    "text": "As we mentioned on our last quarter's call, we resolved our suit with Samsung, which, among other things, resulted in Samsung agreeing to pay Cerence a one-time lump sum payment of $49.5 million."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:42",
+                                    "text": "We recorded this patent license revenue in Q1, and we believe the resolution of this suit marks an important milestone in our IP monetization strategy."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:54",
+                                    "text": "And we have cases with Sony, PCL, and Apple outstanding."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:14:01",
+                                    "text": "As a reminder, with most cases taking multiple years to reach resolution, this is a long-term strategy."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:14:11",
+                                    "text": "In conclusion, we believe we have a strong technology and customer momentum and we're on a solid ground to execute on our future growth plans through the rest of fiscal year '26 and beyond."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:14:25",
+                                    "text": "For Q2, we expect revenue of between $58 million to $62 million."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:32",
+                                    "text": "And adjusted EBITDA of $2 million to $6 million."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:37",
+                                    "text": "And we're pleased to reaffirm our full year guidance that we provided on last quarter's call, and Tony will provide further details on this."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:47",
+                                    "text": "We believe that Cerence has the right foundation for long-term sustainable growth."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:53",
+                                    "text": "And we're incredibly proud of what our team has accomplished this quarter and with that, I'll turn it over to Tony."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tonyrodriquez",
+                            "segments": [
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:15:02",
+                                    "text": "Thank you, Brian."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:15:04",
+                                    "text": "Good afternoon, everyone, and thank you for joining us today."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:15:07",
+                                    "text": "We appreciate your continued interest in Cerence."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:15:10",
+                                    "text": "I'll walk through our first quarter of fiscal 2026 results."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:15",
+                                    "text": "Highlight the key drivers of the quarter and then share our outlook for Q2."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:21",
+                                    "text": "For the first quarter of fiscal 2026, total revenue was $115.1 million up $64.2 billion or 126% from $50.9 million in the prior year period."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:38",
+                                    "text": "We believe it's important to start by highlighting the continued positive progress in our core technology business, including variable and fixed license revenue and our recurring connected services revenue stream."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:51",
+                                    "text": "Excluding the impact of patent license revenue, our core technology lines delivered solid growth and stability, reflecting steady customer utilization."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:16:01",
+                                    "text": "Continued adoption across our programs and the increasing importance of our recurring revenue base."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:16:09",
+                                    "text": "Variable license revenue for the quarter was $30.5 million up 34% year over year, driven by steady customer utilization, more in-per shipment recognition, and continued adoption across our core programs."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:16:24",
+                                    "text": "Fixed license revenue was $7.8 million in the quarter."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:28",
+                                    "text": "These fixed license deals were not present in Q1 of last year, as they were primarily recorded in Q2 of the prior year, creating a timing difference."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:16:37",
+                                    "text": "Importantly, for the full fiscal year, we continue to expect fixed license revenue to be comparable to the prior year, and we view this as a timing shift rather than a change in underlying demand."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:49",
+                                    "text": "Connected services revenue was $14.5 million up 6% year over year, despite a $2 million true up benefit in the prior year quarter."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:17:00",
+                                    "text": "Without this prior year true up, connected services revenue would have increased over 20% year over year."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:17:07",
+                                    "text": "This connected services revenue line represents a recurring revenue stream driven by continued expansion of our connected install base and remains a key pillar of our long-term growth strategy, providing high-quality, predictable revenue and improved visibility over time."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:17:25",
+                                    "text": "Now turning to a strategic milestone achieved during the quarter."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:17:29",
+                                    "text": "During Q1 we recorded $49.5 million of patent license revenue reflecting the successful resolution of our patent litigation with Samsung."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:17:40",
+                                    "text": "As previously disclosed, this resolution includes a one-time lump sum payment to Cerence."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:17:47",
+                                    "text": "The agreement is part of a confidential cross-license arrangement which limits the level of detail we can provide."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:53",
+                                    "text": "That said, we believe this outcome represents an important validation of the strength and breadth of our IP portfolio and a strong proof point for the applicability of our technology across multiple industries and verticals."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:18:08",
+                                    "text": "Including the patent license revenue, total license revenue for the quarter was $87.8 million compared to $22.7 million in the prior year."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:18:19",
+                                    "text": "Professional services revenue was $12.8 million down 12% year over year, reflecting our continued focus on standardization, scalability, and margin improvement, as well as the impact of revenue deferrals when services are bundled with license arrangements under applicable accounting guidance."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:18:39",
+                                    "text": "Gross profit for the quarter was $99.4 million representing a gross margin of 86%, up from 65% in the prior year period."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:18:50",
+                                    "text": "This improvement reflects the favorable mixed shift towards license revenue as well as continued discipline across cost of revenue."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:19:00",
+                                    "text": "Turning to operating expenses total non-GAAP operating expenses was $57.3 million up $23.2 million compared to Q1 of last year."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:19:13",
+                                    "text": "The increase was driven primarily by the legal costs associated with achieving the patent license outcome this quarter."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:19:20",
+                                    "text": "These costs were directly tied to the patent license value creation and are not reflective of our ongoing run rate expense structure."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:28",
+                                    "text": "Additionally, while total R&D spend remained fairly comparable year over year, R&D expense increased as a smaller portion of our R&D costs qualified for capitalization as internally developed software, resulting in higher expense to R&D."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:44",
+                                    "text": "Resulting in adjusted EBITDA for Q1 was $44.6 million representing a 39% margin compared to $1.4 million or 3% in the prior year period."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:57",
+                                    "text": "This reflects strong operating leverage, disciplined cost management, and the benefit of the patent license revenue."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:20:05",
+                                    "text": "GAAP net loss for the quarter was $5.2 million compared to a $24.3 million net loss in the same quarter last year."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:20:16",
+                                    "text": "Another key accomplishment during the quarter was the continued deleveraging of our balance sheet."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:20:22",
+                                    "text": "During Q1 we repurchased $30 million in principal value of our 2028 convertible notes at a discount to par using $37.9 million of cash generated from operating activities."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:20:36",
+                                    "text": "We produced $35.6 million of free cash flow, a record for any quarter in the company's history."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:20:43",
+                                    "text": "And while not necessarily indicative of future results, we have generated over $100 million of free cash flow over the last eight quarters."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:20:53",
+                                    "text": "We ended the quarter with $92.1 million of cash and marketable securities, and we believe that the company remains well positioned to fund strategic initiatives while continuing to strengthen our balance sheet."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:21:06",
+                                    "text": "From a metric standpoint, approximately $11.9 million cars were produced that included Cerence's technology in the quarter, flat from $11.9 million in the prior year, first quarter."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:21:18",
+                                    "text": "We also grew our number of connected cars shipped by 14% on a trailing twelve-month basis, underscoring the continued momentum that we are seeing in vehicle connectivity."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:21:29",
+                                    "text": "Also on a trailing 12-month basis, 51% of worldwide auto production included Cerence's technology, remaining in line with our historical penetration."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:21:40",
+                                    "text": "Adjusted total billings were $231 million an increase of 2% year over year."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:21:47",
+                                    "text": "As previously discussed, when we look at total licenses shipped, pro forma royalties is an operating measure we use representing the total value of variable licenses shipped in a quarter, including shipments from prior fixed licenses where revenue was previously recognized upon contract signing."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:22:03",
+                                    "text": "We refer to the shipments where revenue was recognized in a prior period as fixed license consumption."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:22:12",
+                                    "text": "Our pro forma royalties were $39.8 million which were up as compared to $36.7 million for Q1 of last fiscal year."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:22:21",
+                                    "text": "Consumption of our fixed license contracts total $8.7 million this quarter, lower than the same quarter last year by 38%, but in line with expectations given the lower level of fixed contracts than historical periods."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:22:36",
+                                    "text": "This drops more pro forma royalties into revenue in the current period as compared to a year ago."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:22:43",
+                                    "text": "Similar to our five-year backlog metric, we will provide the details of our PPU metric in the middle and the end of each fiscal year."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:22:51",
+                                    "text": "That said, we expect the PPU metric to increase by the end of fiscal 2026."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:22:58",
+                                    "text": "Looking ahead to Q2 fiscal 2026, we expect revenue to be between $58.62 million, gross margins between 71% and 72%."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:23:09",
+                                    "text": "A GAAP net income at about break even with EPS between negative $0.01 and positive $0.08."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:23:16",
+                                    "text": "And adjusted EBITDA between $2 million and $6 million."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:23:21",
+                                    "text": "The Q2 revenue guidance reflects some fixed license revenue."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:23:24",
+                                    "text": "But not to the extent of Q2 last year where virtually all of last year's fixed license deals were recorded."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:23:32",
+                                    "text": "We are also reaffirming our full year fiscal 2026 guidance as previously communicated with revenue between $300 million and $320 million adjusted EBITDA between $50 million and $70 million, free cash flow between $56 million and $66 million and gross margins between 79% and 80%."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:23:54",
+                                    "text": "In summary, Q1 marked a strong start to fiscal 2026, highlighted by solid core technology performance, an important IP milestone."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:24:05",
+                                    "text": "And continued progress towards sustainable profitability and balance sheet strength."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:24:10",
+                                    "text": "We believe Cerence is well positioned to execute against our strategy, expand recurring revenue, and deliver long-term shareholder value."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:24:19",
+                                    "text": "With that, I'll turn it back to Brian."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "briankrzanich",
+                            "segments": [
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:24:22",
+                                    "text": "Thanks, Tony."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:24:24",
+                                    "text": "So in closing, we're pleased with our results this quarter and incredibly proud of what our team accomplished as we start 2026, we remain focused on the three key priorities driving top-line growth, advancing our business through leading technology, including xUI, and maintaining cost diligence."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:24:45",
+                                    "text": "We believe we have an exciting path ahead, and we look forward to sharing more on next quarter's call."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:24:53",
+                                    "text": "And we'll now open it up for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:25:20",
+                                    "text": "(Operator Instructions)."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:25:20",
+                                    "text": "Jeff Van Rhee, Craig-Hallum Capital Group."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffvanrhee",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:25:26",
+                                    "text": "Great, thanks for taking my questions, guys."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:25:28",
+                                    "text": "A couple, for me on the connected kind of side, I'm curious on the mobile work agent, just, what, where does that rank in terms of the agents and XUI and other capabilities as you're layering in a lot of sort of AI centric capabilities?"
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:25:43",
+                                    "text": "Is that top of the list in terms of what customers are most enthusiastic?"
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:25:47",
+                                    "text": "It sounded like you were sort of messaging extremely strong demand there, or interest there."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:25:52",
+                                    "text": "And then along those lines just any sort of framing around the impact that that can have on on your [arPUs] going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "briankrzanich",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:26:02",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:26:03",
+                                    "text": "So this is Brian."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:26:05",
+                                    "text": "Jeff, I can start."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:26:08",
+                                    "text": "So, the Microsoft outlook or Office 365 does not require xUI and that's a good thing it's a cloud-based solution that actually just makes the car a trusted device."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:26:29",
+                                    "text": "And then puts our LLM on top of that so it we manage the request so when you put a request in that says for example AI only want to get messages from Jeff."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:26:44",
+                                    "text": "While I'm driving to work because he's the most important person I need to talk to this morning it will filter all that and manage that, so you're not distracted while you're driving."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:26:55",
+                                    "text": "What's good about that, the fact that it is cloud-based, is it can go on existing vehicles, that are, maybe two years to three years old, that have a connected, capability as well."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:27:07",
+                                    "text": "And so what we're seeing is the interest is not only in the future forward-looking xUI systems, but we have OEMs coming to us and saying they'd like to put this on vehicles, back two years and three years, and so, it's quite positive."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:27:25",
+                                    "text": "And we haven't talked about pricing yet but it will be an additive and you know it will add to our PPU."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:27:32",
+                                    "text": "Did that, did I answer your question, Craig or Jeff?"
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:27:36",
+                                    "text": "I mean, just want to make sure yeah, it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffvanrhee",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:27:38",
+                                    "text": "It does."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:27:39",
+                                    "text": "And is the, in terms of an existing car, if you, if you make it available to an existing vehicle, is that a revenue event or is that you're just getting people addicted to the technology and you get the revenue down the road?"
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:27:51",
+                                    "text": "How does that work?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "briankrzanich",
+                            "segments": [
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:27:52",
+                                    "text": "It would be a revenue event."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffvanrhee",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:27:59",
+                                    "text": "Okay, got it."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:27:59",
+                                    "text": "And then on the numbers front, you called on a number of interesting bookings or signings, including this, major volume global automaker in Q2."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:28:11",
+                                    "text": "I'm curious in terms of TTM billings, is that going to show up?"
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:28:16",
+                                    "text": "Are we going to start to see TTM billings growing in Q2 and maybe even just a preview of backlog that's going to be reported at the end of Q2?"
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:28:24",
+                                    "text": "Are those going to step in there where we should see some meaningful?"
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:28:28",
+                                    "text": "Uptick both in backlog and TTM billings when we wrap up Q2."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "briankrzanich",
+                            "segments": [
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:28:33",
+                                    "text": "So I'm going to let Tony talk about how it'll see in the in a profile, but if I take a look at that, we talked about JLR and the Volkswagen Group vehicle coming in in late summer, let's call it, the other ones are we've said the other ones are all going to come in this calendar year, but that's really start of production and they'll ramp, right?"
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:29:00",
+                                    "text": "So remember we get paid both when the car ships out of the factory and then for the connected portion when the car drives off the dealer lot."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:29:09",
+                                    "text": "So the revenue from a pure revenue stream won't start until late summer and will start to ramp right as the vehicles kind of go through their normal ramp in both geography and volume, and then a lot of it will really happen at the back end."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:29:24",
+                                    "text": "So what I was trying to do by showing all five is that you know we've."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:29:29",
+                                    "text": "I've gotten a lot of questions in the past."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:29:32",
+                                    "text": "Hey, I said, we have six RFQs out and we're, got two guys already signed up with JLR and the Volkswagen Group Company."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:29:42",
+                                    "text": "I wanted to give you guys an additional update that we're now actually, signing more deals and seeing good growth and good, PPU growth out of this, technology."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:29:54",
+                                    "text": "And so those six RFQs are turning into actual deal signed."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:30:00",
+                                    "text": "That's kind of that loop for you guys."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffvanrhee",
+                            "segments": [
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:30:04",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:30:04",
+                                    "text": "And then maybe the other part of the question just maybe for Tony is should we expect, are the are these signings that you're that you're putting up and you're talking about here big enough that we should, assuming, continued trend and continued strength in Q2, that we should start to see backlog and TTM billings pop by the end of Q2."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tonyrodriquez",
+                            "segments": [
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:30:23",
+                                    "text": "Yeah, these will be reflected in a five-year backlog, of course, because once the contracts are signed and then as you've been familiar with this, that we project the volume over a contract period or at least if it's over five years in the five-year period and apply the contract price to the, to that volume and so you will see it in backlog next quarter."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:30:48",
+                                    "text": "."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffvanrhee",
+                            "segments": [
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:30:48",
+                                    "text": "Okay, and just last for me and I'll let somebody else jump on the also on the connected side, just curious, based on the metrics that you're watching, how is usage of the existing in-car connected systems trending?"
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:31:00",
+                                    "text": "I think back in the day you used to hear some metrics around how frequently people were interacting with the system."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:31:06",
+                                    "text": "Just what trends and what learnings with respect to sort of apples to apples usage of a person who has connected in their car over time are you seeing?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "briankrzanich",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:31:17",
+                                    "text": "Yeah, I tell you that if you have one of the older systems, the usage is, pretty good early on when you first get the vehicle, and then it kind of drops off."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:31:28",
+                                    "text": "That was before LLM is really available."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:31:30",
+                                    "text": "If you look at vehicles from say let's say the Cerence assistant and onward we're starting to see more and more usage we don't publicly talk about you know what's the percentage."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:31:44",
+                                    "text": "And all but what we're seeing is as functionality has increased and ease of use has increased, we're absolutely seeing, stronger usage of the product, and we think as you add things like the Microsoft suite, the five and all of that, it's just going to, really massively increase the usage rate of these products."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffvanrhee",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:32:10",
+                                    "text": "Got it great thanks for taking my questions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:32:19",
+                                    "text": "Mark Delaney, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:32:21",
+                                    "text": "Hey guys, [you have a] on for Mark."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:32:26",
+                                    "text": "Thanks for taking the questions, I guess, sticking with the xUI and AI product, front."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:32:32",
+                                    "text": "Thanks for the updates on the pipeline there."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:32:35",
+                                    "text": "Maybe if you can help parse out the interest, from, more of the Western OEMs versus, you talked about getting two wins, one with Gillian, one with another."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:32:45",
+                                    "text": "China OEM for overseas business, how is that pipeline relative to the Western OEMs, and are you seeing any difference in time to market from when you sign one of these, agreements and actually start of production and any EPPO as well would be helpful."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:33:02",
+                                    "text": "Thank you"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "briankrzanich",
+                            "segments": [
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:33:03",
+                                    "text": "Sure, so let's see, so as you just described, three of the five are, I'll call them from Western or more classic OEMs, and so we're seeing, strong interest, we still have, several other OEMs we're talking to in negotiation and deal preparation, that tend to be more Western as well, I tell you."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:33:31",
+                                    "text": "If I take a look at the JLR and the Volkswagen one, they're running about as fast as the Chinese ones."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:33:41",
+                                    "text": "So I don't see a huge difference."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:33:43",
+                                    "text": "I'd say the Western LEMs are becoming, especially kind of the leading ones, are becoming more and more aggressive about their timing and bringing this stuff to production."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:33:53",
+                                    "text": "So I'd tell you right now three to five are Western or more classical OEMs versus the two Chinese brands we're seeing additional, Western OEMs with interest from a PPU standpoint."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:34:07",
+                                    "text": "All we've said publicly is that, the prices we're getting for, xUI on these deals is significantly higher."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:34:18",
+                                    "text": "Than what our current listed PPU is that we've talked about which is around $5 I think it's [$505] if I remember correct Tony can correct me if I got that off that we published last quarter so we're seeing a good significant increase in in PPU from those deals."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:34:38",
+                                    "text": "And they're all a little bit different because they all, they take different features and stuff like that."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:34:43",
+                                    "text": "So they, you'll see, as Tony said, you'll start to see it in backlog, and then you'll start to see it in revenue in the back half of this year and into fiscal '27, it will be more and more significant."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:35:00",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:35:01",
+                                    "text": "Thank you for that color."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:35:02",
+                                    "text": "And then maybe one, a little more on the financials."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:35:05",
+                                    "text": "I think EBITDA came in a couple million above the high end of your one guide, but, you maintain the full year guide."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:35:13",
+                                    "text": "Are there any puts and takes or things we should be thinking about through the balance of the year?"
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:35:17",
+                                    "text": "Or is it, how should we think about the full year guide being maintained relative to the 1Q guide, be on some of those metrics?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tonyrodriquez",
+                            "segments": [
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:35:24",
+                                    "text": "Yeah, and a couple of things."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:35:27",
+                                    "text": "One is, yes, we did, overachieve on EBITDA, and that was good."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:35:32",
+                                    "text": "We, we're one quarter in now, right?"
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:35:34",
+                                    "text": "So what we want to look at is as we think about the rest of the year, we typically wouldn't change guidance unless there was some, significant move."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:35:42",
+                                    "text": "And that would guide us that way for the full year."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:35:46",
+                                    "text": "So what it, does is provide us really confidence, Q1 certainly provides us, much confidence in achieving the full year, EBITDA estimate which we've reaffirmed."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:35:58",
+                                    "text": "So and I would think that some of that be is, a little bit of deferral of some expenses in Q1 into the other three quarters."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:36:07",
+                                    "text": "So we're still, I guess, like we, reiterated that, we're reaffirming guidance for the full fiscal year and this just to give us, good confidence in that range."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:36:19",
+                                    "text": "Thank you very much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:36:31",
+                                    "text": "Itay Michaeli from TD Cowen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "itaymichaeli",
+                            "segments": [
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:36:36",
+                                    "text": "Great, thanks."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:36:37",
+                                    "text": "Good afternoon, everybody."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:36:38",
+                                    "text": "Just to follow-up on the EBITDA question, can you just to mention, what, kind of allowed you to beat the range in fiscal Q1, and then to just clarify, perhaps what the EBITDA was excluding, the settlement in the quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "briankrzanich",
+                            "segments": [
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:36:53",
+                                    "text": "I don't know if Tony is unable to get off."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tonyrodriquez",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:37:05",
+                                    "text": "Sorry, guys."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:37:07",
+                                    "text": "Yeah, let's, we'll talk a little bit about the beat first."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:37:10",
+                                    "text": "So, a couple of things."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:37:11",
+                                    "text": "One is we had some good news with regard to legal costs associated with the Samsung, settlement."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:37:16",
+                                    "text": "So as I think we've discussed in the past in Sterling Q4 when we talked about it is that the patent license agreement, part of that was that the legal fees were on a contingent basis."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:37:28",
+                                    "text": "And so we were able to look at that agreement and achieve about $4 million better in legal costs associated with that."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:37:36",
+                                    "text": "So that was part of the other one related to, compensation."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:37:44",
+                                    "text": "So, looking at a couple of R&D projects like that deferred, so that's listed in, OpEx in the quarter."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:37:51",
+                                    "text": "It's really the two, the two main, areas."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "itaymichaeli",
+                            "segments": [
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:37:56",
+                                    "text": "That's helpful and then maybe secondly on the new win with the major volume global automaker, maybe just walk us through maybe Brian just the how the competitive process, went and kind of what you think kind of led to your win there, and maybe going forward how you think about your win rate going forward just given some of the recent traction you've experienced."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "briankrzanich",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:38:19",
+                                    "text": "Yeah, sure, this is Brian, I'm excited by the progress we've made, right, to have the five deals signed, considering we really."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:38:30",
+                                    "text": "Officially launched the xUI product in the back half of last year, calendar year, is significant, and all of the competitions, it's, coming down to there's usually just a couple of us left in the running at the end."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:38:47",
+                                    "text": "And it becomes less about things like price and all, price is always a bit of a part of the negotiation, but really at the end it comes down to a couple of things."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:38:58",
+                                    "text": "One, capability of the technology, do they have a belief that you're going to deliver what you say you're going to deliver?"
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:39:05",
+                                    "text": "And for us we're able to show up with a vehicle like we did at CES fully functional."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:39:11",
+                                    "text": "With the xUI, fully operating and including things like the Microsoft, Outlook, Office 365 fully functioning running in the vehicle live, so that gives them confidence that the technology is there, it can go, it can do what we say, so that's the first thing and then it's about, the confidence in the team's ability to actually work with the OEM."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:39:40",
+                                    "text": "And we have a long history of that with our team, and then just the overall technology capability of your product, right?"
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:39:48",
+                                    "text": "What can it do, and we have a lot of things that differentiate us, everything from, some of the agents we've added like the Microsoft one, the audio, technologies we've added, so it really comes down to the end it's more about the technology and the team."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:40:08",
+                                    "text": "And less about the price and that's really how we went and then it's oftentimes around customizations they'll have things that they want that are unique to their brand or to the product they're trying to deliver and our ability to be very flexible in that space and deliver those customizations in a timely manner is is oftentimes a differential too that was."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:40:34",
+                                    "text": "In some of the earlier ones, a clear differentiator."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "itaymichaeli",
+                            "segments": [
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:40:41",
+                                    "text": "Terrific that's very helpful."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:40:42",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:40:46",
+                                    "text": "Thank you, and I'm not showing any further questions in the queue."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:40:50",
+                                    "text": "I'd like to turn it back over to Brian for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tonyrodriquez",
+                            "segments": [
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:40:54",
+                                    "text": "One thing before Brian probably kicks in that we should probably clarify a little bit because we talked about the EBITDA beat which is, which was great, as we've said, we were very successful profitability quarter and cash flow quarter and as we think about the GAAP financials, if you look at the earnings release and look at the pre-tax, income compared to a year ago, it's pretty dramatic improvement, year over year."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:41:21",
+                                    "text": "And we, and we beat EBITDA, we actually beat our we didn't, we don't put guidance out for pre-tax income but the pre-tax income, was actually, better than anticipated, similar to, EBITDA."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:41:35",
+                                    "text": "That said, you can see in our materials that we had an effective tax rate of 117%."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:41:43",
+                                    "text": "And it, what's a little bit wonky about these taxes is many of you know that the analysts aren't call that understand fin 18 and the fact that what you do each quarter is you project your anticipated tax rate for the full year you put into each quarter."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:42:00",
+                                    "text": "So, the fact that and, you can see that this quarter was 117%."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:42:05",
+                                    "text": "So what that really says is for the full fiscal year, we expect a tax rate of about 117%."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:42:13",
+                                    "text": "That said, we still like, we've mentioned, we've, reiterated or reaffirmed our net income, guidance of negative, $8 million to $12 million."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:42:27",
+                                    "text": "Well, what's a little bit wonky about that is that we have a certain amount of tax that we are going to pay this year."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:42:33",
+                                    "text": "Part of it is the withholding tax associated with the patent license agreement that we did this year with, in Korea, so that'll be a big chunk of foreign withholding tax."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:42:43",
+                                    "text": "We also have other entities that we pay for withholding tax."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:42:46",
+                                    "text": "So there's a certain amount of set, tax that we are going to pay."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:42:51",
+                                    "text": "And we're so close to break-even that percentage really impacts, is impacted by the actual results and then that set amount of tax as opposed to what most people think about as you think about a tax rate and you apply that to again a little bit higher or lower earnings."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:43:08",
+                                    "text": "So I guess way to think about this if you're doing your modeling is to I think that we're probably going to have a, an actual tax provision in the range of probably $18 million to call it $22 million."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:43:24",
+                                    "text": "And then if you see that 117% effective tax rate that we use this year, you can really back into the expectation of prey."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:43:36",
+                                    "text": "Tax income for the whole year by taking the net income average, which is negative 8 to 12, in the middle of that is roughly two."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:43:45",
+                                    "text": "And then you can say, well, if you had to gross that up to get to, if you're going to have roughly mid-range taxes of about $20 million, that means pre-tax income of about 22."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:43:56",
+                                    "text": "So a mid, mid-range guidance."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:43:58",
+                                    "text": "So, it's a little bit wonky, this one so the fact we overachieved in pre-tax income and applied that 117%, Fin 18 rate actually increased our, net loss even though we had a better-than-expected pre-tax loss."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:44:12",
+                                    "text": "So, a little confusing but, certainly if you, if the folks on the call if, in subsequent discussions, if you want to talk a little bit more about taxes, we can."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "briankrzanich",
+                            "segments": [
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:44:23",
+                                    "text": "Okay, thanks, Tony."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:44:25",
+                                    "text": "That was very helpful."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:44:26",
+                                    "text": "I know that that whole tech situation was a little bit confusing for everyone."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:44:31",
+                                    "text": "To close, I just want to say, it was a great Q1 and start of our fiscal '26, really happy with the deals we've signed on xUI."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:44:42",
+                                    "text": "I think they're clear indicators of the power of the technology and our ability to compete in this marketplace against, whoever our competitors are at the time."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:44:55",
+                                    "text": "And so I'm really proud of what the team's both delivered and accomplished this quarter."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:45:01",
+                                    "text": "You saw the great earnings, the great results that we've had, record-free cash flow, and we're set up for a great Q2, and so I just, I look forward to talking to everybody at the end of this quarter."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:45:14",
+                                    "text": "I think you'll be happy with our results and, with that I'll talk to you all during the quarter and, look forward to talking to you on this call at the end of Q2 so thank you very much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:45:29",
+                                    "text": "Thank you for your participation in today's conference."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:45:32",
+                                    "text": "This does conclude the program."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:45:33",
+                                    "text": "You may now disconnect everyone have a great day."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

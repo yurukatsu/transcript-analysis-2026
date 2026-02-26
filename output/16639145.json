@@ -1,0 +1,44 @@
+{
+    "company": "Blackbaud Inc",
+    "date": "2026-02-10 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Michael Gianoni (organizer)",
+            "quote": "We continue to invest aggressively in innovation to produce meaningful product enhancements throughout our portfolio, including generative and agentic AI capabilities.",
+            "interpretation": "Clear, prominent discussion of generative/agentic AI as a product innovation and growth driver (opportunity framing)."
+        },
+        {
+            "speaker": "Michael Gianoni (organizer)",
+            "quote": "I now want to address head on the big question our industry is facing. Will AI be beneficial to system of record vertical software firms like Blackbaud or detrimental. We are all in on AI. Every employee in the company has been required to get AI training, every department, every employee.",
+            "interpretation": "Management treats AI as strategically important and responds with a company-wide program (high seriousness), while acknowledging an industry-level question about potential detriment."
+        },
+        {
+            "speaker": "Michael Gianoni (organizer)",
+            "quote": "Blackbaud Agents for Good are agentic virtual team members who can proactively take on complex tasks, workflows and initiatives... Our first Agent for Good... enables team to identify and steward donors that they do not have the capacity to reach today... Our development agent is an additional staff member...",
+            "interpretation": "AI is positioned as augmenting/adding capacity (\u201cadditional staff member\u201d) for customers; implies automation of tasks, but not framed as replacing jobs or requiring layoffs."
+        },
+        {
+            "speaker": "Chad Anderson (organizer)",
+            "quote": "Additionally, the guidance assumes no significant productivity gains from internal use of AI solutions.",
+            "interpretation": "They expect productivity potential from internal AI, but do not quantify or tie it to headcount reductions; supports only an indirect workforce-impact signal."
+        },
+        {
+            "speaker": "Michael Gianoni (organizer)",
+            "quote": "The internal use of AI is a significant opportunity for us... We have AI usage across every department in the company.",
+            "interpretation": "Reinforces AI as a broad-based operational lever; discussed as efficiency/opportunity rather than job displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

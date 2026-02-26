@@ -1,0 +1,60 @@
+{
+    "EventId": 16635218,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Qualys Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T02:54:56.247000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Qualys Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "QLYS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E00AF64A-CE69-4A88-B15D-C0EC09D517D0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "61A43A9D-B80D-4E5E-85C0-599AA2524906"
+    },
+    "Transcript": {
+        "TranscriptId": "328DFAD0-73EB-4C43-97FC-904976401E21",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

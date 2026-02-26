@@ -1,0 +1,71 @@
+{
+    "EventId": 16632900,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 monday.com Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-09T19:50:13.543000",
+    "Duration": {
+        "StartDateTime": "2026-02-09T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-09T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Monday.Com Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MNDY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-09T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-6469682525",
+        "Password": "1347415",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-09T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E37DA6FF-CAED-4027-987B-486818A4CF9D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BC62C6CE-7C8C-45D7-9A2D-4E53355B2941"
+    },
+    "Transcript": {
+        "TranscriptId": "AF15B686-8D0C-4093-8BE3-8C2287F1ECB3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

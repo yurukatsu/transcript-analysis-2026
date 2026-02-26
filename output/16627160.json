@@ -1,0 +1,39 @@
+{
+    "company": "Moelis & Co",
+    "date": "2026-02-04 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 1
+    },
+    "overall_label": "Threat",
+    "key_evidence": [
+        {
+            "speaker": "Christopher Callesano (organizer)",
+            "quote": "The main drivers of the expense growth for the year were... continued investments in technology and data, including AI...",
+            "interpretation": "AI is explicitly mentioned, but framed as an internal investment line-item rather than a disruptive job/workforce threat."
+        },
+        {
+            "speaker": "Navid Mahmoodzadegan (organizer)",
+            "quote": "AI disruption, technology shifts, are an accelerant of M&A activity.",
+            "interpretation": "Management discusses AI-driven disruption as a market force affecting client behavior (potentially increasing M&A), not as a threat to Moelis jobs."
+        },
+        {
+            "speaker": "Navid Mahmoodzadegan (organizer)",
+            "quote": "The public markets are clearly devaluing the multiples on software companies... because people are worried about the threat to the business model that AI brings.",
+            "interpretation": "Explicitly frames generative AI as a threat to clients\u2019 business models (not Moelis\u2019 own workforce), with possible downstream impacts on financing/liability management."
+        },
+        {
+            "speaker": "Navid Mahmoodzadegan (organizer)",
+            "quote": "At some point, that could impact the ability of those companies to finance themselves, and that could lead to transactions that look more like liability management transactions than M&A transactions.",
+            "interpretation": "Signals AI disruption could create stress for certain companies and shift advisory mix; still no direct linkage to Moelis headcount reductions or internal job displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

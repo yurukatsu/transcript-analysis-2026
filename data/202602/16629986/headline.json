@@ -1,0 +1,64 @@
+{
+    "EventId": 16629986,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Paylocity Holding Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T12:00:34.907000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "30764629-5D0D-4EB1-A36B-EF214A178552",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Paylocity Holding Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PCTY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1B348DE0-B428-4098-AF88-3A7BD4388981"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B44377CA-7D0A-4DCE-97C0-3A904ABB4542"
+    },
+    "Transcript": {
+        "TranscriptId": "05B1260B-4496-45C8-A134-B61F7AAF55DA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,44 @@
+{
+    "company": "Paylocity Holding Corp",
+    "date": "2026-02-05 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Steven Beauchamp (organizer)",
+            "quote": "Our expanded AI capabilities, which we've continued to embed across the platform... including the recent release of our policy and procedures agent...",
+            "interpretation": "Management highlights productized AI features embedded in the platform as a growth/engagement driver, framing AI primarily as a product opportunity rather than a job threat."
+        },
+        {
+            "speaker": "Steven Beauchamp (organizer)",
+            "quote": "Collectively, these new capabilities will help our clients simplify and automate employee support while also reducing risk and improving compliance outcomes.",
+            "interpretation": "AI is positioned as automation for customers\u2019 HR/admin work; this implies efficiency gains but does not explicitly discuss job losses."
+        },
+        {
+            "speaker": "Toby Williams (organizer)",
+            "quote": "we are also investing in AI and broader automation efforts internally to help drive greater efficiency and productivity across our business.",
+            "interpretation": "Signals internal operational use of AI for efficiency/productivity; could have workforce-structure implications, but no explicit headcount reduction is stated."
+        },
+        {
+            "speaker": "Ryan Glenn (organizer)",
+            "quote": "We remain focused on driving leverage by improved operational scale and through improved efficiencies resulting from our ongoing investments in automation and AI across our business, which are helping us scale our teams...",
+            "interpretation": "Most direct workforce-implication language: AI/automation helps 'scale our teams' and shift work to 'more strategic' tasks; still stops short of stating layoffs or role elimination."
+        },
+        {
+            "speaker": "Steven Beauchamp (organizer)",
+            "quote": "again, I'll just end with we see AI as a big opportunity.",
+            "interpretation": "Explicitly frames AI as an opportunity, downplaying threat concerns."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

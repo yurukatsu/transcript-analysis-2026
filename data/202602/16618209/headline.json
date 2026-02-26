@@ -1,0 +1,64 @@
+{
+    "EventId": 16618209,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Raymond James Financial Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T00:40:58.433000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "AED7C981-B39D-4B8C-9FCE-2727ACC4C69C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Raymond James Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RJF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1C7433FA-8611-4EB8-BB91-AA807E6BE840"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-19T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B0706EBF-C0A0-4C42-B5A7-B087C8DA4154"
+    },
+    "Transcript": {
+        "TranscriptId": "1D2178A9-9727-4BBA-A9D8-813C5D5C8A1C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16646209,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Arteris Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-14T13:16:21.683000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Arteris Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AIP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007171738",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3B086CE4-1239-47EC-82D4-9246A2AA0A10"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-15T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AEBC6F3C-EDC3-400D-B7B0-0B973D1C64E7"
+    },
+    "Transcript": {
+        "TranscriptId": "EAFD6D80-8F36-4640-B699-A650854629E5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

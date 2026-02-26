@@ -1,0 +1,64 @@
+{
+    "EventId": 16625870,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Atlassian Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T04:58:57.173000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "D71E310D-3307-4326-9DA0-82E1DE7642CD",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Atlassian Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TEAM.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4F21E332-C8BB-4A86-92AB-98DB701B4D74"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "56BE39B2-D08C-4688-A889-6265E3F18820"
+    },
+    "Transcript": {
+        "TranscriptId": "58A75D2F-9F69-45E1-91DC-449004BC0028",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

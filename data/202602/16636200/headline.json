@@ -1,0 +1,75 @@
+{
+    "EventId": 16636200,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Dynatrace Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-09T18:08:34.947000",
+    "Duration": {
+        "StartDateTime": "2026-02-09T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-09T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "AD4CA0CC-CC39-4981-A162-941E80A1ECC8",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Dynatrace Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-09T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8664051247",
+        "Password": "#13758089",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-09T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EA254403-8E08-4B2D-A091-6067E4C2E6A0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "167D1D18-C124-4B5B-BB17-29EAC2E44DA5"
+    },
+    "Transcript": {
+        "TranscriptId": "4580FB48-EAC6-4196-8E64-B35DF438714E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

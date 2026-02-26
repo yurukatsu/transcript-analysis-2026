@@ -1,0 +1,39 @@
+{
+    "company": "Tradeweb Markets Inc",
+    "date": "2026-02-05 14:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "William Hult (organizer)",
+            "quote": "\"We think about AI and how it's tightly linked truthfully to how we make money.\"",
+            "interpretation": "Frames AI primarily as a business/value driver rather than a threat to the business model or jobs."
+        },
+        {
+            "speaker": "William Hult (organizer)",
+            "quote": "\"We've always been built around providing ultimately more efficient workflow tools for our clients. And I think we would say clearly that AI is a natural extension of that.\"",
+            "interpretation": "Positions AI as an extension of workflow automation and product strategy; no job-loss or restructuring language."
+        },
+        {
+            "speaker": "William Hult (organizer)",
+            "quote": "\"we really employ a very deep bench now of the strongest kind of data scientists... They sit directly with our product team and working on helping ultimately deliver better analytics and smarter tools.\"",
+            "interpretation": "Indicates active investment in AI-related talent and integration into product development (structured but not described as a core strategic pillar)."
+        },
+        {
+            "speaker": "William Hult (organizer)",
+            "quote": "\"on the predictive AI side, I would say we are kind of looking at our proprietary data sets to help unlock what we describe as like the next frontier of electronification\"",
+            "interpretation": "Discusses AI use cases (predictive models) tied to market electronification and better execution, not workforce displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

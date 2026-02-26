@@ -1,0 +1,60 @@
+{
+    "EventId": 16643804,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Westwood Holdings Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-14T03:41:04.830000",
+    "Duration": {
+        "StartDateTime": "2026-02-13T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-13T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Westwood Holdings Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WHG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-13T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C72FEB83-769A-4B0E-99AE-A3D7D7BA7DFC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-14T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E385ABEF-BA6C-4452-897C-16F7DA0B95E8"
+    },
+    "Transcript": {
+        "TranscriptId": "C2D7447D-4B53-459C-82D3-288FC8F3FCC3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,44 @@
+{
+    "company": "Amdocs Ltd",
+    "date": "2026-02-03 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Matthew Smith (organizer)",
+            "quote": "Shuky will recap... including our strategic progress in generative AI and data services.",
+            "interpretation": "Management frames generative AI as a strategic focus area (not as a risk to jobs/business model)."
+        },
+        {
+            "speaker": "Shuky Sheffer (organizer)",
+            "quote": "Q1 included several important developments... and advance our generative AI strategy.",
+            "interpretation": "Generative AI is a repeated strategic topic in prepared remarks, indicating it is a major theme."
+        },
+        {
+            "speaker": "Shuky Sheffer (organizer)",
+            "quote": "Designed to help service providers accelerate generative AI strategies... and drive measurable operational efficiency by executing complex end-to-end workflows across BSS/OSS environment.",
+            "interpretation": "Positions GenAI/agentic systems as an efficiency and workflow-automation enabler; mentions operational efficiency but does not explicitly tie it to headcount reduction."
+        },
+        {
+            "speaker": "Tamar Rapaport-Dagim (organizer)",
+            "quote": "our profitability outlook reflects an intentional decision to accelerate our R&D sales and marketing investments with respect to generative AI and our next-gen agentic operating system, while balancing this with ongoing cost and efficiency gains resulting from... automation and the internal deployment of generative AI based tools across our business.",
+            "interpretation": "Shows a structured, company-wide investment and deployment posture (seriousness high) while framing AI primarily as productivity/efficiency and growth investment, not a workforce-threat narrative."
+        },
+        {
+            "speaker": "Shuky Sheffer (organizer)",
+            "quote": "we are building an agentic platform that actually, eventually you can operate all the activities through agents... we believe this will, in the future, will serve us as a new growth engine for Amdocs.",
+            "interpretation": "Explicitly frames agentic AI as a future growth engine; no explicit discussion of job displacement or workforce reductions."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

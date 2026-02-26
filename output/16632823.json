@@ -1,0 +1,34 @@
+{
+    "company": "Barings BDC Inc",
+    "date": "2026-02-20 14:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Matthew Freund (organizer)",
+            "quote": "Turning to the topic on many investors' minds, software and the prospects of AI impacting underlying credit portfolios.",
+            "interpretation": "Management explicitly raises AI as a factor investors are focused on, framing it as a portfolio/credit-underwriting consideration rather than a workforce threat."
+        },
+        {
+            "speaker": "Thomas McDonnell (organizer)",
+            "quote": "We have... AI has not come along as something that is a risk that recently we identified. It's been something that's been a core part of the underwriting for the team, going back years now.",
+            "interpretation": "AI is treated as a long-standing underwriting risk factor; this signals monitoring and incorporation into diligence, but not elevated to a major strategic threat."
+        },
+        {
+            "speaker": "Thomas McDonnell (organizer)",
+            "quote": "we just don't have anything on our radar screens that would indicate that we have issues like that where AI is an immediate disruptor",
+            "interpretation": "Management downplays near-term disruption risk from AI to their software exposure, indicating low perceived threat intensity."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

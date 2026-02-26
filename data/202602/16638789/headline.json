@@ -1,0 +1,71 @@
+{
+    "EventId": 16638789,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 GCM Grosvenor Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T18:30:07.490000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "GCM Grosvenor Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GCMG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003306710",
+        "Password": "9398561",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E783C875-6E5F-473E-B110-4DEF49244176"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CFA3A379-2054-4435-AC78-DACA688D6654"
+    },
+    "Transcript": {
+        "TranscriptId": "F4FAFB2E-8F2A-4843-813E-223487A8575E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

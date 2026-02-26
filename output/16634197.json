@@ -1,0 +1,39 @@
+{
+    "company": "Cerence Inc",
+    "date": "2026-02-04 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Brian Krzanich",
+            "quote": "We showcased the latest advancements to Cerin's xUI, highlighting new LLM pilot experiences. Spanning both edge and cloud.",
+            "interpretation": "Clear, substantive management discussion of LLM-based (generative AI) product work; positioned as product advancement rather than risk."
+        },
+        {
+            "speaker": "Brian Krzanich",
+            "quote": "within Q1, we completed development of several of our new AI agents, which are now fully integrated into xUI but can also be implemented in non-xUI platforms.",
+            "interpretation": "Shows AI is a major product initiative with tangible deliverables (agents) and deployment strategy; indicates strategic seriousness."
+        },
+        {
+            "speaker": "Brian Krzanich",
+            "quote": "the new dealer assist agent. Helps dealerships automate sales and service workflows like lead capture, test drive booking, and service scheduling",
+            "interpretation": "Automation is framed as customer workflow efficiency (opportunity). No organizer language links this to Cerence job losses or a threatened business model."
+        },
+        {
+            "speaker": "Brian Krzanich",
+            "quote": "we have significant customer traction and active commercial negotiations coming out of the show with OEMs who want to bring this new agent to their drivers.",
+            "interpretation": "Management frames generative AI/agents as a growth driver with commercial momentum, not as a threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

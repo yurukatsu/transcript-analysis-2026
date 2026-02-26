@@ -1,0 +1,64 @@
+{
+    "EventId": 16646020,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 XP Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T03:45:38.903000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "74CE49B6-E2A6-4614-A8FD-A6E4FA80C58A",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Xp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "XP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-13T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2491A02F-9E0B-49FA-A89C-3DB9105B7A67"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-13T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6D1081B2-14C0-4C07-9415-6C1B8909A713"
+    },
+    "Transcript": {
+        "TranscriptId": "91640C62-5DFA-44B8-936B-C623CEE661D9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

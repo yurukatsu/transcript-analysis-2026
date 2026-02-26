@@ -1,0 +1,64 @@
+{
+    "EventId": 16625502,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Jacobs Solutions Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T00:14:53.290000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "0F19FB4A-6103-44FF-B6D4-9A82853CBFA0",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Jacobs Solutions Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "J.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "01BF5483-AB37-4C5F-ADFC-4E7A862BA507"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "99470E71-7D57-481D-ADBF-3AA789C05264"
+    },
+    "Transcript": {
+        "TranscriptId": "C492D864-3CDF-4D1A-82BC-AB863134C9F5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

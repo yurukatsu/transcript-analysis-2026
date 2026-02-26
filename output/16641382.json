@@ -1,0 +1,24 @@
+{
+    "company": "AMC Entertainment Holdings Inc",
+    "date": "2026-02-24 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 1
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Adam Aron (organizer)",
+            "quote": "AI is capturing some of our money now because there are ways to make our company more efficient through the adoption of AI techniques.",
+            "interpretation": "Management explicitly references adopting AI for efficiency, framed as an internal productivity/capex item. There is no explicit language about job losses, workforce restructuring, or business-model threat from generative AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

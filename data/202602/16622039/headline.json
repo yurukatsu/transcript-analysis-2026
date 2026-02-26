@@ -1,0 +1,64 @@
+{
+    "EventId": 16622039,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Carlyle Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T17:00:40.570000",
+    "Duration": {
+        "StartDateTime": "2026-02-06T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-06T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "FD22ED06-0E16-44B0-A763-069B1757F479",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Carlyle Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E5DBDC91-0020-4EC0-8CBE-B375D269617F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-07T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C650C6AC-543D-4F47-A6DA-C07E3C09E412"
+    },
+    "Transcript": {
+        "TranscriptId": "2B35AFE1-ED86-4223-B4EA-EC271423D954",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

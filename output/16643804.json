@@ -1,0 +1,24 @@
+{
+    "company": "Westwood Holdings Group Inc",
+    "date": "2026-02-13 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Brian Casey (organizer)",
+            "quote": "Signs of fatigue and the long-running bull market and tech stocks started to appear as investors shifted their focus from the promise of AI towards more tangible near-term financial results.",
+            "interpretation": "AI is mentioned only in a market-commentary context (investor sentiment around AI/tech), with no discussion of generative AI\u2019s impact on Westwood\u2019s jobs, workforce structure, operating model, or competitive business model threats."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

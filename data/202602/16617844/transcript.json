@@ -1,0 +1,1802 @@
+{
+    "event_id": "16617844",
+    "last_edited": "2026-02-05T08:22:46",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140612797655\nEvent Name: Q4 2025 A10 Networks Inc Earnings Call\nEvent Date: 2026-02-04T21:30:00 UTC\n\nP: Operator;;\nC: Tom Baumann;FNK IR LLC;Investor Relations\nC: Dhrupad Trivedi;A10 Networks Inc;Chairperson of the Board, President, Chief Executive Officer\nC: Michelle Caron;A10 Networks Inc;Chief Financial Officer\nP: Gray Powell;BTIG LLC;Analyst\nP: Unidentified Participant;;\nP: Hamed Khorsand;BWS Financial Inc;Analyst\nP: Michael Romanelli;Mizuho Securities USA LLC;Analyst\nP: Hendi Susanto;Gabelli International Gold Fund Ltd;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "tombaumann": {
+                "id": "tombaumann",
+                "first_name": "Tom",
+                "last_name": "Baumann",
+                "company_name": "FNK IR LLC",
+                "position": "Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "dhrupadtrivedi": {
+                "id": "dhrupadtrivedi",
+                "first_name": "Dhrupad",
+                "last_name": "Trivedi",
+                "company_name": "A10 Networks Inc",
+                "position": "Chairperson of the Board, President, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "michellecaron": {
+                "id": "michellecaron",
+                "first_name": "Michelle",
+                "last_name": "Caron",
+                "company_name": "A10 Networks Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "graypowell": {
+                "id": "graypowell",
+                "first_name": "Gray",
+                "last_name": "Powell",
+                "company_name": "BTIG LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            },
+            "hamedkhorsand": {
+                "id": "hamedkhorsand",
+                "first_name": "Hamed",
+                "last_name": "Khorsand",
+                "company_name": "BWS Financial Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelromanelli": {
+                "id": "michaelromanelli",
+                "first_name": "Michael",
+                "last_name": "Romanelli",
+                "company_name": "Mizuho Securities USA LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "hendisusanto": {
+                "id": "hendisusanto",
+                "first_name": "Hendi",
+                "last_name": "Susanto",
+                "company_name": "Gabelli International Gold Fund Ltd",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:53",
+                                    "text": "Greetings."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:54",
+                                    "text": "Welcome to A10 Network's fourh-quarter in full year 2025 financial results conference call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:00",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:00",
+                                    "text": "I will now turn the conference over to your host, Tom Bauman."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:11",
+                                    "text": "Sir, you may begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tombaumann",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:14",
+                                    "text": "Thank you and thank you all for joining us today."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:17",
+                                    "text": "This call is being recorded and webcast live and may be accessed for at least 90 days via the A10 Networks website at a10networks.com. Hosting the call today are Dhrupad Trivedi, A10's President and CEO; and CFO Michelle Caron."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:35",
+                                    "text": "Before we begin, I would like to remind you that shortly after the market closed today, A10 Networks issued a press release announcing its fourth quarter 2025 financial results."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:46",
+                                    "text": "Additionally, A10 published a presentation and supplemental trended financial statements."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:52",
+                                    "text": "You may access the press release, presentation, and trended financial statements on the investor relations section of the company's website."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:01",
+                                    "text": "During the course of today's call, management will make forward-looking statements, including statements regarding projections for future operating results, demand, industry and customer trends, macroeconomic factors, strategy, potential new products and solutions, our capital allocation strategy, profitability, expenses and investments, positioning, and our dividend program."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:25",
+                                    "text": "These statements are based on current expectations and beliefs as of today, February 4, 2026."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:33",
+                                    "text": "These forward-looking statements involve a number of risks and uncertainties, some of which are beyond our control, that could cause actual results to differ materially, and you should not rely on them as predictions of future events."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:47",
+                                    "text": "A10 does not intend to update information contained in these forward-looking statements, whether as a result of new information, future events, or otherwise, unless required by law."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:59",
+                                    "text": "For a more detailed description of these risks and uncertainties, please refer to most recent 10-K and quarterly report on Form 10-Q."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:03:09",
+                                    "text": "Please note that with the exception of revenue, financial measures discussed today are on a non-GAAP basis unless otherwise noted and have been adjusted to exclude certain charges."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:20",
+                                    "text": "The non-GAAP financial measures are not intended to be considered in isolation or as a substitute for prepared remarks in accordance with GAAP and may be different from non-GAAP financial measures presented by other companies."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:35",
+                                    "text": "A reconciliation between GAAP and non-GAAP measures can be found in the press release issued today and on the trended quarterly financial statements posted on the company's website at A10networks.com."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:50",
+                                    "text": "Now I would like to turn a call over to Drupid Trivetti, President and CEO of A10 Networks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:58",
+                                    "text": "Thank you, Tom."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:59",
+                                    "text": "And thank you all for joining us."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:04:02",
+                                    "text": "Today, A10 reported record quarterly and full year revenue results these results reinforce A10's strategic position."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:12",
+                                    "text": "A key contributor continues to be the sustained investment in an environment supporting AI-driven workloads as customers scale high performance computing, inference platforms, and data intensive applications."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:28",
+                                    "text": "They are increasingly focused on traffic management, availability, and security at massive scale."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:36",
+                                    "text": "These requirements play directly to A10's strength."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:41",
+                                    "text": "For the full year, revenue grew 11% year-over-year, outpacing growth rates across much of our competitive landscape and underscoring the increasing relevance of our portfolio with customers."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:57",
+                                    "text": "We enter 2026 with momentum supported by macro trends as a result of our agile strategy, strong execution, and excellent industry reputation."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:05:09",
+                                    "text": "Increasingly we are considered a foundational piece in the development of AI and other infrastructure in addition to being a critical component for customers operating their current environments."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:24",
+                                    "text": "As our customers grow, we grow."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:05:28",
+                                    "text": "In the fourth quarter we delivered USD80.4 million in revenue."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:34",
+                                    "text": "Our largest single quarter ever."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:37",
+                                    "text": "Revenue expanded 8.3% year-over-year in spite of an unusually strong seasonal fourth quarter last year."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:47",
+                                    "text": "Our investments in targeting North America customers has resulted in this portion of our business growing faster than."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:06:18",
+                                    "text": "We seem to have lost Dhrupad's line."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:06:20",
+                                    "text": "Just one moment while we get him reconnected."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:07:06",
+                                    "text": "Okay, Dhrupad, your line is live."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:07:10",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:13",
+                                    "text": "In the fourth quarter we delivered USD80.4 million in revenue, our largest single quarter ever."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:07:20",
+                                    "text": "Revenue expanded 8.3% year-over-year in spite of an unusually strong seasonal fourth quarter last year."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:07:29",
+                                    "text": "Our investments in targeting North America customers has resulted in this portion of our business growing faster than our overall revenue."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:40",
+                                    "text": "And we continue to be well positioned with these customers while maintaining our geographic and customer diversity."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:50",
+                                    "text": "Our global diversification continues to enable consistent performance despite macro variability."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:58",
+                                    "text": "For full year 2025, we delivered revenue of USD290.6 million, up 11% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:08:08",
+                                    "text": "And adjusted EBITDA of USD86 million which represents 29.6% of revenue."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:08:16",
+                                    "text": "These are all company records and continue to demonstrate the inherent strength of our strategy, operating model, and disciplined execution."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:27",
+                                    "text": "Security-led solutions are now sustainably at our long-term goal of 65% of total revenue."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:35",
+                                    "text": "This shift reflects not only the breadth of our portfolio, but the increasingly central role security and encrypted traffic play in legacy networks as well as next generation networks."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:51",
+                                    "text": "During the quarter we closed a win with a large global data and analytics software provider serving customers across highly regulated industries."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:09:02",
+                                    "text": "The customer was experiencing rapidly rising encrypted traffic volumes driven by platform expansion and recent acquisitions, creating both performance and cost challenges."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:09:16",
+                                    "text": "A10 was selected for its ability to deliver high performance solutions supporting the next generation network with hardware acceleration and improved security, enabling the customer to consolidate infrastructure, support future growth, and materially improve cost efficiency."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:09:38",
+                                    "text": "We also closed a significant new win with a large global airline operating highly distributed mission critical digital platforms."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:09:49",
+                                    "text": "The customer was focused on improving automation, performance, and centralized management across a complex hybrid environment while reducing operational costs at scale."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:10:03",
+                                    "text": "A10 was selected for its ability to deliver state of the art cybersecurity, resilient next generation networking solutions with deep automation while supporting consistent performance and availability across an always on customer facing operating model."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:10:24",
+                                    "text": "Importantly, these wins are representative of the type of demand that aligns well with our operating model and our strategic growth drivers."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:10:34",
+                                    "text": "They reflect customers prioritizing performance, security, and efficiency at scale."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:10:42",
+                                    "text": "Use cases where A10 can deliver strong value without incremental complexity or disproportionate cost."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:10:51",
+                                    "text": "We continue to drive a disciplined operating model that balances targeted investment with margin expansion, converting growth into profitability and cash, while dynamically reinvesting in strategic priorities."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:11:07",
+                                    "text": "As previously noted, investing in organic growth is one of our strategic priorities."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:11:14",
+                                    "text": "In addition to returning capital to shareholders."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:11:16",
+                                    "text": "We have reallocated our research and development budgets, focusing on accelerating some of our future AI-related solutions and integrating AI across all of our offerings, supporting current and future growth."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:11:33",
+                                    "text": "We remain committed to our long-term operating model, driving revenue growth more than 10%, adjusted EBITDA margins of 26% to 28%, and EPS growth faster than revenue growth."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:11:50",
+                                    "text": "A10 is well positioned to serve our customers, and our solutions are well aligned with the dynamic needs of today's customers."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:12:00",
+                                    "text": "Today, A10 works with 9 of the TOP10 telecom operators, 8 of the TOP10 cloud providers, and more than 7,000 customers globally."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:12:11",
+                                    "text": "The investment cycle to support AI specifically and network capacity generally continues to drive sustained demand."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:12:21",
+                                    "text": "It and its position to grow with our customers and our proven capabilities and industry leading total cost of ownership are helping us win new business as well."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:12:33",
+                                    "text": "With that, I'd like to turn the call over to Michelle Caron, our Chief Financial Officer, to review the numbers in more detail."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:12:43",
+                                    "text": "After that, I will discuss our 2026 outlook."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:12:46",
+                                    "text": "(inaudible).year-over-year"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michellecaron",
+                            "segments": [
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:12:49",
+                                    "text": "Thanks, Dhrupad."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:12:51",
+                                    "text": "As a reminder, with the exception of revenue, all of the metrics discussed on this call are on a non-GAAP basis unless otherwise stated."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:13:00",
+                                    "text": "A full reconciliation of GAAP to non-GAAP results are provided in our press release and on our website."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:13:07",
+                                    "text": "So now let me turn to the results."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:13:10",
+                                    "text": "As Dhrupad noted, we delivered a strong Q4 and entered 2026 with encouraging momentum."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:13:17",
+                                    "text": "Fourth quarter revenue grew 8.3% to USD80.4 million."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:13:25",
+                                    "text": "This was a record revenue level for A10."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:13:28",
+                                    "text": "From a mixed perspective, product revenue accounted for 61% of total revenue and service revenue represented 39%."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:13:39",
+                                    "text": "Product revenue of 48.8 million grew 13% year-over-year and typically is representative of future revenue trends."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:13:50",
+                                    "text": "Within our product revenue category, the fourth quarter achieved our long-term target of generating more than 65% of our total revenue from security-led solutions."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:14:03",
+                                    "text": "This demonstrates our ability to deliver differentiated solutions leveraging our strengths in performance, scale, and reliability."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:14:14",
+                                    "text": "Looking at our major verticals, enterprise customers represented 42% of Q4 revenues."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:14:21",
+                                    "text": "The Americas continued to outpace overall enterprise revenue growth for the company in line with our stated strategy."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:14:30",
+                                    "text": "Service provider revenue, which was 58% of total revenue, was weighted towards cloud providers, further indication of our success in strategically aligning our offerings with AI infrastructure buildout."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:14:46",
+                                    "text": "In fact, non-cloud service provider revenue was flat year-over-year, reflecting an ongoing mix shift as customers prioritize security and next generation networking initiatives over legacy infrastructure."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:15:03",
+                                    "text": "A10 has evolved its solutions to be well positioned to capture legacy refresh demand as this market transition progresses and customers resume investment while continuing to align with their evolving priorities around performance, scale, and security."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:15:23",
+                                    "text": "From a geographical perspective, our Americas region represented 64% of global revenue, reflecting the benefits of A10's investments in our enterprise segment and strength of AI infrastructure buildout."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:15:39",
+                                    "text": "Macro-related headwinds such as persistent inflation and threat of tariffs in the rest of the world were more than offset by strength in America's."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:15:50",
+                                    "text": "Q4 operating results reflected our continued investment in our strategic initiatives as well as our financial discipline."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:16:00",
+                                    "text": "Non-GAAP gross margin was 80.8% in line with our stated goals of 80% to 82%."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:16:09",
+                                    "text": "Operating expenses were USD43.6 million with an operating margin of 26.6%, reflecting increased investments mainly in R&D focusing on next generation networking and security."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:16:26",
+                                    "text": "Our non-GAAP effective tax rate was 15.7%, resulting in net income of USD19.1 million or USD0.26 per share."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:16:38",
+                                    "text": "Q4 diluted weighted share count was USD72.7 million shares."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:16:45",
+                                    "text": "Adjusted EBITDA was USD24.9 million 31% of revenue."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:16:52",
+                                    "text": "We generated USD22.7 million in cash flow from operations in Q4 with CapEx coming in at USD6.7 million bringing free cash flow for quarter four in at USD16 million."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:17:07",
+                                    "text": "We've continued to invest in the business while also returning capital to our shareholders."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:17:13",
+                                    "text": "Now I'll turn to the full year results."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:17:16",
+                                    "text": "Revenue grew 11% to USD290.6 million with non-GAAP gross margin coming in at 80.6%."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:17:26",
+                                    "text": "At the same time, we delivered record adjusted EBITDA of USD86 million or 29.6%, reflecting disciplined execution and a highly productive operating model."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:17:40",
+                                    "text": "Net income was USD66.3 million or USD0.90 a share and was up from USD64.8 million or USD0.86 a share in the prior year while we invested significantly throughout the year in strategic investments such as AI and security."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:17:59",
+                                    "text": "As a result of this, we were still able to increase EPS on a year-over-year basis."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:18:06",
+                                    "text": "Our growth was driven by increased demand for security-led revenue, which represented 72% of total revenue for the year."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:18:16",
+                                    "text": "Revenue from the Americas increased 30% for the year while revenue from EMEA increased 12%, offsetting a decline in revenue from APJ where the region has been experiencing macroeconomic headwinds such as low GDP growth, persistent inflation, and concerns with tariffs."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:18:37",
+                                    "text": "We continue to have deep customer relationships in these regions to preserve our geographic diversity."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:18:45",
+                                    "text": "Turning to the balance sheet, cash and marketable securities were USD378 million as of December 31, and our deferred revenue was USD142.8 million."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:18:58",
+                                    "text": "During the year, we paid USD17.4 million in cash dividends and repurchased USD68.9 million worth of shares, returning a total of USD86.3 million to shareholders."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:19:13",
+                                    "text": "The board has approved a quarterly cash dividend of USD0.06 per share to be paid on March 2, 2026 to shareholders of record on February 16, 2026."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:19:25",
+                                    "text": "The company has USD53.4 million remaining on its USD75 million share repurchase authorization."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:19:35",
+                                    "text": "Now, we're closely monitoring the broader supply environment, including the memory segment, which has been widely discussed across the industry by customers, partners, and competitors alike."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:19:49",
+                                    "text": "Based on our supply management processes, we don't expect this to impact the delivery to our customers, and we continue to navigate cost pressures alongside our suppliers and our customers."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:20:02",
+                                    "text": "As a result, we've taken proactive steps around supply planning, supplier engagement, and component flexibility to mitigate potential impacts."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:20:13",
+                                    "text": "We deployed similar measures in previously supply constrained environments such as 2020, so we feel well positioned to navigate this dynamic."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:20:24",
+                                    "text": "I look forward to speaking with many of you in the coming weeks, gathering your feedback on our strategy and operations."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:20:31",
+                                    "text": "I'll now turn the call back to Dhrupad for a discussion of our 2026 outlook and closing comments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:20:39",
+                                    "text": "Thank you, Michelle."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:20:41",
+                                    "text": "The results for the fourth quarter and full year validate the strategic investments we have made over the past half decade to reposition A10 as a valuable partner for addressing the new and emerging challenges related to the evolving technology environment."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:21:01",
+                                    "text": "The demands AI brings to a data center or a CSP are challenges that A10 has a proven track record of addressing."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:21:10",
+                                    "text": "We facilitate east-west traffic, efficiently managing workloads and dynamically prioritize traffic, emphasizing high throughput and low latency, all with integrated security."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:21:23",
+                                    "text": "As a result, A10 is positioned squarely in front of multiple durable secular catalysts."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:21:31",
+                                    "text": "We are investing to enhance our position across our portfolio."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:21:37",
+                                    "text": "Our business model dynamically allocates resources to address changing market conditions while preserving profitability and shareholder returns."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:21:49",
+                                    "text": "In the press release we issued today, we laid out our initial 2026 outlook."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:21:56",
+                                    "text": "On a full year basis for 2026, we expect to deliver both top and bottom line growth, including revenue growth of 10% to 12% over 2025 levels."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:22:08",
+                                    "text": "We also expect non-GAAP gross margin in line with historical trends and within our stated business model goals of 80% to 82% while navigating input cost pressures."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:22:23",
+                                    "text": "We expect to expand our net and EBITDA margins from current levels, and we expect EPS growth to exceed our revenue growth rate."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:22:34",
+                                    "text": "We will provide additional strategic and solution context around our growth drivers and market positioning at an upcoming investor day, including a deeper discussion of the factors that drive these expectations."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:22:48",
+                                    "text": "Operator, you can now open the call up for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:23:25",
+                                    "text": "(Operator Instructions) Gray Powell, BTIG."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "graypowell",
+                            "segments": [
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:23:31",
+                                    "text": "Hey, great."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:23:32",
+                                    "text": "Thanks for taking the questions and congratulations on the good results."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:23:37",
+                                    "text": "That's great."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "graypowell",
+                            "segments": [
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:23:39",
+                                    "text": "Yeah, absolutely, so maybe a couple of questions on my side, just to start off, it was really good to see the improvement, in service provider growth, in 2025."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:23:51",
+                                    "text": "Just, as we think about 2026, how sustainable is the trend there, and then I know you hit on this in the prepared remarks, just like how should we think about, The different growth drivers within service provider, like a recovery in traditional communication companies versus, a continued growth, from the cloud providers, deploying AI infrastructure, thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:24:16",
+                                    "text": "Yeah, great."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:24:18",
+                                    "text": "No, thank you."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:24:19",
+                                    "text": "Good question."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:24:19",
+                                    "text": "So, Yes, I think as we went through the period this year, right, I think, you can see the results we saw certainly relative to 2024, an improvement in the service provider segment overall."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:24:36",
+                                    "text": "I would say the 22 things to note, first is majority of that growth did come from cloud oriented companies."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:24:48",
+                                    "text": "Whether it's in the US or elsewhere, building out infrastructure towards AI or towards more cloud services."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:24:56",
+                                    "text": "However, I would say as we went through the year into Q3, Q4 period, we saw not return to original levels but certainly improvement in spending patterns with also the traditional telcos and the nature of that investment, I would say is twofold."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:25:17",
+                                    "text": "One was Relative to improving their security position and posture for the networks or the enterprise services that they provide, and second, I would say that because of the nature of our portfolio, the other part of that growth was them simply needing to add capacity to manage more data and more users and more traffic on the network, right?"
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:25:46",
+                                    "text": "So, without them needing to build like a kind of a greenfield new network, both those drivers were relevant to us."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:25:56",
+                                    "text": "One was making their networks more secure, and second is continuing to modernize the network as well as adding capacity while they do that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "graypowell",
+                            "segments": [
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:26:08",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:26:08",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:26:08",
+                                    "text": "And then just, a quick follow-up if it's okay."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:26:13",
+                                    "text": "I know it's probably really hard to quantify and maybe it's like too early, but are you seeing, is part of this like, are you seeing AI drive higher traffic volumes, like higher levels of (inaudible) attacks or something else, and that's driving part of the refresh cycle, or am I getting ahead of myself there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:26:33",
+                                    "text": "Yeah, no, that's a good question, Grey."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:26:34",
+                                    "text": "I think, we certainly monitor that, and I think, you are, your question, it may be a little early."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:26:42",
+                                    "text": "I don't think we are past that point where we could quantify or talk about it, but absolutely there is two sides of the coin."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:26:51",
+                                    "text": "Tight there is where AI also facilitates, kind of ease of deploying more complex, more sophisticated attacks, and therefore also drives volume."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:27:04",
+                                    "text": "And some of it is related to also the nature of traffic that did not exist on the network before AI, right?"
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:27:12",
+                                    "text": "So that certainly is a factor, a little early to quantify."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:27:16",
+                                    "text": "I don't think that, service providers are investing yet on that, but they are certainly, viewing that as something to worry about, but they do expect and anticipate increasing volume just from the nature of the volume increase when people constantly feed prompts and get feedback as opposed to not having that traffic before."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:27:43",
+                                    "text": "Right?"
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:27:43",
+                                    "text": "So that certainly also feeds the growth, and the security is something that is on, I would say everybody's radar, but hard to quantify that yet."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "graypowell",
+                            "segments": [
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:27:53",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:27:54",
+                                    "text": "All right, thank you very much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:27:56",
+                                    "text": "Thanks"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:28:04",
+                                    "text": "(inaudible)"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:28:04",
+                                    "text": "And thank you for taking my question and congrats on the quarter and the outlook for 2026."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:28:11",
+                                    "text": "So you had quite an outperformance in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:28:15",
+                                    "text": "What was the main surprise here?"
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:28:17",
+                                    "text": "What changed during the quarter and sort of how did the quarter trend for you?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:28:23",
+                                    "text": "Yes, I think for us, as we had talked about, right (inaudible) is that, our focus is obviously we have a strong position with the service provider segment globally and, as that, improves, maybe not fully recovered, we'll continue to see, some benefit from those deep relationships that we continue to build upon so that obviously you can see in the numbers helped a little bit."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:28:52",
+                                    "text": "Second is that we continue to focus on, growing our footprint around larger customers, including in the enterprise segment, and we highlighted a couple of new customers."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:29:04",
+                                    "text": "So, our ability to land new, large customers obviously is also helpful to that growth while we benefit overall, right?"
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:29:15",
+                                    "text": "And third, as we said in our comments that."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:29:18",
+                                    "text": "To the degree, where some may be a lot, some may be not so much, people are investing in AI infrastructure."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:29:27",
+                                    "text": "Our portfolio is well positioned, so we see that."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:29:30",
+                                    "text": "So I would say, SP becoming slightly better was, I would say better than we expected, not all the way back, but certainly, something that helped us in the quarter."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:29:43",
+                                    "text": "Our growth on enterprise side as well as on AI led infrastructure was what we were expecting."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:29:53",
+                                    "text": "Okay, thank you, and you mentioned some new customers."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:29:55",
+                                    "text": "Were they, did you displace someone with them or?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:30:00",
+                                    "text": "Yeah, I think so typically in most of those cases we would be displacing them."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:30:06",
+                                    "text": "I think the only exception to that is when we work with customers on some of our security solutions they may not be using anything today, right?"
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:30:18",
+                                    "text": "And they are implementing new security protocols or standards so that in that case it's not replacing somebody, but outside of that it would be certainly in a competitive situation."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:30:31",
+                                    "text": "Okay, and is it like one specific competitor you're replacing or is it more broadly and has it changed at all, recently, the competitive landscape?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:30:44",
+                                    "text": "No, so I would say no real change in the landscape right as we have talked about in the past, right, on, enterprise side and security side, it's the same competitive landscape."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:30:54",
+                                    "text": "I think we just continue to work at improving our solutions and be, more in tune with customer needs."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:31:00",
+                                    "text": "So I think as that is better aligned, we are seeing better opportunities as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:31:08",
+                                    "text": "Okay, and just one more from me, if I heard you right, that there was an uptick in the cap expand, what's driving that and how should we think about that for 2026?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:31:19",
+                                    "text": "Sure, yeah, so I think, if you kind of look at our trend, there was a little bit uptick in CapEx in Q4."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:31:28",
+                                    "text": "There are two real drivers to it."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:31:31",
+                                    "text": "I think one of it is related to our need to invest in some of the back-end infrastructure."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:31:38",
+                                    "text": "So, when we, acquire a company like ThreatX and we are offering some more services, what that translates to is not necessarily."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:31:49",
+                                    "text": "Costs from a traditional sense, but on the hosting services, data centers, SOC, and doing our security right to strengthen our own security operations and so forth."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:32:02",
+                                    "text": "So some of that investment is really around enabling the solutions that are helping our solutions be more relevant to customers in terms of either hosted solutions or back-end infrastructure."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:32:16",
+                                    "text": "So, a lot of that is in IT and then some part of it is as we are, in the early stage with customers doing demos and POCs on AI infrastructure, obviously we are investing a little bit of that CapEx in, new kinds of processors and chips and GPUs and things like that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:32:38",
+                                    "text": "Okay, thank you."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:32:39",
+                                    "text": "That was all for me."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:32:41",
+                                    "text": "Thank you, Anya."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:32:44",
+                                    "text": "Hamed Khorsand, BWS Financial."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamedkhorsand",
+                            "segments": [
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:32:49",
+                                    "text": "Hi, could you just walk through your guidance a bit here?"
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:32:55",
+                                    "text": "This is the first time you've been willing to provide any kind of guidance this specific in like two to three years."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:33:03",
+                                    "text": "How are you seeing that visibility?"
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:33:05",
+                                    "text": "Is it enterprise, the service provider, and how certain are you that this is going to actually be there compared to two to three years ago when you stopped giving guidance?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:33:19",
+                                    "text": "Yeah, no, I think that's a good question."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:33:21",
+                                    "text": "I think, if you look at how kind of the environment has evolved and our products and business has evolved over the last two to three years, certainly, right."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:33:33",
+                                    "text": "We were much more exposed to just the SP or the traditional SP spending cycle, which is CapEx cyclic and CapEx intensive and so harder to predict over long periods of time."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:33:47",
+                                    "text": "What we did guide you in the last three years, as you know how it was, delivering on the gross margin and EBITDA percent."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:33:56",
+                                    "text": "But not as much on top-line because that, because of the level of variability with everything going on."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:34:03",
+                                    "text": "Right, with macro as well as micro."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:34:06",
+                                    "text": "So, as we see the last few quarters, I think we have continued to make the base of our revenue more durable."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:34:16",
+                                    "text": "And as we are getting more of that from enterprise or large enterprise as well as SP as well as AI spending."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:34:24",
+                                    "text": "I think in an aggregate, we think we can sustain kind of the momentum where we are."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:34:29",
+                                    "text": "Where, we just finished the year at 11% year-over-year growth."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:34:33",
+                                    "text": "So we feel that, based on the visibility we have with a six-to-nine-month cycle, and more diversified exposure across these markets, that's all it is, right?"
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:34:46",
+                                    "text": "But our fundamental outlook of saying."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:34:51",
+                                    "text": "EBITDA 26% to 28%, gross margin 80% to 82%, and EPS growing year-over-year, has not changed I've given that guidance every year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamedkhorsand",
+                            "segments": [
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:35:00",
+                                    "text": "Right."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:35:03",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:35:03",
+                                    "text": "And my other question was related to the your APJ performance."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:35:09",
+                                    "text": "Was that country specific or was that multiple countries?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:35:14",
+                                    "text": "Yeah, no, I would say that the majority of it was related to Japan, and I think it's heavily related to the environment there with the low GDP concern over what, tariff environment could mean, and therefore large SPs as well as enterprise are holding off on investment."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:35:35",
+                                    "text": "So, I think we certainly are not seeing."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:35:40",
+                                    "text": "Us losing share, but we are certainly seeing depressed spending in line with, all the macro news you would see out of Japan."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:35:47",
+                                    "text": "Outside of Japan, I think we were fine."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:35:51",
+                                    "text": "It was not that negative, probably close to company average."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamedkhorsand",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:35:56",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:35:57",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:35:58",
+                                    "text": "No problem."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:36:04",
+                                    "text": "Thank you, Hamed"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:36:05",
+                                    "text": "(Operator Instructions) Michael Romanelli, Mizuho."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelromanelli",
+                            "segments": [
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:36:11",
+                                    "text": "Hi, thanks for taking the question."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:36:13",
+                                    "text": "So, enterprise revenue growth was 8% this quarter, obviously much improved from the 10% decline reported last quarter."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:36:21",
+                                    "text": "I guess, did you, close any notable deals that perhaps push from the Q3 and, I guess going forward and, in relation to the 10% to 12% growth outlook for 2026, how should we be thinking about, enterprise business growth for the full year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:36:39",
+                                    "text": "Yeah, so I think, a good question, Michael, and I think if you remember last call, right, I talked about the fact that because we are early in expanding our footprint into that marketplace, it's going to be a little bit choppy and therefore, even the last quarter we were highlighting, focusing on the TTM growth versus every quarter, right?"
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:37:04",
+                                    "text": "So, every quarter could be up or down, but on a trailing 12-month basis, we are confident that that segment will grow at least at the fleet average of 10% to 12%."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelromanelli",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:37:18",
+                                    "text": "Okay, got it."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:37:19",
+                                    "text": "That's helpful."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:37:20",
+                                    "text": "And then, as, part of your prepared remarks, Dhrupad, you highlighted a few encouraging wins in Q4, which was, great to hear."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:37:30",
+                                    "text": "I guess like overall how would you characterize, net new enterprise logo activity this quarter, and as part of the 2026 guide."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:37:40",
+                                    "text": "Like, obviously have a very large install base."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:37:42",
+                                    "text": "But, how should we be thinking about, your ability to sign up, many more, new enterprise customers."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:37:49",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:37:51",
+                                    "text": "Yeah, no, it's a good question, and I think, what I would highlight again, is as a company based on our technology and value proposition, we are not really focused on an SMB market orientation."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:38:05",
+                                    "text": "So, really we are not looking at how many 100 customers we acquire every quarter and how many churn and everything else, right?"
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:38:13",
+                                    "text": "So our goal is really, to continue to get new customers."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:38:18",
+                                    "text": "Typically, in large enterprise who operate a complex network with thousands of users, mission critical environments."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:38:26",
+                                    "text": "Right?"
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:38:26",
+                                    "text": "So, in that context, obviously acquiring new customers is very important."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:38:32",
+                                    "text": "But it's very different than a typical SMB model, and we don't need to acquire hundreds of customers to get that growth."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:38:41",
+                                    "text": "Right?"
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:38:41",
+                                    "text": "So, we absolutely have a good pipeline of adding new customers, but even once we have those customers, typically, we continue to expand and sell them more product categories as well over time."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:38:54",
+                                    "text": "So that's an important metric for us, but I would say."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:39:00",
+                                    "text": "It's different than maybe an SMB oriented business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelromanelli",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:39:05",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:39:05",
+                                    "text": "Okay, thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:39:11",
+                                    "text": "Thank you, Michael."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:39:11",
+                                    "text": "Hendi Susanto, Gabelli Funds."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hendisusanto",
+                            "segments": [
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:39:16",
+                                    "text": "Good evening."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:39:20",
+                                    "text": "(inaudible) Hi Dhrupad."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:39:21",
+                                    "text": "You highlighted how AI can drive growth in three categories like modernization, network capacity, and security."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:39:29",
+                                    "text": "How do you rank among those three?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:39:34",
+                                    "text": "Yeah, so I think, obviously core of our growth comes from capacity whether it's existing or new or new buildouts or growing, as the network security is not decoupled from capacity, right?"
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:39:50",
+                                    "text": "So obviously our goal was to get security led revenue, to be 65% of total, and we are there and you know we'll stay there."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:40:00",
+                                    "text": "And we are confident we can continue doing that."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:40:03",
+                                    "text": "Modernization, I think, there's two aspects to it."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:40:06",
+                                    "text": "One is when people are modernizing applications and use cases, then obviously we are relevant."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:40:16",
+                                    "text": "The second part of it is where modernization means somebody has to build a brand new 5G network."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:40:23",
+                                    "text": "Obviously, that's not a growth we bet upon and we will benefit when that happens more when somebody builds, kind of a greenfield network."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:40:35",
+                                    "text": "But in the current economic environment we don't count upon that as a major driver and our goal is to find growth independent of that."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:40:46",
+                                    "text": "And if that happens then that's good, right?"
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:40:48",
+                                    "text": "So it's really Around working with our customers on their current networks and capacity and security while enabling them with more and more capabilities and then obviously benefiting more than that if they build new networks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hendisusanto",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:41:04",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:41:05",
+                                    "text": "And thank you, Dhrupad."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:41:06",
+                                    "text": "And then one more question."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:41:08",
+                                    "text": "There's a growing conversation about agentic AI as a growth opportunity in 2026, like an early stage of growth of agentic AI."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:41:21",
+                                    "text": "I would like to check in in case you have seen some, use cases emerging for agentic AI application and how we should be thinking about A10 networks in that context."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:41:35",
+                                    "text": "Sure, yeah, so I think, like all of, we hear from a lot of the people in industry and others as well, right that."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:41:44",
+                                    "text": "It's early in the cycle where we are engaged with customers really is."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:41:49",
+                                    "text": "While we do have AI products per se, where we are much more engaged with customers is how do they plan to use AI for their business goals and what they do with it."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:42:00",
+                                    "text": "So, some of the examples we have talked about is for our kind of service provider type customers."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:42:09",
+                                    "text": "In the next two to three years, having an ability to do predictive analytics and getting predictive insights into the network and performance and capacity planning is, important to them."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:42:23",
+                                    "text": "It's still early because companies are themselves figuring out how to take advantage of AI."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:42:29",
+                                    "text": "Second is, of course, right, as we talked about as companies use more AI, whether it's a."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:42:36",
+                                    "text": "On-site model or a global model, they will have new kinds of traffic, new kinds of threat, and new capabilities needed to manage those, and particularly with low latency and more distributed networks."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:42:52",
+                                    "text": "So, in that environment, obviously we are working with customers also on how to continue to improve their security posture with new types of traffic."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:43:05",
+                                    "text": "And also enabling the architecture where they can manage that kind of traffic better on their networks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hendisusanto",
+                            "segments": [
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:43:12",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:43:13",
+                                    "text": "Thank you so much, Dhrupad."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:43:15",
+                                    "text": "Thank you, Hendi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:43:17",
+                                    "text": "We have reached the end of the question-and-answer session, and I will now turn the call over to Dhrupad Trivedi for his closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dhrupadtrivedi",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:43:26",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:43:28",
+                                    "text": "And thank you to all of our employees, customers, and shareholders for joining us today and for your continued support."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:43:36",
+                                    "text": "I'm increasingly confident in our strategic orientation with security and AI infrastructure spending patterns."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:43:43",
+                                    "text": "Thank you for your time and attention."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:43:48",
+                                    "text": "This concludes today's conference, and you may disconnect your lines at this time."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:43:52",
+                                    "text": "Thank you for your participation."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

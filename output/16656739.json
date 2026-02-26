@@ -1,0 +1,49 @@
+{
+    "company": "Zeta Global Holdings Corp",
+    "date": "2026-02-24 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "David Steinberg (organizer)",
+            "quote": "This is evidence Zeta is the AI disruptor in marketing.",
+            "interpretation": "Management frames AI primarily as a competitive advantage and growth driver, not as a threat to Zeta\u2019s business model."
+        },
+        {
+            "speaker": "David Steinberg (organizer)",
+            "quote": "At CES, we also announced our partnership with Open AI... Our partnership makes OpenAI's technology foundational to Athena",
+            "interpretation": "Shows a major, strategic product commitment to generative AI via a foundational partnership (seriousness of response is high)."
+        },
+        {
+            "speaker": "David Steinberg (organizer)",
+            "quote": "Early Athena users are reporting significant time savings in segmentation, production, analysis",
+            "interpretation": "Signals workflow automation/productivity gains enabled by generative AI; implies efficiency but does not explicitly tie to job cuts or headcount reduction."
+        },
+        {
+            "speaker": "Christopher Greiner (organizer)",
+            "quote": "our revenue is tied to the volume decisions made, not seats, whether those decisions are made by a human or an agent",
+            "interpretation": "Explicitly acknowledges agents (AI) can perform decisioning; frames business model as resilient to AI-driven changes in how work gets done (but not as a job-loss threat)."
+        },
+        {
+            "speaker": "David Steinberg (organizer)",
+            "quote": "our entire engineering staff is using every tool available around efficiency of coding... whether it's entropic or it's open AI",
+            "interpretation": "Direct internal use of generative AI for productivity/efficiency; still no explicit linkage to workforce reduction, but indicates potential structural efficiency implications."
+        },
+        {
+            "speaker": "David Steinberg (organizer)",
+            "quote": "this whole narrative that large language models are going to disintermediate enterprise software, in our opinion, is silly.",
+            "interpretation": "Management explicitly rejects the idea that generative AI is a strategic business-model threat to their category; positions LLMs as an enabling component."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

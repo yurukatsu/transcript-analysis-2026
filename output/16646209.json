@@ -1,0 +1,29 @@
+{
+    "company": "Arteris Inc",
+    "date": "2026-02-12 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "K. Charles Janac",
+            "quote": "Overall, we are seeing expanding proliferation of AI-driven semiconductor designs from data center to the edge as well as physical AI, which in turn drives increased deployment of Arteris technology.",
+            "interpretation": "AI is framed as a demand driver for Arteris\u2019 core business (semiconductor interconnect IP), i.e., an opportunity rather than a threat."
+        },
+        {
+            "speaker": "K. Charles Janac",
+            "quote": "FlexGen, our AI-driven Smart NoC IP product announced a year ago, saw a strong uptick in customer adoption...",
+            "interpretation": "Management cites an AI-driven product and adoption momentum, reinforcing opportunity framing (product/market tailwind), not job or business-model threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16628232,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Akamai Technologies Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T05:50:35.180000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2AEEA011-3B58-42CF-BA15-2A8CA7A0934C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Akamai Technologies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AKAM.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8336345020",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "883CDF3F-AFD5-4951-BD0A-C583B35070B5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "10ACF913-904B-4A5F-842B-6FE8599DD081"
+    },
+    "Transcript": {
+        "TranscriptId": "238DC85D-7C54-44A9-971D-1E615EE14F49",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

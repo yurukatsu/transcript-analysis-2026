@@ -1,0 +1,64 @@
+{
+    "EventId": 16616930,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 T Rowe Price Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T19:50:21.100000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T13:45:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "3AB34FE2-71FA-4211-B08E-7D882A12ED0D",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "T Rowe Price Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TROW.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3CF99B33-AA64-41E4-869D-3358180EFD90"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DB964853-2013-46A9-958F-7F02851F12AC"
+    },
+    "Transcript": {
+        "TranscriptId": "064C21FE-B758-4E90-91C4-A740B293DA41",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

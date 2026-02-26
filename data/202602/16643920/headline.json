@@ -1,0 +1,60 @@
+{
+    "EventId": 16643920,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Blackstone Secured Lending Fund Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T17:42:50.640000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Blackstone Secured Lending Fund",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BXSL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "775F071D-C476-482E-9F43-3CD1E5EEF5E7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E9BB795B-7986-4D61-87C1-ABF1175B54A5"
+    },
+    "Transcript": {
+        "TranscriptId": "EDEADBF7-7EFA-4BDC-A7D3-B9DA935CE73C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

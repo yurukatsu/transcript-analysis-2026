@@ -1,0 +1,71 @@
+{
+    "EventId": 16623773,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Bgc Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-19T18:32:23.430000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bgc Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BGC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774070312",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "74FD82C7-3744-4C81-B5DB-2DA8F64F4D06"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8F4156E0-FA3C-4B08-8296-C0D79A506180"
+    },
+    "Transcript": {
+        "TranscriptId": "2D49A2DA-A70C-478C-8AD0-AE19E36837B1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

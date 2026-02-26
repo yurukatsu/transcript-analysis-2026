@@ -1,0 +1,60 @@
+{
+    "EventId": 16646747,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Backblaze Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-24T05:53:04.570000",
+    "Duration": {
+        "StartDateTime": "2026-02-23T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-23T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Backblaze Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BLZE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-23T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-24T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9D857CC3-5A25-4F8A-89EA-4EB2EADED340"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B993A3E3-A95A-473B-9454-56A1F9ABA24B"
+    },
+    "Transcript": {
+        "TranscriptId": "2C50514C-3F93-420F-BF5B-024DAABBA25B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

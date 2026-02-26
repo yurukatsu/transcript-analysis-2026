@@ -1,0 +1,59 @@
+{
+    "company": "Procore Technologies Inc",
+    "date": "2026-02-12 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Ajay Gopal",
+            "quote": "I believe Procore is uniquely positioned to lead in the AI era, driving unprecedented efficiency gains across the entire construction life cycle.",
+            "interpretation": "Frames generative/agentic AI primarily as a growth and product leadership opportunity, not a risk to Procore\u2019s business model."
+        },
+        {
+            "speaker": "Ajay Gopal",
+            "quote": "As the critical orchestration layer for every stakeholder in construction, we believe our platform is capable of delivering a true digital coworker to help construction workers get more done with less.",
+            "interpretation": "Explicitly links AI to doing \u201cmore with less,\u201d implying efficiency-driven labor substitution/avoidance at customers (workforce impact signal), but not positioned as a threat to Procore."
+        },
+        {
+            "speaker": "Ajay Gopal",
+            "quote": "With digital coworkers from Procore, we believe customers will materially increase their output without corresponding labor growth, leading to meaningful savings.",
+            "interpretation": "Clear statement that AI enables output growth without labor growth\u2014an efficiency implication for workforce demand (moderate workforce impact signal), framed positively as customer ROI."
+        },
+        {
+            "speaker": "Ajay Gopal",
+            "quote": "Because we price on project scale rather than see count, our traditional revenue remains insulated from head count fluctuations as AI drives industry efficiency.",
+            "interpretation": "Acknowledges AI may reduce/alter headcount needs in the industry; management emphasizes Procore\u2019s business model protection, suggesting mild/implicit business-model risk awareness."
+        },
+        {
+            "speaker": "Ajay Gopal",
+            "quote": "We call this combined offering Procore AI.",
+            "interpretation": "Shows AI is a major initiative with formal packaging/positioning, supporting a high \u201cmention\u201d and \u201cseriousness\u201d score."
+        },
+        {
+            "speaker": "Ajay Gopal",
+            "quote": "our recent tuck-in acquisition of Data Grid leverages its leadership position to accelerate our AI strategy.",
+            "interpretation": "Concrete strategic action (acquisition) to accelerate AI roadmap\u2014evidence AI is a core strategic pillar."
+        },
+        {
+            "speaker": "Howard Fu",
+            "quote": "our strong results and momentum were all achieved before any material top line benefits from AI that we expect to realize in the future.",
+            "interpretation": "Reinforces that management expects meaningful future business upside from AI, not a threat framing."
+        },
+        {
+            "speaker": "Howard Fu",
+            "quote": "the AI piece is actually going to be an additional tailwind to our ability to find scale and leverage in the business going forward.",
+            "interpretation": "Links internal AI use to operating leverage/productivity (workforce structure implications are indirect, not framed as layoffs)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

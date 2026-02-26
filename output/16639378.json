@@ -1,0 +1,49 @@
+{
+    "company": "Ares Management Corp",
+    "date": "2026-02-10 13:50:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Michael Arougheti (organizer)",
+            "quote": "If you've been investing over the last five-plus years, and you haven't been thinking about opportunities and risks created from technology and AI implementation, you've probably been asleep at the switch.",
+            "interpretation": "Management explicitly frames AI as a material source of both risk and opportunity across portfolios (not just a passing mention), indicating non-trivial disruption potential but not describing it as an existential threat to Ares\u2019 business model."
+        },
+        {
+            "speaker": "Michael Arougheti (organizer)",
+            "quote": "for every company that gets disrupted, there is probably a company that's getting improved. Margins are expanding, productivities, expanding.",
+            "interpretation": "AI disruption is portrayed as balanced (winners/losers) with emphasis on productivity and margin expansion\u2014more opportunity-oriented than threat-oriented."
+        },
+        {
+            "speaker": "Michael Arougheti (organizer)",
+            "quote": "we are very focused now on capturing margin opportunity across the entirety of our business... consolidate our middle office functions and drive efficiencies... intentional investment in technology and organizational redesign.",
+            "interpretation": "Links AI/technology to efficiency and organizational redesign, signaling some workforce-structure implications, but without explicit layoffs or job-loss commitments."
+        },
+        {
+            "speaker": "Michael Arougheti (organizer)",
+            "quote": "we brought a team of people into Ares probably three years ago through the acquisition of an AI venture firm called BootstrapLabs... deploy some of those tools and expertise broadly across the business to drive efficiencies, productivities and hopefully, better investment outcomes.",
+            "interpretation": "Shows a structured, multi-year capability build and deployment intent; AI is treated as an operational and investment edge (serious program, not experimentation only)."
+        },
+        {
+            "speaker": "Michael Arougheti (organizer)",
+            "quote": "AML/KYC processes where we're able to take out legal and compliance resources and get better outcomes.",
+            "interpretation": "Most direct workforce impact signal: AI automation is explicitly reducing labor inputs in certain processes (resource substitution), though not quantified as headcount reduction."
+        },
+        {
+            "speaker": "Michael Arougheti (organizer)",
+            "quote": "2025 was probably the slowest year of organic headcount growth... an indication that some of these productivity initiatives are taking hold, where people are able to do more with the same headcount because of some of this productivity.",
+            "interpretation": "Explicitly ties AI-driven productivity to slower headcount growth (doing more with same staff), implying moderate job/workforce-structure impact without stating layoffs."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

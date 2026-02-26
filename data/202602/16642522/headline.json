@@ -1,0 +1,59 @@
+{
+    "EventId": 16642522,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Research Solutions Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-16T07:17:22.357000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Research Solutions Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RSSS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-2035189708",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8CA111F3-FA7A-4C59-890B-A712392AD4DE"
+    },
+    "Transcript": {
+        "TranscriptId": "BC5D4D3C-6AF4-482F-A8AB-0E1BA602815B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

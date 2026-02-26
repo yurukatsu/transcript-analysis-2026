@@ -1,0 +1,60 @@
+{
+    "EventId": 16634297,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 eToro Group Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-17T17:55:59.070000",
+    "Duration": {
+        "StartDateTime": "2026-02-17T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-17T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "eToro Group Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ETOR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-17T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4B021D8D-1B77-4654-9A3D-7EA5B3D02EBE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2EF4ECB5-9C39-4B25-B235-D307AEBBEFA7"
+    },
+    "Transcript": {
+        "TranscriptId": "F7740BF7-C9E7-468B-A5A8-FEAA12B0128E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

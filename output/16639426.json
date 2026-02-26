@@ -1,0 +1,54 @@
+{
+    "company": "Hackett Group Inc",
+    "date": "2026-02-17 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Robert Ramirez (organizer)",
+            "quote": "...exclude...AI transition charges related to headcount reductions.",
+            "interpretation": "Directly links the company\u2019s GenAI transition to headcount reduction actions (job/workforce impact)."
+        },
+        {
+            "speaker": "Robert Ramirez (organizer)",
+            "quote": "As a result of the continuing pivot of our business to generative AI, the company will incur AI transition charges...primarily relate to severance costs due to headcount reductions...",
+            "interpretation": "Explicit statement that the GenAI pivot is driving severance and headcount reductions (clear workforce displacement signal)."
+        },
+        {
+            "speaker": "Ted Fernandez (organizer)",
+            "quote": "...we should allow us to grow our revenues and realize meaningful margin increases as we move from labor-based delivery to labor-led services supported by our powerful GenAI delivery platforms...",
+            "interpretation": "Describes a business model shift away from labor-based delivery, implying structural workforce change even if framed positively (margin expansion/automation dynamic)."
+        },
+        {
+            "speaker": "Ted Fernandez (organizer)",
+            "quote": "...productivity improvements...could result in some numbers that will be in excess of 25%...",
+            "interpretation": "Quantifies sizeable productivity gains from new GenAI-enabled platforms\u2014often associated with needing fewer delivery resources."
+        },
+        {
+            "speaker": "Ted Fernandez (organizer)",
+            "quote": "...opportunity that we were going to have additional people that we may not need under this new service delivery environment.",
+            "interpretation": "Plain-language acknowledgement that GenAI-enabled delivery may reduce the number of people required (explicit workforce impact)."
+        },
+        {
+            "speaker": "Ted Fernandez (organizer)",
+            "quote": "...really eliminate what I'll call production or data gathering or execution costs that would have been generally done by some of our junior consultants...",
+            "interpretation": "States automation of tasks traditionally performed by junior consultants, signaling job content displacement and potential role compression."
+        },
+        {
+            "speaker": "Ted Fernandez (organizer)",
+            "quote": "...impacts both the number of people that support that activity as well as the new cognitive capabilities that are going to be utilized and how.",
+            "interpretation": "Explicitly notes AI-driven change affects staffing levels and required skills (workforce structure impact)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

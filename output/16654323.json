@@ -1,0 +1,29 @@
+{
+    "company": "Victory Capital Holdings Inc",
+    "date": "2026-02-10 17:10:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 1
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "David Brown (organizer)",
+            "quote": "The investment required for operations, technology, AI, all of these things you need to do to be efficient.",
+            "interpretation": "AI is mentioned as part of the operational/technology investment needed to run the business efficiently; not framed as a job-loss or business-model threat."
+        },
+        {
+            "speaker": "David Brown (organizer)",
+            "quote": "you're going to have to be up to speed operationally, technologically from an AI perspective to have to invest in your business.",
+            "interpretation": "Positions AI-readiness as a required capability/investment for industry competitiveness, but without explicit linkage to workforce displacement or job cuts."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,44 @@
+{
+    "company": "Tripadvisor Inc",
+    "date": "2026-02-12 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Matt Goldberg (organizer)",
+            "quote": "\"...leverage our differentiated assets to position ourselves for an AI-enabled future...\"",
+            "interpretation": "Frames AI primarily as a future-facing strategic opportunity rather than a job/workforce threat."
+        },
+        {
+            "speaker": "Matt Goldberg (organizer)",
+            "quote": "\"...we were pleased that we could deploy smaller teams working at higher velocity to go live quickly with a fully AI-first approach...\"",
+            "interpretation": "Signals internal productivity/operating-model impact (smaller teams, faster execution) but does not explicitly connect AI to layoffs or workforce reduction."
+        },
+        {
+            "speaker": "Matt Goldberg (organizer)",
+            "quote": "\"...we're also taking advantage of direct relationship with key AI partners to experiment and learn across AI-first search and agentic AI through licensing and product integration.\"",
+            "interpretation": "Shows structured external partnerships and monetization experimentation, indicating seriousness; not framed as a threat to jobs."
+        },
+        {
+            "speaker": "Matt Goldberg (organizer)",
+            "quote": "\"...due to the changing search landscape and the rise of AI overviews.\"",
+            "interpretation": "Acknowledges AI-driven changes in search as a headwind to legacy traffic, but discusses it in a business/traffic context, not as a workforce/job threat."
+        },
+        {
+            "speaker": "Matt Goldberg (organizer)",
+            "quote": "\"I think that does insulate AI disintermediation.\"",
+            "interpretation": "Directly addresses AI disintermediation risk (competitive/business-model risk) but in a reassuring way (mitigated/defensible), keeping threat intensity low."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16652610,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Weave Communications Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T05:28:04.050000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Weave Communications Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WEAV.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2D8856B9-D289-4932-AE51-3856FEA8A634"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-20T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5CBC938E-316C-4EBC-A1A0-F5A0FDD23F4B"
+    },
+    "Transcript": {
+        "TranscriptId": "ABF4981B-56F5-48F3-9CC0-621896D01DB8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

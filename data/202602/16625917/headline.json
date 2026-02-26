@@ -1,0 +1,71 @@
+{
+    "EventId": 16625917,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Victory Capital Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T16:04:12.993000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Victory Capital Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VCTR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A0E478D2-8EE1-4B75-BE4A-A7D2949C49DC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5D5BDC8A-4854-4A6F-8CF1-87DBD328FB05"
+    },
+    "Transcript": {
+        "TranscriptId": "08DD7D3B-BACC-48BC-8CE7-B5F484D4FDF3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

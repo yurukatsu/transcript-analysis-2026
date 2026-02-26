@@ -1,0 +1,44 @@
+{
+    "company": "Cloudflare Inc",
+    "date": "2026-02-10 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Matthew Prince (organizer)",
+            "quote": "\"Second, we are seeing the shift to AI and agents drive more demand for Cloudflare services.\"",
+            "interpretation": "Frames AI/agents as a demand tailwind for Cloudflare, not as a business-model threat."
+        },
+        {
+            "speaker": "Matthew Prince (organizer)",
+            "quote": "\"The industry is transitioning from a business model defined by seat licenses to one where the winners are those providing the compute, connectivity and rails and guardrails for these new digital workers at scale. Cloudflare was built for this moment.\"",
+            "interpretation": "Acknowledges AI/agents reshaping software economics (including seat-license displacement) but positions Cloudflare as a beneficiary rather than threatened; this is business-model commentary more than job-loss concern."
+        },
+        {
+            "speaker": "Matthew Prince (organizer)",
+            "quote": "\"AI agents aren't going to replace the massive global network that we have.\"",
+            "interpretation": "Explicitly rejects the idea that AI agents threaten Cloudflare\u2019s core business/infrastructure role."
+        },
+        {
+            "speaker": "Matthew Prince (organizer)",
+            "quote": "\"I know that AI is putting pressure on some companies that are out there. It's not putting pressure on Cloudflare. We are seeing it as nothing but a tailwind for us\"",
+            "interpretation": "Directly contrasts market fears of AI disruption with management\u2019s view that AI is an unambiguous positive for Cloudflare."
+        },
+        {
+            "speaker": "Matthew Prince (organizer)",
+            "quote": "\"AI should not take your job, Jackson.\"",
+            "interpretation": "Only an offhand remark about job displacement; not linked to Cloudflare\u2019s own workforce plans or restructuring."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

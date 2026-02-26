@@ -1,0 +1,54 @@
+{
+    "company": "Cognizant Technology Solutions Corp",
+    "date": "2026-02-04 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Ravi Kumar S (organizer)",
+            "quote": "We now have over 4,000 AI engagements across all 3 vectors and over 30% of our developer effort in software development cycles is AI-assisted and agentic.",
+            "interpretation": "Clear, large-scale operational adoption of AI; positioned as progress/advantage rather than a job threat."
+        },
+        {
+            "speaker": "Ravi Kumar S (organizer)",
+            "quote": "our latest new work, new world research... reveals that AI today is capable of unlocking $4.5 trillion in U.S. labor value in the future.",
+            "interpretation": "Frames GenAI primarily as a productivity/value unlock (labor value), not as a risk to Cognizant\u2019s business model."
+        },
+        {
+            "speaker": "Ravi Kumar S (organizer)",
+            "quote": "We are shifting from traditional linear staffing model to in a synchronous autonomous software engineering model.",
+            "interpretation": "Signals workforce-structure change driven by agentic/AI delivery models (restructuring of how work is done), but does not explicitly connect to layoffs or job losses."
+        },
+        {
+            "speaker": "Ravi Kumar S (organizer)",
+            "quote": "In this framework, our associates are trained to delegate complex, high-value macro tests to agentic networks...",
+            "interpretation": "Explicitly describes work reallocation from humans to agentic networks (task automation), implying efficiency impacts without stating headcount reductions."
+        },
+        {
+            "speaker": "Ravi Kumar S (organizer)",
+            "quote": "So I see this as more of a bigger opportunity for us... So this is a tailwind.",
+            "interpretation": "Management repeatedly characterizes AI as a net positive (growth/tailwind), not as a threat."
+        },
+        {
+            "speaker": "Jatin Dalal (organizer)",
+            "quote": "there is a productivity let ratio in the industry. And therefore, the expectation that for the -- for a dollar value, you get a superior throughput than what you traditionally enjoyed... And that does impact the revenue",
+            "interpretation": "Acknowledges an industry dynamic where AI-driven productivity can pressure revenue per dollar of spend (a mild business-model pressure), but not framed as a severe threat."
+        },
+        {
+            "speaker": "Jatin Dalal (organizer)",
+            "quote": "SG&A continues to be an area of focus for us... additional opportunity in form of the deployment of AI in the corporate was that we do.",
+            "interpretation": "Shows intent to use AI for internal efficiency; does not explicitly mention headcount reductions, but indicates cost-structure optimization."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

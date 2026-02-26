@@ -1,0 +1,71 @@
+{
+    "EventId": 16617155,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Pennantpark Investment Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T21:51:09.540000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Pennantpark Investment Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PNNT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T17:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003306710",
+        "Password": "#5373585",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B48D1D5F-32B1-4F5C-B1FF-E9180FC77FFF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5A4AF580-1532-46B0-89C6-53537054A150"
+    },
+    "Transcript": {
+        "TranscriptId": "1B38AFA0-2AC7-4C85-B68A-145BC3122FB6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

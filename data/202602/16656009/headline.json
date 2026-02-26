@@ -1,0 +1,60 @@
+{
+    "EventId": 16656009,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Cineverse Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-18T02:35:08.277000",
+    "Duration": {
+        "StartDateTime": "2026-02-17T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-17T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cineverse Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CNVS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-17T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C8EE6647-2D2B-4102-A3DC-DE9B28A850B8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "865BC5D2-6FF5-438E-971F-CCCFE0E34D32"
+    },
+    "Transcript": {
+        "TranscriptId": "37A08C5C-E120-48CE-9ACA-B29C8CC5F880",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,49 @@
+{
+    "company": "N-Able Inc",
+    "date": "2026-02-19 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "John Pagliuca (organizer)",
+            "quote": "Cybersecurity is a matter of survival, and our AI-powered cybersecurity platform delivers the business resilience customers need.",
+            "interpretation": "Management foregrounds AI as a product/platform strength (opportunity framing), not as a threat to N-able\u2019s own business model or jobs."
+        },
+        {
+            "speaker": "John Pagliuca (organizer)",
+            "quote": "For N-able, we believe AI is a fundamental tailwind, and we are not only embracing, but actively capitalizing on it.",
+            "interpretation": "Explicitly characterizes AI as a demand tailwind and strategic opportunity."
+        },
+        {
+            "speaker": "John Pagliuca (organizer)",
+            "quote": "Let me be clear. The way we see it, AI doesn't erode our moat, it widens it.",
+            "interpretation": "Directly rejects the notion that AI threatens the company\u2019s competitive position; frames it as strengthening defensibility."
+        },
+        {
+            "speaker": "John Pagliuca (organizer)",
+            "quote": "AI can change that equation. We're empowering customers to automate more tickets, streamline workflows and amplify the capabilities of every technician. Closing the skills gap with technology rather than a headcount unlocks a new frontier of scalable, profitable growth.",
+            "interpretation": "AI is positioned as reducing reliance on incremental hiring for customers (workforce-structure implication), but not described as causing layoffs; framed positively as scale/profitability enabler."
+        },
+        {
+            "speaker": "John Pagliuca (organizer)",
+            "quote": "Within our security operations solution, AI now handles 90% of identified threats automatically... freeing customers to focus on higher-value strategic tasks.",
+            "interpretation": "Strong automation language with labor/task substitution at the customer level (productivity/workforce mix), but framed as redeploying humans rather than eliminating jobs."
+        },
+        {
+            "speaker": "Timothy O'brien (organizer)",
+            "quote": "From an investment standpoint, in 2026, we intend to continue to make disciplined investments in AI and product innovation...",
+            "interpretation": "Shows a structured, ongoing investment posture\u2014AI is treated as a core strategic pillar rather than an experiment."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

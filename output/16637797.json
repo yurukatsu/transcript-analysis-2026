@@ -1,0 +1,44 @@
+{
+    "company": "Trade Desk Inc",
+    "date": "2026-02-25 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Jeffrey Green (organizer)",
+            "quote": "Of course, we should start with AI. AI is changing nearly every industry in the world, directly or indirectly.",
+            "interpretation": "Management explicitly foregrounds AI as a major topic and frames it as a broad industry shift."
+        },
+        {
+            "speaker": "Jeffrey Green (organizer)",
+            "quote": "Perhaps the most obvious of AI's features is that it is a productivity enhancer. As one example, every engineer at TTD is using AI tools to write and/or test code. We've injected AI tools across the company and productivity is going up.",
+            "interpretation": "Signals internal productivity gains from AI tools; implies efficiency, but does not explicitly tie to headcount reduction."
+        },
+        {
+            "speaker": "Jeffrey Green (organizer)",
+            "quote": "There is an emerging narrative that AI will compress software value or disintermediate platforms altogether... However, for platforms that have earned the trust... they are in the perfect position to leverage advances in AI to add more value.",
+            "interpretation": "Acknowledges a market narrative of AI-driven disintermediation (a business-model threat), but argues it is not a threat for TTD and positions AI as value-accretive."
+        },
+        {
+            "speaker": "Tahnil Davis (organizer)",
+            "quote": "As in 2025, we expect headcount growth to remain below revenue growth, reflecting our focus on productivity and operating leverage. We plan to be deliberate in prioritizing investments that directly support revenue growth and AI-driven innovation.",
+            "interpretation": "Connects productivity/operating leverage with AI-driven innovation; indicates potential efficiency implications for workforce growth (slower hiring), without explicit job displacement."
+        },
+        {
+            "speaker": "Tahnil Davis (organizer)",
+            "quote": "we're completing our transition to owned data centers and strengthening the AI and machine learning capabilities that power our platform.",
+            "interpretation": "Shows concrete, ongoing investment program in AI/ML capabilities (structured, strategic response rather than exploratory)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

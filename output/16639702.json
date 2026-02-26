@@ -1,0 +1,34 @@
+{
+    "company": "DoubleDown Interactive Co Ltd",
+    "date": "2026-02-11 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Joseph Sigrist (organizer)",
+            "quote": "...social casino and the social casino business is all about efficiency... And to that end, AI is an important element.",
+            "interpretation": "Management links AI to improving efficiency, but does not describe it as a strategic threat or connect it to job losses."
+        },
+        {
+            "speaker": "In Keuk Kim (organizer)",
+            "quote": "AI is everywhere nowadays... First, in content production, AI is helping us accelerate asset creation, localization... Second, in live operations. AI-driven analytics enable us to better [personalize] player experience... And third, in marketing optimization... AI enhances our audience targeting...",
+            "interpretation": "AI is framed as an internal productivity and performance tool across production, live ops, and marketing\u2014an opportunity/enablement narrative rather than a risk narrative."
+        },
+        {
+            "speaker": "In Keuk Kim (organizer)",
+            "quote": "Overall, AI is not just about cost efficiency for us. It is about increasing speed, improving [decision] quality, and ultimately, enhancing returns across the business.",
+            "interpretation": "Explicitly positions AI as a lever to improve speed/quality/returns; no mention of job displacement, restructuring, or business-model disruption risk."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

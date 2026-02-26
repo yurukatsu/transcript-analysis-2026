@@ -1,0 +1,71 @@
+{
+    "EventId": 16638785,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 eGain Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T02:09:56.027000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "eGain Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EGAN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8444812704 ",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1CA43ED3-8F33-4078-B895-EE1C9889C509"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "369EB3A3-B5A4-4A50-AD0B-EE72086825E3"
+    },
+    "Transcript": {
+        "TranscriptId": "373B68FC-B0C9-40F4-AD40-58FAF43455BD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16650573,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 CoStar Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T02:46:27.483000",
+    "Duration": {
+        "StartDateTime": "2026-02-24T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-24T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "CB956292-860B-438C-B7F2-8B3DCC900018",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "CoStar Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CSGP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D21E22A5-1EF5-48FD-8E6E-85534D4C6AED"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F7476BC1-6697-4DCB-B2CB-041324D9409B"
+    },
+    "Transcript": {
+        "TranscriptId": "64190DC8-4226-4E89-B9CA-444508758DEB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

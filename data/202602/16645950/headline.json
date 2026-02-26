@@ -1,0 +1,75 @@
+{
+    "EventId": 16645950,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2026 Snowflake Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-26T04:05:56.500000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "60E499D9-7440-490B-BFAD-6DF65F86D57B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Snowflake Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SNOW.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "084430",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-26T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C134CF32-6474-4039-84B0-D973F4192A5C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-26T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BBD29BF0-9B0E-4741-A129-4A79752F3ED0"
+    },
+    "Transcript": {
+        "TranscriptId": "E83CB0CA-3914-4D3B-9794-CFF3A52517D1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

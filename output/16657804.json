@@ -1,0 +1,49 @@
+{
+    "company": "CBIZ Inc",
+    "date": "2026-02-25 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Jerome Grisko (organizer)",
+            "quote": "In time, AI will meaningful change how professional services firms operate. It will increasingly automate routine manual tasks and reshape workflows across our service offerings.",
+            "interpretation": "Acknowledges AI-driven automation and workflow change, implying potential disruption to how work is done (but not explicitly framed as job loss)."
+        },
+        {
+            "speaker": "Jerome Grisko (organizer)",
+            "quote": "Over time, we expect these enhanced capabilities will support margin expansion in our tax business... by delivering more value with greater efficiency.",
+            "interpretation": "Frames AI as an efficiency and margin lever; signals potential labor-efficiency implications without stating headcount reductions."
+        },
+        {
+            "speaker": "Jerome Grisko (organizer)",
+            "quote": "Critically, we are implementing AI as an enterprise-wide capability rather than a series of isolated pilots.",
+            "interpretation": "Shows a structured, enterprise-scale approach rather than experimentation, indicating high management seriousness."
+        },
+        {
+            "speaker": "Jerome Grisko (organizer)",
+            "quote": "Today, we have over 60 dedicated professionals focused on our technology and our AI strategy... embedding AI tools in our daily workflows, enabling all of our employees with structured training and scaling proven capabilities already in production.",
+            "interpretation": "Concrete resourcing, training, and deployment in production supports the view that AI is a core operational initiative."
+        },
+        {
+            "speaker": "Jerome Grisko (organizer)",
+            "quote": "Lastly, coming to the current demand and pricing, we are not seeing AI put pressure on either one.",
+            "interpretation": "Explicitly downplays near-term business-model threat (demand/pricing pressure)."
+        },
+        {
+            "speaker": "Jerome Grisko (organizer)",
+            "quote": "Because the majority of our revenue is fixed fee or commission-based, we expect a great deal of productivity gains to flow to margins without pressuring our top-line.",
+            "interpretation": "Suggests AI-driven productivity benefits accrue economically to CBIZ, reinforcing opportunity framing; also implies efficiency could change labor utilization needs."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

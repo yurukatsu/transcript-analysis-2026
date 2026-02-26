@@ -1,0 +1,44 @@
+{
+    "company": "Carlyle Secured Lending Inc",
+    "date": "2026-02-25 16:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Threat",
+    "key_evidence": [
+        {
+            "speaker": "Alex Chi (organizer)",
+            "quote": "Although the public markets have experienced volatility due to a reset in valuations for companies potentially disintermediated by AI, we remain confident in the quality and stability of our portfolio.",
+            "interpretation": "Frames AI as a market force that can disintermediate companies (a business-model threat to some firms), affecting valuations and potentially credit risk."
+        },
+        {
+            "speaker": "Alex Chi (organizer)",
+            "quote": "Software as an industry has always been about innovation... will also provide insulation from the newest market threat, AI.",
+            "interpretation": "Explicitly labels AI as a \u201cmarket threat,\u201d indicating perceived disruptive risk (focused on portfolio/borrowers rather than CGBD\u2019s own workforce)."
+        },
+        {
+            "speaker": "Alex Chi (organizer)",
+            "quote": "In light of recent volatility and concerns in the software space, we have re-underwritten and examined our entire portfolio to evaluate AI disruption and displacement risk.",
+            "interpretation": "Shows structured, portfolio-wide risk workstream tied to AI disruption/displacement\u2014seriousness beyond a generic mention."
+        },
+        {
+            "speaker": "Alex Chi (organizer)",
+            "quote": "Many of our borrowers... are in the process of layering AI capabilities into their product sets to bolster their offerings.",
+            "interpretation": "Positions AI also as an enabling capability for portfolio companies (opportunity/mitigation), but within an overall risk-management framing."
+        },
+        {
+            "speaker": "Alex Chi (organizer)",
+            "quote": "continue to feel comfortable with our exposure, finding no material near-term risks to our portfolio companies from AI at this stage.",
+            "interpretation": "Downshifts urgency: acknowledges risk assessment but concludes limited near-term impact."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

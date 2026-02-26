@@ -1,0 +1,49 @@
+{
+    "company": "Research Solutions Inc",
+    "date": "2026-02-12 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Roy Olivier (organizer)",
+            "quote": "\"In our view, enterprise software that accelerates work does face some level of disruption. We continue to believe that our unique capabilities and data are not exposed to those tools or LLMs in general.\"",
+            "interpretation": "Management acknowledges AI/LLMs can be disruptive to software generally (a mild threat framing), but asserts their business is insulated due to differentiated data/capabilities."
+        },
+        {
+            "speaker": "Roy Olivier (organizer)",
+            "quote": "\"Moving forward, we will support companies that standardize on an LLM. We have that working now. I can use Claude or ChatGPT... [to] generate a fully cited answer... leveraging our unique data... and our rights management data.\"",
+            "interpretation": "Positions generative AI as a product/platform opportunity via direct integration with major LLMs (Claude/ChatGPT) and workflow embedding."
+        },
+        {
+            "speaker": "Josh Nicholson (organizer)",
+            "quote": "\"These shifts center on our move to API and AI integration... customers are now integrating our services directly into their own systems and AI tools... We're selling infrastructure.\"",
+            "interpretation": "Frames AI as a major go-to-market and product strategy shift (infrastructure/API integration), indicating high strategic seriousness rather than job threat."
+        },
+        {
+            "speaker": "Josh Nicholson (organizer)",
+            "quote": "\"We are fully leveraging the most advanced AI on the product team with the development team... it's pretty dramatic in the deployment and how quickly we're moving things... [making] a lot more productive, a lot more efficient.\"",
+            "interpretation": "Explicit internal productivity use; emphasizes speed/efficiency gains but does not tie AI to headcount reductions."
+        },
+        {
+            "speaker": "Roy Olivier (organizer)",
+            "quote": "\"AI for us so far is really a productivity multiplier. It's not a cost reduction product... there may be some slight savings opportunity [in DocDel]... not necessarily a cost reduction at this point.\"",
+            "interpretation": "Directly downplays AI-driven job cuts/cost takeout; acknowledges only minor/implicit potential labor savings in one area, keeping workforce impact signal low."
+        },
+        {
+            "speaker": "Roy Olivier (organizer)",
+            "quote": "\"If all you do is automate a task, then AI is a threat... What's happening now is we're going full circle by applying our unique core capabilities to AI and LLMs.\"",
+            "interpretation": "Explicitly contrasts AI-threatened software models with their intended positioning; treats AI as a strategic transition they are actively executing against."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

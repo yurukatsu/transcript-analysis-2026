@@ -1,0 +1,75 @@
+{
+    "EventId": 16646047,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 RingCentral Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T04:25:32.867000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "3E090920-883F-4C44-BAFD-F6C3C8E85BC6",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "RingCentral Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RNG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883490093",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-20T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D8A933DD-F1C0-4DB2-B719-10C98189C910"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-20T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E0CD8884-01AF-4561-9081-2DF54512B3AE"
+    },
+    "Transcript": {
+        "TranscriptId": "5835B6B3-5470-4A78-A149-E309348E4F41",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

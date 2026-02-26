@@ -1,0 +1,24 @@
+{
+    "company": "Pagaya Technologies Ltd",
+    "date": "2026-02-09 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Gal Krubiner (organizer)",
+            "quote": "We are building a B2B2C platform... leveraging intelligent AI (inaudible) decisioning as its core",
+            "interpretation": "Management references AI as part of the platform\u2019s decisioning capability, but does not describe generative AI specifically or tie AI to job displacement, workforce restructuring, or business-model threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "Medium"
+}

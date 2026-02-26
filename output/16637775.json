@@ -1,0 +1,29 @@
+{
+    "company": "Goldman Sachs Group Inc",
+    "date": "2026-02-10 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "David Solomon (organizer)",
+            "quote": "But I'd also say what's going on with AI and technology also has the potential to create recalibrations. And there are going to be winners and losers, and this gets to your software question.",
+            "interpretation": "AI is acknowledged as a potential source of market/sector disruption (\u201crecalibrations,\u201d \u201cwinners and losers\u201d), but the framing is about investment/market impacts rather than jobs, workforce structure, or Goldman\u2019s operating model."
+        },
+        {
+            "speaker": "David Solomon (organizer)",
+            "quote": "What's going on around AI infrastructure is creating an opportunity is enormous.",
+            "interpretation": "AI is also framed as a capital-raising/investment opportunity (AI infrastructure financing), not as a threat to employment or workforce structure."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

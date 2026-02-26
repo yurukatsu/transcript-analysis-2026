@@ -1,0 +1,60 @@
+{
+    "EventId": 16615425,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Synchronoss Technologies Inc Extraordinary Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T17:19:58.850000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Synchronoss Technologies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SNCR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DC24E3EF-44A0-4DA8-8F9A-384978B85F45"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "ECEB4E61-3C2E-4844-B33C-F52FC723B956"
+    },
+    "Transcript": {
+        "TranscriptId": "5CE0C5E6-0952-45F8-A373-499B51BF3CC2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

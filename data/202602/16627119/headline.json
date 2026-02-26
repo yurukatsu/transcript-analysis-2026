@@ -1,0 +1,64 @@
+{
+    "EventId": 16627119,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 PTC Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T02:50:58.807000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "11E78103-FF46-4A57-BD96-EBA877C32A30",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "PTC Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PTC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "406E2416-D847-4D7E-86B7-3691FD958888"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "15DCB55F-56FE-4C03-A5A7-1C700AC93FB9"
+    },
+    "Transcript": {
+        "TranscriptId": "27900DE4-BA6B-4B94-822E-B67E18C4014F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

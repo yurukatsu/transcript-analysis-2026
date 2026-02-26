@@ -1,0 +1,64 @@
+{
+    "EventId": 16634122,
+    "EventType": "ConferencePresentations",
+    "Name": "Lazard Inc at UBS Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T20:40:04.513000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T15:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T15:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "A6E5F1FD-4A43-4D8E-9E63-F403233DED31",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Lazard Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LAZ.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T17:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1AD15779-9182-46CA-ABB9-9296C68C53AD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T17:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1522878C-447B-4714-9F52-06EF970B19ED"
+    },
+    "Transcript": {
+        "TranscriptId": "A9836B0C-372E-4F93-820F-867E0430940C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

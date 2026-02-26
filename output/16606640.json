@@ -1,0 +1,44 @@
+{
+    "company": "CME Group Inc",
+    "date": "2026-02-04 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Julie Winkler",
+            "quote": "\"In terms of AI, we have been on top of that from the beginning.\"",
+            "interpretation": "Management acknowledges AI explicitly and signals active attention, but not in a threat-to-jobs framing."
+        },
+        {
+            "speaker": "Julie Winkler",
+            "quote": "\"...while AI is... important there, it does not change how that data is being used by our trading entities.\"",
+            "interpretation": "AI is framed as not disintermediating their market data usage; minimizes business-model threat."
+        },
+        {
+            "speaker": "Julie Winkler",
+            "quote": "\"We are very much talking with our customers about how they are using AI to enhance a lot of their trading algorithms, but they still need that core source data...\"",
+            "interpretation": "Positions AI primarily as an enabler for customers (enhancing trading) that still relies on CME\u2019s proprietary data\u2014opportunity/neutral framing."
+        },
+        {
+            "speaker": "Terrence Duffy",
+            "quote": "\"...some of those other ancillary businesses that could be potentially disrupted by AI. We are not in that situation today...\"",
+            "interpretation": "Explicitly downplays AI as a disruptive threat to CME\u2019s business lines."
+        },
+        {
+            "speaker": "Terrence Duffy",
+            "quote": "\"We actually believe we're in a situation where AI could enhance our customer and enhance our business going forward, not disintermediate or disrupt it.\"",
+            "interpretation": "Directly frames AI as beneficial rather than a strategic threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

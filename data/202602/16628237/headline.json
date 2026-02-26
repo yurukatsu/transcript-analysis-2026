@@ -1,0 +1,64 @@
+{
+    "EventId": 16628237,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Strategy Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T08:40:31.327000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2F729D34-A592-4680-A459-ABD3B966A9A8",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Strategy Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MSTR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2D0B3AD5-E87B-436A-B62F-070A4F4E18A8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EAE884FC-641A-47E0-9E22-D1AD9A336538"
+    },
+    "Transcript": {
+        "TranscriptId": "A5855F21-0DD0-48C3-B844-E1A3A225EB21",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

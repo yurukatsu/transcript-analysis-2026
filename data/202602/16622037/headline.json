@@ -1,0 +1,60 @@
+{
+    "EventId": 16622037,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Sixth Street Specialty Lending Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T17:43:24.073000",
+    "Duration": {
+        "StartDateTime": "2026-02-13T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-13T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Sixth Street Specialty Lending Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TSLX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-13T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F72A1EE6-BE01-4EDF-A811-C18A4111A9CD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-14T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "44A7B959-2C53-4A58-A062-C12FD89F8B54"
+    },
+    "Transcript": {
+        "TranscriptId": "7C3FEE80-97AE-4ECF-AB64-6D9AFBB934EA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

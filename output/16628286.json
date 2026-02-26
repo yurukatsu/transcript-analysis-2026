@@ -1,0 +1,49 @@
+{
+    "company": "Zoominfo Technologies Inc",
+    "date": "2026-02-09 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Henry Schuck (organizer)",
+            "quote": "2025 was a year of fast-paced innovation as we rebuilt our product and engineering motions to be AI-first and leverage AI and LLMs to improve our data quality and build out the broader ZoomInfo platform.",
+            "interpretation": "Management describes GenAI/LLMs as a core driver of internal product/engineering transformation and product improvement (opportunity framing)."
+        },
+        {
+            "speaker": "Henry Schuck (organizer)",
+            "quote": "AI development tools have lowered the cost of building software, but they don't erode our advantage at the data layer. They accelerate what we can build on top of it.",
+            "interpretation": "Explicitly pushes back on AI-driven competitive erosion; frames AI as an accelerant rather than a strategic threat to the business model."
+        },
+        {
+            "speaker": "Henry Schuck (organizer)",
+            "quote": "We've seen strong traction, particularly from companies using AI tools like Claude and ChatGPT alongside our platform.",
+            "interpretation": "Positions GenAI ecosystem adoption as a demand driver and usage tailwind (opportunity)."
+        },
+        {
+            "speaker": "Henry Schuck (organizer)",
+            "quote": "We integrated our data directly into Claude through MCP server technology, allowing our customers to use AI agents for audience building, meeting prep, and e-mail drafting, all powered by our data.",
+            "interpretation": "Shows concrete, productized integration with GenAI agents\u2014structured strategy to benefit from GenAI workflows."
+        },
+        {
+            "speaker": "Henry Schuck (organizer)",
+            "quote": "No amount of AI makes that need for data go away. It only enhances the value that we create for these companies.",
+            "interpretation": "Directly rejects the notion that AI disintermediates them; indicates management sees GenAI increasing value of their data."
+        },
+        {
+            "speaker": "Henry Schuck (organizer)",
+            "quote": "there's definitely incremental budget for AI initiatives inside of companies... today, we see our pathway into those conversations with our MCP and API technologies.",
+            "interpretation": "Management claims GenAI creates new budget access and revenue pathways (opportunity, strategic monetization)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

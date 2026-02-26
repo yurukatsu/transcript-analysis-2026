@@ -1,0 +1,75 @@
+{
+    "EventId": 16619863,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 TPG Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T01:00:52.773000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2D353D12-66EF-409D-B743-9EBB781DD062",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "TPG Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TPG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T17:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002453047",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1684965C-58C8-4BC6-AFFC-4CF28EE5EBCD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "86CC925E-43E7-4C73-93CC-ACBF58772357"
+    },
+    "Transcript": {
+        "TranscriptId": "204C8E2B-7159-49CD-8FC7-BBFCDCCE050D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,29 @@
+{
+    "company": "Evercore Inc",
+    "date": "2026-02-04 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "John Weinberg (organizer)",
+            "quote": "\"There is no question that AI is influencing the world. As we look at our business in the near and medium term, we really don't see disruption.\"",
+            "interpretation": "Management acknowledges AI as a broad force, but explicitly downplays near-/medium-term disruption risk to Evercore\u2019s advisory business."
+        },
+        {
+            "speaker": "John Weinberg (organizer)",
+            "quote": "\"Now obviously, the markets could be significantly seeing further disruption. And I think it would be unrealistic to say if the markets got very disruptive that it wouldn't impact our business.\"",
+            "interpretation": "Mentions potential for market disruption (not specifically job/workforce disruption) that could affect results, but remains conditional and non-specific."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,49 @@
+{
+    "company": "Datadog Inc",
+    "date": "2026-02-12 18:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Olivier Pomel (organizer)",
+            "quote": "AI is a large, rapidly growing, and exciting new area of spending... it is the next big thing that's going to bring both better business value to customers and additional leverage internally in our business.",
+            "interpretation": "Frames AI primarily as a growth and leverage opportunity, not a threat to Datadog\u2019s business model."
+        },
+        {
+            "speaker": "Olivier Pomel (organizer)",
+            "quote": "Already today, we have, at Datadog, experienced engineers who are building features 10 times or 100 times faster than they could before.",
+            "interpretation": "Signals major productivity change from AI; implies potential workforce-structure implications (how engineering work is done), but does not state job losses."
+        },
+        {
+            "speaker": "Alexis Le-Quoc (organizer)",
+            "quote": "we have a self-healing, self-managing, self-optimizing system, able to operate customers' infrastructure and application with fairly limited human intervention.",
+            "interpretation": "Explicitly describes automation reducing human intervention for customers\u2019 operations (workforce impact signal), but framed as the company\u2019s product/vision rather than a job-threat warning."
+        },
+        {
+            "speaker": "Yanbing Li (organizer)",
+            "quote": "we can help our customers narrow to the root cause, take action within minutes and with very few people involved as opposed to the tens and hundreds of engineers working tirelessly over hours and days.",
+            "interpretation": "Directly connects AI agents to needing fewer people for incident response\u2014clear operational labor-efficiency impact, though not described as layoffs."
+        },
+        {
+            "speaker": "Olivier Pomel (organizer)",
+            "quote": "it's not completely about the separation between buyers. But if you think of the impact of coding agents, there's going to be much less separation between the roles... as the coding itself and how you build it is left to the agent.",
+            "interpretation": "Suggests workforce role convergence/redefinition driven by coding agents (structure impact), but not framed as job displacement."
+        },
+        {
+            "speaker": "Olivier Pomel (organizer)",
+            "quote": "Our response to win this race against complexity is to invest... In 2025, we invested over $1 billion in R&D... We are also adopting AI in R&D and dogfooding our own products",
+            "interpretation": "Shows a sustained, core strategic response (heavy R&D and internal adoption), indicating high management seriousness."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

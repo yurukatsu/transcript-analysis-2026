@@ -1,0 +1,71 @@
+{
+    "EventId": 16646022,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 DLH Holdings Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T20:48:08.957000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "DLH Holdings Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DLHC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883475290",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D1DD56A1-CC64-4B25-B713-B036E652A21A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F9800026-DE92-4E2D-9D3E-46CFCEF69675"
+    },
+    "Transcript": {
+        "TranscriptId": "55CF5308-CDCB-4E0C-BA84-A329326D6F50",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

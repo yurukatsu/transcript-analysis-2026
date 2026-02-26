@@ -1,0 +1,39 @@
+{
+    "company": "New York Times Co",
+    "date": "2026-02-04 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Meredith Levien (organizer)",
+            "quote": "\"We're using AI to make our reporting more accessible\"",
+            "interpretation": "Frames AI as a tool to improve product accessibility (opportunity/product enhancement), not as a workforce threat."
+        },
+        {
+            "speaker": "Meredith Levien (organizer)",
+            "quote": "\"on AI, we continue to see headwinds\"",
+            "interpretation": "Acknowledges AI-related external pressure/headwinds, but does not specify job loss, restructuring, or existential business-model displacement."
+        },
+        {
+            "speaker": "Meredith Levien (organizer)",
+            "quote": "\"over the long term, we believe what we do is going to be even more valuable... even the LLMs themselves\"",
+            "interpretation": "Positions the company as resilient and potentially more valuable in an AI/LLM-driven ecosystem; implies opportunity/defensive strength rather than threat."
+        },
+        {
+            "speaker": "Meredith Levien (organizer)",
+            "quote": "\"we're already using... AI to make our work more accessible... We've got an AI-powered ad product that is really working.\"",
+            "interpretation": "Shows active application of AI in operations/products (ads, accessibility). Still no link to headcount reduction or workforce disruption."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

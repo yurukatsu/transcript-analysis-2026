@@ -1,0 +1,44 @@
+{
+    "company": "Mediaalpha Inc",
+    "date": "2026-02-23 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Steven Yi (organizer)",
+            "quote": "we offer highly differentiated, predictive AI-driven optimizations for our partners.",
+            "interpretation": "Frames AI as a product/platform capability that improves performance for partners (opportunity), not as a job or workforce threat."
+        },
+        {
+            "speaker": "Steven Yi (organizer)",
+            "quote": "I want to address the rapid pace of AI innovation and the tailwinds it's creating for our business. AI-driven search is emerging as an important new starting point for insurance shopping.",
+            "interpretation": "Explicitly describes AI/LLMs as a tailwind and new traffic source; no threat-to-jobs framing."
+        },
+        {
+            "speaker": "Steven Yi (organizer)",
+            "quote": "we're embedding AI across our platform to price media with far greater precision",
+            "interpretation": "Signals active internal deployment for efficiency/performance, but without linking to headcount reduction or restructuring."
+        },
+        {
+            "speaker": "Steven Yi (organizer)",
+            "quote": "we believe the infrastructure we provide... will remain essential and highly defensible.",
+            "interpretation": "Addresses potential business-model disruption from LLMs and argues defensibility; acknowledges change but frames as manageable/positive rather than a major threat."
+        },
+        {
+            "speaker": "Steven Yi (organizer)",
+            "quote": "The impact that we expect AI to have is really focused on the upper part of the funnel, the research and shopping experience.",
+            "interpretation": "Downplays disruptive impact on the company\u2019s role/value proposition; no indication of workforce disruption."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

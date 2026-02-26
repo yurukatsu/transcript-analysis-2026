@@ -1,0 +1,44 @@
+{
+    "company": "Intapp Inc",
+    "date": "2026-02-03 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "We continue to execute our vertical AI roadmap, which is designed to increase adoption of AI in the highly regulated industries we serve.",
+            "interpretation": "Management positions AI as a core product strategy and growth driver (opportunity framing), not as a threat to the company\u2019s model."
+        },
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "Among their many benefits, these new advancements save users time... They come together in DealCloud to boost productivity... and create a competitive edge.",
+            "interpretation": "AI is described as improving customer productivity and competitiveness; no explicit job-loss warnings, but clear efficiency framing."
+        },
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "Part of the book is absolutely efficiency. The firms don't want to add tons and tons of headcount if they can get some help from the AI.",
+            "interpretation": "Explicit link between AI-driven efficiency and reduced need for incremental hiring at customers (workforce-structure signal), but not framed as layoffs or a direct jobs threat."
+        },
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "I think this is a huge focus of the firms because they're all focused on the fact that they don't do it, someone else will.",
+            "interpretation": "Competitive urgency around adopting AI is highlighted, but it is framed as an adoption imperative/opportunity rather than an existential threat from AI-native competitors."
+        },
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "This is the single largest release that we've ever done. This is the most consequential release that the company is setting up to bring to everybody... and it's been in the works for two years",
+            "interpretation": "Shows high strategic seriousness: AI is a major multi-year investment and central pillar of product roadmap."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,44 @@
+{
+    "company": "CS Disco Inc",
+    "date": "2026-02-25 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 4,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Eric Friedrichsen (organizer)",
+            "quote": "At the top of the stack, Disco's managed services layer is powered by auto review, bringing generative AI to the work traditionally carried out by large human review teams and thus delivering managed service expertise at software scale and economics.",
+            "interpretation": "Explicitly frames genAI as automating work historically done by large human review teams\u2014clear workforce displacement signal\u2014while positioning it as a company advantage (opportunity)."
+        },
+        {
+            "speaker": "Eric Friedrichsen (organizer)",
+            "quote": "We are bringing AI to lawyers and to the e-discovery industry that has for decades relied on inefficient human-powered document review. Which is often outsourced to armies of contract attorneys and paralegals.",
+            "interpretation": "Directly contrasts AI-driven workflow with human-staffed review, indicating AI replaces/meaningfully reduces traditional labor in document review."
+        },
+        {
+            "speaker": "Eric Friedrichsen (organizer)",
+            "quote": "in order to hit the same deadline with human reviewers, this would have taken a team of 70 people 4 weeks to complete.",
+            "interpretation": "Concrete example quantifying human labor substituted by AI-enabled review\u2014strong evidence of job/workforce impact (at least for contract review labor)."
+        },
+        {
+            "speaker": "Eric Friedrichsen (organizer)",
+            "quote": "it's a multi-billion dollar market that is being done by armies of human resources today, contract attorneys, we've got the ability to leverage our auto review capabilities... To turn much of that into AI driven software revenue instead of services revenue",
+            "interpretation": "Positions AI as transforming the business model (services-to-software) by reducing reliance on human review labor; implies structural workforce changes in the industry."
+        },
+        {
+            "speaker": "Aaron Barfoot (organizer)",
+            "quote": "the company has industry leading technology and has the capacity to transform a historically services oriented space into an AI enabled software workflow.",
+            "interpretation": "Management explicitly describes AI-driven transformation of the operating/business model (services-heavy to software workflow), indicating a strategic shift enabled by AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16625826,
+    "EventType": "ConferencePresentations",
+    "Name": "Tradeweb Markets Inc at UBS Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T01:56:07.060000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T19:40:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T19:40:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "58DDD52F-7A73-46AA-9409-6C3FFA6D0786",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Tradeweb Markets Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TW.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T19:40:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T21:40:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1F3D88AF-76D4-4301-A52D-A39B4847161B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T21:40:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-08-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "361481B6-1622-44AA-A285-4AFF30473BCE"
+    },
+    "Transcript": {
+        "TranscriptId": "5A6F1D39-4A31-423C-A324-CCC4B426220A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

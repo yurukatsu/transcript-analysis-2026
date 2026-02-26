@@ -1,0 +1,60 @@
+{
+    "EventId": 16643797,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Sohu.com Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-09T15:43:53.467000",
+    "Duration": {
+        "StartDateTime": "2026-02-09T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-09T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Sohu.com Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SOHU.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-09T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1AD63A08-339E-4BD4-87EC-2EB0DE9F6F42"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C0C412D7-66A7-48CE-A6DA-51D4F93617FA"
+    },
+    "Transcript": {
+        "TranscriptId": "C373F430-17E2-4060-BD46-E4BA2A423561",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

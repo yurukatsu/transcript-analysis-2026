@@ -1,0 +1,44 @@
+{
+    "company": "Kforce Inc",
+    "date": "2026-02-02 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 2
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Joseph Liberatore (organizer)",
+            "quote": "\"The debates continue on the relative impact of AI on the Technology services sector revenue trends versus the impact of economic uncertainty and a soft labor market.\"",
+            "interpretation": "Management acknowledges uncertainty about AI\u2019s impact on sector demand, but does not characterize it as a direct disruptive threat to Kforce\u2019s model."
+        },
+        {
+            "speaker": "Joseph Liberatore (organizer)",
+            "quote": "\"Unlike other secular technology shifts, the Internet and AI directly impact operating models and broadly touch virtually all white-collar roles in some manner.\"",
+            "interpretation": "Explicitly frames AI as broadly affecting white-collar work/operating models, implying potential workforce implications, but still described at a high level."
+        },
+        {
+            "speaker": "Joseph Liberatore (organizer)",
+            "quote": "\"I don't want to hire people because of AI and may be displacing and is that going to create more demand for flexible work models. Time is going to tell on that.\"",
+            "interpretation": "Most direct \u201cjobs displacement\u201d language, but it is framed as a possible client concern and uncertain; not an asserted outcome."
+        },
+        {
+            "speaker": "David Kelly (organizer)",
+            "quote": "\"Despite these reductions, we believe we have sufficient capacity to absorb increased demand without adding significant resources, particularly as we enable AI solutions to gain greater efficiency.\"",
+            "interpretation": "Signals internal efficiency/operating leverage tied to AI-enabled productivity; suggests potential headcount elasticity (ability to grow without hiring) but no explicit AI-driven layoffs."
+        },
+        {
+            "speaker": "Joseph Liberatore (organizer)",
+            "quote": "\"We believe generative AI... may... mirror this historical pattern, which has in past cycles been an opportunity for Kforce and the broader technology sector.\"",
+            "interpretation": "Positions GenAI primarily as a demand catalyst/opportunity for tech talent and projects, offsetting threat framing."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "Medium"
+}

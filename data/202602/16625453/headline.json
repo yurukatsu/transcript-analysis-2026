@@ -1,0 +1,71 @@
+{
+    "EventId": 16625453,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Vertex Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T18:26:02.413000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Vertex Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VERX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-4123176026",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "016EB587-2FEE-47BB-BAD0-7EA1ACA0A349"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5637E9C6-11DA-4969-A80E-42B99ABCC4E4"
+    },
+    "Transcript": {
+        "TranscriptId": "3B17D5A1-3061-4753-9B31-CE074239CDBB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

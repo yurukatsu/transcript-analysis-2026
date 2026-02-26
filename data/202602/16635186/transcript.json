@@ -1,0 +1,1878 @@
+{
+    "event_id": "16635186",
+    "last_edited": "2026-02-10T17:17:26",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139994467261\nEvent Name: Q4 2025 Consensus Cloud Solutions Inc Earnings Call\nEvent Date: 2026-02-10T13:30:00 UTC\n\nP: Operator;;\nC: Adam Varon;Consensus Cloud Solutions Inc;Senior Vice President, Finance\nC: Scott Turicchi;Consensus Cloud Solutions Inc;Chief Executive Officer, Director\nC: Johnny Hecker;Consensus Cloud Solutions Inc;Executive Vice President, Operations and Chief Revenue Officer\nC: James Malone;Consensus Cloud Solutions Inc;Chief Financial Officer\nP: David Larsen;BTIG LLC;Analyst\nP: Gene Mannheimer;Freedom Capital Markets;Analyst\nP: Isaac Sellhausen;Oppenheimer & Co Inc;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "adamvaron": {
+                "id": "adamvaron",
+                "first_name": "Adam",
+                "last_name": "Varon",
+                "company_name": "Consensus Cloud Solutions Inc",
+                "position": "Senior Vice President, Finance",
+                "identified": true,
+                "organizer": true
+            },
+            "scottturicchi": {
+                "id": "scottturicchi",
+                "first_name": "Scott",
+                "last_name": "Turicchi",
+                "company_name": "Consensus Cloud Solutions Inc",
+                "position": "Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "johnnyhecker": {
+                "id": "johnnyhecker",
+                "first_name": "Johnny",
+                "last_name": "Hecker",
+                "company_name": "Consensus Cloud Solutions Inc",
+                "position": "Executive Vice President, Operations and Chief Revenue Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "jamesmalone": {
+                "id": "jamesmalone",
+                "first_name": "James",
+                "last_name": "Malone",
+                "company_name": "Consensus Cloud Solutions Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "davidlarsen": {
+                "id": "davidlarsen",
+                "first_name": "David",
+                "last_name": "Larsen",
+                "company_name": "BTIG LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "genemannheimer": {
+                "id": "genemannheimer",
+                "first_name": "Gene",
+                "last_name": "Mannheimer",
+                "company_name": "Freedom Capital Markets",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "isaacsellhausen": {
+                "id": "isaacsellhausen",
+                "first_name": "Isaac",
+                "last_name": "Sellhausen",
+                "company_name": "Oppenheimer & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:02:05",
+                                    "text": "Good day ladies and gentlemen, and welcome to Consensus Q4 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:02:11",
+                                    "text": "My name is Paul and I will be the operator assisting you today."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:02:28",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:02:28",
+                                    "text": "On this call from Consensus will be Scott Turicchi, CEO; Jim Malone, CFO; Johnny Hecker, CRO, and Executive Vice President of Operations; and Adam Varon, Senior Vice President of Finance."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:02:43",
+                                    "text": "I will now turn the call over to Adam Varon, Senior Vice President of Finance at Consensus."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:48",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:49",
+                                    "text": "You may begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamvaron",
+                            "segments": [
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:02:51",
+                                    "text": "Good morning and welcome to the Consensus Investor Call to discuss our Q4 and year-end 2025 financial results, other key information, and our 2026 full-year and Q1 2026 guidance."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:03:07",
+                                    "text": "Joining me today are Scott Turicchi, CEO; Johnny Hecker, CRO and EVP of Operations, and Jim Malone, CFO."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:03:18",
+                                    "text": "The earnings call will begin with Scott providing opening remarks."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:03:21",
+                                    "text": "Johnny will give an update on operational progress since our Q3 2025 investor call, and then Jim will discuss Q4 2025 and full-year 2025 financial results, then provide our full-year 2026 and Q1 2026 guidance range."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:03:45",
+                                    "text": "(Event Instructions)"
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:03:45",
+                                    "text": "Before we begin our prepared remarks, allow me to direct you to our forward-looking statements and risk factors on slide 2 of our investor presentation."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:03:54",
+                                    "text": "As you know, this call on the webcast will include forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:04:13",
+                                    "text": "Such statements may involve risks and uncertainties that would cause actual results to differ materially from the anticipated results."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:04:23",
+                                    "text": "Some of those risks and uncertainties include but are not limited to the risk factors that we have disclosed in our regulatory filings, including our annual 10-K and quarterly 10-Q SEC filings."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:04:39",
+                                    "text": "Let me turn the call over to Scott for his opening remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottturicchi",
+                            "segments": [
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:04:45",
+                                    "text": "Thank you, Adam."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:04:46",
+                                    "text": "I'm extremely pleased with both the fourth-quarter and full-year 2025 results."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:04:50",
+                                    "text": "I believe that we've closed the first phase of Consensus history and look forward to embarking on the next phase, which begins now."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:04:58",
+                                    "text": "At the time of the spin four-plus years ago, we had $805 million of debt with a leverage of 4 times gross debt to adjusted EBITDA, a majority SOHO revenue business, tech debt, core product offerings that were cloud fax only, and a thinly staffed company with 450 people."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:05:16",
+                                    "text": "And all of this was before inflation spiked in 2022, adding an additional operational headwind."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:05:21",
+                                    "text": "Material progress has been made on all fronts."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:05:25",
+                                    "text": "Through the hard work of our employees, much of it a grind, Consensus has generated more than $800 million of adjusted EBITDA since spin."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:05:32",
+                                    "text": "Resulting in free cash flow of approximately $375 million after investing approximately $150 million in the business, this went to retiring tech debt, enhancing our Core Fax solutions as well as adding other solutions benefiting primarily the healthcare sector."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:05:49",
+                                    "text": "The free cash flow has been utilized primarily for the retirement of $243 million of debt, bringing us down to $562 million of debt at year end and hitting our initial target leverage of 3 times total debt to adjusted EBITDA."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:06:05",
+                                    "text": "In addition, given the attractive valuation of our stock throughout most of the past four years, we have been able to repurchase $57 million worth of our stock or approximately 2.2 million shares, which represents about 10% of the shares outstanding at spin."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:06:20",
+                                    "text": "We have added about 75 employees to our team over this time frame and we have shifted the business to its corporate focus."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:06:28",
+                                    "text": "So I want to extend a big thank you to all of our employees who have been part of this transformation."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:06:35",
+                                    "text": "Before turning the call over to Johnny, who will provide you with much detail regarding both the quarter and the full fiscal year, I would like to note a few items."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:06:44",
+                                    "text": "Historically, Q4 is always a more challenging quarter to forecast given holiday closures, vacations, and unpredictable weather."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:06:52",
+                                    "text": "I'm highly encouraged that we beat our top-line objectives for the quarter, saw sequential growth in revenue from Q3, despite having 1.6 fewer business days in Q4 2025, and saw the corporate channel exit with a 7.3% growth rate, positioning us favorably for 2026."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:07:12",
+                                    "text": "This is the third consecutive quarter of total revenue growth for the company."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:07:16",
+                                    "text": "The SOHO channel also beat our forecast as we saw improvement in customer acquisition in the latter part of Q4, which is continuing thus far in 2026."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:07:26",
+                                    "text": "We remain focused on our cost structure while adding employees into our product and go-to market operations during the quarter."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:07:34",
+                                    "text": "We've produced positive free cash flow in our most (technical difficulty) challenging quarter and more importantly, hit a record $106 million of free cash flow for the year, up 20% from 2024 on flat revenues."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:07:48",
+                                    "text": "We are well positioned for the next phase of Consensus."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:51",
+                                    "text": "Johnny and Jim will provide details regarding our guidance for 2026, but I will make a few observations."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:07:58",
+                                    "text": "We see a continuation of the trend for accelerating corporate growth."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:08:02",
+                                    "text": "Approximately 9% at the midpoint of our guidance and a similar rate of decline in SOHO as in 2025, approximately a 10% decline."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:08:12",
+                                    "text": "This combination will have us grow approximately 2% at the midpoint of our range for the year in revenues."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:08:18",
+                                    "text": "From an operational perspective, we expect a modest flow through of the incremental revenue to adjusted EBITDA as we see increases in our cost structure roughly in line with inflation and have additional people investments that we'll make in the business, primarily again in product development and go-to market operations."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:08:37",
+                                    "text": "We do not have any substantial maturity in our debt until 2028."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:08:41",
+                                    "text": "We will monitor the debt markets to see if an opportunistic refinancing can be achieved, but more likely it will occur sometime in 2027."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:08:51",
+                                    "text": "We expect free cash flow to approximate the record level of 2025 and look to be more aggressive in our share repurchase program this year, given the free cash flow yield on our stock is more than 3 times that of our debt costs."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:09:04",
+                                    "text": "I will now turn the call over to Johnny."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnnyhecker",
+                            "segments": [
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:09:07",
+                                    "text": "Thank you, Scott, and hello everyone."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:09:09",
+                                    "text": "I want to frame my operational update today, not by starting with a list of numbers, but by highlighting the fundamental transformation of our business composition."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:09:18",
+                                    "text": "We continue to see a decisive shift in how our customers utilize our network."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:09:24",
+                                    "text": "This has been going on for a few quarters and has become an established trajectory, a significant acceleration in the utilization of our services within the corporate channel, showing a year-over-year increase in usage per business day that has remained in the double digits for five consecutive quarters."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:09:41",
+                                    "text": "For several quarters now, we have witnessed large healthcare organizations shift to the cloud."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:09:48",
+                                    "text": "This is coupled with the desire to eliminate manual data entry and to improve workflows in order to increase productivity, reduce costs, and accelerate revenue."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:09:58",
+                                    "text": "It is transforming our network from a passive transport layer into an operational contributor, driving a notable surge in usage per business day."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:10:07",
+                                    "text": "At the same time, we benefit from our largest customers and channel partners' organic growth."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:10:13",
+                                    "text": "As they grow, we grow."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:10:15",
+                                    "text": "This is not accidental."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:10:17",
+                                    "text": "It is the result of our deliberate strategy to build a highly durable recurring revenue platform."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:10:23",
+                                    "text": "Operationally, we are seeing the continuation of a powerful trend, corporate revenue solidifying its position as the substantial majority of our total top line."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:10:33",
+                                    "text": "To put this in perspective, in Q4 2021, our revenue split was roughly 51% SOHO and 49% corporate."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:10:41",
+                                    "text": "However, by 2024, our corporate revenue represented 60%."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:10:46",
+                                    "text": "In 2025, that figure rose to 64%, and based on our current path, we project it will reach 68% in 2026."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:10:57",
+                                    "text": "This confirms that we have successfully shifted our center of gravity to our highest value asset."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:11:04",
+                                    "text": "The fourth quarter served as a powerful evidence of this strategy."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:11:09",
+                                    "text": "We delivered a record $56.8 million in corporate revenue, representing a 7.3% year-over-year increase compared to $52.9 million in Q4 2024."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:11:24",
+                                    "text": "Sequentially, we drove a notable increase from $56.3 million in the prior quarter, despite having approximately 1.6 less business days in Q4."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:11:36",
+                                    "text": "This performance is significant."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:11:38",
+                                    "text": "It breaks a historical seasonal pattern of sequential decline in Q4, and marks our best corporate growth rate since Q4 of 2022."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:11:48",
+                                    "text": "For the full fiscal year, we delivered $222.7 million in corporate channel revenue, a 6.5% growth rate that validates our acceleration path and puts us ahead of the midpoint of the guidance we provided in February of 2025."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:12:06",
+                                    "text": "We drove this growth through two primary operational engines healthcare and the public sector."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:12:12",
+                                    "text": "In healthcare, we are successfully executing on our strategy to expand our trusted network, which serves as the critical foundation for our platformization journey."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:12:22",
+                                    "text": "By entrenching our position as the secure transferred layer for sensitive data, we are creating the necessary infrastructure to layer on our advanced interoperability tools, effectively deepening our relationship and future wallet share with existing customers."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:12:39",
+                                    "text": "We are already seeing the strategic logic validated by our deal quality."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:12:44",
+                                    "text": "We're observing a shift where healthcare clients are moving beyond simple connectivity and beginning to bundle our eFax Clarity AI solution to solve specific workflow bottlenecks."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:12:56",
+                                    "text": "We're no longer just selling a connection; we're tackling a labor problem."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:13:02",
+                                    "text": "This shift in customer conversation from price per page to value per workflow is the leading indicator that our platform thesis is taking hold."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:13:12",
+                                    "text": "In the public sector, ECFax, our FedRAMP high certified eFax offering for the government, is experiencing high demand across the public sector and non-government organizations of all sizes mandated to migrate to secure FedRAMP solutions such as contractors supporting the government in claims processing, waste fraud, and abuse prevention, or to operate government facilities."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:13:39",
+                                    "text": "This surging demand is translating directly into a robust and growing pipeline, and we're actively investing in the expansion of our dedicated team and go-to market capabilities to capture this opportunity."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:13:51",
+                                    "text": "The Department of Veterans Affairs, the VA, continues to be a major source of growth and a crucial reference account."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:13:58",
+                                    "text": "It demonstrates our capability to operate securely and at scale, meeting the highest standards."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:14:05",
+                                    "text": "Furthermore, the VA exceeded our 2025 expectations and is projected to contribute in excess of $9 million this year."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:14:16",
+                                    "text": "Additionally, our State, Local, and Education, the sled business, has established itself as a second relevant pillar, growing significantly faster than the commercial space."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:14:26",
+                                    "text": "I'm happy to report that our corporate revenue retention rate stands at 101.3%, continuing our trend of operating well above the 100% target."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:14:38",
+                                    "text": "This compares to 100.5% in Q4 of last year."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:14:42",
+                                    "text": "Our total corporate customer base is approximately 65,000, representing an 11.3% increase year over year."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:14:52",
+                                    "text": "To ensure both stability and reach, we're executing a distinct barbell strategy where the quality of this revenue is as important as the quantity."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:15:02",
+                                    "text": "On the enterprise side, the average revenue per account, ARPA, of our non-eFax Protect cohort has now increased for four consecutive quarters and is well above $300 per month, while the account churn for the same cohort is the lowest in seven quarters."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:15:19",
+                                    "text": "This confirms that our largest customers are finding more value in our platform and expanding their usage."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:15:26",
+                                    "text": "On the volume side, we added approximately 7,000 new paid accounts in the quarter on a gross basis."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:15:32",
+                                    "text": "This was driven significantly by our eFax Protect e-commerce engine."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:15:37",
+                                    "text": "We successfully navigated the search environment shifts and e-commerce headwinds discussed last quarter, stabilizing our subscriber funnel."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:15:45",
+                                    "text": "Turning to our SOHO business, our operational focus remains on the efficiency and maximizing contribution margin."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:15:52",
+                                    "text": "Revenue for the quarter was $30.3 million, a decrease of 11.1% year over year, slightly ahead of our expectations outlined in our Q3 call."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:16:04",
+                                    "text": "For the full fiscal year, we delivered $127 million in SOHO Channel revenue, a 10% decline versus 2024."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:16:13",
+                                    "text": "We effectively managed our subscriber base to approximately 638,000 with ARPA holding steady at $15.55."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:16:24",
+                                    "text": "Crucially, we're actively navigating the shifts of the search environment that created the headwinds we forecasted."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:16:31",
+                                    "text": "While the first half of Q4 presented challenges, our operational turnaround plan yielded measurable success by the end of the quarter."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:16:40",
+                                    "text": "Despite the traditionally soft holiday season, we saw signup metrics improve, and we're continuing to see those improvements into Q1 of 2026."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:16:51",
+                                    "text": "Most importantly, we have successfully reinvented and are managing this channel as the strategic cash engine."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:16:58",
+                                    "text": "This managed decline in revenue is a deliberate choice acceptable only when offset by increased efficiency or when explicitly funding our corporate channel strategy."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:17:10",
+                                    "text": "This discipline ensures we are maximizing the long-term value of this asset to fuel our broader transformation."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:17:17",
+                                    "text": "Let me close my remarks by looking ahead."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:17:20",
+                                    "text": "We view 2025 as the foundational investment year that has set the stage for 2026 and beyond."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:17:26",
+                                    "text": "As a result of our go-to market realignment, we are maturing as an organization, moving upmarket and deepening our footprint in our key verticals."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:17:35",
+                                    "text": "You will see our revenue mix continue to shift toward corporate and our advanced product suite."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:17:41",
+                                    "text": "While cloud fax remains a robust growth driver, 2025 showed the first real success with our AI-based eFax Clarity offering."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:17:51",
+                                    "text": "While total revenue contribution is still early, the unit economic multiplier is key for our future growth."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:17:58",
+                                    "text": "We're excited about the green shoots, revenue contribution and expanding install base, solid exit run rate into 2026, increased number of POCs, and a clear go-to market focus for 2026."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:18:14",
+                                    "text": "While we don't and won't publish line item product revenues, I'm excited to share that we have a clear line of sight to multi-million dollar revenue contribution from eFax Clarity in 2026."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:18:27",
+                                    "text": "The public sector and VA wins are excellent indicators of our ability to grow outside our traditional comfort zone, and we are on track to prove it again with our advanced product suite."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:18:39",
+                                    "text": "We remain laser focused on our key targets, returning to total growth, setting us up for double-digit growth in the corporate channel, and expanding our advanced product footprint."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:18:50",
+                                    "text": "Finally, I want to express my sincere gratitude to our entire team for the execution during this transformative year and to our customers and partners for their continued trust and collaboration."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:19:03",
+                                    "text": "With that, I will hand the call over to our CFO, Jim Malone, to provide the detailed financial update and our 2026 guidance."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:19:12",
+                                    "text": "Jim?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesmalone",
+                            "segments": [
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:19:16",
+                                    "text": "Thank you, Johnny, and good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:19:20",
+                                    "text": "In our press release and on the earnings call today."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:19:24",
+                                    "text": "We are discussing Q4 2025 and full-year 2025 results, plus 2026 full-year and quarter 1 guidance."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:19:37",
+                                    "text": "We expect to file our 10-K within the next few business days."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:19:42",
+                                    "text": "Starting with Q4 2025 corporate results, Q4 2025, a record revenue of $56.8 million increased $3.9 million or 7.3% versus prior year, performing better than expectations."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:20:07",
+                                    "text": "It was our highest quarterly year-over-year growth rate in 2025 and broke a historical trend of Q4 sequential revenue declines."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:20:20",
+                                    "text": "It also represents the best year-over-year corporate growth rate since Q4 [2022]."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:20:30",
+                                    "text": "Revenue delivered a trailing 12-month revenue retention rate of 101.3%, an improvement of approximately 80 basis points from the prior comparable period."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:20:46",
+                                    "text": "Our corporate customer base of approximately 65,000, was up 11.3% over the prior comparable period."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:20:59",
+                                    "text": "Q4 2025 corporate ARPA of approximately $290, a decrease of approximately $13 from the prior comparable period and approximately $3 sequentially was in line with our expectations."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:21:19",
+                                    "text": "As Johnny mentioned, Corporate ARPA excluding eFax Protect has increased for four consecutive quarters and is materially greater than $300 per month."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:21:36",
+                                    "text": "Moving to full-year corporate results, full-year corporate revenue of $222.7 million is up $13.6 million or 6.5% versus the prior year and better than the midpoint of our initial 2025 guidance in February 2025."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:22:02",
+                                    "text": "Our corporate revenue has grown at a 7% CAGR from approximately $170 million in 2021 to approximately $223 million in 2025."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:22:20",
+                                    "text": "Full-year corporate ARPA ended at a solid $300 compared to $310 in the prior year comparable period and in line with the last several quarters range of $290 to $316."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:22:40",
+                                    "text": "Moving to Q4 SOHO results."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:22:45",
+                                    "text": "Revenue of $30.3 million is a decrease of $3.8 million or 11.1% over the prior year and slightly ahead of expectations, considering a [13,000] year-over-year decline in paid ads."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:23:07",
+                                    "text": "As Johnny mentioned, while experiencing headwinds in the first half of Q4 due to shifts in the search environment, our operational plans have seen measured success with signup metrics improving into Q1 2026."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:23:26",
+                                    "text": "ARPA of $15.55 is flat year over year."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:23:33",
+                                    "text": "Churn of 3.5% is down sequentially and year over year by approximately 21 basis points and 8 basis points, respectively."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:23:48",
+                                    "text": "Full year SOHO results."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:23:51",
+                                    "text": "As a reminder, our SOHO revenue decline is a deliberate choice that we made several quarters ago as we pivoted this revenue channel to a strategic cash engine."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:24:06",
+                                    "text": "Full-year SOHO revenue of $127 million is down $14.3 million or approximately 10% versus prior year which is in line with our original 2025 guidance range in February 2025 of a negative 11.5% to a negative 7.5%."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:24:32",
+                                    "text": "SOHO ARPA of $15.58 is up from $15.39 with full-year customer churn of 3.64% versus 3.56% in the prior period."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:24:53",
+                                    "text": "Moving to Q4 consolidated results."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:24:57",
+                                    "text": "Revenue of $87.1 million is the third consecutive quarter of consolidated year-over-year growth, an increase of $0.1 million or 0.1% over Q4 2024."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:25:17",
+                                    "text": "Adjusted EBITDA of $45.2 million versus $44.4 million in Q4 2024 delivered a solid 51.9% EBITDA margin and performed ahead of expectations."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:25:37",
+                                    "text": "Adjusted net income of $27.3 million is an increase of $3.1 million or 12.7% over the prior year, primarily driven by adjusted EBITDA, net interest expense, and depreciation and amortization."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:25:59",
+                                    "text": "Adjusted EPS of $1.41 is favorable to the prior year by 13.7% or $0.17 driven by the items I mentioned."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:26:12",
+                                    "text": "The Q4 2025 non-GAAP tax rate and share count were approximately 19.5% and approximately 19.4 million shares."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:26:30",
+                                    "text": "Moving to 2025, full-year consolidated results."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:26:36",
+                                    "text": "Full-year 2025 revenue of $349.7 million is essentially flat year over year near our midpoint of the 2025 full-year guidance range."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:26:50",
+                                    "text": "Full-year 2025 adjusted EBITDA of $186.9 million delivers a solid 52.4% adjusted EBITDA margin above our original 2025 full-year guidance range."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:27:10",
+                                    "text": "Adjusted net income of $109.4 million was $3.8 million or 3.6% favorable versus the prior year comparable period, driven primarily by operational performance and efficient capital management."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:27:30",
+                                    "text": "Adjusted EPS grew to $5.62 up 3.1% or $0.17 from the prior year, primarily due to the items I mentioned."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:27:44",
+                                    "text": "This result exceeded our initial high-end guidance range and was close to the high-end of the revised guidance range provided on our Q2 core."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:27:58",
+                                    "text": "The 2025 non-GAAP tax rate and share count was approximately 21% and approximately 19.4 million shares."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:28:11",
+                                    "text": "Moving to our cash and our capital allocation strategy."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:28:16",
+                                    "text": "Free cash flow."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:28:18",
+                                    "text": "We ended 2025 with $106 million in free cash flow, an increase of $18 million or approximately 20% versus 2024 on strong cash flow from operating initiatives."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:28:35",
+                                    "text": "CapEx ended at $30 million, a decrease of approximately $3 million or 10% versus the prior year."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:28:45",
+                                    "text": "Debt and equity."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:28:47",
+                                    "text": "Q4 2025, we fully retired our 6% bonds due October 2026 at par."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:28:56",
+                                    "text": "Our current debt balance of $562 million consists of 6.5 notes of $348 million; delayed-draw term loan, $150 million; revolver $64 million."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:29:14",
+                                    "text": "At December 31, 2025, we met our total debt to EBITDA ratio 3 times with a net debt to EBITDA 2.6 times."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:29:28",
+                                    "text": "Equity."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:29:29",
+                                    "text": "Q4 2025, we repurchased 344,000 shares for $8 million."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:29:37",
+                                    "text": "For year 2025, we repurchased 1 million shares for $23 million and program to date, we have repurchased approximately 2.2 million shares for $57 million."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:29:53",
+                                    "text": "Cash and cash equivalents."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:29:55",
+                                    "text": "We end the fiscal 2025 with $75 million in cash, which is sufficient to fund our operations and capital allocation strategies."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:30:08",
+                                    "text": "Now on to 2026 guidance."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:30:12",
+                                    "text": "Our full-your guidance as follows."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:30:15",
+                                    "text": "Revenue between $350 million and $364 million with $357 million at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:30:26",
+                                    "text": "Adjusted EBITDA $182 million and $193 million with $187.5 million at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:30:39",
+                                    "text": "Adjusted EPS between $5.55 to $5.95 with $5.75 at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:30:52",
+                                    "text": "Full-year estimated share count and income tax rate are approximately 19.1 million shares and 19.7% to 21.7% with 20.7% at the midpoint for our tax rate."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:31:12",
+                                    "text": "For our fiscal quarter of '26, we are also providing guidance as follows."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:31:18",
+                                    "text": "Revenue between $85.4 million at $89.4 million with $87.4 million at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:31:30",
+                                    "text": "Adjusted EBITDA $43.8 million between $46.8 million with midpoint of $45.3 million."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:31:42",
+                                    "text": "Adjusted EPS between $1.36 to $1.46 with $1.41 at midpoint."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:31:52",
+                                    "text": "Q1 2026 estimated share count and income tax rate are approximately 19 million shares and 19.7% to 21.7% with 20.7% at the midpoint respectfully."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:32:09",
+                                    "text": "That concludes my formal comments."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:32:12",
+                                    "text": "Now I'd like to turn the call back to Scott."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:32:15",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottturicchi",
+                            "segments": [
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:32:16",
+                                    "text": "Thank you, Jim."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:32:17",
+                                    "text": "Before taking questions, I want to draw your attention to an 8-K that we filed last night."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:32:21",
+                                    "text": "As noted, our CFO, Jim Malone, will be retiring this year."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:32:25",
+                                    "text": "He will stay on as CFO through the end of Q1 and then will transition to becoming a special advisor to me through the balance of the year."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:32:33",
+                                    "text": "I want to publicly thank Jim for his more than four years of Consensus."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:32:37",
+                                    "text": "He is ending on a high note, and we will miss him."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:32:40",
+                                    "text": "As I noted in my opening remarks, we were leanly staffed in late 2021."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:32:45",
+                                    "text": "Jim came in and built a stellar finance and accounting department, culminating in the earliest investor call in 10-K filing in the company's history."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:32:53",
+                                    "text": "More importantly, he developed his successors internally such that upon him stepping down as CFO, the Board has approved effective April 1 for Adam Varon, our current SVP of Finance, to succeed Jim as CFO and Karel Krulich, our current SVP of Accounting, to become our Chief Accounting Officer."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:33:13",
+                                    "text": "Adam has 14 years with the business and Karel is approaching 4 years."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:33:17",
+                                    "text": "I look forward to working with both of them and their respective teams."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:33:21",
+                                    "text": "We will now take questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:33:23",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:33:23",
+                                    "text": "David Larsen, BTIG."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidlarsen",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:33:24",
+                                    "text": "Hey, congratulations on the good quarter and the continued growth in total revenue and corporate revenue."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:33:30",
+                                    "text": "Can you talk about the demand environment that you're seeing."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:33:33",
+                                    "text": "There's some concern around the Big, Beautiful Bill Act, potential declines in exchange enrollment, potential declines in Medicaid enrollment."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:34:24",
+                                    "text": "Is that putting pressure on hospitals' budgets or not?"
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:34:28",
+                                    "text": "And just sort of as an anecdotal point, maybe you should sort of comment on the success of the VA, please."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:34:34",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnnyhecker",
+                            "segments": [
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:34:38",
+                                    "text": "Yeah, good morning."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:34:40",
+                                    "text": "Thanks, David."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:34:41",
+                                    "text": "Good questions, really appreciate it."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:34:44",
+                                    "text": "So on the OBBBA and the Medicaid cuts, what we're seeing right now is hospitals have figured it out."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:34:55",
+                                    "text": "We hear from our customers, they usually budget in the last calendar quarter of the year."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:35:03",
+                                    "text": "They went into a little bit of halt mode and just monitoring what was happening and figuring that out with their budgets."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:35:14",
+                                    "text": "Obviously, we talked about it in the past focusing more on OpEx than CapEx managing their cash, so they're interested in moving into services like ours."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:35:29",
+                                    "text": "It took them a while to work through that process and we're seeing now increasing engagement from that customer group, which is very encouraging and we're very excited about."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:35:42",
+                                    "text": "On the VA, yeah, we -- I said it on the call we had a good year."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:35:50",
+                                    "text": "We exceeded the $5 million that we have projected for the year in 2025 and we're expecting probably north of $9 million or around $9 million of revenue in 2026, so that is a significant growth for just a single account."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:36:11",
+                                    "text": "We're continuing the roll out successfully."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:36:14",
+                                    "text": "We're seeing increased adoption within the sites that we have rolled out and we still have runway within that customer."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:36:22",
+                                    "text": "So obviously that runway is built into our 2026 projection but it's a really encouraging progress with that customer."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:36:33",
+                                    "text": "Beyond the VA, we're engaged with other government agencies and interestingly also non-government organizations that are mandated to use a FedRAMP or sometimes even a FedRAMP high solution now since one is available on the market."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:36:51",
+                                    "text": "So it's very encouraging what we're seeing in the public sector and with that eFax or ECFax for government product."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidlarsen",
+                            "segments": [
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:37:03",
+                                    "text": "And then -- thank you."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:37:05",
+                                    "text": "That's very helpful."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:37:06",
+                                    "text": "And then it's my understanding that Clarity and Harmony, they use AI that can actually be very effective in the billing and AR process within the revenue cycle for facilities."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:37:21",
+                                    "text": "Just any color there in terms of your use of AI and I mean the hospitals' view the purchase of your product as a way to accelerate cash collections or is it more of a CapEx purchase."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnnyhecker",
+                            "segments": [
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:37:39",
+                                    "text": "So on the -- that's a good question."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:37:41",
+                                    "text": "On the hospital side we see it being used primarily or more on the referral side."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:37:49",
+                                    "text": "So we're very focused on specific use cases in that cases referrals and orders that for inbound tax traffic but also scan referrals and those kind of things, just getting sorting through those documents, so the first step is indexing and then secondly is processing those at a higher pace, so that is helping them cutting down on that administrative burden and on that administrative labor, so that's what I meant by tackling a labor problem is that they're actually freeing up headcount that they so desperately need on the clinical side by you know by using these tools to help on the administrative side and that's what they're really focused."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:38:36",
+                                    "text": "On the rev cycle side we see it for example for, Medicaid claims management, those kind of things where we're more in the prior authorization space to meet those CMS requirements of turning around prior authorizations within 72 hours, the ones that do come in by fax are completely unstructured, right, so you need to pull out data points and accelerate that processing and AI helps to extract those important data points."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidlarsen",
+                            "segments": [
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:39:10",
+                                    "text": "Just one last quick one before I hop back"
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:39:13",
+                                    "text": "(multiple speakers)"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnnyhecker",
+                            "segments": [
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:39:13",
+                                    "text": "Yeah, go ahead"
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:39:15",
+                                    "text": "--"
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:39:15",
+                                    "text": "No, I was just going to say you addressed the Harmony product suite, right?"
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:39:20",
+                                    "text": "So with Clarity extracting the data we still need to translate it into a data format and deliver it on a protocol that the customer requires, so it needs to integrate with their EHR system or with the rev cycle management system whatever they need, so they need a fire message or a H07 you know format, so that's where the Harmony with -- where the platform you know thought comes in where we transfer that structured data -- that unstructured data into a structured data piece but then deliver it in the exact format that the customer requires."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidlarsen",
+                            "segments": [
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:39:56",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:39:56",
+                                    "text": "Thank you very much."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:39:57",
+                                    "text": "And then three years from now, what percentage of revenue would you expect to be corporate?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottturicchi",
+                            "segments": [
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:40:01",
+                                    "text": "It's a good question."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:40:08",
+                                    "text": "Yeah, and part of that goes to not only the growth of corporate over the next three years, which, as you can tell from all of our remarks, we're very bullish about those trends and they're breaking through double-digit growth, but obviously it introduces the question of where so will be, but I would say if we're at almost two-thirds, one-third today in favor of corporate, you're probably going to be around 75%, 25% in within the three-year time frame."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:40:40",
+                                    "text": "And that would be premised in part on breaking through the 10% for corporate growth and then pulling in that minus 10% on SOHO but that should be roughly the mix about three years out."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidlarsen",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:40:55",
+                                    "text": "Hey, thanks very much."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:40:55",
+                                    "text": "Congrats on a good quarter."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:40:56",
+                                    "text": "I'll hop back in the queue."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:41:02",
+                                    "text": "Gene Mannheimer, Freedom Capital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "genemannheimer",
+                            "segments": [
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:41:10",
+                                    "text": "Jim, we'll miss you and Adam, congrats on the promotion."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:41:18",
+                                    "text": "Good results."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:41:19",
+                                    "text": "I wanted to just dig in a little bit more to Clarity."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:41:24",
+                                    "text": "You indicated you have line of sight in the multi-millions in revenue this year."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:41:30",
+                                    "text": "What are the kind of the underlying demand dynamics that is driving that interest from the market and who's the competition that you face there."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:41:42",
+                                    "text": "And then my follow-up question would be just on the guidance range for 2026."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:41:48",
+                                    "text": "It looks a little wide and I'm just wondering if that's correct or did you provide a similar range for your initial 2025 view a year ago?"
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:41:59",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:42:00",
+                                    "text": "What are the variables between the low and the high end of that range?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottturicchi",
+                            "segments": [
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:42:03",
+                                    "text": "Well, I'll let Johnny to joint start with the operational question and Clarity, and then I'll jump in and talk about the guidance and the construction of it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnnyhecker",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:42:15",
+                                    "text": "Yeah, so go ahead."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:42:15",
+                                    "text": "So maybe give you a little bit of background on Clarity, as you can imagine what you hear about all of the AI projects and other verticals as well is I think the first couple of years was everybody was like trying things out and was going very broad and what we have filtered out for ourselves and you know where we see most demand it's really in that first what I mentioned on the last question, first really on the indexing on document classification and then trying to get as much value out of the solution as you possibly can and with the referral management and the order management that I indicated or talked about you really have two value drivers."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:43:07",
+                                    "text": "On the one hand you can manage that administrative burden and some of these imaging centers or radiology centers or if you think about other verticals that are or subverticals that are high or very reliant on referrals like infusion management or those kind of things, they have like dozens of people sitting there sometimes just keying in data."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:43:33",
+                                    "text": "So that's a cost driver on the one hand where they can -- where that drives demand where they can reduce the cost."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:43:43",
+                                    "text": "On the other hand, the acceleration of processing those referrals faster really drives top-line for them, so you have a basically -- a double benefit driving top-line getting the referral faster."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:43:58",
+                                    "text": "One of our customers calls it the race to yes, right?"
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:44:02",
+                                    "text": "So whoever responds to a referral first will get that patient and that's what's driving the demand there and that's what we're focusing on."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:44:13",
+                                    "text": "So we're trying to move away a little bit from everybody wanting like everything to really focusing and that's what I meant with my remarks earlier when I said we have a clear go-to-market focus for 2026 for Clarity really honing in on the referral and on the prior authorization piece and as a first step and then we will add additional workflows to that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "genemannheimer",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:44:43",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:44:44",
+                                    "text": "That's a great color."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:44:44",
+                                    "text": "Thanks, Johnny."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottturicchi",
+                            "segments": [
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:44:47",
+                                    "text": "So as to the guidance, let me give everybody a little bit of the history on this and our philosophy, and it has been done consistently, Gene, for a number of years and certainly with 2025."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:45:00",
+                                    "text": "So as you can imagine, the focus for us from a financial standpoint and operational is on our budget for any upcoming fiscal year in this case 2026."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:45:11",
+                                    "text": "That budget then translates into the midpoint of our guidance of both revenue adjusted EBITDA and non-GAAP EPS, and this is important because those are also the numbers that are used as it relates to the various compensation programs for our employees."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:45:27",
+                                    "text": "So some have certain bonus participations based on a combination of revenue and EBITDA."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:45:33",
+                                    "text": "In other cases, it's revenue and adjusted non-GAAP net income."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:45:38",
+                                    "text": "So those are all consistent at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:45:41",
+                                    "text": "Then what we do is a while ago we came up with what I'll call an extrapolation on the top-line of about 2%, so I'll give you based on the current level of revenue about a $7-million range on either side and those are just to account for all the known unknowns or unknown unknowns if you will."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:46:04",
+                                    "text": "Things that could change in the economy, not catastrophic changes where you would go from, say, a stable economy to a great financial crisis, but what I call moderating either headwinds or tailwinds in the economy."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:46:17",
+                                    "text": "There's obviously a number of variables that go into generating the top-line."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:46:21",
+                                    "text": "There's going to be some volatility and variability around it."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:46:25",
+                                    "text": "The thesis is that our midpoint, which is the budget, when you combine that with the extrapolation should accommodate most of those current unknowns."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:46:38",
+                                    "text": "Now obviously if they accumulate in one direction or another, the range may not be sufficient."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:46:43",
+                                    "text": "So that's where we start."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:46:44",
+                                    "text": "That's the philosophy on the range of revenues."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:46:46",
+                                    "text": "And then from there we bleed down and we look obviously most importantly at the margin at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:46:52",
+                                    "text": "And then we say, well, if you're going to have a little less revenue, you're probably going to have a little less margin even operationally you may make some adjustments during the year to mitigate some of your costs given less revenue."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:47:05",
+                                    "text": "Conversely, on the upside, you'll probably flow through a little bit more than at the midpoint, but you'll also introduce the question of additional reinvestment."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:47:14",
+                                    "text": "And then from there the things below the line are I'd say relatively fixed independent of revenues, so our depreciation and amortization is really not going to be a function of where we are in the revenue range."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:47:29",
+                                    "text": "The way we budget our interest expense and interest income is we look at the debt outstanding at the end of the year."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:47:37",
+                                    "text": "So in this case $562 million."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:47:40",
+                                    "text": "We have the credit facility portion versus the high yield notes."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:47:44",
+                                    "text": "The high yield notes are fixed at 6.5%."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:47:46",
+                                    "text": "The credit facilities float, but we generally getting into a mode where we're locking in the SOFR for six months."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:47:54",
+                                    "text": "So that's known, and we assume no debt retirement during the year or equity repurchases, and then we just take our estimated free cash flow and we let it accumulate and we assume that gets reinvested at money market fund rates now and then of course you have a share account that gets you to the bottom line."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:48:14",
+                                    "text": "Now what'll happen obviously during the course of the year, something I mentioned in my opening remarks and it's also responsive to a question that we've received via email, is we will take that cash and there may be better uses for it."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:48:28",
+                                    "text": "Obviously marginally better returns would come from retiring debt."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:48:34",
+                                    "text": "In our judgment, more material returns come from retiring equity given the free cash flow yield, which today, the spot free cash flow of $106 million against our equity is about 25% free cash flow yield whereas when we retire debt we're retiring at either under 6% or at most at 6.5% if we can get those high yield notes at par."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:48:57",
+                                    "text": "So that's what will practically happen as we flow through the year, as I mentioned in the opening remarks given where the stock price is, we have a strong bias towards shifting our cash flow allocations more in the favor of equity repurchases versus debt retirement."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:49:14",
+                                    "text": "Having said that, if we look out over the next 2.5 years to the ultimate maturity, the 6.5% notice, it is our goal to bring the total debt of $562 million down, and that's kind of a question mark."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:49:30",
+                                    "text": "My sense is right now and of course these are fluid conversations based on market conditions, not only today but in the future we probably want to bring that debt down over time to around $500 million."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:49:44",
+                                    "text": "There may be an argument for going lower and that's something that we'll be exploring over the course of this year because as I mentioned given the uncallable nature of the 6.5% notes until October and then at a premium it's unlikely we do any refinancing this year."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:50:01",
+                                    "text": "It's possible but unlikely."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:50:03",
+                                    "text": "So these are probably [27] events, but obviously we're going to keep our pulse on the market and certainly to get that, actually right now."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:50:13",
+                                    "text": "So I know that was more than you asked in the question, but I would give everyone a flavor of how we go from the top line to the bottom line."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:50:27",
+                                    "text": "Ian Zaffino, Oppenheimer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "isaacsellhausen",
+                            "segments": [
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:50:33",
+                                    "text": "This is Isaac Sellhausen on for Ian."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:50:37",
+                                    "text": "Just one on the corporate channel."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:50:39",
+                                    "text": "Could you discuss your expectations for ARPA this year?"
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:50:43",
+                                    "text": "Do you believe the facts protect will continue to have a dilutive impact on ARPA or any offsets on that for the year?"
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:50:54",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnnyhecker",
+                            "segments": [
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:51:00",
+                                    "text": "I mentioned it on the call."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:51:02",
+                                    "text": "I think we're looking at ARPA a little bit (technical difficulty) by now, right, because we have so much traffic and so much volume coming in on the eFax Protect that it really biases that ARPA downwards modestly, and then if we look at the non-eFax Protect cohort, we see that ARPA grow."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:51:22",
+                                    "text": "So I think as we drive more and more eFax Protect customers into our customer base, and we're successful with that program and we expect it to continue to grow, we will see a little bit downward pressure on that corporate ARPA (multiple speakers) the aggregate corporate (multiple speakers) the aggregate, yeah, exactly."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:51:42",
+                                    "text": "The question is if that's really still the right metric to measure that business, we're focusing more and more on the revenue retention rate which I think is the stronger indicator for how that business develops."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "isaacsellhausen",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:52:01",
+                                    "text": "Okay, understood."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:52:02",
+                                    "text": "And then just a quick follow-up just on margins."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:52:05",
+                                    "text": "I know you got it to the EBITDA margin."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:52:07",
+                                    "text": "If you could provide any color on gross margin expectations."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:52:12",
+                                    "text": "I know you talked a little bit about modest cost increases and repair marks but any additional details on that would be great."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottturicchi",
+                            "segments": [
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:52:19",
+                                    "text": "Yeah, I'd say most of our cost increases are in OpEx, not up there in COGS."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:52:25",
+                                    "text": "So we have on a non-GAAP basis pretty stable margins right around 80%, and there's -- I have no reason to believe those will not continue, so we expect it to be in the 80% range this year and going forward."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:52:38",
+                                    "text": "Remember, most of our cost structure, the largest single piece is people and most of the people are expense down below."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:52:46",
+                                    "text": "They're not in COGS, they're in OpEx."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:52:48",
+                                    "text": "And so that's where we have the increased salaries that I mentioned, not only for the core employee base in terms of raises year over year, but also as we add incremental people, they're coming in at the OpEx because they're in Johnny's group, which is, all flavors of go-to-market and our, Jeff Sullivan, our CTO, in his product and engineering group."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:53:21",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:53:21",
+                                    "text": "There were no other questions at this time."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:53:23",
+                                    "text": "I would now like to hand the call back to Scott Turicchi for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottturicchi",
+                            "segments": [
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:53:27",
+                                    "text": "Great, thank you, Paul."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:53:28",
+                                    "text": "Thanks, everyone, for getting up early depending on where you are in the country to listen to our Q4 earnings call."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:53:35",
+                                    "text": "We will return to the normal time slot when we report Q1 in May."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:53:41",
+                                    "text": "This was unusual as we announced we are at the BTIG Conference, so to accommodate their schedule, we did the release last night and did the call early this morning."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:53:52",
+                                    "text": "This is unusual for us, but we appreciate you attending and asking questions this morning."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:53:57",
+                                    "text": "Of course we're available not only at the conference over the next couple of days, but we'll be available for Q&A."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:54:04",
+                                    "text": "You can reach out to us and then there'll probably be one or two conferences over the next several months that we'll attend and we'll put out press releases alerting you to those."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:54:13",
+                                    "text": "Our next regularly scheduled call will be sometime in May to discuss Q1 results."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:54:18",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:54:21",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:54:22",
+                                    "text": "This does conclude today's conference."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:54:23",
+                                    "text": "You may disconnect at this time."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:54:26",
+                                    "text": "Thank you for your participation and have a wonderful day."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

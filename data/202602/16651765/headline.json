@@ -1,0 +1,71 @@
+{
+    "EventId": 16651765,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Endava PLC Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-19T17:24:20.830000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Endava PLC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DAVA.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8444812736",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B047CADD-62DF-4670-816E-D1CBB2F5F09B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6F15ABCA-A11D-4D05-A93D-D05876A89589"
+    },
+    "Transcript": {
+        "TranscriptId": "F1A84CA4-BE40-43BA-8EAB-CBC105912F91",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

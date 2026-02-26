@@ -1,0 +1,75 @@
+{
+    "EventId": 16636426,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Procore Technologies Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T05:26:10.697000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "97A6E68E-9744-48C2-9847-88EB8E9B6A67",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Procore Technologies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PCOR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "039517",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-13T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "01AF20B8-89C1-4F99-8426-A90F7A48E5EF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T06:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7325126F-D4A4-4F1F-975F-C7829FA8E786"
+    },
+    "Transcript": {
+        "TranscriptId": "A37E01B5-E9CB-462B-BCE6-3F3189910AFC",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

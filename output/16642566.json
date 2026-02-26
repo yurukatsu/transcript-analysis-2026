@@ -1,0 +1,34 @@
+{
+    "company": "Dropbox Inc",
+    "date": "2026-02-19 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Andrew Houston (organizer)",
+            "quote": "\"Dash and Dropbox provides an AI intelligence layer directly inside our customers' everyday workflows...\"",
+            "interpretation": "Management positions generative AI primarily as a product enhancement and growth vector (AI layered into core workflow), not as a job/workforce threat."
+        },
+        {
+            "speaker": "Ross Tennenbaum (organizer)",
+            "quote": "\"AI, in particular, offers great potential to automate many manual people-intensive processes across all functions... We believe that... these initiatives will drive significant productivity gains.\"",
+            "interpretation": "Explicit internal automation framing signals potential efficiency-driven workforce implications, but he does not explicitly discuss headcount reductions or restructuring tied to AI."
+        },
+        {
+            "speaker": "Andrew Houston (organizer)",
+            "quote": "\"increasingly, we'll be shifting... to actually automating workflows and helping you get stuff done.\"",
+            "interpretation": "AI is discussed as enabling workflow automation for users/customers (opportunity framing). This could imply work substitution, but it is not stated as a jobs threat by management."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

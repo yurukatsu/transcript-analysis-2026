@@ -1,0 +1,71 @@
+{
+    "EventId": 16646395,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 CarGurus Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T06:19:34.663000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "CarGurus Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CARG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774516152",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-20T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7AC100D1-E2D1-4377-B37F-30502418044F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-20T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2C32CA15-556A-4F27-A645-2CAC46A77F74"
+    },
+    "Transcript": {
+        "TranscriptId": "93FCF724-8F60-4344-A899-605DF2D306CD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

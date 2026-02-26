@@ -1,0 +1,71 @@
+{
+    "EventId": 16617857,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Blue Owl Capital Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-19T19:07:53.150000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Blue Owl Capital Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OBDC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8777377048",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "54DAAE9D-C543-407E-BCCD-3FCDF6F3A3F6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-02-20T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5B875699-0153-4CF6-B340-E94D09F5666D"
+    },
+    "Transcript": {
+        "TranscriptId": "9CF32A79-727E-4AC5-AA38-04F1612F898E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

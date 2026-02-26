@@ -1,0 +1,29 @@
+{
+    "company": "Interactive Brokers Group Inc",
+    "date": "2026-02-10 18:50:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 1
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Thomas Peterffy (organizer)",
+            "quote": "\"...now we have AI. It can get out what you really want to get done from your not so precise description... the question moves from -- moves more and more to what you done from how to get it done.\"",
+            "interpretation": "Clear mention of AI in a broad historical/technology progression framing; no explicit job-loss, restructuring, or business-model threat language."
+        },
+        {
+            "speaker": "Thomas Peterffy (organizer)",
+            "quote": "\"...we really have to be thinking hard about how to transfer our technological advantage and focus more on products... Inventing new products is key.\"",
+            "interpretation": "Indicates a general need to adapt strategy in light of advancing tooling (including AI), but frames it as product focus rather than an existential threat or workforce reduction plan."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

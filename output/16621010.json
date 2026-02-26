@@ -1,0 +1,39 @@
+{
+    "company": "Trinity Capital Inc",
+    "date": "2026-02-25 17:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Kyle Brown (organizer)",
+            "quote": "I'd like to share a few thoughts that are newsworthy topics of late regarding AI and the software space.",
+            "interpretation": "Management explicitly raises AI as a relevant topic, framing it as an industry dynamic they are monitoring."
+        },
+        {
+            "speaker": "Kyle Brown (organizer)",
+            "quote": "We've been dealing with AI-driven disruption for more than three years and we've made thoughtful decisions to strategically diversify our portfolio and opportunistically invest in adjacent sectors to the AI space.",
+            "interpretation": "AI is described as a disruptive force in software markets, but the company positions itself as adapting via portfolio strategy rather than treating it as an existential threat."
+        },
+        {
+            "speaker": "Kyle Brown (organizer)",
+            "quote": "We're investing in the picks and shovels that power the entire ecosystem... data centers, GPUs, CPUs, and power generation equipment.",
+            "interpretation": "AI is framed as an opportunity for investment activity (infrastructure/enablement), indicating a proactive, opportunity-oriented response."
+        },
+        {
+            "speaker": "Michael Testa (organizer)",
+            "quote": "we're keenly aware of that they've got to show how this AI revolution is accretive to them and not an imminent threat in underwriting.",
+            "interpretation": "AI is treated as an underwriting consideration with explicit mention of potential business-model threat to borrowers, but not tied to Trinity\u2019s own workforce/job reductions."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

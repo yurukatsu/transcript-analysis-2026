@@ -1,0 +1,64 @@
+{
+    "EventId": 16633387,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Datadog Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T18:31:07.840000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "43F048D2-040F-4A9E-BB11-4DBC0334238D",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Datadog Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DDOG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8C4AF4F2-AE7E-48D5-BB68-A44F565A1765"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FB09B8AA-5BE0-4CD7-AC3A-1A7679145B83"
+    },
+    "Transcript": {
+        "TranscriptId": "763C5F25-C2FD-4835-B075-96DA4C156D24",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

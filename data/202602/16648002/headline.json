@@ -1,0 +1,64 @@
+{
+    "EventId": 16648002,
+    "EventType": "ConferencePresentations",
+    "Name": "SEI Investments Co at UBS Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T11:45:48.130000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F88DAE7C-0BE3-4A5C-B4B3-043393A9E912",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "SEI Investments Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SEIC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FF17F53A-D0EB-44DB-B11A-18E43B309745"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "805954D3-42EC-46F9-B152-899F7BC73C09"
+    },
+    "Transcript": {
+        "TranscriptId": "84928958-715A-467A-805F-A6A4CF0835BA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

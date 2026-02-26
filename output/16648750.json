@@ -1,0 +1,44 @@
+{
+    "company": "Donnelley Financial Solutions Inc",
+    "date": "2026-02-17 14:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Daniel Leib (organizer)",
+            "quote": "Having introduced several new solutions to market, including... Active Intelligence, a suite of artificial intelligence capabilities within ActiveDisclosure designed to streamline compliance and reporting for companies.",
+            "interpretation": "Management highlights AI as a product capability intended to improve client workflows (opportunity framing rather than job-threat framing)."
+        },
+        {
+            "speaker": "Daniel Leib (organizer)",
+            "quote": "DFIN is deploying AI across both our product offerings as well as our internal operations.",
+            "interpretation": "Clear statement that AI is being adopted broadly across the business (beyond a vague mention)."
+        },
+        {
+            "speaker": "Daniel Leib (organizer)",
+            "quote": "Internally, our investments in AI enable us to modernize our business operations by applying automation and AI-driven tools... to streamline workflows, improve productivity and support profitable growth.",
+            "interpretation": "Internal-use AI is framed as productivity/efficiency; no explicit linkage to headcount reduction or workforce displacement."
+        },
+        {
+            "speaker": "Daniel Leib (organizer)",
+            "quote": "We will continue to aggressively manage our costs and drive operational efficiencies, part of which will be enabled by the increased adoption of artificial intelligence productivity tools.",
+            "interpretation": "Suggests AI-enabled efficiency as part of cost management, but remains implicit on job impacts (no explicit layoffs/restructuring language)."
+        },
+        {
+            "speaker": "Daniel Leib (organizer)",
+            "quote": "we never use client data to train large language models",
+            "interpretation": "Shows management is addressing AI governance/security considerations, indicating a structured approach to deploying AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

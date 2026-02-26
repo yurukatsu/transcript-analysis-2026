@@ -1,0 +1,71 @@
+{
+    "EventId": 16653219,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Sphere Entertainment Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T20:50:01.450000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Sphere Entertainment Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SPHR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8888003155",
+        "Password": "8089430",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F484A66D-18C3-4A83-A4AE-C4DE5238E94A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7A0C3B72-BFB9-48F5-B619-EAE14BC9A265"
+    },
+    "Transcript": {
+        "TranscriptId": "44D4860E-D8C0-47B8-9F78-68F34B386711",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

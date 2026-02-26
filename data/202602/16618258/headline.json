@@ -1,0 +1,64 @@
+{
+    "EventId": 16618258,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Applovin Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T02:40:41.320000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "9B13E6BC-D8E0-41CD-BDDE-8FBDB676C587",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Applovin Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "APP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6B633FAB-0709-4B71-9C26-C6FCD55B035E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T22:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6A438B9F-0C83-4492-9D6E-D1E23D4955FA"
+    },
+    "Transcript": {
+        "TranscriptId": "B12C838C-B1B8-49B4-98F1-6C9576E9D589",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

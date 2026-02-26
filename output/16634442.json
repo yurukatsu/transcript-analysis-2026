@@ -1,0 +1,44 @@
+{
+    "company": "Tenable Holdings Inc",
+    "date": "2026-02-04 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Stephen Vintz (organizer)",
+            "quote": "AI is showing up in nearly every customer conversation.",
+            "interpretation": "Management highlights AI as a pervasive market driver affecting customer demand; not framed as a jobs threat."
+        },
+        {
+            "speaker": "Stephen Vintz (organizer)",
+            "quote": "And with emerging capabilities, we are positioning our solutions to turn that insight into action by automating the manual repetitive tasks that slow teams down, enabling faster and more efficient remediation.",
+            "interpretation": "Signals automation/productivity benefits; implies efficiency but does not explicitly tie to headcount reductions."
+        },
+        {
+            "speaker": "Matthew Brown (organizer)",
+            "quote": "At the end of Q4, we began an effort to realign departments across the company, stripping out redundant roles and reinvesting into innovation in the Tenable One platform and AI security.",
+            "interpretation": "Explicit restructuring/headcount-related action, but framed as reinvestment toward AI security innovation rather than AI eliminating jobs."
+        },
+        {
+            "speaker": "Stephen Vintz (organizer)",
+            "quote": "First and foremost, let me say that AI is a massive opportunity for us.",
+            "interpretation": "Dominant framing of generative AI/AI as a growth opportunity and product driver, not a business-model threat."
+        },
+        {
+            "speaker": "Stephen Vintz (organizer)",
+            "quote": "AI is at the center of what we're doing, it's not only going to augment human operators.",
+            "interpretation": "Directly positions AI as augmenting (not replacing) human work, reducing perceived job-threat intensity."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

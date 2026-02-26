@@ -1,0 +1,39 @@
+{
+    "company": "Planet Labs PBC",
+    "date": "2026-02-18 17:10:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Robert Cardillo",
+            "quote": "\"this is where the confluence of artificial intelligence has made all the difference\"",
+            "interpretation": "Management explicitly credits AI as an important enabler of Planet\u2019s value proposition (analytics/alerts vs. raw imagery), framing AI primarily as a business/product opportunity."
+        },
+        {
+            "speaker": "Robert Cardillo",
+            "quote": "\"Planet's daily scan is much more of a machine-first proposition... let the machine answer three questions... what, where and when... you can save your human analysts... for two much more difficult questions, which are why and what's next.\"",
+            "interpretation": "Clear signal that AI/automation changes work allocation (machines handle baseline exploitation; humans move to higher-order analysis). Implies efficiency/role redesign, but not framed as job loss."
+        },
+        {
+            "speaker": "Robert Cardillo",
+            "quote": "\"AI is accelerating everything I just described... To me, it's now elevating the human\"",
+            "interpretation": "Directly downplays job-threat framing; positions AI as augmenting humans rather than replacing them."
+        },
+        {
+            "speaker": "Robert Cardillo",
+            "quote": "\"they are now doing the same thing with what they call multimodal models... consuming pixels as well\"",
+            "interpretation": "Shows ongoing AI capability expansion into Planet\u2019s core data modality (imagery), indicating a meaningful\u2014though not described as fully mature\u2014product/tech direction."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

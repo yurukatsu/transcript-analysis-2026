@@ -1,0 +1,60 @@
+{
+    "EventId": 16649704,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 TrueBlue Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-19T12:50:15.787000",
+    "Duration": {
+        "StartDateTime": "2026-02-18T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-18T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "TrueBlue Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TBI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FEAD7D64-D863-44B7-B723-D40B6C8B1BE1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B102B046-6AEA-442C-9100-0A52BCB0EB92"
+    },
+    "Transcript": {
+        "TranscriptId": "F8ABCE7B-4349-4677-AF69-86D182B76296",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

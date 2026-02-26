@@ -1,0 +1,49 @@
+{
+    "company": "Reddit Inc",
+    "date": "2026-02-05 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Steven Huffman (organizer)",
+            "quote": "We're now operating in a fundamentally different Internet, one shaped by opaque algorithms, generative content and growing distrust.",
+            "interpretation": "Management explicitly frames generative content/AI as a changing external environment affecting product trust/quality, but not as a jobs/workforce threat."
+        },
+        {
+            "speaker": "Steven Huffman (organizer)",
+            "quote": "But in the age of AI, you can't easily distinguish a real person's thoughts or recommendations from a bot, that trust erodes. That's why we're actively working on ways to preserve our authenticity and conversation quality.",
+            "interpretation": "AI is treated as a platform integrity/trust risk; the response is product-focused (verification/labeling), not headcount-related."
+        },
+        {
+            "speaker": "Steven Huffman (organizer)",
+            "quote": "This begins with the launch of verified profiles... and will quickly move to bot verification and labeling next.",
+            "interpretation": "Shows an active, concrete mitigation program, indicating seriousness, but aimed at content authenticity rather than workforce displacement."
+        },
+        {
+            "speaker": "Jennifer Wong (organizer)",
+            "quote": "improving usability for advertisers and productivity of our sales force through automation... Reddit Max campaigns, our AI-powered campaign platform",
+            "interpretation": "AI is positioned as an operational/productivity enhancer (opportunity). No explicit linkage to job reductions."
+        },
+        {
+            "speaker": "Andrew Vollero (organizer)",
+            "quote": "We continue to benefit from AI in many ways without the AI costs.",
+            "interpretation": "AI is framed as a benefit to the business economics (opportunity), without any stated threat to jobs or workforce structure."
+        },
+        {
+            "speaker": "Steven Huffman (organizer)",
+            "quote": "I think we've got some interesting things about using LLMs to help triangulate users' interest... we'll be making pretty good investment into ML to improve that kind of cold start feed for new users.",
+            "interpretation": "LLMs/ML discussed as product investment to improve onboarding and retention\u2014again opportunity/product enhancement, not workforce disruption."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

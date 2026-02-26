@@ -1,0 +1,1895 @@
+{
+    "event_id": "16633735",
+    "last_edited": "2026-02-05T01:56:21",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140989019233\nEvent Name: Q4 2025 Snap Inc Earnings Call\nEvent Date: 2026-02-04T22:00:00 UTC\n\nP: Operator;;\nC: David Ometer;Snap Inc;Head of Investor Relations\nC: Evan Spiegel;Snap Inc;Chief Executive Officer, Co-Founder, Director\nC: Derek Andersen;Snap Inc;Chief Financial Officer\nP: Eric Sheridan;Goldman Sachs Group Inc;Analyst\nP: Ross Sandler;Barclays Services Corp;Analyst\nP: Richard Greenfield;LightShed Partners;Analyst\nP: Dan Salmon;New Street Research LLP;Equity Analyst\nP: Ken Gawrelski;Wells Fargo Securities LLC;Equity Analyst\nP: Justin Patterson;KeyBanc Capital Markets Inc;Analyst\nP: Benjamin Black;Deutsche Bank AG;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "davidometer": {
+                "id": "davidometer",
+                "first_name": "David",
+                "last_name": "Ometer",
+                "company_name": "Snap Inc",
+                "position": "Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "evanspiegel": {
+                "id": "evanspiegel",
+                "first_name": "Evan",
+                "last_name": "Spiegel",
+                "company_name": "Snap Inc",
+                "position": "Chief Executive Officer, Co-Founder, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "derekandersen": {
+                "id": "derekandersen",
+                "first_name": "Derek",
+                "last_name": "Andersen",
+                "company_name": "Snap Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "ericsheridan": {
+                "id": "ericsheridan",
+                "first_name": "Eric",
+                "last_name": "Sheridan",
+                "company_name": "Goldman Sachs Group Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "rosssandler": {
+                "id": "rosssandler",
+                "first_name": "Ross",
+                "last_name": "Sandler",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "richardgreenfield": {
+                "id": "richardgreenfield",
+                "first_name": "Richard",
+                "last_name": "Greenfield",
+                "company_name": "LightShed Partners",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "dansalmon": {
+                "id": "dansalmon",
+                "first_name": "Dan",
+                "last_name": "Salmon",
+                "company_name": "New Street Research LLP",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kengawrelski": {
+                "id": "kengawrelski",
+                "first_name": "Ken",
+                "last_name": "Gawrelski",
+                "company_name": "Wells Fargo Securities LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "justinpatterson": {
+                "id": "justinpatterson",
+                "first_name": "Justin",
+                "last_name": "Patterson",
+                "company_name": "KeyBanc Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "benjaminblack": {
+                "id": "benjaminblack",
+                "first_name": "Benjamin",
+                "last_name": "Black",
+                "company_name": "Deutsche Bank AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Good afternoon, everyone, and welcome to Snap Inc.'s fourth-quarter 2025 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:09",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:09",
+                                    "text": "I would now like to turn the call over to David Ometer, Head of Investor Relations."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidometer",
+                            "segments": [
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:13",
+                                    "text": "Thank you, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:15",
+                                    "text": "Welcome to Snap's fourth-quarter 2025 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:20",
+                                    "text": "With us today are Evan Spiegel, Chief Executive Officer and Co-Founder; and Derek Andersen, Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:28",
+                                    "text": "Please refer to our Investor Relations website at investor.snap.com to find today's press release, earnings slides and investor letter."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:36",
+                                    "text": "This conference call includes forward-looking statements, which are based on our assumptions as of today."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:41",
+                                    "text": "Actual results may differ materially from those expressed in these forward-looking statements, and we make no obligation to update our disclosures."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:49",
+                                    "text": "For more information about factors that may cause actual results to differ materially from these forward-looking statements, please refer to the press release we issued today as well as risks described in our most recent Form 10-K or Form 10-Q particularly in the section titled Risk Factors."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:06",
+                                    "text": "Today's call will include both GAAP and non-GAAP measures."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:09",
+                                    "text": "Reconciliations between the two can be found in today's press release."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:14",
+                                    "text": "Please note that when we discuss all of our expense figures, they will exclude stock-based compensation and related payroll taxes as well as depreciation and amortization and certain other items."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:25",
+                                    "text": "Please refer to our filings with the SEC to understand how we calculate any of the metrics discussed on today's call."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:31",
+                                    "text": "With that, I'd like to turn the call over to Evan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "evanspiegel",
+                            "segments": [
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:36",
+                                    "text": "Hi, everyone, and welcome to our call."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:38",
+                                    "text": "Last fall, we embarked on a new chapter for our company with the (technical difficulty) by our business."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:01:45",
+                                    "text": "At that time, we laid out our plans to accelerate and diversify our revenue growth, pivot our business towards more profitable growth and deliver on the commercial launch of Specs in 2026."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:01:55",
+                                    "text": "The impacts of the strategic direction began to manifest in the operating results of our business in Q4, and we are excited to build on this momentum in the year ahead."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:04",
+                                    "text": "Over the last 3 years, we have grown monthly active users by more than 150 million, reaching 946 million in the most recent quarter and bringing us within striking distance of our goal to reach 1 billion global monthly active users."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:17",
+                                    "text": "We have already achieved immense reach and depth of engagement in many of the world's most attractive advertising geographies, and we believe this affords us a significant opportunity to grow our top line and expand average revenue per user over time."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:30",
+                                    "text": "Growing our community in these prosperous geographies remains a priority, and we remain committed to our long-term goal of reaching 1 billion monthly active users, but going forward, we will seek to strike a better balance between the pace of community growth and the rate of top line growth in order to pivot our business to more profitable growth."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:46",
+                                    "text": "For the advertising business, our focus will be on three core initiatives."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:49",
+                                    "text": "The first is fostering direct connections between brands and Snapchatters by leveraging our core product capabilities across Snapchat."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:02:56",
+                                    "text": "The second will be making it easier and more performant for advertisers to connect with Snapchatters by leveraging AI tooling and capabilities end-to-end through our ad platform, including creative development, campaign setup and performance optimization."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:08",
+                                    "text": "Finally, we plan to grow our advertiser base by scaling and optimizing our go-to-market operations that support the success of small- and medium-sized businesses."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:16",
+                                    "text": "Ultimately, we will grade the performance of our advertising business based on the rate of growth in advertising revenue with a focus on gaining share over time."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:24",
+                                    "text": "The other revenue portion of our business has become an outside source of growth and is playing a critical role in diversifying our top line."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:31",
+                                    "text": "In the year ahead, we will focus on growing existing subscription offers, including Snapchat+ and Memory Storage Plans, while innovating to bring compelling new offers to our platform."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:39",
+                                    "text": "This momentum is already materializing with subscribers growing 71% year-over-year to reach 24 million in Q4."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:46",
+                                    "text": "In the year ahead, growth in subscribers will be a critical input metric to track our progress, and we will ultimately grade our performance based on the growth of the annualized run rate for other revenue."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:56",
+                                    "text": "We are focusing on three significant catalysts for gross margin expansion to drive profitable growth."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:01",
+                                    "text": "First, with community growth focused on monetizable markets, and with our cost to serve increasingly calibrated to the monetization potential of each market, we expect that our infrastructure costs will pivot from being a source of gross margin pressure to become a margin accretive investment."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:15",
+                                    "text": "Second, as more of our ad revenue is derived from higher-margin placements such as Sponsored Snaps and Promoted Places, we expect advertising margins to improve."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:24",
+                                    "text": "Third, we expect that the growing scale of our subscription business, which is built on a foundation of existing engagement and infrastructure investment will become increasingly accretive to overall gross margins."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:34",
+                                    "text": "In the Crucible Moment letter shared last fall, we set a near-term goal to achieve 60% gross margins."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:40",
+                                    "text": "We have already made meaningful progress toward that goal by achieving a 59% gross margin in Q4, and we believe there is a clear path to exceed this goal in 2026."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:50",
+                                    "text": "We are excited about our plans to accelerate top line growth, diversify our revenue streams and build a more financially efficient business in the year ahead."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:57",
+                                    "text": "Ultimately, we will grade our performance on our progress toward achieving meaningful net income profitability over the medium term."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:03",
+                                    "text": "Importantly, we believe we can deliver on this profitable growth path as we continue to invest in the future of augmented reality and support the consumer launch of specs later this year."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:12",
+                                    "text": "For our community, we are focused on strengthening engagement in the world's most developed advertising geographies by building experiences across Snapchat that spark conversations and deepen relationships between Snapchatters."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:22",
+                                    "text": "The connections between friends and family are what unify our camera, messaging, Snap Map and content experiences and enable our platform to enrich the lives of Snapchatters around the world."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:31",
+                                    "text": "By prioritizing features that encourage creativity, discovery and interaction across these surfaces, we aim to increase the relevance and durability of engagement in ways that support long-term community growth and monetization."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:43",
+                                    "text": "Our camera remains central to have Snapchatters communicate and express themselves and it is often the starting point for conversations on Snapchat."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:50",
+                                    "text": "We're enhancing our camera with AI-powered capabilities that make creation more intuitive, dynamic and social."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:55",
+                                    "text": "Recent breakthroughs in our proprietary models allow us to deliver high-quality generative AI camera experiences efficiently at scale by running our models on device."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:04",
+                                    "text": "AI-driven lenses represent a meaningful evolution from traditional lenses, shifting the experience from applying a fixed set of visual overlays to creating images and scenes dynamically through generative AI."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:15",
+                                    "text": "Snapchatters can now prompt, explore and co-create personalized content in real time, and this shift is already resonating with our community."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:22",
+                                    "text": "More than 700 million Snapchatters have engaged with generative AI Lenses more than 17 billion times, often discovering and sharing these lenses through conversations with friends and family."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:32",
+                                    "text": "Our Imagine Lens launched in September has already been engaged with nearly 2 billion times, highlighting strong early traction and repeat usage."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:39",
+                                    "text": "This momentum is supported by a global creator and developer ecosystem that is unmatched in scale."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:44",
+                                    "text": "More than 450,000 creators from nearly every country have built over 5 million Lenses using our industry-leading AR and AI tools, helping ensure that camera experiences remain fresh, relevant and closely aligned with how our community builds relationships."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:59",
+                                    "text": "Sharing Snaps with friends and family remains the foundation of Snapchat and a core driver of engagement, retention and long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:06",
+                                    "text": "Our platform is designed around visual communication that enables frequent interactions and helps our community maintain close relationships over time."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:14",
+                                    "text": "We continue to see strong momentum in direct communication between friends and family with messaging behaviors reflecting the durability of Snapchat's core value proposition."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:22",
+                                    "text": "For example, average daily messages sent increased 5% year-over-year, and the number of bidirectional communicators increased 5% year-over-year in Q4."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:30",
+                                    "text": "We are investing in product experiences that make it easier to start conversations, sustain them over time and introduce new ways for friends and family to interact."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:38",
+                                    "text": "For example, in Q4, we began testing Topic Chats, a new feature that allows Snapchatters to participate in public conversations around trending topics and events, discover shared interest and explore what's happening visually across our community."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:07:51",
+                                    "text": "We also began rolling out new 2-player term-based games designed to create playful, low friction ways for friends and family to connect such as 2 Player Mini Golf and Magic Jump."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:01",
+                                    "text": "In Q4, these experiences contributed to more than 200 million Snapchatters playing games every month on average, representing an increase of 90% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:11",
+                                    "text": "The Snap Map has become an increasingly important driver of engagement by helping Snapchatters stay connected to friends, local communities and places in the real world."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:19",
+                                    "text": "Snapchatters use the Snap Map to see where friends are spending time, discover what is happening nearby and engage with local businesses and events."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:26",
+                                    "text": "Monthly active Snap Map users reached $435 million in Q4, up 6% year-over-year, creating natural opportunities for both organic engagement and monetization through ad placements such as promoted places."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:39",
+                                    "text": "We have built a differentiated content platform powered by authentic content that is native to Snapchat and that reinforces human connection through content sharing as a conversation starter."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:48",
+                                    "text": "Our systems increasingly surface timely, relevant content by identifying emerging trends and original formats across Spotlight and Stories and matching them to the right audiences."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:58",
+                                    "text": "In Q4, enhancements to our ranking and trend detection models contributed to improved content freshness and engagement."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:04",
+                                    "text": "For example, the number of Spotlight reposts and shares increased 69% year-over-year in the US reflecting our ability to surface timely content at scale."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:13",
+                                    "text": "In addition, Snapchat continues to be a platform where both established and emerging creators can grow an audience and build a sustainable business."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:20",
+                                    "text": "For example, Randa Adami, a nail designer and travel creator, grew her follower base by more than 20 times over the last 6 months by consistently posting the Spotlight and leveraging engagement tools such as Q&A and Spotlight comments to strengthen connections with our viewers."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:35",
+                                    "text": "As we continue to innovate across these services, we are seeing the impact of better calibrating our investments in community growth and cost to serve with the long-term monetization potential of each market."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:45",
+                                    "text": "In Q4, global monthly active users increased by 3 million quarter-over-quarter to 946 million, while global daily active users declined by 3 million quarter-over-quarter to 474 million."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:57",
+                                    "text": "The decline in global DAU in Q4 reflects in part our decision to substantially reduce our community growth marketing investments in order to focus on more profitable growth. improving average revenue per user through more direct monetization of our core product remains a key priority, including continued growth in Snapchat+, the expansion of Sponsored Snaps in Promoted Places, the launch of Lens+, and Memories Storage Plans."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:20",
+                                    "text": "While these initiatives involve trade-offs with engagement, they are strengthening top line performance, supporting more stable and retentive subscription-based revenue streams and improving the gross margin profile of our business."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:31",
+                                    "text": "The regulatory environment also presents near-term risk to engagement metrics."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:35",
+                                    "text": "In Q4, we implemented platform-level age verification in Australia in accordance with the new law requiring users to be at least 16 years old resulting in the removal of approximately 400,000 accounts."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:46",
+                                    "text": "We have since begun testing new signals from Apple's declared age range API, and we plan to test Google solution once it becomes available."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:54",
+                                    "text": "While these actions may adversely affect engagement metrics as implementation progresses, we believe it is the right thing to do to maintain the long-term trust of our community and partners, and we remain committed to our long-term goal of serving more than 1 billion global monthly active users."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:08",
+                                    "text": "Our long-term vision for augmented reality extends beyond the smartphone to a future when computing is more natural, contextual and seamlessly integrated into the real world."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:11:16",
+                                    "text": "For more than a decade, we have invested in building a platform that brings digital experiences closer to how people see, move through and interact with their everyday environments."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:11:25",
+                                    "text": "Specs are central to this vision."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:11:27",
+                                    "text": "After 5 generations of development and refinement, we plan to launch Specs publicly in 2026, which we believe represents a significant step forward in human-centered computing and the evolution of our AR platform."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:38",
+                                    "text": "As we prepare for launch, we have continued to strengthen both the platform and the ecosystem that is designed to support adoption at scale."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:45",
+                                    "text": "We began testing Snap Cloud powered by Supabase to make advanced back-end capabilities more accessible within Lens Studio enabling developers to build richer, more dynamic AR experiences."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:56",
+                                    "text": "We also announced that all lenses built today for Spectacles will be compatible with Specs at launch, providing continuity and scale for developers from day one."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:12:04",
+                                    "text": "Partners and developers are already building compelling AR experiences that demonstrate the breadth of what is possible on specs."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:12:11",
+                                    "text": "Star Wars: Holocron Histories from ILM is now live on Spectacles highlighting the power of smart glasses for immersive storytelling with one of the world's most beloved franchises."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:21",
+                                    "text": "This experience showcases the studio's continued innovation and technology and platforms through an extension of the Star Wars Galaxy."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:28",
+                                    "text": "In addition, developer Harry Banda created Card Master, a multiplayer AR card game that lets players face AI opponents in classic card games with tutorials and achievements evolving into a broader suite of AR card experiences for Specs."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:42",
+                                    "text": "We believe Snap is uniquely positioned to lead the next wave of spatial computing."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:47",
+                                    "text": "With Snap OS 2.0, Lens Studio, Snap Cloud and a global developer ecosystem, we have built an end-to-end AR platform spanning software, tools and hardware."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:56",
+                                    "text": "Together, these capabilities position us to deliver fully stand-alone human-centered eyewear that expands creative expression and unlocks new ways for people to engage with the world around them."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:13:06",
+                                    "text": "In Q4, we made meaningful progress executing against the three priorities guiding the evolution of our advertising business, fostering more direct connections between brands and Snapchatters, making advertising on Snapchat easier and more performance through our AI-driven ad platform and expanding our advertiser base by scaling and optimizing our go-to-market operations for small- and medium-sized businesses."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:13:27",
+                                    "text": "Together, these efforts delivered measurable improvements in advertiser performance, positioning us for more durable growth as we enter 2026."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:13:35",
+                                    "text": "We are focused on fostering more direct connections between brands and Snapchatters by enabling advertisers to participate natively in the experiences our community use every day on Snapchat, including messaging, the Snap Map, our AI-powered camera and creator led content."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:49",
+                                    "text": "These services allow brands to show up in ways that feel timely, relevant and aligned with how our community communicates and discovers the world around them."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:58",
+                                    "text": "High-impact conversation driven placements are playing an increasingly important role across both upper and lower funnel objectives."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:14:04",
+                                    "text": "Sponsored Snaps continue to gain traction in Q4 as one of our most differentiated ad placements, allowing brands to engage directly with Snapchatters."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:14:12",
+                                    "text": "Sponsored Snaps revenue grew meaningfully quarter-over-quarter, supported by in-app optimizations and early testing of dynamic product ad integrations."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:14:20",
+                                    "text": "Advertisers are seeing strong results from this placement."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:14:23",
+                                    "text": "In Q4, Sponsored Snaps click-through rates grew 7% and click-through purchases grew 17% from Q3 to Q4, during which numerous format and ranking improvements were introduced."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:14:33",
+                                    "text": "For example, global travel company Contiki, used Sponsored Snaps to drive lower funnel bookings, achieving a 283% increase in ROAS and a 72% reduction in cost per purchase highlighting the format's ability to connect creativity with measurable outcomes."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:14:49",
+                                    "text": "In addition, SHEIN used Sponsored Snaps as part of the total takeover campaign to amplify the launch of its (technical difficulty) incremental visit and an average double-digit visitation lift according to third-party foot traffic measurement by InMarket."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:15:02",
+                                    "text": "We continue to leverage AI to make it easier for advertisers to connect with Snapchatters while delivering stronger performance and more consistent returns."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:15:10",
+                                    "text": "By embedding AI across our advertising platform from creative development and campaign setup to delivery and optimization, we are reducing friction for advertisers and improving ROAS at scale, particularly across direct response use cases."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:15:24",
+                                    "text": "A central focus of our AI strategy is simplifying how advertisers plan, launch and manage campaigns on Snapchat."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:15:30",
+                                    "text": "Our Smart Campaign Solution suite, including smart targeting and smart budget uses AI to identify incremental high-value audiences and dynamically allocate spend across objectives, reducing the need for manual setup and ongoing optimization."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:15:44",
+                                    "text": "We also began early testing of smart ads, which automatically assemble and iterate creative elements to identify the highest performing combinations."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:15:52",
+                                    "text": "These tools are designed to reduce creative friction, accelerate learning cycles and shorten time to spend."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:15:58",
+                                    "text": "Improving direct response performance remains a core priority within this effort."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:16:03",
+                                    "text": "In Q4, we delivered meaningful progress across both DPA and App advertising."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:16:07",
+                                    "text": "For DPA, targeted ranking, format and delivery improvements delivered a 55% reduction in cost per action for 7-0 conversions and 45% reduction in cost per action for 1-0 conversions amongst all Pixel Purchase GBBs, based on cumulative internal testing over the past year."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:16:25",
+                                    "text": "CPA revenue grew 19% year-over-year, supported by expanded adoption among large advertisers and continued migration to higher performing dynamic solutions."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:16:34",
+                                    "text": "For example, WOLFpak, a North America retail fashion and apparel brand, leverage dynamic product ads to drive lower funnel performance, delivering 90% higher return on ad spend compared to non-DPA campaigns."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:16:47",
+                                    "text": "Our App advertising business also accelerated meaningfully in Q4."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:16:50",
+                                    "text": "Revenue from in-app optimizations grew 89% year-over-year supported by advances in foundational app models, broader adoption of the App Power Pack and new immersive formats such as playables."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:17:01",
+                                    "text": "For example, our partnership with Triumph Arcade delivered 2.6 times more app installs at 37% lower CPI and 94% more purchases at a 15% lower cost per purchase demonstrating how native formats can drive strong lower funnel outcomes."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:17:18",
+                                    "text": "We are growing our advertiser base by scaling and optimizing go-to-market operations that support the success of small- and medium-sized businesses."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:17:25",
+                                    "text": "SMBs contributed the majority of advertising revenue growth for the sixth consecutive quarter, underscoring sustained product market fit and the impact of our investments."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:17:34",
+                                    "text": "In Q4, total active advertisers increased 28% year-over-year driven in part by simplified onboarding, improved campaign workflows and increased performance."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:17:44",
+                                    "text": "We reduced setup friction by enhancing Ads Manager workflows and expanding integrations across the commerce and measurement ecosystem, enabling advertisers to launch campaigns directly from partner platforms."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:17:55",
+                                    "text": "We also strengthened our SMB offerings through new partnerships, including a global integration with Wix, which allows e-commerce businesses to more easily create campaigns, manage catalogs and improve measurement."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:18:06",
+                                    "text": "In addition, we are investing in AI agents designed to accelerate SMB activation through automated recommendations and onboarding optimizations that reduce decision friction and improved performance."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:18:16",
+                                    "text": "Our Q4 results reinforce our confidence in the strategic direction outlined in our 2026 plan."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:18:22",
+                                    "text": "By fostering deeper connections between brands with Snapchatters, improving advertiser performance through AI and expanding our advertiser base with greater discipline, we are building a more resilient and competitive advertising business."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:18:33",
+                                    "text": "As we move into 2026, we will continue to grade our progress based on growth in conversions, improvements in ROAS, expansion of our active advertiser base and ultimately the rate of growth in advertising revenue and share over time."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:18:46",
+                                    "text": "I'll now turn the call over to Derek to discuss our financials."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "derekandersen",
+                            "segments": [
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:18:51",
+                                    "text": "Thanks, Evan."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:18:52",
+                                    "text": "Q4 was a pivotal quarter for our business as we began to see the impact of our strategic focus on profitable growth translate into further revenue diversification, meaningful gross margin expansion, elevated flow-through of top line growth to adjusted EBITDA, the achievement of net income profitability and substantially improved free cash flow generation."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:19:16",
+                                    "text": "Total revenue was $1.72 billion in Q4, up 10% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:19:22",
+                                    "text": "Advertising revenue reached $1.48 billion in Q4, up 5% year-over-year, driven primarily by growth in DR advertising revenue."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:19:32",
+                                    "text": "The growth in DR advertising revenue was driven by strong demand for our Pixel Purchase and App Purchase optimization as well as continued strength from the SMB client segment."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:19:43",
+                                    "text": "Other revenue increased 62% year-over-year to reach $232 million in Q4 with subscribers growing 71% year-over-year to reach 24 million in Q4."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:19:56",
+                                    "text": "Global impression volume increased approximately 14% year-over-year driven in large part by expanded advertising delivery across Sponsored Snaps and Spotlight."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:20:07",
+                                    "text": "Total eCPMs declined approximately 8% year-over-year, with the rate of decline moderating by 5 percentage points quarter-over-quarter driven by growing demand for sponsored snaps that helped boost yields for this new placement."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:20:21",
+                                    "text": "We are encouraged to see our advertising partners experience strong advertising performance alongside the supply growth and that the improvements in pricing and performance are bringing increased demand to the platform."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:20:34",
+                                    "text": "Adjusted cost of revenue was $699 million in Q4, up 4% year-over-year but growing at less than half the rate of our top line."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:20:43",
+                                    "text": "Infrastructure costs per DAU was $0.86 in Q4 and below the top end of our full year cost structure guidance range as we began to experience the initial benefits of better calibrating our cost to serve relative to the long-term monetization potential of the geographies in which we operate."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:21:01",
+                                    "text": "The remaining components of adjusted cost of revenue were $289 million in Q4 or 17% of revenue, which is below the low end of our full year cost structure guidance range. due in large part to the outsized growth of higher-margin ad placements, including Sponsored Snaps and Spotlight."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:21:19",
+                                    "text": "With the combination of revenue growth outpacing infrastructure cost growth and a favorable shift in impression delivery mix adjusted gross margin reached 59% in Q4, up from 55% in Q3 and 57% in Q4 of the prior year."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:21:37",
+                                    "text": "Adjusted operating expenses were $660 million in Q4, up 8% year-over-year, but growing 2 percentage points slower than revenue."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:21:46",
+                                    "text": "Personnel costs increased 8% year-over-year, driven primarily by a 7% increase in head count with hiring tightly focused on our core strategic priorities."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:21:56",
+                                    "text": "Higher legal costs, including litigation and regulatory compliance-related costs were an additional driver of operating expense growth in Q4."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:22:05",
+                                    "text": "These factors were partially offset by reductions in community growth marketing spending as we began to execute on our strategic initiatives to better calibrate our investments in community growth with the long-term monetization potential of each geography."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:22:20",
+                                    "text": "Adjusted EBITDA was $358 million in Q4, an improvement of $82 million compared to the prior year."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:22:27",
+                                    "text": "Adjusted EBITDA flow-through or the percentage of year-over-year revenue growth that flowed through to adjusted EBITDA was 51% in Q4 and contributed to adjusted EBITDA margins expanding 9 percentage points to reach 21% in Q4."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:22:42",
+                                    "text": "Importantly, we delivered positive net income of $45 million in Q4, up from $9 million in prior year."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:22:50",
+                                    "text": "The $36 million year-over-year improvement largely reflects the flow-through in adjusted EBITDA."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:22:56",
+                                    "text": "Offset by a $31 million increase in interest expense reflecting the high-yield notes issued earlier in the year."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:23:04",
+                                    "text": "Stock-based compensation and related payroll expenses or $265 million in Q4 or approximately flat year-over-year as progress towards a flatter and leaner leadership structure helped power the business to net income profitability in Q4."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:23:20",
+                                    "text": "Free cash flow was $206 million in Q4, while operating cash flow was $270 million."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:23:27",
+                                    "text": "Over the trailing 12 months, free cash flow was $437 million and operating cash flow was $656 million as we continue to execute on translating top line growth into sustained growth in cash flow."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:23:40",
+                                    "text": "We continue to manage our share count carefully with share repurchases completed throughout 2025, helping limit share count growth to 3% in Q4."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:23:50",
+                                    "text": "We ended Q4 with approximately $2.9 billion in cash and marketable securities and just $47 million in convertible notes set to mature in fiscal 2026."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:24:00",
+                                    "text": "Given the strength of our balance sheet, our progress towards sustained free cash flow generation and our desire to opportunistically manage our share count for the benefit of our long-term shareholders."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:24:10",
+                                    "text": "We have authorized a new share repurchase program in the amount of $500 million."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:24:17",
+                                    "text": "For the full year, we generated $5.93 billion in revenue, reflecting 11% year-over-year growth, driven by a combination of ongoing strength in our SMB advertising segment as well as the rapid growth in our subscription business."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:24:31",
+                                    "text": "We delivered $689 million in adjusted EBITDA, representing adjusted EBITDA flow-through of 32% in 2025."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:24:38",
+                                    "text": "Importantly, we came within or below our full year cost structure guidance across all key metrics as we managed our investment levels in balance with the rate of revenue growth realized by our business throughout the year."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:24:51",
+                                    "text": "As we begin 2026, we are focused on accelerating top line growth further diversifying our revenue streams, expanding gross margins and making meaningful progress towards net income profitability."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:25:03",
+                                    "text": "Our investment plans for 2026 reflect these priorities, and our intention is to calibrate our investments to revenue growth as we move through the year."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:25:12",
+                                    "text": "Our infrastructure investment levels for 2026 will be driven by our strategic initiative to better align our cost to serve with the long-term monetization potential of each geography in which we operate."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:25:23",
+                                    "text": "As a result, our full year cost structure guidance range for infrastructure costs is $1.6 billion to $1.65 billion. which would represent flat year-over-year infrastructure costs at the low end."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:25:36",
+                                    "text": "We estimate that the remaining components of adjusted cost of revenue will be a combined 16% to 17% of revenue in each quarter of 2026 and which would represent a 1 to 2 percentage point improvement over 2025, driven by the benefit of outsized growth and higher-margin ad placements."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:25:56",
+                                    "text": "Personnel costs are the largest component of adjusted operating expenses, and we expect head count growth in 2026 to be roughly in line with the 7% head count growth we experienced in Q4 of 2025."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:26:08",
+                                    "text": "With hiring tightly focused on our core strategic priorities, we anticipate continued elevated legal and regulatory-related costs, and we plan to make meaningful proactive investments in community safety that will contribute to adjusted operating expense growth."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:26:22",
+                                    "text": "In addition, our adjusted operating expense range for 2026 includes incremental investments in product development and go-to-market support for the consumer launch of Specs later this year."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:26:33",
+                                    "text": "These factors will be partially offset by reduced spending on community growth marketing as we adjust these investments to better reflect the long-term monetization potential of each geography."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:26:45",
+                                    "text": "As a result, we estimate that full year adjusted operating expenses will be approximately $3 billion."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:26:51",
+                                    "text": "For SBC and related expenses, we estimate approximately $1.2 billion in 2026."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:26:57",
+                                    "text": "For Q1 specifically, our guidance range for revenue is $1.5 billion to $1.53 billion."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:27:04",
+                                    "text": "Our Q1 revenue guidance range excludes any potential revenue from the perplexity integration as we have yet to mutually agree on a path to a broader rollout."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:27:13",
+                                    "text": "Given this revenue range and our investment plans for the year ahead, we estimate that adjusted EBITDA will be between $170 million and $190 million in Q1."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:27:23",
+                                    "text": "As we begin 2026, we are excited to execute on our pivot towards profitable growth and to make incremental progress towards our medium-term goal of delivering meaningful net income profitability."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:27:34",
+                                    "text": "The impacts of this strategic direction are already evident in our Q4 results and we are incredibly proud of the work our team is doing to build on this momentum in Q1."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:27:43",
+                                    "text": "Thank you for joining our call today, and we will now take your questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:28:33",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:28:33",
+                                    "text": "Eric Sheridan, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ericsheridan",
+                            "segments": [
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:28:39",
+                                    "text": "I want to talk about one of the forward initiatives, Evan, with Snap Specs as one of the key priorities in the next 1 to 2 years."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:28:55",
+                                    "text": "Can you just go a little bit deeper into what you've built on the platform and the application and use case side?"
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:29:02",
+                                    "text": "And how you think it feeds into where you want to take the hardware side of the business, when we think about the next 12 to 18 months and how this fits into your broader strategic priorities for the company and more particularly for spatial computing longer term?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "evanspiegel",
+                            "segments": [
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:29:16",
+                                    "text": "Eric, thanks so much for the question."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:29:21",
+                                    "text": "We're super excited about what's ahead this year with the launch of Specs and obviously, graduating from the R&D phase of Specs to broader consumer adoption."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:29:32",
+                                    "text": "In preparation of that, we've been working on several prior versions of Specs, including most recently, the version released in 2024 to developers who can subscribe to Specs and start building Lens experiences."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:29:45",
+                                    "text": "We've seen some people build really spectacular things, whether it's utilities or new educational tools, for example, like at-home chemistry lab, you can have an augmented reality to even some of the more interesting work we've been doing with the browser and the ability to stream video on a virtual screen grounded in the real world through your glasses."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:30:08",
+                                    "text": "So it's been really exciting to see all the new use cases that developers are building for Specs with the current version released back in 2024."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:30:16",
+                                    "text": "And those will be able to run on the upcoming or the forthcoming version of specs released later this year."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:30:21",
+                                    "text": "So I think we'll be able to launch with a really wide variety of compelling experiences, which I think is so important for the early success of a product like this."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:30:30",
+                                    "text": "And we're just really focused on getting the hands of early adopters."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:30:32",
+                                    "text": "We're so fortunate to have this passionate base of developers, hundreds of thousands of developers who've used Lens Studio to build lenses, and I think they're really excited about this forthcoming product."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:30:43",
+                                    "text": "So really trying to engage them and early adopters with specs later this year is super exciting."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:30:49",
+                                    "text": "And I think as we look out to future generations of the product through the end of this decade, we've got a really clear path here to lightweight, affordable and incredibly powerful glasses that can deliver immersive experiences in the real world."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:31:12",
+                                    "text": "Ross Sandler, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rosssandler",
+                            "segments": [
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:31:23",
+                                    "text": "High end of the range."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:31:25",
+                                    "text": "And also -- can you hear me?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "evanspiegel",
+                            "segments": [
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:31:34",
+                                    "text": "We can now."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:31:34",
+                                    "text": "Go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rosssandler",
+                            "segments": [
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:31:35",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:31:35",
+                                    "text": "Sorry."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:31:37",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:31:38",
+                                    "text": "The 1Q guide assumes a pickup in growth at the high end, and you guys mentioned that there's no perplexity in there."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:31:46",
+                                    "text": "Could you just talk about what's driving that between DR and brand and how you're kind of expecting trends in 2026 in the ad business to play out?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "evanspiegel",
+                            "segments": [
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:32:00",
+                                    "text": "Thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:32:01",
+                                    "text": "On the ad side, the biggest focus is continuing to generate additional demand by demonstrating the strong performance of the Ad Platform."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:32:08",
+                                    "text": "So at the top of that, we're seeing really strong growth in active advertisers."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:32:12",
+                                    "text": "They were up 28% year-over-year in Q4 as we continue to invest and scale our SMB go-to-market operations."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:32:19",
+                                    "text": "And that's something you're going to see us build on into 2026."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:32:22",
+                                    "text": "That's part of the investment plan for the year ahead is to continue to scale that out so that we can build on the momentum we have there."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:32:28",
+                                    "text": "We've seen especially strong growth in the medium customer segment globally with medium customers in North America, in particular, being the largest contributor to absolute dollar growth there, which is good to -- that's the kind of momentum we want to build on in '26."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:32:42",
+                                    "text": "We do continue to face some headwinds in the North America large customer business, but there are some bright spots there, including the US LCS financial services vertical as well as autos."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:32:53",
+                                    "text": "We have new leadership in place over the North America LCS segment."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:32:56",
+                                    "text": "We've got new products to connect brands with Snapchatters, including Sponsored Snaps and Promoted Places to build with their and smart campaign solutions to make it easier for advertisers to leverage the full set of Snapchat placements to make those connections easy and performing."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:33:11",
+                                    "text": "So those will be big themes that we'll be building on in '26 as well."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:33:15",
+                                    "text": "In terms of the guide for Q1, the macro operating environment has thus far remained relatively stable compared to what we saw in Q4."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:33:21",
+                                    "text": "There's a lot of quarter left to go in Q1, of course, but our guidance range is built on the assumption that the macro environment continues to be stable."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:33:28",
+                                    "text": "I hope that extra color helps a little bit."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:33:36",
+                                    "text": "Rich Greenfield, LightShed Partners."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardgreenfield",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:33:41",
+                                    "text": "A couple of questions."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:33:42",
+                                    "text": "First, the subscription side, which I know, Evan, if I go back to your letter a while ago, you sort of marked the importance of subscription."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:33:50",
+                                    "text": "It seemed like it really accelerated this quarter."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:33:52",
+                                    "text": "And I'm curious, are you marketing it differently?"
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:33:55",
+                                    "text": "Are there new features that you added?"
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:33:56",
+                                    "text": "I know you've talked about sort of charging for memories and other things that will add to this."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:34:01",
+                                    "text": "But just in terms of what happened in Q4, it would be great to better understand what's happening inside of that Snap?"
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:34:06",
+                                    "text": "And then -- the other thing, I think, 2 years ago, Evan, you got on this earnings call and you talked about the fact that you were sort of refocusing user growth efforts from Android developing markets to the bigger markets like the US where the meat of your monetization was."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:34:22",
+                                    "text": "And if I look at sort of where US users -- or sorry, North American users have fallen to a $94 million."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:34:30",
+                                    "text": "Do you need to put even more effort into those efforts to sort of drive US users or North American users?"
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:34:36",
+                                    "text": "Just what's happening in the North American user market would be great to just better understand, given your focus there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "evanspiegel",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:34:45",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:34:46",
+                                    "text": "Definitely excited about what we're seeing on the subscriber side of the business."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:34:51",
+                                    "text": "Certainly, memory storage plans were a big driver of the subscriber growth that we've seen recently and also have helped improve retention rates overall."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:35:02",
+                                    "text": "So that definitely has been really helpful to the subscription business."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:35:08",
+                                    "text": "And we've got some other great features on debt coming up this year for the direct pay segment of our business."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:35:14",
+                                    "text": "So really excited about that overall, and I think really helps support our efforts to diversify our revenue in addition to the small and medium customer growth that Derek mentioned."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:35:24",
+                                    "text": "So overall, really excited about the progress on subscriptions and the diversification of our revenue."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:35:30",
+                                    "text": "As it pertains to user growth, I think if you take a step back and look at the growth overall of the platform, monthly active users, now 946 million."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:35:41",
+                                    "text": "So we're pretty close to our goal of 1 billion monthly active users."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:35:44",
+                                    "text": "And I think, as you know, over the past 3 years, our community growth has really outpaced our revenue growth and ARPU has actually declined, while we simultaneously increased the cost to serve by which has put downward pressure on our margin."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:35:56",
+                                    "text": "So as we look at this crucial moment and the pivot to profitability, we have immense daily reach and engagement in many of the most valuable advertising markets, including in North America."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:36:07",
+                                    "text": "And we think we can strike a much better balance between pursuing community growth and also growing average revenue per user."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:36:14",
+                                    "text": "So in addition to that, obviously, we're working through some of the regulatory landscape and some of the shifting user engagement patterns as we focus on organic growth."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:36:21",
+                                    "text": "But I think taking that all in totality, we've made some choices to reduce community growth marketing spend to adjust the cost to serve and to roll out additional paid features like the Memory Storage Plans that we just discussed."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:36:35",
+                                    "text": "And all of those can cause headwinds to user engagement."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:36:38",
+                                    "text": "So those changes actually free up more resources to focus on our most valuable geographies so that we can continue innovating and delivering great customer experiences, which really believe is the most important driver of long-term growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:36:55",
+                                    "text": "Dan Salmon, New Street Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dansalmon",
+                            "segments": [
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:37:05",
+                                    "text": "Evan, I wanted to just talk a little bit more about, as you called it, the sort of litigation or regulatory risk caused by changes in age verification policies, sort of broader teen smartphone and social media restrictions."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:37:25",
+                                    "text": "You obviously commented on the actions that you took in Australia following the ban going into place there."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:37:32",
+                                    "text": "But what I'm particularly interested to hear a little bit more about is the potential for those types of actions to impact North America."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:37:40",
+                                    "text": "Obviously, a $4 million step down in the DAU this quarter."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:37:45",
+                                    "text": "I'm curious just maybe to unpack a little bit of what drove that more and what the outlook could be there during the year based on some of those litigation risks or regulatory risks you mentioned."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "evanspiegel",
+                            "segments": [
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:38:03",
+                                    "text": "We're certainly aware of some pending legislation."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:38:07",
+                                    "text": "Obviously, there's quite a bit working its way to the court system right now that would further restrict the use of Snapchat for our community."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:38:14",
+                                    "text": "I think as we look at, for example, global ad revenue from impressions served to users under the age of 18, that revenue is not material."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:38:23",
+                                    "text": "So I think looking at sort of the revenue generating potential of the business looking forward, we're not overly concerned about the changing regulatory environment."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:38:34",
+                                    "text": "I will say one of the things that's very interesting is that if you look at the research studies that look at Snapchat specifically as separate from some of the studies that look at social media in totality."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:38:46",
+                                    "text": "I think what we continue to see, which makes us proud of the service we've developed is that Snapchat actually has a positive impact on people's well-being and people's friendships."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:38:56",
+                                    "text": "And that's actually in contrast to other services that don't necessarily have that positive impact."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:39:01",
+                                    "text": "But I think we have had quite a bit of trouble as we look at the regulators, explaining how different Snapchat is because there is really this moment where people are expressing concern about use of social media."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:39:11",
+                                    "text": "So we have to continue making the case that Snapchat and its orientation around your close friends and your family can have a really positive impact."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:39:18",
+                                    "text": "I think that's backed up by the research."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:39:21",
+                                    "text": "But certainly, it's going to take time to prove that out, and especially as these regulations sort of work their way through the court system."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:39:32",
+                                    "text": "Ken Gawrelski, Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kengawrelski",
+                            "segments": [
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:39:40",
+                                    "text": "Maybe first, I'll touch on Specs."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:39:42",
+                                    "text": "Could you talk about maybe, Evan, could you talk about the kind of synergy between Specs and Snap services more broadly and the audience and kind of the developer base."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:39:58",
+                                    "text": "And then talk about the right way to capitalize that entity?"
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:40:02",
+                                    "text": "I mean, if there's -- if you have confidence in the end product -- how do you think about appropriately capitalize on that?"
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:40:11",
+                                    "text": "Can it -- does it -- should it happen all within Snap, should there be outside partners?"
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:40:17",
+                                    "text": "And how do you accelerate kind of the development and the deployment of specs throughout the ecosystem."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:40:24",
+                                    "text": "I'll stop there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "evanspiegel",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:40:28",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:40:28",
+                                    "text": "Well, I think to just maybe take a step back on why we started working on specs in the first place."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:40:34",
+                                    "text": "When we invented Snap and we worked on things like a femoral messaging or stories that put content in chronological order or even things like opening to the camera."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:40:42",
+                                    "text": "Our vision, our work was really designed to make computing or smartphone feel more human."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:40:47",
+                                    "text": "And we think that's quite a really important role in connecting people with their friends and their family."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:40:52",
+                                    "text": "But we also saw a lot of limitations of the smartphone and of computers."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:40:56",
+                                    "text": "And I think today, people are spending something like 7 hours a day in front of a screen."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:41:00",
+                                    "text": "And so I think there is, at this moment, a real opportunity to change what the computer is instead of something that you're constantly operating using a keyboard and a mouse something that now powered by AI can actually get work done for you."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:41:13",
+                                    "text": "And so in that way, it's really a continuation of this vision to try to work to make computing more human for folks."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:41:20",
+                                    "text": "And so I think now that we are exiting the R&D phase of spec development, there's a couple of important things."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:41:28",
+                                    "text": "One is developing a strong stand-alone brand I think Specs the product itself, in many ways, appeals to a different audience segment than the core Snapchat audience, and it's going to be really important for us to develop a stand-alone brand identity for Specs."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:41:42",
+                                    "text": "And then I think longer term, as we look at the rollout and broader deployment of Specs, there may be opportunities to raise additional capital to accelerate, balancing that, obviously, with our own sort of ownership interest and any potential dilution."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:41:57",
+                                    "text": "So I think right now, given that we're so close to launch, the key here is really just nailing the launch and making sure that we deliver an extraordinary product."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:42:06",
+                                    "text": "And then I think we have a lot of flexibility to think about how we want to capitalize it moving forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:42:18",
+                                    "text": "Justin Patterson, KeyBanc."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "justinpatterson",
+                            "segments": [
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:42:25",
+                                    "text": "I wanted to talk about agentive coding."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:42:27",
+                                    "text": "We've seen more companies see meaningful improvements in engineering productivity from these tools."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:42:32",
+                                    "text": "How is this thing deployed at Snap today?"
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:42:34",
+                                    "text": "And how should we think about potential benefits, whether it's product velocity more engagement on the platform, more monetization opportunities or expense efficiency."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "evanspiegel",
+                            "segments": [
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:42:46",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:42:46",
+                                    "text": "There's just so much opportunity here."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:42:48",
+                                    "text": "Obviously, I think now, something like 40% of new code at Snap is AI generated."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:42:53",
+                                    "text": "We made a ton of headway with trust and safety and customer service in terms of automating those workflows."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:42:59",
+                                    "text": "I think there's a lot of opportunity for the sales workflow as well to empower our sales team but also to automate quite a bit of that."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:43:07",
+                                    "text": "So certainly, we're seeing gains across the board and how we're operating our business today."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:43:12",
+                                    "text": "I also think this can be a real accelerant for our own creativity."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:43:16",
+                                    "text": "I mean one of the things we love to do is invent new services."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:43:20",
+                                    "text": "And we've got a bunch of ideas for new apps, for example that we could build using these AI tools and deploy very, very quickly, leveraging, of course, the distribution we have, our friend graph, some of the unique assets we have like folks memories, for example."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:43:35",
+                                    "text": "So I think there's a lot of opportunity here for us to think about how we accelerate the growth of our business and actually develop new services quickly using these tools."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:43:44",
+                                    "text": "And I think in addition to that, we're just running as fast as we can to roll out new agents across the enterprise new tools."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:43:52",
+                                    "text": "And it's -- especially for a small team, like the one we've got at Snap, this is just a massive force multiplier."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:43:57",
+                                    "text": "And I think really will help accelerate a lot of the creative vision we have in terms of turning it into reality."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:44:10",
+                                    "text": "Benjamin Black, Deutsche Bank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "benjaminblack",
+                            "segments": [
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:44:15",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:44:16",
+                                    "text": "Can you talk about the decision to moderate infrastructure spending at a time when others are ramping spend to drive ad performance?"
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:44:27",
+                                    "text": "Was there sort of slack in the system?"
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:44:30",
+                                    "text": "Maybe just talk through that decision."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "evanspiegel",
+                            "segments": [
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:44:35",
+                                    "text": "It's a great question."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:44:36",
+                                    "text": "Thanks for asking it."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:44:37",
+                                    "text": "I think the first thing I would say just for context, the big driver in the ramp of infrastructure investment over the last couple of years has been a really significant growth in our ML and AI investment, and that was to both support the rebuild of the Ad Platform and the DR advertising business and also to support the content business and banking and personalization and all of the work that we've done there."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:45:00",
+                                    "text": "And I think I would say, first and foremost, we intend to continue to invest pretty heavily there."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:45:06",
+                                    "text": "And so that's not an area of focus for pulling back."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:45:09",
+                                    "text": "As it pertains to infrastructure, specifically, there are really two big catalysts where we see a lot of opportunity and are already making progress in terms of driving margin efficiency for the business and margin expansion."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:45:23",
+                                    "text": "The first there is just our investments in how we handle cost to serve."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:45:31",
+                                    "text": "And getting that in a place where we're calibrating that better relative to the monetization potential of each of the markets in which we're operating."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:45:38",
+                                    "text": "And there's a lot we can do to optimize that."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:45:41",
+                                    "text": "And that's really about the theme that we've been talking about in terms of getting to profitable growth."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:45:46",
+                                    "text": "And so translating that into the growth in infrastructure really being keyed in against the growth in monetization."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:45:53",
+                                    "text": "The other real opportunity we see here is to take some of the infrastructure things that are cost right now and turn them into revenue-generating investments."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:46:02",
+                                    "text": "And so I think the recent launch of the memory storage plants is a great example of that, where we can take cost and not only find ways to make it more efficient, but then also turn it into a revenue-generating source of top line growth, which is going to help with even further margin expansion."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:46:19",
+                                    "text": "So a lot of this is about efficiency."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:46:21",
+                                    "text": "A lot of it is about being really sensible about our cost to serve relative to monetization potential markets and then scaling efficiently."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:46:27",
+                                    "text": "But those investments in AI and ML will continue to be really important to the performance of the business in both the ads and the content side."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:46:33",
+                                    "text": "So hopefully, that gives a little bit more context there."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:46:35",
+                                    "text": "Thanks for asking."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:46:40",
+                                    "text": "This concludes our question-and-answer session as well as Snap Inc.'s fourth-quarter 2025 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:46:46",
+                                    "text": "Thank you for attending today's session."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:46:48",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

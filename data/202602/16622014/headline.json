@@ -1,0 +1,64 @@
+{
+    "EventId": 16622014,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Confluent Inc Extraordinary Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T18:10:54.460000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "A1EAE656-A53E-4276-85A6-665F5571B1BA",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Confluent Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CFLT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7F8F88AE-D4BD-42EE-A45D-8E0CAA400E48"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "66A7E70F-BD2F-4EDF-92D7-27BFA43C8864"
+    },
+    "Transcript": {
+        "TranscriptId": "DF15F5CE-6711-4E02-86FC-697F79E72DF6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

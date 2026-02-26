@@ -1,0 +1,44 @@
+{
+    "company": "Pennantpark Investment Corp",
+    "date": "2026-02-10 17:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 1
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Art Penn (organizer)",
+            "quote": "\"we debate this, every time we go through a company, an investment committee, is it a help or a hindrance is as AI?\"",
+            "interpretation": "Clear acknowledgment that AI is a material diligence factor considered repeatedly, but framed as an evaluative question rather than an explicit threat."
+        },
+        {
+            "speaker": "Art Penn (organizer)",
+            "quote": "\"AI could be a help and present some upside to companies that are well positioned and have a moat, although there's no assurance\"",
+            "interpretation": "Balanced framing: opportunity for some portfolio companies, but with uncertainty (not an explicit job/workforce threat)."
+        },
+        {
+            "speaker": "Art Penn (organizer)",
+            "quote": "\"people tend to overestimate the impact of technological change in the short run, and they tend to underestimate the impact of technological change in the long run.\"",
+            "interpretation": "Signals longer-term strategic uncertainty/concern about technology impact, but does not specify workforce displacement or business-model threat to PNNT."
+        },
+        {
+            "speaker": "Art Penn (organizer)",
+            "quote": "\"where things are going to be in 10 years, don't know.\"",
+            "interpretation": "Expresses uncertainty about long-run impact, without tying it to jobs/headcount or an explicit existential risk."
+        },
+        {
+            "speaker": "Art Penn (organizer)",
+            "quote": "\"It's enterprise software that is integral to their customers' businesses... focused on heavily regulated industries... where change will be slower.\"",
+            "interpretation": "Mitigation posture: they underwrite toward segments expected to have slower disruption, implying awareness of tech-change risk but not job-loss framing."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

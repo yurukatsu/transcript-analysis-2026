@@ -1,0 +1,59 @@
+{
+    "company": "Weave Communications Inc",
+    "date": "2026-02-19 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Brett White (organizer)",
+            "quote": "Healthcare is fundamentally human. AI will not replace providers. It will amplify them.",
+            "interpretation": "Frames AI as augmenting humans rather than replacing them; reduces \u201cjob threat\u201d framing for providers."
+        },
+        {
+            "speaker": "Brett White (organizer)",
+            "quote": "Our vision is simple, elevate patient experiences through a unified platform that improves business operations so healthcare professionals can focus on patient care.",
+            "interpretation": "Positions AI/automation as operational enablement and productivity (opportunity framing)."
+        },
+        {
+            "speaker": "Brett White (organizer)",
+            "quote": "Additionally, we recognize that AI has the potential to disrupt some software rev revenue models such as seat-based licensing. However, we license per location and based on consumption, not per seat.",
+            "interpretation": "Acknowledges AI-driven disruption risk to common SaaS pricing models; claims mitigation via Weave\u2019s pricing structure."
+        },
+        {
+            "speaker": "Brett White (organizer)",
+            "quote": "In fact, headcount reductions in a practice lead to even higher usage and dependency on the weave platform.",
+            "interpretation": "Explicitly ties potential staffing reductions at customers to increased platform usage\u2014clear workforce-structure impact signal (customer side), though framed as beneficial to Weave."
+        },
+        {
+            "speaker": "Brett White (organizer)",
+            "quote": "As we add agentic solutions to handle additional workflows, we capture share of wallet from the practice's labor budget historically allocated to administrative staff or call centers.",
+            "interpretation": "Directly indicates substitution of administrative/call-center labor spend by AI workflows, implying job displacement/role reduction at customer practices."
+        },
+        {
+            "speaker": "Brett White (organizer)",
+            "quote": "One of our largest customers is now booking over 1,200 appointments per month using our AI receptionist, work that would otherwise require full-time front desk staff or just be missed.",
+            "interpretation": "Concrete example of AI replacing work typically done by front-desk staff (customer workforce impact)."
+        },
+        {
+            "speaker": "Brett White (organizer)",
+            "quote": "In the first half of 2026, we expect general availability of our omni-channel AI receptionists across all vertical markets.",
+            "interpretation": "Shows a structured, time-phased rollout plan, indicating high strategic seriousness and execution focus."
+        },
+        {
+            "speaker": "Brett White (organizer)",
+            "quote": "I think number one on our hiring and investment priorities are product and engineering... investing against hiring engineers and product people to make sure that we can execute effectively on that one.",
+            "interpretation": "Signals material resource allocation toward AI receptionist/voice capabilities\u2014management treating AI as a core strategic pillar."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

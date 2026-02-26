@@ -1,0 +1,44 @@
+{
+    "company": "Cellebrite DI Ltd",
+    "date": "2026-02-11 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Thomas Hogan (organizer)",
+            "quote": "\"last but certainly not least, is our progress in the thoughtful and ethical use of GenAI... While many view AI as a threat to software, we view AI as an absolute tailwind across three fronts.\"",
+            "interpretation": "Management explicitly addresses GenAI and frames it primarily as a positive tailwind (opportunity), not a threat."
+        },
+        {
+            "speaker": "Thomas Hogan (organizer)",
+            "quote": "\"The first is applying it across our internal organization to drive productivity and efficiency, and this initiative is well underway.\"",
+            "interpretation": "Signals internal use for productivity/efficiency, but does not explicitly connect AI to headcount reductions or job displacement."
+        },
+        {
+            "speaker": "Thomas Hogan (organizer)",
+            "quote": "\"we see meaningful opportunity to monetize unique and focused agentic applications\"",
+            "interpretation": "Positions GenAI as a product/business-model opportunity (new monetizable applications), indicating strategic importance."
+        },
+        {
+            "speaker": "David Barter (organizer)",
+            "quote": "\"we have continued to balance the investments required to drive innovation and fuel expansion with our focus on giving our teams the AI-enabled tools to elevate productivity and efficiency.\"",
+            "interpretation": "Reinforces internal enablement framing; again no explicit job-loss or restructuring language tied to AI."
+        },
+        {
+            "speaker": "David Barter (organizer)",
+            "quote": "\"As a vertical software company, we believe will be a beneficiary of AI.\"",
+            "interpretation": "Clear organizer statement that AI is beneficial to the company, supporting an Opportunity label."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

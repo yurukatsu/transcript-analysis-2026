@@ -1,0 +1,44 @@
+{
+    "company": "State Street Corp",
+    "date": "2026-02-10 18:50:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 3,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "John Woods (organizer)",
+            "quote": "\"The second big category is basically artificial intelligence... we're going to be scaling our agentic capabilities significantly in 2026.\"",
+            "interpretation": "Clear, prominent management discussion of AI as a key transformation pillar, indicating more than a passing reference."
+        },
+        {
+            "speaker": "John Woods (organizer)",
+            "quote": "\"you have guardrails and controls but they need to be treated as employees... you adopt it as part of a workforce.\"",
+            "interpretation": "Frames agentic AI as workforce-integrated, with governance akin to employee supervision\u2014signals organizational change implications."
+        },
+        {
+            "speaker": "John Woods (organizer)",
+            "quote": "\"what we're talking about is basically replacing some of the humans with agents.\"",
+            "interpretation": "Explicit statement that AI agents will substitute for some human roles\u2014strong workforce impact signal even if not quantified."
+        },
+        {
+            "speaker": "John Woods (organizer)",
+            "quote": "\"That allows the humans to basically level up and focus on kind of higher value-added activities while repetitive type stuff gets handled by the agents.\"",
+            "interpretation": "Positions displacement/substitution as productivity-driven and reskilling/upskilling, framing AI primarily as an efficiency opportunity rather than an existential threat."
+        },
+        {
+            "speaker": "John Woods (organizer)",
+            "quote": "\"increasingly, those capabilities can come digitally or will come through agents... not necessarily investing in armies of people.\"",
+            "interpretation": "Suggests future growth and capability build may rely less on incremental headcount, implying structural shift in workforce model."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

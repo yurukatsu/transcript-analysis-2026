@@ -1,0 +1,2606 @@
+{
+    "event_id": "16645850",
+    "last_edited": "2026-02-20T04:21:32",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139432109757\nEvent Name: Q4 2025 Alarm.com Holdings Inc Earnings Call\nEvent Date: 2026-02-19T21:30:00 UTC\n\nP: Operator;;\nC: Matthew Artman;Alarm.com Holdings Inc;Investor Relations\nC: Stephen Trundle;Alarm.com Holdings Inc;Chief Executive Officer, Director\nC: Kevin Bradley;Alarm.com Holdings Inc;Chief Financial Officer\nP: Adam Tindle;Raymond James;Analyst\nP: Unidentified Participant;;\nP: Saket Kalia;Barclays Services Corp;Analyst\nP: Stephen Sheldon;William Blair Capital Partners;Analyst\nP: Adam Hotchkiss;Goldman Sachs Group Inc;Analyst\nP: Jack Vander Aarde;Maxim Group LLC;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "matthewartman": {
+                "id": "matthewartman",
+                "first_name": "Matthew",
+                "last_name": "Artman",
+                "company_name": "Alarm.com Holdings Inc",
+                "position": "Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "stephentrundle": {
+                "id": "stephentrundle",
+                "first_name": "Stephen",
+                "last_name": "Trundle",
+                "company_name": "Alarm.com Holdings Inc",
+                "position": "Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "kevinbradley": {
+                "id": "kevinbradley",
+                "first_name": "Kevin",
+                "last_name": "Bradley",
+                "company_name": "Alarm.com Holdings Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "adamtindle": {
+                "id": "adamtindle",
+                "first_name": "Adam",
+                "last_name": "Tindle",
+                "company_name": "Raymond James",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            },
+            "saketkalia": {
+                "id": "saketkalia",
+                "first_name": "Saket",
+                "last_name": "Kalia",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "stephensheldon": {
+                "id": "stephensheldon",
+                "first_name": "Stephen",
+                "last_name": "Sheldon",
+                "company_name": "William Blair Capital Partners",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "adamhotchkiss": {
+                "id": "adamhotchkiss",
+                "first_name": "Adam",
+                "last_name": "Hotchkiss",
+                "company_name": "Goldman Sachs Group Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jackvanderaarde": {
+                "id": "jackvanderaarde",
+                "first_name": "Jack",
+                "last_name": "Vander Aarde",
+                "company_name": "Maxim Group LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:45",
+                                    "text": "Good day, and thank you for standing by."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:46",
+                                    "text": "Welcome to the Alarm.com fourth-quarter 2025 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:50",
+                                    "text": "(Operator Instructions) Please be advised today's conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:52",
+                                    "text": "I would now like to hand the conference over to your speaker today, Matthew Aartman, Vice President, Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:13",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewartman",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:16",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:17",
+                                    "text": "Good afternoon, everyone, and welcome to Alarm.com's fourth-quarter and full-year 2025 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:23",
+                                    "text": "Please note, this call is being recorded."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:26",
+                                    "text": "Joining us today are Steve Trundle, our CEO; and Kevin Bradley, our CFO."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:30",
+                                    "text": "During today's call, we will be making forward-looking statements, which are predictions, projections, estimates and other statements about future events."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:39",
+                                    "text": "These statements are based on current expectations and assumptions that are subject to risks and uncertainties that may cause actual results to differ materially from our current expectations."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:51",
+                                    "text": "We refer you to the risk factors discussed in our annual report on Form 10-K and our Form 8-K both of which will be filed shortly with the SEC, along with the associated press release."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:02",
+                                    "text": "The call is subject to these risk factors, and we encourage you to review them."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:07",
+                                    "text": "Alarm.com assumes no obligation to update forward-looking statements or other information that speak as of their respective dates."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:15",
+                                    "text": "In addition, several non-GAAP financial measures will be discussed on the call."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:19",
+                                    "text": "A reconciliation of GAAP to non-GAAP measures can be found in today's press release on our Investor Relations website."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:27",
+                                    "text": "I'll now turn the call over to Steve Trundle."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:29",
+                                    "text": "Steve?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:31",
+                                    "text": "Thank you, Matt."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:32",
+                                    "text": "Good afternoon, and welcome to everyone."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:34",
+                                    "text": "We are pleased to report fourth-quarter and full year results that exceeded our expectations."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:40",
+                                    "text": "Our SaaS and license revenue in the fourth-quarter was $180 million, up 8.8% over the last year."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:48",
+                                    "text": "Our adjusted EBITDA in the quarter was $55 million."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:53",
+                                    "text": "I want to thank our service provider partners and our employees for their contributions to our performance in 2025."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:00",
+                                    "text": "During the year, we reached a significant growth milestone generating more than $1 billion in annual total revenue."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:07",
+                                    "text": "Achieving this scale reflects the strength of our technology and the business model that we have engineered."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:13",
+                                    "text": "Our business is grounded in the long-term partnerships we have with our service providers."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:18",
+                                    "text": "Those partnerships are based on our commitment to both innovation and strategic alignment, where our growth is predicated on our partner success with our technology."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:28",
+                                    "text": "Our service providers integrate our technology platform across their business to deliver the best possible residential and commercial security solutions to their end customers."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:39",
+                                    "text": "During the year, we continue to execute on our long-term growth strategy."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:45",
+                                    "text": "We are leveraging our R&D program and delivery channels to expand into additional markets."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:51",
+                                    "text": "As a result of these efforts, we have created a more diversified and durable business."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:03:56",
+                                    "text": "Today, we provide mission-critical IoT-based solutions anchored by physical products that protect homes, businesses, enterprises, multifamily properties and critical grid infrastructure worldwide."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:10",
+                                    "text": "I want to spend a moment reminding our investors of how our business model and value creation engine are unique compared to most other SaaS companies."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:20",
+                                    "text": "The equity markets have recently become fearful that all SaaS businesses will be pressured by AI, impacting seat-based pricing models and performing tasks that could relegate incumbents."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:34",
+                                    "text": "Alarm.com's SaaS software is priced around a different set of value drivers."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:40",
+                                    "text": "Our service providers already use our back-end software essentially for free if they install our customer sites with IoT devices in our ecosystem that enable our software."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:52",
+                                    "text": "We have no material seat-based pricing models."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:56",
+                                    "text": "Instead, our SaaS revenue is driven by each connected device that is installed by our service provider partners."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:04",
+                                    "text": "And once these connected devices are installed at a customer site, they typically remain in service for nearly a decade."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:12",
+                                    "text": "Our service providers benefit from efficiencies that are gained by having a single management platform for servicing all of their connected devices."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:20",
+                                    "text": "The value drivers in our business are the number of connected devices that we enroll on our platform and at some level, particularly in the case of video, the data that these IoT devices generate."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:35",
+                                    "text": "We produce insights from these rich proprietary data streams to benefit the subscriber and the service providers."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:43",
+                                    "text": "Additionally, in many cases, we create value by offering and managing cellular and tightly supervised Internet connectivity to the devices and locations we serve."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:55",
+                                    "text": "We will continue to leverage AI for both internal productivity gains, and to augment our capabilities with products like the AI-based deterrents and monitoring capabilities we already have in market."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:09",
+                                    "text": "However, we do not see AI driving a change to our fundamental business model structure."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:16",
+                                    "text": "Next, I want to walk through the major components of our business and discuss the strategic drivers that support their continued growth."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:25",
+                                    "text": "I'll start with our core residential business."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:27",
+                                    "text": "Which serves the smart home security market in the US and Canada."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:32",
+                                    "text": "We have a strong market share for professionally installed smart home security solutions in these markets."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:38",
+                                    "text": "Our leading position is built on the scale of our platform, the breadth and quality of our solutions and our trusted service provider relationships."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:46",
+                                    "text": "We have consistently invested more in this market than our competitors."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:51",
+                                    "text": "Revenue growth in our core residential business continues to be driven primarily by ARPU expansion."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:58",
+                                    "text": "Our service providers are particularly effective with our residential video solutions, including video analytics, and increasingly remote video monitoring that is augmented by the central station."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:11",
+                                    "text": "Our residential customer tends to be the person who wants real and serious security with everything done right by a professional, delivered and regularly serviced in a manner that protects the subscribers' privacy."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:26",
+                                    "text": "We recently introduced a new premium video doorbell, which allows customers to enable 24/7 continuous onboard recording via SD card."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:36",
+                                    "text": "It's also designed to enable our full suite of advanced analytics and drive adoption of our higher-tier video subscriptions."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:46",
+                                    "text": "We launched our first battery-powered camera the 731."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:07:51",
+                                    "text": "It's flexible, completely wireless installation enables video coverage in locations that are difficult to wire."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:07:58",
+                                    "text": "The 731 can be installed with automatic solar-based battery charging."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:03",
+                                    "text": "It also supports premium video capabilities, including AI deterrents, perimeter guard and remote video monitoring."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:11",
+                                    "text": "On the software side, we recently released new AI capabilities that improve automation and personalization for subscribers."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:18",
+                                    "text": "These enhancements make it easier to identify and respond to important events."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:24",
+                                    "text": "Over time, we believe it will help support increased retention and adoption of premium video subscriptions."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:31",
+                                    "text": "We have also continued to diversify the business."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:34",
+                                    "text": "I'll start by focusing on our expansion into adjacent markets through our commercial security and energy businesses."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:08:41",
+                                    "text": "These two businesses alone contributed 25% of our SaaS revenue for the full-year of 2025 and grew about 25% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:08:52",
+                                    "text": "Our commercial business serves small- and medium-sized businesses and enterprise customers with integrated intrusion, video and access control solutions."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:03",
+                                    "text": "Growth remains solid in 2025 despite some economic uncertainty that slowed some larger scale deployments."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:10",
+                                    "text": "We believe that the underlying demand environment in the commercial market remains solid."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:15",
+                                    "text": "With the range of functional advantages our platform offers the market, we believe that we can drive increased adoption of the Alarm.com and OpenEye commercial platforms amongst both our existing and new service providers."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:31",
+                                    "text": "We have continued to enhance the platform to fully integrate video, access control and intrusion protection to enable our service providers to standardize on Alarm.com for the full range of commercial subscribers that they serve."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:44",
+                                    "text": "A recent platform enhancement is the introduction of a new lineup of commercially targeted Alarm.com video cameras called the Prism Series."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:53",
+                                    "text": "The new product line is designed to give our service providers a more robust offering for SMB and mid-market installations."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:02",
+                                    "text": "The series offers high-resolution imaging, clear color video at night and two-way audio."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:09",
+                                    "text": "It also supports our premium video analytics services, including AI-driven proactive deterrence and integrated central station remote video monitoring."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:21",
+                                    "text": "It has also been encouraging to see that many of our commercial end subscribers continue to add to their systems with more components of our platform well after the initial installation."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:33",
+                                    "text": "Today, more than 2 million active video cameras and devices are deployed across our commercial property base."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:40",
+                                    "text": "This base has grown consistently driven by increasing attach rates as more of our service providers incorporate our video solutions into their standard offerings."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:52",
+                                    "text": "Shifting to our energy business."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:54",
+                                    "text": "EnergyHub remains a strong contributor to our growth."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:10:58",
+                                    "text": "The EnergyHub platform provides mission-critical distributed IoT management solutions that help utilities address long-term structural pressures on grid reliability and infrastructure."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:12",
+                                    "text": "Forecasts point to the strongest sustained growth in US electricity demand in more than two decades."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:20",
+                                    "text": "Electrification and the growing footprint of data centers are among the primary drivers of demand-side pressure."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:28",
+                                    "text": "At the same time, electricity generation is also becoming increasingly diversified and thus more variable."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:37",
+                                    "text": "EnergyHub orchestrates large networks of connected devices, including thermostats, electric vehicles, batteries and water heaters, to provide on-demand virtual power plants, also called VPPs, utilities call on VPPs to reduce peak demand and to increasingly manage load more dynamically across the grid."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:03",
+                                    "text": "EnergyHub can stand up a VPP far faster and more cost effectively than building new generation infrastructure."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:12",
+                                    "text": "EnergyHub is the clear market leader in this space."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:15",
+                                    "text": "In 2025, the number of connected devices under management increased by more than 50%."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:22",
+                                    "text": "During the year, utilities increased the number of times they called on EnergyHub VPPs by 25%, reflecting the growing importance of its programs to grid stability."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:35",
+                                    "text": "To accelerate EnergyHub scale, we acquired Resideo Grid Services, or RGS, late in 2025.Similar to EnergyHub, RGS provides demand response aggregation and program management solutions for utilities, but it has been primarily focused on supporting smart thermostats."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:55",
+                                    "text": "With the acquisition, EnergyHub can introduce its multi-device platform to RGS clients, enabling them to manage a broad ecosystem of distributed energy resources and deploy VPPs with greater capacity and capability."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:13:13",
+                                    "text": "Looking ahead, EnergyHub will remain focused on growing its base of utility clients, expanding the diversity of devices enrolled in programs and increasingly applying AI to provide load shaping solutions that address a growing range of grid challenges."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:13:32",
+                                    "text": "Lastly, we continue to develop international markets as a natural extension of our platform strategy."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:39",
+                                    "text": "We are deploying our core residential video and increasingly commercial technology into these new markets to leverage our core R&D investments and drive scale."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:50",
+                                    "text": "As we've expanded our core video offering, our solutions, including remote video monitoring, are being increasingly introduced and adopted by our international partners."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:14:02",
+                                    "text": "In 2025, we saw a continued uptick in the video attachment rates to 33%."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:14:09",
+                                    "text": "In summary, I'm pleased with our 2025 results, and the continued growth we see across the business as we roll into 2026."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:14:19",
+                                    "text": "I want to thank our service provider partners and our team for their hard work and our investors for their continued trust in our business."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:14:28",
+                                    "text": "I'll now turn things over to Kevin Bradley, our CFO, to review our financials."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:14:33",
+                                    "text": "Kevin?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinbradley",
+                            "segments": [
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:14:34",
+                                    "text": "Thanks, Steve."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:36",
+                                    "text": "I'll begin by reviewing highlights from our fourth-quarter and full-year 2025 financial results, then cover key elements of our capital allocation framework and conclude with our guidance for the first-quarter and full year 2026."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:49",
+                                    "text": "I'm pleased to report another quarter of execution against our financial plan."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:54",
+                                    "text": "Our quarterly and annual performance reflects continued broad-based contributions across the business's diverse components."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:15:02",
+                                    "text": "As Steve just mentioned, one of the areas that outperformed was EnergyHub."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:15:07",
+                                    "text": "EnergyHub's results were driven by higher-than-expected program participation as well as a modest contribution in the latter part of the quarter from the RGS acquisition."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:15:17",
+                                    "text": "Growing the number of programs and increasing the number of enrolled devices in each program are among the multiple long-duration levers supporting EnergyHub's growth."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:15:27",
+                                    "text": "There are network effects in the business that accrue with scale."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:15:30",
+                                    "text": "The more programs and DERs that EnergyHub manages on behalf of utility clients, the more valuable they become to ecosystem device partners."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:39",
+                                    "text": "And the more ecosystem device partners EnergyHub works with the more capacity the virtual power plants can provide utility clients."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:48",
+                                    "text": "The acquisition of RGS expands our number of managed programs and enrolled devices and deepens our relationships with ecosystem device partners, accelerating these effects."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:16:00",
+                                    "text": "For full year 2025, SaaS and license revenue for the overall consolidated business grew 9.2% year-over-year to $689.4 million."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:16:11",
+                                    "text": "Total revenue grew 8% year-over-year in the fourth quarter, and as Steve discussed, exceeded $1 billion for the full year."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:16:20",
+                                    "text": "Total gross profit in the quarter was $172.6 million, an increase of 8.8% year-over-year, including 13.4% year-over-year growth in hardware gross profit to $19.1 million."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:16:35",
+                                    "text": "Higher-than-expected hardware revenue and gross profit were driven by OpenEye's sales of enterprise-grade video cameras and devices as well as a favorable product mix of Alarm.com residential cameras."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:16:48",
+                                    "text": "As Steve described, the physical installation of hardware plays a critical role in value creation across the business. regardless of whether it's one of our products or those of an ecosystem partner."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:59",
+                                    "text": "But when it is one of our products, as is the case with substantially all video cameras that connect to our cloud that sale contributes to our highly efficient subscriber acquisition model."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:17:10",
+                                    "text": "In the fourth quarter, gross profit from hardware sales offset approximately 55% of GAAP sales and marketing expense and more than 60% for the full year."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:17:22",
+                                    "text": "That leverage allows us to direct more capital toward organic R&D and innovation, enabling our service providers to deploy a wider array of solutions across our mutual customer base."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:17:34",
+                                    "text": "During the fourth quarter, total operating expenses, including depreciation and amortization, were $137.7 million, excluding depreciation and amortization as well as stock-based compensation and other items we address from G&A for non-GAAP purposes."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:17:52",
+                                    "text": "Total operating expenses were $121.7 million, a 9.5% increase year-over-year."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:18:00",
+                                    "text": "R&D expense in the quarter, inclusive of stock-based compensation, was $66.2 million, up 6.8% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:18:10",
+                                    "text": "For the full year R&D expense increased 5.6%."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:18:16",
+                                    "text": "GAAP net income in the fourth-quarter was $34.7 million or $0.66 per diluted share."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:18:23",
+                                    "text": "Non-GAAP adjusted net income grew 19.2% year-over-year to $38.9 million and non-GAAP EPS increased 24.1% to $0.72 per diluted share."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:18:36",
+                                    "text": "Adjusted EBITDA for the quarter grew 18.3% year-over-year to $54.9 million."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:18:43",
+                                    "text": "For the full-year, adjusted EBITDA increased to $206 million, representing 16.9% year-over-year growth."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:18:52",
+                                    "text": "I do want to point out that our adjusted EBITDA number was a tad inflated by a $4.7 million mark-to-market gain on a security in our treasury portfolio."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:19:02",
+                                    "text": "While substantially all of our balance sheet cash is held in money market funds our policy allows for a small allocation to other marketable securities."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:19:12",
+                                    "text": "The business generated $35.1 million of non-GAAP free cash flow in the quarter and $137 million for the full year."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:19:21",
+                                    "text": "As we previously indicated, free cash flow declined year-over-year as the exceptionally favorable working capital dynamics we saw in 2024 normalized."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:19:31",
+                                    "text": "Turning to the balance sheet."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:19:32",
+                                    "text": "We recently retired the $500 million of convertible notes that matured in January 2026."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:39",
+                                    "text": "These bonds carried 3.4 million shares of potential dilution that we began removing from our diluted share counts midway through Q3 2025."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:48",
+                                    "text": "They will not be in our diluted share counts for the entirety of 2026."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:53",
+                                    "text": "Our operations fully fund their own capital requirements, which allows for a higher degree of opportunism and flexibility as it relates to capital allocation, further supported by the three-year timeline remaining on our $500 million of outstanding convertible notes due May 2029."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:20:10",
+                                    "text": "In 2025, the business generated returns on invested capital from its ongoing operations well in excess of that capital's cost reflecting the durability of our competitive positioning and the discipline with which we allocate capital."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:20:23",
+                                    "text": "We have historically and will continue to primarily allocate capital to organic R&D with an emphasis on long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:20:33",
+                                    "text": "Our commitment to domestic product development has contributed to some meaningful tax efficiencies in the form of ongoing R&D tax credits."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:20:41",
+                                    "text": "Our cash tax liability for 2025 was $12.1 million, which reflects the benefit of those R&D tax credits as well as changes to Section 174 of the tax code that restored the full deduction of domestic R&D expenses in the year incurred, which will provide us with a multi-year tailwind to net returns on invested capital."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:21:03",
+                                    "text": "We also leverage our strong balance sheet to supplement organic investment, whether in the form of M&A such as the $113 million we spent in 2025, acquiring businesses that support our commercial and energy initiatives, returning cash to shareholders via opportunistic buybacks, we're investing strategically into the ecosystem in the form of nonoperating assets."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:21:25",
+                                    "text": "Looking ahead, we will continue to deploy capital to reinforce our competitive position and leverage our scale."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:21:32",
+                                    "text": "We will prioritize high-return organic investments and selective acquisitions that support growth opportunities, while maintaining the financial flexibility to act opportunistically elsewhere."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:21:44",
+                                    "text": "I'll switch gears now to providing our 2026 financial outlook."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:21:48",
+                                    "text": "For the first-quarter of 2026, we expect SaaS and license revenue of between $175.8 million and $176 million."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:21:56",
+                                    "text": "As a reminder, the sequential decline in SaaS revenue from Q4 reflects EnergyHub's normal seasonal dynamics."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:22:05",
+                                    "text": "EnergyHub revenue is typically annual in nature and weighted towards the second half of the year."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:22:10",
+                                    "text": "The fourth-quarter represents the largest contribution."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:22:13",
+                                    "text": "This pattern is reflected in our guidance."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:22:17",
+                                    "text": "For the full year 2026, we expect SaaS and license revenue between $743 million and $745 million."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:22:26",
+                                    "text": "This is a bit higher than previously expected and reflects contributions from RGS as well as continued healthy expectations for organic growth."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:22:35",
+                                    "text": "We now expect total revenue between $1.058 billion and $1.065 billion, implying hardware and other revenue of $315 million to $320 million, which includes the assumption that we pass through the current tariff cost dollar for dollar and that tariffs don't become incrementally larger from here."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:22:57",
+                                    "text": "We are also implementing non-GAAP adjusted EBITDA guidance above our first look of between $213 million and $215 million, implying margins of 20.2% at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:23:10",
+                                    "text": "This outlook reflects the inclusion of RGS, which we don't anticipate will contribute to adjusted EBITDA this year."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:23:16",
+                                    "text": "Over time, we expect to realize more synergies from the acquisition, and we continue to expect to exit 2027 with a 21% adjusted EBITDA run rate margin, as I discussed in more detail on our last call."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:23:30",
+                                    "text": "Non-GAAP adjusted net income for 2026 is expected to be between $150.5 million and $151 million or $2.78 to $2.79 per diluted share."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:23:44",
+                                    "text": "This is based on approximately 57.2 million weighted average diluted shares outstanding, down from 60 million weighted shares outstanding during Q4 2024."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:23:55",
+                                    "text": "We expect our non-GAAP tax rate to remain approximately 21% under current tax rules, and we project full-year 2026 stock-based compensation expense of approximately $40 million to $43 million."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:24:08",
+                                    "text": "In closing, we're pleased with the broad-based momentum in the business that we saw throughout the year."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:24:13",
+                                    "text": "We believe we're well positioned to deliver continued revenue growth and profitability while investing to expand our long-term opportunities."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:24:20",
+                                    "text": "With that, operator, please open the call for Q&A."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:24:46",
+                                    "text": "(Operator Instructions) Adam Tindle, Raymond James."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamtindle",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:24:50",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:24:51",
+                                    "text": "And congrats on 2025."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:24:54",
+                                    "text": "Kevin, I wanted to maybe just start with the raise of SaaS guidance."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:24:58",
+                                    "text": "It's a little bit more meaningful than in the past."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:25:01",
+                                    "text": "I know you guys tend to kind of outperform over time and inch that up."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:25:05",
+                                    "text": "But this is a little bit of a bigger bump than we've seen in the past."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:25:09",
+                                    "text": "I understand there might be some RGS contribution."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:25:12",
+                                    "text": "And if you could maybe just break that out a little bit."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:25:14",
+                                    "text": "And then also the organic assumption sounded like you were still expecting healthy organic growth."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:25:20",
+                                    "text": "What are you seeing in the business to underpin that?"
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:25:23",
+                                    "text": "I think that's obviously not consistent with what the stock has been doing, what kind of the general view on software that Steve outlined."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:25:30",
+                                    "text": "So what's underpinning the organic assumption improvement as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinbradley",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:25:36",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:25:36",
+                                    "text": "Adam."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:25:38",
+                                    "text": "Yes, as you noted, we -- since our first look, the SaaS guide at the midpoint went up by about $21 million."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:25:46",
+                                    "text": "There's two components of that."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:25:48",
+                                    "text": "Obviously, that we included RGS in late Q4 of last year."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:25:52",
+                                    "text": "So most of the revenue from that is going to show up from a year-over-year perspective, obviously, in 2026."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:25:59",
+                                    "text": "And then we outperformed excluding that during Q4."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:26:04",
+                                    "text": "So I think the best way to think about it is we had some implied year-over-year SaaS growth rate embedded in our first look."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:26:11",
+                                    "text": "I'd say things are maybe slightly better than that."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:26:16",
+                                    "text": "If you excluded RGS, maybe about 10 basis points or so, 10, 20 basis points or so better than that growth rate that we projected."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:26:23",
+                                    "text": "And the rest of the absolute dollar stack on there is really from RGS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamtindle",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:26:31",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:26:31",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:26:32",
+                                    "text": "Maybe just a follow-up on RGS and EnergyHub in general, since I think it's becoming even more topical for Steve."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:26:40",
+                                    "text": "You described some of the network effects that essentially that are kind of going on in that business."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:26:46",
+                                    "text": "Wonder if you might just take a step back for investors that might be a little newer to this and talk about the competitive environment and EnergyHub's position with RGS, and have you taken a look at like sizing that total market?"
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:26:59",
+                                    "text": "How big could that be over time?"
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:27:01",
+                                    "text": "Sort of your vision for that business, especially now with the RGS acquisition?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:27:08",
+                                    "text": "Adam, good question."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:27:10",
+                                    "text": "Yes, in terms of the network effects, I mean, essentially, we want to be the most appealing partner to various folks who may make a device that can play in the ecosystem."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:27:24",
+                                    "text": "So hypothetically, if you're a thermostat maker and you decide to partner with a company that can enable VPPs, you want your thermostat to be used for that purpose in as many places as possible."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:27:41",
+                                    "text": "And with the acquisition that we announced, we get to a wider array of utilities."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:27:49",
+                                    "text": "And that, of course, makes the value of each device higher."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:27:55",
+                                    "text": "Longer term, the thing we're really in terms of size of market, there are around 100 -- I believe, 130 million meters in North America."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:28:06",
+                                    "text": "Currently, we're transacting business with electric utilities that cover around 50 million of those meters."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:28:14",
+                                    "text": "But we're still in the very early days of enrollment against those meters."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:28:20",
+                                    "text": "So we're getting about a 5% level of enrollment today on those 50 million meters that we're passing with the EnergyHub offering."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:28:31",
+                                    "text": "And of course, we grow in a couple of different ways -- three different ways actually."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:28:35",
+                                    "text": "First is to drive up that level of enrollment with our utility partners."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:28:40",
+                                    "text": "Second is to continue to add utilities."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:28:42",
+                                    "text": "We believe we're the share leader at the moment, but we'll continue to add utilities."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:28:47",
+                                    "text": "And then third would be to add more devices and to add categories that are energy consumption categories."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:28:56",
+                                    "text": "So -- that's what we're attempting to do."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:29:01",
+                                    "text": "That's sort of the -- those are the growth drivers in the business."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:29:04",
+                                    "text": "In terms of the competitive framework, there are some smaller competitors in this space."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:29:11",
+                                    "text": "But it's pretty hard to sort of cover off all the different areas that a utility partner would want their VPP provider to cover off."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:29:21",
+                                    "text": "So if I jumped into the business today and I'm an upstart, I might attack just, for example, EV charging stations or I might have tried to attack just, for example, swimming pool pumps or hot water heaters or whatever."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:29:36",
+                                    "text": "The problem is it's almost too late to do that today."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:29:39",
+                                    "text": "So we think that the utility wants to basically have one partner that can stabilize supply across a wide array of devices, and we think we're pretty well positioned to do that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:30:12",
+                                    "text": "[Samad Samana], Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:30:13",
+                                    "text": "This is [Jordan] on for Samad."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:30:14",
+                                    "text": "Congrats on the strong quarter."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:30:16",
+                                    "text": "Steve, you touched on kind of the primary concern we're hearing from investors around AI and software, which is the risk that software poses."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:30:24",
+                                    "text": "Obviously, your business model seems to be in a position of strength relative to many others."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:30:30",
+                                    "text": "I wanted to just double-click on how you're pivoting R&D internally to capture the opportunity here with AI, and the strong SaaS guide you guys gave, how does that embed either a material demand or monetization that might come from the newer AI features that you're layering into the product?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:30:47",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:30:47",
+                                    "text": "Good question."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:30:49",
+                                    "text": "Yes, Jordan, I think really two fronts there."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:30:53",
+                                    "text": "So first, internally, we think about what are the capabilities that we can render that make the solution more accessible or that create more intelligence from each stream of data."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:31:05",
+                                    "text": "So we've done some things already."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:31:08",
+                                    "text": "We've been in market with what we call AI-based deterrence now for well over a year."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:31:13",
+                                    "text": "We've been in the analytics business, leveraging AI for half a decade anyway."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:31:20",
+                                    "text": "The capabilities are getting stronger every day."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:31:23",
+                                    "text": "We're increasingly looking and working on efforts to make the consumers interface to all of our capabilities, much more streamlined leveraging LLM."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:31:37",
+                                    "text": "So you've seen capability, I think we've mentioned called attribute search, which allows someone to interact with a rich amount of video data in a very efficient sort of text-based way."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:31:49",
+                                    "text": "So I think you'll see us continue to drive functionality out."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:31:56",
+                                    "text": "And then there's -- in terms of monetization, there's the other side of it, which is can we become more productive or can we do more things."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:32:03",
+                                    "text": "And we're certainly -- it's there, I'd say it's a little bit more early days."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:32:07",
+                                    "text": "There's a lot of evidence of amazing things that one will be able to do."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:32:12",
+                                    "text": "And then there's sort of a question of how many of those things can one actually do today."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:32:18",
+                                    "text": "So we continue to kind of walk down that path and we expect through time though, to drive up productivity on."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:32:27",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:32:29",
+                                    "text": "That makes a lot of sense."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:32:30",
+                                    "text": "That's great to hear."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:32:31",
+                                    "text": "Maybe a quick call for you, Kevin."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:32:33",
+                                    "text": "You mentioned the implied hardware guidance accounts for tariff cost pass-throughs."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:32:38",
+                                    "text": "Obviously, a positive for margins for the business."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:32:40",
+                                    "text": "But I'm curious how you're thinking about how those pass-throughs impact demand broadly?"
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:32:44",
+                                    "text": "Any feedback from your customers?"
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:32:46",
+                                    "text": "And then, are you seeing any increase in manufacturing costs related to hardware and how are you thinking about managing those if those are coming up?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinbradley",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:32:54",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:32:55",
+                                    "text": "Jordan, thanks."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:32:57",
+                                    "text": "We dealt with a similar type of cost inflation back during COVID on the hardware line."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:33:05",
+                                    "text": "And when last April, when tariffs started being released, went back and examine what happened during that period of time related to demand, and we couldn't really discern any meaningful change in demand."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:33:18",
+                                    "text": "So our thesis going into this when we first passed through tariffs, it was last June at the base 10% level was that were going into it optimistic that there would be no demand impact."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:33:31",
+                                    "text": "And I think that bore out through most of the year. we obviously outperformed our initial look last year, our guide."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:33:40",
+                                    "text": "Now that includes about $7 million or $8 million of tariff pass-through revenue."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:33:44",
+                                    "text": "But even excluding that, we would have exceeded it."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:33:46",
+                                    "text": "So no material decrease or discernible decrease in demand yet."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:33:53",
+                                    "text": "Those pass-throughs went up on January 1 to reflect the full tariff."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:33:58",
+                                    "text": "So they went up by about 2x, and we're going into this, assuming that there will be no degradation in demand from that either."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:34:09",
+                                    "text": "Related to other manufacturing costs, we've been watching the DRAM market, obviously, that impacts us to some degree."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:34:19",
+                                    "text": "We haven't really seen any cost increases come through related to that yet."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:34:25",
+                                    "text": "One thing that we're likely to do is probably extend the number of days of inventory that we have on hand by about 30 or 40 or so, early this year to try and derisk the supply chain a little bit from that."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:34:38",
+                                    "text": "So we'll have a little bit more of an investment in working capital to start the year that will unfold over the next couple of months."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:34:46",
+                                    "text": "But yes, no cost increases yet related to the memory potential memory shortages."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:34:54",
+                                    "text": "Fortunately, our agreements tend to carry the right to pass through third-party costs."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:34:58",
+                                    "text": "So we feel a little bit insulated from that and we'll just sort of deal with that as it comes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:35:14",
+                                    "text": "Saket Kalia, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "saketkalia",
+                            "segments": [
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:35:17",
+                                    "text": "And great to see the results."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:35:24",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "saketkalia",
+                            "segments": [
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:35:26",
+                                    "text": "Steve, maybe for you."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:35:29",
+                                    "text": "That was a helpful walk-through earlier on kind of the combined EnergyHub business."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:35:35",
+                                    "text": "And I get the vision in terms of having more devices only makes each other device more valuable to a utility."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:35:44",
+                                    "text": "That makes a lot of sense."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:35:46",
+                                    "text": "Maybe more of a medium-term question."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:35:48",
+                                    "text": "How do you kind of think about synergies there?"
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:35:51",
+                                    "text": "Whether that's from a revenue or expense perspective, just as we think about that combined EnergyHub business becoming maybe a bigger, more strategic part of Alarm's overall business."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:36:03",
+                                    "text": "Does that make sense?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:36:05",
+                                    "text": "Yes, it makes sense, Saket."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:36:06",
+                                    "text": "Yes, in terms of synergies."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:36:08",
+                                    "text": "So the way we think about it are -- in the early days, we're -- as of right now, we're managing two different platforms that enable the capabilities that RGS and EnergyHub have traditionally rendered."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:36:29",
+                                    "text": "So synergies as of today are not very substantial."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:36:34",
+                                    "text": "We, of course, have some customer synergies already in place."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:36:39",
+                                    "text": "But our outlook is that over the next 12- to 24-months, working with our customer partners there."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:36:49",
+                                    "text": "We will begin to fuse the capabilities -- any unique capabilities that exist in RGS will roll into the EnergyHub platform."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:37:00",
+                                    "text": "And over time, we would begin to see synergies that come from a fusion of those two platforms and to sort of one greater hole, the benefit to the customer, of course, being that the greater hole will be supported by an overall larger R&D engine, a wider array of devices and become more valuable."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:37:23",
+                                    "text": "So in terms of the way we've modeled it, it's sort of no synergy this year, very little and then on the -- in terms of EBITDA, but over -- as we sort of look into the 12- to 24-month period, we began to see more material synergies emerge there that will help us, by the way, kind of get EnergyHub."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:37:43",
+                                    "text": "And you're seeing us begin to gain some confidence that EnergyHub by itself is a platform company, and to gain more confidence there we need to gradually see the cash production capacity become more real."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:37:58",
+                                    "text": "And I think that this will help us -- the synergies here will help us get there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "saketkalia",
+                            "segments": [
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:38:04",
+                                    "text": "That makes a lot of sense."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:38:06",
+                                    "text": "Kevin, maybe for my follow-up for you, just on a slightly different topic or a broader topic."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:38:12",
+                                    "text": "I was wondering how you kind of think about the emerging areas growing in 2026."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:38:19",
+                                    "text": "I think Steve Trundle said, the commercial plus energy, I think that's about 25% of SaaS, it grew about 25% in '25, of course, international would be additive on top of that."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:38:34",
+                                    "text": "If we think about those three businesses sort of in aggregate."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:38:38",
+                                    "text": "How do you think they kind of growing '26 as we think about the different components next year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinbradley",
+                            "segments": [
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:38:44",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:38:44",
+                                    "text": "Thanks, Saket."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:38:46",
+                                    "text": "I would expect that they grow between 25% and 30%."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:38:51",
+                                    "text": "Now that obviously includes a little bit of inorganic growth, but that's how we're thinking about it going forward."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:38:57",
+                                    "text": "And by implication that if they grew at that rate, they'll wind up becoming more like 1/3 of total SaaS revenue, if not maybe slightly more."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:39:19",
+                                    "text": "Stephen Sheldon, William Blair."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensheldon",
+                            "segments": [
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:39:24",
+                                    "text": "First, it seems like you're getting a lot of traction with commercial video solutions."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:39:30",
+                                    "text": "I guess, so if you look at that, has there been anything surprising about how your video capabilities are getting utilized across end markets, property types, use cases, et cetera."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:39:41",
+                                    "text": "And specifically, are there any notable pockets of strength to call out on the broader commercial video side."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:39:47",
+                                    "text": "And then I think you also talked about expansion motion there as one of the factors supporting growth."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:39:52",
+                                    "text": "So yes, I guess, I'd just love some more color on the growth you're seeing in commercial video."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:39:57",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:39:58",
+                                    "text": "This is Steve speaking."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:39:59",
+                                    "text": "And yes, we -- the areas that are always best for what we're doing in video tend to be the areas with high crime and high assets."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:40:12",
+                                    "text": "So certainly, strengths are places where those two phenomena exists in the same location."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:40:21",
+                                    "text": "So some -- place like LA, for example, is a great market for our commercial video solution."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:40:29",
+                                    "text": "The strengths are coming right now."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:40:31",
+                                    "text": "I think -- I wouldn't call them surprising because we saw it coming."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:40:35",
+                                    "text": "But the acquisition we did and the commitment we made to Central Station augmented remote video monitoring is a source of strength in the commercial video market."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:40:50",
+                                    "text": "It really enhances the ability to deter a crime before it occurs as opposed to just doing forensic analysis of what has occurred after it has occurred."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:41:03",
+                                    "text": "So just a sort of a sea change in the way that we think about the role of a camera and what its value is to society and the shift to deterrent."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:41:13",
+                                    "text": "So that's -- that's been the biggest driver."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:41:15",
+                                    "text": "I would say we saw that coming."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:41:19",
+                                    "text": "We've got the right product lineup."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:41:21",
+                                    "text": "There's been a lesser driver, which is just on the commercial side beginning to get some uptick on the international markets."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:41:27",
+                                    "text": "International always lags what we're doing in North America a bit."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:41:31",
+                                    "text": "And in the last six-months, I would say we've made more progress deploying some of the commercial assets, especially in Latin America, but gradually elsewhere."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensheldon",
+                            "segments": [
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:41:44",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:41:44",
+                                    "text": "That's helpful."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:41:45",
+                                    "text": "And then as a follow-up, I guess, high level on spending plans."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:41:50",
+                                    "text": "Can you talk more about areas where you're stepping up reinvestment across the business in 2026."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:41:56",
+                                    "text": "I know R&D is always a major focus."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:41:59",
+                                    "text": "So I guess, any color on kind of where you're maybe stepping up the investments in R&D in any other parts of the business where or maybe reinvesting more than you have historically?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:42:13",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:42:13",
+                                    "text": "I would say in general, our view right now is that R&D as a percentage of revenue is about where we where we want it."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:42:21",
+                                    "text": "So we're not planning to surge R&D spend."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:42:27",
+                                    "text": "We're instead really focused on driving more productivity out of R&D."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:42:33",
+                                    "text": "And in the past, we've talked about kind of where we want to end '27, I guess, in terms of overall operating margins in the business, and we're still committed to that."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:42:44",
+                                    "text": "In the near term, yes, absorbing a couple of different platforms or a new platform on the EnergyHub side will require some effort and some surge capacity."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:42:54",
+                                    "text": "And then I would say we're at a point in time now where -- and I would imagine other companies in a similar position where you have a set of R&D commitments that you've made 12- to 24-months ago that are in process."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:43:09",
+                                    "text": "And then you're simultaneously doing a lot of work to get all of the goodness of what's going on in AI at the same time."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:43:17",
+                                    "text": "So if there were a place where there's some surge, it would be attempting to basically spend both of those wheels at the same time."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:43:29",
+                                    "text": "And I'd say that's underway here now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:43:42",
+                                    "text": "Adam Hotchkiss, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamhotchkiss",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:43:47",
+                                    "text": "I wanted to follow up on EnergyHub and Steve, something you brought up at the beginning of the call."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:43:53",
+                                    "text": "Could you just maybe take a step back and mechanically help investors think about how your EnergyHub business would benefit from the AI-driven data center demand."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:44:06",
+                                    "text": "And then how should investors just more broadly as we track that business through the year?"
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:44:12",
+                                    "text": "Is there anything in the market that we should be tracking to -- other than quarterly results to try and understand the trajectory of that business?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:44:21",
+                                    "text": "Adam, yes."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:44:23",
+                                    "text": "So the data center phenomena is a demand driver for EnergyHub."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:44:30",
+                                    "text": "It's a combination of sort of the requirement for more electricity."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:44:35",
+                                    "text": "That's at the moment driven very much by growth in data centers. as well as this phenomenon where the sources of supply on the grid themselves have become a bit more variable."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:44:47",
+                                    "text": "So a smaller percentage of power is coming from, say, a constant rate nuclear facility, a higher percentage of power is coming from more variable sources like solar, wind and others."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:45:01",
+                                    "text": "So those two things together, the data center, plus the increasingly variable sources of supply create more of a need for the utilities to find new sources of power."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:45:15",
+                                    "text": "And I would say they're, therefore, more open to what we do with EnergyHub and the creation of virtual power plants to produce energy at certain points in time when the need is most acute."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:45:29",
+                                    "text": "It's a great driver for us, I guess, I would say."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:45:31",
+                                    "text": "In terms of the second part of the question, tracking how things are doing."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:45:38",
+                                    "text": "I guess, -- I have to point to sort of our updates as the best way to track what we're doing with EnergyHub and how the business is what its trajectory is."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:45:51",
+                                    "text": "I can't think of another way to sort of easily second -- find a second source of information there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamhotchkiss",
+                            "segments": [
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:46:00",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:46:00",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:46:01",
+                                    "text": "Really helpful."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:46:01",
+                                    "text": "And then Kevin, for you, just on the -- just to sort of double click on the margin question."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:46:08",
+                                    "text": "I know we've historically talked about R&D, a big portion of that investment being opportunistic and sort of looking ahead on growth in ROI and opportunities."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:46:22",
+                                    "text": "How should we think about the sort of flat margin trajectory next year?"
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:46:28",
+                                    "text": "And how you thought about the trade-off between maybe getting some scale on the revenue growth that you're seeing and improving margins a little bit more quickly versus leading in on the investment side."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:46:40",
+                                    "text": "I guess just trying to understand how we're progressing towards a medium-term margin number?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinbradley",
+                            "segments": [
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:46:49",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:46:49",
+                                    "text": "Thanks, Adam."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:46:51",
+                                    "text": "I think one thing I would point out is that the -- our adjusted EBITDA margins in 2025, for example, contain $4.5 million of unrealized gains on a security in our treasury portfolio."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:47:06",
+                                    "text": "So I think if you were not capturing that, and you were focused on sort of more pure operating results, you'd wind up at something just south of a 20% adjusted EBITDA margin, 19.9%."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:47:19",
+                                    "text": "And so on that basis, there's a little bit of progression embedded in our initial guide here from 2025 to what we've signaled is what we anticipate exiting 2027."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:47:32",
+                                    "text": "And the second component there, I just would highlight is we did complete an acquisition in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:47:38",
+                                    "text": "We're not picking up EBITDA margin there."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:47:40",
+                                    "text": "We're taking up sort of 0% EBITDA margin."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:47:44",
+                                    "text": "So yet we sort of still work to absorb that and show a bit of a trajectory here on the bottom line."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:47:54",
+                                    "text": "Jack Vander Aarde, Maxim Group."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jackvanderaarde",
+                            "segments": [
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:48:07",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:48:07",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:48:08",
+                                    "text": "Congrats on the strong finish to the year and a strong outlook as well."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:48:14",
+                                    "text": "A couple of questions."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:48:14",
+                                    "text": "Maybe, Steve, two-part question on the competitive environment within Alarms or North America residential business."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:48:23",
+                                    "text": "Is first in general, any notable trends or changes in the competitive environment that you'd like to speak to?"
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:48:30",
+                                    "text": "And then two, how has Alarm's core business performed relative to that original like 200 basis points headwind that you guys were initially I think forecasting for ADT."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:48:44",
+                                    "text": "Anything you could speak to there and how the business performed up against that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:48:49",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:48:50",
+                                    "text": "Jack."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:48:52",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:48:52",
+                                    "text": "I don't think on the -- in the core business, we've seen any dramatic change in kind of the competitive landscape."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:48:59",
+                                    "text": "There are always competitors."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:49:03",
+                                    "text": "But we did a lot of the work over the last 15-years to cement a set of relationships with our service providers."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:49:13",
+                                    "text": "I think the service providers are running meaningful chunks of their business on platform."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:49:20",
+                                    "text": "And I would never say that we're insulated from a competitive threat."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:49:24",
+                                    "text": "But we're in a strong position, especially if we continue to make our offering better and deliver on what we say we're going to deliver upon."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:49:33",
+                                    "text": "So feeling relatively good about the competitive environment at the moment."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:49:38",
+                                    "text": "In terms of the how much or what I can say about the 200-bps headwind."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:49:46",
+                                    "text": "It didn't manifest as fully as expected."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:49:49",
+                                    "text": "We sort of point folks to ADT's own comments about their transition and I think their comment was they had transitioned roughly, I believe, in the third quarter, I think they said 25% of the business or so."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:50:06",
+                                    "text": "So that probably gives you a little bit of a directional input there on how that has gone."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:50:12",
+                                    "text": "It hasn't been as dramatic in '25 as what maybe was initially expected, but is still something that we have modeled into 2026."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jackvanderaarde",
+                            "segments": [
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:50:26",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:50:26",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:50:26",
+                                    "text": "That's very helpful."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:50:28",
+                                    "text": "And then maybe just another one for Kevin, maybe on the core business as well."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:50:35",
+                                    "text": "The outperformance in growth sounds like it's been heavily ARPU expansion driven."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:50:41",
+                                    "text": "Certainly, strong video attach rates."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:50:43",
+                                    "text": "Can you maybe just touch on anything you're seeing in the installed base for the North American business?"
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:50:50",
+                                    "text": "Has that performed?"
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:50:52",
+                                    "text": "Is it up?"
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:50:53",
+                                    "text": "Or is it kind of in line with your expectations?"
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:50:55",
+                                    "text": "And then does that play a role at all in your raised SaaS pens for 2026 for the install base lever?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinbradley",
+                            "segments": [
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:51:05",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:51:05",
+                                    "text": "Jack, thanks."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:51:08",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:51:08",
+                                    "text": "So as Steve mentioned, a lot of the growth in that segment or the majority of the growth sort of comes through ARPU dynamics."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:51:15",
+                                    "text": "And it's kind of a 70-30, 75-25 kind of thing tilted between sort of pricing and ARPU."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:51:26",
+                                    "text": "Most of that is related to just organic product-led feature adoption as opposed to just sort of pure -- pure pipe pricing increases."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:51:37",
+                                    "text": "There's always a very little bit of that."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:51:39",
+                                    "text": "But for the most part, that's basically just product adoption, led by video for the most part."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:51:45",
+                                    "text": "And one data point that has consistently been true for the past number of years is that 20% to 25% of the cameras that we sell actually go into the installed base."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:51:57",
+                                    "text": "And so there's a pretty constant movement sort of through the installed base, and that's been there for about five-years where they start taking video, where they increased the number of video cameras they have, they're buying video cameras that support more capabilities, which leads to basically a package upgrade."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:52:17",
+                                    "text": "That's a pretty consistent hallmark of the model."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jackvanderaarde",
+                            "segments": [
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:52:23",
+                                    "text": "Excellent."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:52:23",
+                                    "text": "That's a great data point."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:52:25",
+                                    "text": "I appreciate the time, guys, Solid results."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:52:37",
+                                    "text": "[Eli Smith], JPMorgan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:52:41",
+                                    "text": "This is [Bill] on for Ella."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:52:43",
+                                    "text": "So first, I wanted to ask, can you frame EnergyHub's growth using a few incremental operating KPIs such as total DER assets under management, gigawatts under control, opt-in or retention rates or the exist?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:53:01",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:53:02",
+                                    "text": "I think the main way we portray their growth is probably on the percentage of the market that they are in a position to service."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:53:15",
+                                    "text": "So a moment ago, I mentioned that there are roughly 130 million meters in North America, and EnergyHub is now in a position to service those residences on about 50 million of those meters."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:53:30",
+                                    "text": "That's obviously -- that's a number that we watch closely, is how many homes passed can we take advantage of with the EnergyHub offering."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:53:40",
+                                    "text": "And the other one then is, of course, what you're passing that number of homes, what percentage of those are you actually enrolling in a program."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:53:54",
+                                    "text": "There, I mentioned that were enrolling roughly today around 5% of the homes we pass."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:54:01",
+                                    "text": "Obviously, we'd like to drive that number up some."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:54:05",
+                                    "text": "I think it's not inconceivable that we'll see that number move up to 10%."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:54:10",
+                                    "text": "So as we think about the growth drivers, it's -- what percentage of homes in North America are we in a position to service with the relationships we have with the utilities."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:54:21",
+                                    "text": "And then of those that we're in position for, what percentage are we actually enrolling in our program."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:54:27",
+                                    "text": "Those are the two primary things."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:54:29",
+                                    "text": "The third is really how many different categories of devices that consume power, are we simultaneously servicing."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:54:40",
+                                    "text": "You've got thermostat, you have the EV charger, you have the battery, in some cases, have pull pumps."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:54:47",
+                                    "text": "In some cases, you have water heaters."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:54:49",
+                                    "text": "The wider the number of devices, the better."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:54:55",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:54:55",
+                                    "text": "That's very helpful."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:54:56",
+                                    "text": "And just as a follow-up, term penetration among large utilities is often cited at about 30% to 40% moving higher over time."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:55:05",
+                                    "text": "So where do you see the next leg of adoption to move that penetration rate higher, and how are sales cycles and integration backlogs trending?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrundle",
+                            "segments": [
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:55:16",
+                                    "text": "Yes, I would say that penetration today is probably -- sort of becomes a question of what are we actually measuring penetration on?"
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:55:25",
+                                    "text": "So what's the denominator."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:55:27",
+                                    "text": "But if went back to that number of meters metric at $130 million."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:55:33",
+                                    "text": "And then we said we're today at $50 million, we're getting to a number that's right in sort of the range that you said."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:55:41",
+                                    "text": "So I would probably use that one, 30% to 40%."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:55:44",
+                                    "text": "I think that the drivers are multifold."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:55:48",
+                                    "text": "First, just the increased need that many utilities have for additional supply that's driven by electrification of vehicles, and it's driven by data centers."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:56:02",
+                                    "text": "So that should be a driver we continue to see."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:56:05",
+                                    "text": "In terms of the sales cycle, it is a very long sales cycle."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:56:08",
+                                    "text": "I mean, oftentimes, it starts with a pilot, you sometimes have a regulatory body that needs to be involved or needs to approve a program."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:56:17",
+                                    "text": "So the sales cycles can take years in some cases."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:56:22",
+                                    "text": "But I think that the current shortage of supply is allowing us to shorten those sales cycles some and has given us some optimism about latter part of this year and next year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:56:34",
+                                    "text": "And I'm not showing any further questions at this time."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "01:10:06",
+                                    "text": "And as such, this does conclude today's presentation."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "01:10:09",
+                                    "text": "We thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "01:10:11",
+                                    "text": "You may now disconnect, and have a wonderful day."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

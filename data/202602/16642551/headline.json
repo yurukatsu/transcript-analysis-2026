@@ -1,0 +1,60 @@
+{
+    "EventId": 16642551,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Yelp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T01:27:06.427000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Yelp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "YELP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-13T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4AE9F605-203F-4591-9DCB-DD97DB92F0FC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F5D0707D-91F2-40D9-97BD-0876FAAC5DFC"
+    },
+    "Transcript": {
+        "TranscriptId": "BC101586-9CAF-4B1E-B616-3703E6B51B08",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

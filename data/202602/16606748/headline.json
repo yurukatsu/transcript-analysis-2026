@@ -1,0 +1,60 @@
+{
+    "EventId": 16606748,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "PennantPark Floating Rate Capital Ltd Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-03T16:07:44.547000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T14:45:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T14:45:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "PennantPark Floating Rate Capital Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PFLT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T14:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T16:45:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B53E9FFA-D0B2-4B76-8468-1FEB2B070908"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T16:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-03T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "23837213-5ADD-42E8-84D5-0BD47014AA06"
+    },
+    "Transcript": {
+        "TranscriptId": "2B51045A-9078-43FE-A829-41ACEE4F8305",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

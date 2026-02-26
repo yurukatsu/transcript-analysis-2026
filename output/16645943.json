@@ -1,0 +1,39 @@
+{
+    "company": "Interactive Brokers Group Inc",
+    "date": "2026-02-09 18:50:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Paul Brody (organizer)",
+            "quote": "\"We've devoted it to responding to client inquiries... we'll use the tool to generate responses. A person always has to review the responses.\"",
+            "interpretation": "Shows active deployment of AI in client service, with human oversight driven by regulation/common sense; not framed as a job threat."
+        },
+        {
+            "speaker": "Paul Brody (organizer)",
+            "quote": "\"...the AI responses... get better and better... so that's a big efficiency gain for us because we can service more clients faster accurately without increasing the staff.\"",
+            "interpretation": "Explicit productivity/scale benefit with an implied headcount-avoidance signal (scaling service without adding staff), but no explicit layoffs/restructuring language."
+        },
+        {
+            "speaker": "Paul Brody (organizer)",
+            "quote": "\"...we've made AI engines starting last year available to all of our staff worldwide and encourage everybody to participate... to figure out how they can make their own jobs more efficient.\"",
+            "interpretation": "Indicates a structured, company-wide enablement effort (beyond a small pilot), framed as internal productivity improvement rather than workforce displacement."
+        },
+        {
+            "speaker": "Paul Brody (organizer)",
+            "quote": "\"We start with the third-party tools. So we have a number of them to figure out which ones work better on different things.\"",
+            "interpretation": "Evidence of deliberate evaluation and deployment of multiple AI tools, supporting a more serious/organized adoption posture."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,2898 @@
+{
+    "event_id": "16646264",
+    "last_edited": "2026-02-20T01:55:47",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139026985767\nEvent Name: Q4 2025 Five9 Inc Earnings Call\nEvent Date: 2026-02-19T21:30:00 UTC\n\nP: Operator;;\nC: Tony Righetti;Five9 Inc;Senior Vice President, Investor Relations\nC: Michael Burkland;Five9 Inc;Director\nC: Amit Mathradas;Five9 Inc;Chairman of the Board, Chief Executive Officer\nC: Andy Dignan;Five9 Inc;Chief Operating Officer\nC: Bryan Lee;Five9 Inc;Interim Chief Financial Officer, Interim Principal Financial Officer\nP: Unidentified Participant;;\nP: Siti Panigrahi;Mizuho Securities USA LLC;Analyst\nP: Ryan MacWilliams;Wells Fargo Securities LLC;Equity Analyst\nP: Giancarlo Secchiano;Truist Securities;Analyst\nP: Catharine Trebnick;Rosenblatt Securities Inc;Equity Analyst\nP: Peter Levine;Evercore Inc;Equity Analyst\nP: Samad Samana;Jefferies LLC;Equity Analyst\nP: David Hynes;Canaccord Genuity Corp;Analyst\nP: Jack Nichols;KeyBanc Capital Markets Inc;Analyst\nP: Arjun Bhatia;William Blair Capital Partners;Analyst\nP: Elizabeth Porter;Morgan Stanley & Co Ltd;Equity Analyst\nP: Clark Wright;DA Davidson & Co;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "tonyrighetti": {
+                "id": "tonyrighetti",
+                "first_name": "Tony",
+                "last_name": "Righetti",
+                "company_name": "Five9 Inc",
+                "position": "Senior Vice President, Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "michaelburkland": {
+                "id": "michaelburkland",
+                "first_name": "Michael",
+                "last_name": "Burkland",
+                "company_name": "Five9 Inc",
+                "position": "Director",
+                "identified": true,
+                "organizer": true
+            },
+            "amitmathradas": {
+                "id": "amitmathradas",
+                "first_name": "Amit",
+                "last_name": "Mathradas",
+                "company_name": "Five9 Inc",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "andydignan": {
+                "id": "andydignan",
+                "first_name": "Andy",
+                "last_name": "Dignan",
+                "company_name": "Five9 Inc",
+                "position": "Chief Operating Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "bryanlee": {
+                "id": "bryanlee",
+                "first_name": "Bryan",
+                "last_name": "Lee",
+                "company_name": "Five9 Inc",
+                "position": "Interim Chief Financial Officer, Interim Principal Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            },
+            "sitipanigrahi": {
+                "id": "sitipanigrahi",
+                "first_name": "Siti",
+                "last_name": "Panigrahi",
+                "company_name": "Mizuho Securities USA LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "ryanmacwilliams": {
+                "id": "ryanmacwilliams",
+                "first_name": "Ryan",
+                "last_name": "MacWilliams",
+                "company_name": "Wells Fargo Securities LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "giancarlosecchiano": {
+                "id": "giancarlosecchiano",
+                "first_name": "Giancarlo",
+                "last_name": "Secchiano",
+                "company_name": "Truist Securities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "catharinetrebnick": {
+                "id": "catharinetrebnick",
+                "first_name": "Catharine",
+                "last_name": "Trebnick",
+                "company_name": "Rosenblatt Securities Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "peterlevine": {
+                "id": "peterlevine",
+                "first_name": "Peter",
+                "last_name": "Levine",
+                "company_name": "Evercore Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "samadsamana": {
+                "id": "samadsamana",
+                "first_name": "Samad",
+                "last_name": "Samana",
+                "company_name": "Jefferies LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "davidhynes": {
+                "id": "davidhynes",
+                "first_name": "David",
+                "last_name": "Hynes",
+                "company_name": "Canaccord Genuity Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jacknichols": {
+                "id": "jacknichols",
+                "first_name": "Jack",
+                "last_name": "Nichols",
+                "company_name": "KeyBanc Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "arjunbhatia": {
+                "id": "arjunbhatia",
+                "first_name": "Arjun",
+                "last_name": "Bhatia",
+                "company_name": "William Blair Capital Partners",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "elizabethporter": {
+                "id": "elizabethporter",
+                "first_name": "Elizabeth",
+                "last_name": "Porter",
+                "company_name": "Morgan Stanley & Co Ltd",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "clarkwright": {
+                "id": "clarkwright",
+                "first_name": "Clark",
+                "last_name": "Wright",
+                "company_name": "DA Davidson & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "tonyrighetti",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:08",
+                                    "text": "(audio in progress) [Cash] position of the company, expected improvements in financial and related metrics, expected ARR from certain customers, certain expected revenue mix shifts, expectations regarding seasonality, customer growth, anticipated customer benefits from our solution including from AI, our AI and CCaaS revenue opportunities, and current estimations regarding the same, including the ability to leverage data in support of AI revenue opportunities, company growth, enhancements to development of our solution, market size and trends, our expectations regarding macroeconomic conditions, company market leadership positions, including the effective onboarding of our new Chief Executive Officer, business initiatives, pipeline, technology, and product initiatives, including investment in R&D and AI, including a recently announced suite of our AI solutions, as well as other future events or results are forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:15",
+                                    "text": "Such statements are simply predictions, should not be unduly relied upon by investors, actual events or results may differ materially, and the company undertakes no obligation to update the information in such statements."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:29",
+                                    "text": "These statements are subject to substantial risks and uncertainties that could adversely affect Five9's future results and cause these forward-looking statements to be inaccurate, including the impact of adverse economic conditions, including the impact of macroeconomic challenges, including continuing inflation, uncertainty regarding consumer spending, high interest rates, fluctuations in currency exchange rates, lower growth rates within our installed base of customers and the other risks discussed under the caption Risk Factors and elsewhere in Five9's annual and quarterly reports filed with the Securities and Exchange Commission."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:02:09",
+                                    "text": "In addition, management will make reference to non-GAAP financial measures during this call."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:02:15",
+                                    "text": "A discussion of why we use non-GAAP financial measures and information regarding reconciliation of our GAAP versus non-GAAP results and guidance is currently available in our press release issued earlier this afternoon as well as in the appendix of our investor deck that can be found in the Investor Relations section of Five9's website."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:37",
+                                    "text": "Also, please note that the information provided on this call speaks only to management's views as of today and may no longer be accurate at the time of a replay."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:48",
+                                    "text": "Lastly, a reminder that unless otherwise indicated, figures -- financial figures discussed are non-GAAP."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:02:55",
+                                    "text": "And now I'd like to turn the call over to Five9's Chairman, Mike Burkland."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelburkland",
+                            "segments": [
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:03:00",
+                                    "text": "Thanks Tony, and thanks, everyone, for joining our call this afternoon."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:03:05",
+                                    "text": "Before we discuss our strong finish to the year, I want to acknowledge that this is my final earnings call at Five9 after 18 years with the company."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:03:13",
+                                    "text": "It has been the privilege of my career to lead this organization, and I'm incredibly proud of what we've accomplished together."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:03:20",
+                                    "text": "We've grown Five9 from approximately $10 million in annual revenue to a $1.2 billion run rate, while enabling some of the largest brands in the world to transform their customer experience."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:03:33",
+                                    "text": "These achievements are a testament to the talented team of Five9iners and our vision to be a leader in AI-powered CX."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:03:41",
+                                    "text": "As you know, Amit Mathradas started as CEO on February 2."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:03:45",
+                                    "text": "And before we dive into the business results, I want to take a moment to formally welcome Amit to his first earnings call."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:03:52",
+                                    "text": "After a comprehensive search process, we selected Amit for his deep experience in product innovation, AI, and operational excellence at scale."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:04:02",
+                                    "text": "His leadership style and his proven track record of leading through evolving market conditions aligned perfectly with Five9's culture and the tremendous opportunity ahead of us."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:04:13",
+                                    "text": "I have the utmost confidence in Amit's leadership and all of us here at Five9 are extremely excited to start this new chapter with Amit at the helm."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:04:22",
+                                    "text": "With that, Amit, I'll turn it over to you to share a few of your initial thoughts on Five9 and our opportunity ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmathradas",
+                            "segments": [
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:04:30",
+                                    "text": "Thanks, Mike."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:04:30",
+                                    "text": "I am thrilled to join my first Five9 conference call and would like to express my gratitude to the leadership team and the Board for putting their trust in me as Five9's next CEO."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:04:42",
+                                    "text": "I officially started on February 2."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:44",
+                                    "text": "And in the past two weeks, I've spent time meeting partners, customers, listening to employees, reviewing road maps and getting deeper into the operational cadence."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:55",
+                                    "text": "And what I've seen so far has reinforced why I took this role."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:05:00",
+                                    "text": "I joined Five9 for a simple reason."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:05:02",
+                                    "text": "That is, I believe, we have a large opportunity in front of us and that we have the right foundation to capture more of it."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:05:09",
+                                    "text": "I strongly believe that over the long term, customers will look to Five9 for a unified CX platform that can solve our Agentic and traditional human needs."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:05:20",
+                                    "text": "This multi-agent world uniquely positions Five9 to drive efficiency, elevate customer experience for all our customers."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:29",
+                                    "text": "From a communication standpoint, you should know that I will be clear on what's working, what is not, and what we are doing to improve it."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:05:37",
+                                    "text": "And with that, I'll turn it back to Mike to discuss our fourth quarter and full year performance."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:42",
+                                    "text": "Mike?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelburkland",
+                            "segments": [
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:44",
+                                    "text": "Thanks, Amit."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:45",
+                                    "text": "We're pleased to report solid Q4 results."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:48",
+                                    "text": "We had an exceptional bookings quarter achieving a Q4 record highlighted by enterprise AI bookings more than doubled year over year, contributing to healthy increases in backlog."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:58",
+                                    "text": "In terms of top line, we finished the year strong with fourth quarter total revenue coming in at $300 million."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:05",
+                                    "text": "Subscription revenue, which now makes up 82% of total accelerated to 12% year over year growth in Q4."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:12",
+                                    "text": "This was driven by enterprise AI revenue growth accelerating from 41% to 50% year over year, and core CCaaS subscription revenue growth accelerating from 7% to 8% year over year."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:25",
+                                    "text": "I'm also excited to report that our enterprise AI annual run rate revenue surpassed $100 million in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:34",
+                                    "text": "On the bottom line, we achieved all-time records in the fourth quarter with adjusted EBITDA increasing to a margin of 26% and free cash flow more than doubling year over year to a margin of 22%."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:47",
+                                    "text": "These results demonstrate our commitment to balanced growth and operational excellence."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:52",
+                                    "text": "I'm incredibly proud of our team's execution and with our strong positioning in AI-powered CX, we believe we're set up for continued success in 2026 and beyond."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:03",
+                                    "text": "Turning now to our business updates."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:05",
+                                    "text": "Today, I'd like to focus on three key topics: First, our large and growing market opportunity; second, our differentiated position in AI-driven CX; and third, our strong partner momentum."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:19",
+                                    "text": "We're in the early stages of a long-term transition in the CX industry with multiple secular growth factors driving a significantly expanding addressable market for our platform."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:30",
+                                    "text": "As a reminder, Gartner forecasts the market for traditional CCaaS to grow at a 9% CAGR and the GenAI customer service market to grow at a 34% CAGR through 2029 and to combined annual spend of $48 billion."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:47",
+                                    "text": "We believe that both of these growth drivers will create a powerful tailwind for Five9 as we continue to execute against this durable multiyear opportunity."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:57",
+                                    "text": "Importantly, we believe Five9 is well positioned to lead in this new era of AI-powered CX."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:04",
+                                    "text": "At the core of our advantage is data, more specifically, conversational data."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:09",
+                                    "text": "We capture every customer interaction across voice, digital and AI-driven channels."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:15",
+                                    "text": "Therefore, our platform remembers every conversation, whether it was with a human agent or with an AI agent through voice or digital."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:23",
+                                    "text": "This creates what we call a relationship-based experience where every engagement feels personal, contextual, and connected."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:32",
+                                    "text": "Our end-to-end platform serves as a real-time orchestration engine for customer interactions, whether handled by a human agent or by an AI agent, enabling seamless collaboration between the two."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:44",
+                                    "text": "Each interaction strengthens the next, and this continuous learning loop compounds over time, creating a powerful data flywheel that drives higher performance, accuracy, and personalization."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:57",
+                                    "text": "This is a significant advantage that only an end-to-end platform can deliver."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:02",
+                                    "text": "Our platform advantages are also driving significant momentum in product innovation."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:09:07",
+                                    "text": "At our CX Summit in November, we announced a suite of new AI-powered solutions designed to help enterprises elevate their CX, including our AQM, which is a next-generation Agentic quality management solution, our AI-powered genius routing engine, our OneVUE unified analytics, and reporting platform and our no-code adaptive digital engagement solution."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:33",
+                                    "text": "These innovations showcase how Five9 continues to lead in AI-driven CX and further strengthen the power of our end-to-end platform."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:43",
+                                    "text": "In addition to our product innovations, we continue to double down on partnerships as a key driver of differentiation in both our products and our go-to-market."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:53",
+                                    "text": "That's why we're excited about the expansion of our partnership with Google Cloud and the launch of our joint enterprise CX AI solution, which we announced in January."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:10:03",
+                                    "text": "We were an early adopter of Google's AI technology, and it continues to pay off for us by accelerating innovation across our CX and AI portfolio."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:10:13",
+                                    "text": "Our joint solution brings together Five9 AI-infused Intelligent CX platform and Google Cloud's Gemini for customer experience to deliver faster time to value, seamless end-to-end orchestration across the customer journey and more personalized interactions."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:10:31",
+                                    "text": "Customers can move beyond pilots and deploy AI and production faster, grounded in real customer context, and built for enterprise scale."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:10:42",
+                                    "text": "That's why we're already seeing strong traction with some of the largest brands in the world, leaning into the combined power of Five9 and Google."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:50",
+                                    "text": "And before I turn it over to Andy, I want to thank our incredible team of Five9iners for your passion, dedication and commitment to excellence throughout my tenure as CEO."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:11:01",
+                                    "text": "Together, we've built something truly special."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:11:04",
+                                    "text": "As I transition the CEO role to Amit, I'm more excited than ever about Five9's future."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:11:11",
+                                    "text": "We have a differentiated platform, proven expertise, strong customer momentum, and the right leadership to capitalize on the significant opportunity ahead."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:11:23",
+                                    "text": "And with that, I'll turn it over to our President, Andy Dignan, to share more details on our go-to-market performance."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:11:29",
+                                    "text": "Andy?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andydignan",
+                            "segments": [
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:11:31",
+                                    "text": "Thank you, Mike, and congratulations on your well-earned retirement."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:34",
+                                    "text": "And Amit, I look forward to working with you as we build on Five9's strong foundation."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:40",
+                                    "text": "We were pleased to deliver an exceptional quarter of bookings."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:11:44",
+                                    "text": "As Mike mentioned, total bookings represented a Q4 record driven by enterprise AI bookings more than doubling year over year in our installed base bookings, achieving another all-time high for the third consecutive quarter, driven by ongoing strength in upsell and cross-sell activities."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:12:03",
+                                    "text": "In addition to strong execution by our sales teams, a key driver of our success is our partner strategy."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:12:10",
+                                    "text": "Partners expand our reach."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:12:12",
+                                    "text": "They bring us into more enterprise buying motions, and speed up time to value for customers."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:12:17",
+                                    "text": "Five9 has been partnered first for years."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:12:20",
+                                    "text": "And today, more than 80% of our business is partner influenced."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:12:24",
+                                    "text": "Our balanced route-to-market model is working."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:12:27",
+                                    "text": "Partners are leading complex transformations, accelerating AI adoption and delivering outcomes faster than ever."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:12:33",
+                                    "text": "In 2025, Five9 doubled year over year, the number of partners certified to implement Five9 services, showing just how mature and essential our ecosystem has become."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:12:47",
+                                    "text": "Building on Mike's comments about the multiple secular growth vectors expanding our market, we're seeing customers lean into both sides of that transition at once, modernizing on CCaaS while accelerating adoption of AI."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:13:00",
+                                    "text": "The first example is a global power management company with over 85,000 employees that selected Five9 to modernize from an on-prem platform to a CCaaS foundation."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:13:13",
+                                    "text": "They chose us based on our native integrations with Salesforce and ServiceNow and our AI agent and agent assist capabilities to improve self-service and drive higher agent productivity."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:13:24",
+                                    "text": "We expect this initial order to result in approximately $2.8 million at ARR."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:13:30",
+                                    "text": "Another example is a life, health and financial services provider that chose Five9 to move from on-prem to cloud and improve work performance."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:13:40",
+                                    "text": "They selected Five9 for our tight integration with their health care CRM and our comprehensive suite of AI solutions."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:13:48",
+                                    "text": "We expect this initial order to result in approximately $1.1 million in ARR."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:13:54",
+                                    "text": "The third example is a hospitality technology company migrating off of a cloud competitor."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:14:00",
+                                    "text": "They chose Five9 for our open platform approach, which allows deep integration with their hospitality platform, their core business."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:14:09",
+                                    "text": "They view this integration as a differentiator for their customers, including some of the highest-end hospitality brands in the world."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:14:17",
+                                    "text": "They also chose Five9 because of our joint partnership with Google Cloud to accelerate AI-driven CX."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:14:24",
+                                    "text": "We expect this initial order to result in approximately $3.4 million in ARR."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:14:30",
+                                    "text": "In addition to customers choosing us as their core CX solution, we continue to see our customers expand their use of Five9 AI capabilities and make long-term commitments to Five9 as their CX AI provider."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:14:45",
+                                    "text": "One example is a health care provider that expanded their Five9 commitment from approximately $6 million to over $10 million in ARR along with the three-year commitment."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:14:55",
+                                    "text": "They are doubling down on AI with clear focus on leveraging AI agents to drive meaningful cost savings across the business."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:15:03",
+                                    "text": "Looking ahead, we remain encouraged by the momentum of our business fuel the pipeline and RFP activities, sustaining elevated levels."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:15:12",
+                                    "text": "And with that, I'll turn it over to Bryan to take you through the financials."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:15:17",
+                                    "text": "Bryan?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryanlee",
+                            "segments": [
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:15:19",
+                                    "text": "Thank you, Andy."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:15:20",
+                                    "text": "Before I dive into the financials, I want to thank you, Mike, for your exceptional leadership and incredible partnership over the years."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:15:28",
+                                    "text": "Your vision and execution have positioned the company well for the future."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:15:33",
+                                    "text": "And Amit, welcome aboard."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:15:35",
+                                    "text": "I'm excited to work with you as we advance Five9 to the next chapter."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:15:40",
+                                    "text": "Now turning to our financial performance for the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:15:43",
+                                    "text": "We're pleased to report strong Q4 results with total revenue coming in at $300 million, representing 8% growth year over year."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:15:52",
+                                    "text": "Subscription revenue growth accelerated to 12% year over year in the fourth quarter primarily driven by: first, enterprise AI revenue growth accelerating to 50% year over year, now making up 12% of Enterprise subscription revenue; second, core CCaaS growth accelerating to 8% year over year; and third, continued momentum market where 228 of our 1 million-plus air customers grew subscription revenue 24% year over year, now making up 59% of subscription revenue."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:16:25",
+                                    "text": "Additionally, our concurrent seat count continued to grow at a healthy rate, both quarter over quarter and year over year, relatively in line with our core CCaaS revenue growth."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:16:35",
+                                    "text": "Subscription revenue represented 82% of total revenue, up from 79% a year ago."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:16:41",
+                                    "text": "And we expect this mix shift to continue as we focus on high-margin subscription revenue, increasingly led by our AI solutions."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:16:53",
+                                    "text": "Telecom usage represented 11% of revenue and professional services made up the remaining 7%."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:16:59",
+                                    "text": "With regard to seasonality, as affected, the sequential uptick in our consumer and health care verticals in Q4 was meaningfully less than last year for telecom usage."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:17:10",
+                                    "text": "For subscription revenue, sequential growth was better than anticipated, but still less than Q4 of last year."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:17:17",
+                                    "text": "Our enterprise business represented approximately 91% of total revenue on an LTM basis."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:17:23",
+                                    "text": "Within this category, LTM enterprise subscription revenue grew 15% year over year."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:17:30",
+                                    "text": "Our commercial business represented the remaining 9%."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:17:33",
+                                    "text": "As a reminder, this part of our business underperformed in Q3, but the immediate action we implemented drove favorable results in Q4, and we expect LTM year-over-year growth to return to normal historical levels next quarter."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:17:48",
+                                    "text": "With regard to our dollar-based retention rate, our spot rate increased sequentially, while the LTM rate stepped down from 107% in Q3 to 105% in Q4, as anticipated."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:18:00",
+                                    "text": "This is primarily due to tough compares as Q4 '24 benefited from strong seasonality and our largest customer completing its multiyear ramp."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:18:13",
+                                    "text": "In 2026, we expect LTM DBRR to remain range bound within a small band in the first half and a flat upward in the second half."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:18:24",
+                                    "text": "Turning now to profitability."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:18:26",
+                                    "text": "Q4 adjusted gross margin was 63%, down by approximately 40 basis points year over year, primarily driven by lower gross margins in telecom usage and PS."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:18:37",
+                                    "text": "Adjusted EBITDA margin increased by approximately 260 basis points year over year to 26% as we continue to focus on disciplined expense management."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:18:48",
+                                    "text": "Additionally, we continue to boost productivity as demonstrated by our revenue per employee increasing 14% year over year."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:18:57",
+                                    "text": "Q4 GAAP EPS was $0.23 per diluted share, representing five consecutive quarters of positive GAAP earnings, while non-GAAP EPS came in at $0.80 per diluted share."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:19:11",
+                                    "text": "In terms of cash flow, we generated $84 million or 28% of revenue in operating cash flow."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:19:18",
+                                    "text": "Additionally, we generated free cash flow of $67 million or 22% of revenue which represented over 10 percentage points of margin improvement year over year."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:19:28",
+                                    "text": "As a result, we ended the quarter with total cash and investments of $697 million."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:19:37",
+                                    "text": "And now for a closer look at key full year 2025 income statement metrics. 2025 total revenue came in at $1.15 billion, growing 10% year over year, with subscription revenue growing 13% year over year. 2025 adjusted gross margin expanded by approximately 110 basis points year over year to 63%, while 2025 adjusted EBITDA margin expanded by approximately 470 basis points to 23%."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:20:07",
+                                    "text": "2025 GAAP EPS was positive for the first time on an annual basis at $0.45 per diluted share, while non-GAAP EPS came in at $2.96 per diluted share. 2025 operating cash flow finished at $226 million, and free cash flow came in at $162 million."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:20:30",
+                                    "text": "Now turning to our full year 2026 and first quarter guidance."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:20:34",
+                                    "text": "For 2026 revenue, we're initiating our guidance at a midpoint of $1.254 billion, which is in line with the high-level outlook we provided last quarter."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:20:45",
+                                    "text": "For Q1 revenue, we're guiding to a midpoint of $299.5 million, which is also consistent with the high-level outlook of relatively flat sequential change we shared last quarter."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:20:56",
+                                    "text": "In terms of quarterly progression, we expect Q2 revenue to increase slightly quarter-over-quarter, followed by momentum building further throughout the year."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:21:05",
+                                    "text": "As a result, we continue to expect revenue to return to double-digit growth in the second half of 2026 driven by our strong backlog of both new logo and installed base bookings."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:21:17",
+                                    "text": "With regard to the bottom line, we're guiding 2026 non-GAAP EPS to a midpoint of $3.18 per diluted share, which is higher than the high-level outlook of $3.14 per diluted share that we provided during our last earnings call."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:21:33",
+                                    "text": "We're also guiding to continued GAAP profitability in 2026 with a midpoint of $0.91 per diluted share for GAAP EPS."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:21:42",
+                                    "text": "For Q1 non-GAAP EPS, we're guiding to a midpoint of $0.68, which reflects a typical sequential decline in the first quarter of the year."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:21:51",
+                                    "text": "As for the remainder of the year, we expect relatively flat sequential move in the second quarter and large improvements in the second half."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:21:59",
+                                    "text": "Also for other key profitability metrics, we expect at least 24% in annual adjusted EBITDA margin and approximately $175 million in annual free cash flow."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:22:11",
+                                    "text": "Additionally, we plan to host an Investor Day in late 2026 where we will provide additional details on our strategic priorities and long-term financial outlook."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:22:20",
+                                    "text": "We look forward to sharing more with you at that time."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:22:24",
+                                    "text": "Finally, on our share repurchase program, we completed a $50 million accelerated share repurchase on February 2, buying back approximately 2.6 million shares."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:22:35",
+                                    "text": "We have $100 million remaining under our authorization through December 2027."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:22:40",
+                                    "text": "This reflects our strong cash generation and confidence in Five9's value creation opportunity."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:22:46",
+                                    "text": "In closing, 2025 was a transformational year for Five9."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:22:51",
+                                    "text": "We delivered strong financial performance, expanded our AI capabilities and strengthened our strategic partnerships."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:22:58",
+                                    "text": "And we believe we have positioned the company well for sustained profitable growth."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:23:03",
+                                    "text": "With Amit now leading the team, we're energized about our opportunities ahead and committed to executing our strategy to deliver long-term shareholder value."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:23:13",
+                                    "text": "And with that, operator, please open the line for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:23:29",
+                                    "text": "(Operator Instructions) Raimo Lenschow, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:23:34",
+                                    "text": "This is [Giancarlo] on for Raimo."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:23:39",
+                                    "text": "Congrats on your retire, Mike."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:23:42",
+                                    "text": "And congrats, Amit as well, for the new role."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:23:45",
+                                    "text": "Great to hear the continued strength with the AI portfolio reaching $100 million ARR, [and saw rank], 50% year over year."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:23:52",
+                                    "text": "Can you help us understand some of the breakdown between what is greenfield and then what is within your existing customer base?"
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:23:59",
+                                    "text": "And then what is factored into the 2026 guide just from that portfolio?"
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:24:04",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmathradas",
+                            "segments": [
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:24:05",
+                                    "text": "I'll start."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:24:06",
+                                    "text": "Bryan, feel free to chime in."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:24:07",
+                                    "text": "But look, this is a combination of us having a lot of success with new logo attach of AI and also penetration into our installed base."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:24:19",
+                                    "text": "I don't think we quantified the breakdown between the two, but I can tell you both are growing at a significant rate and very strong."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryanlee",
+                            "segments": [
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:24:25",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:24:26",
+                                    "text": "And if you think about the 2026 revenue guidance, we've kind of given you the shape of the curve on a total revenue basis."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:24:34",
+                                    "text": "And this is the first time we've given you the breakout of growth rates between enterprise AI, as well as core CCaaS."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:24:41",
+                                    "text": "So core CCaaS, obviously, that's a big portion today, and that's going to follow the shape of the curve for the total revenue guide, which means that if you back into the enterprise, they had its going to still be growing at a very fast clip, but it will ebb and flow through the quarter, but still going to be the fastest part of our portfolio."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:25:00",
+                                    "text": "Got it, thanks, guys."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:25:05",
+                                    "text": "Siti Panigrahi, Mizuho."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sitipanigrahi",
+                            "segments": [
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:25:14",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:25:15",
+                                    "text": "Mike, it was great working with you and wish you good luck for your next phase."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:25:21",
+                                    "text": "And Amit, congratulations and look forward to working with you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmathradas",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:25:27",
+                                    "text": "Great."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sitipanigrahi",
+                            "segments": [
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:25:27",
+                                    "text": "I mean, I want to ask you, you have a great product experience cooperation and even you look at AI outside the industry."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:25:38",
+                                    "text": "As you look into Five9, and I know you talked about opportunities huge, how do you see to navigate Five9 when it comes to product?"
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:25:50",
+                                    "text": "Or where do you think you can bring some changes or what do you think it's working?"
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:25:56",
+                                    "text": "Or do you think it is too early to talk about that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmathradas",
+                            "segments": [
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:26:00",
+                                    "text": "Thank you, Siti, for that question."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:26:02",
+                                    "text": "Look, I think the answer is a combination of what you laid out a little bit."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:26:07",
+                                    "text": "Look, one of the reasons I took this role is, I am really bullish on a transformation that's going to happen within the CX space as humans, agents, systems, software all come together."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:26:20",
+                                    "text": "I actually think this turns allows our end users and customers to have more efficiency, greater experiences, and in some cases, new experiences that haven't even been factored in as yet, right, just like how the Internet per se, transform retail."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:26:36",
+                                    "text": "And so for me, I am really looking forward to unlocking that, which is how do we actually increase the TAM by doing new things with AI and traditional CCaaS and providing customers new opportunities."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:26:52",
+                                    "text": "To the second part of the question on where do we go from here and which pieces, it's a little bit early."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:26:57",
+                                    "text": "I'm still getting my feet around our product and our road maps."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:27:02",
+                                    "text": "But what is really exciting is the stat we put out, which is we've already done $100 million in ARR of AI, and it's growing."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:27:10",
+                                    "text": "So we have proof points to back up this thesis."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:27:14",
+                                    "text": "The AI is growing, it's happening fast."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:27:16",
+                                    "text": "And it's happening both in our new logo as well as in the existing base."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sitipanigrahi",
+                            "segments": [
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:27:21",
+                                    "text": "Greeat."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:27:26",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:27:27",
+                                    "text": "Ryan MacWilliams, Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacwilliams",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:27:35",
+                                    "text": "This one's for Mike."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:27:37",
+                                    "text": "Mike, I mean, what a great run and congrats."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:27:40",
+                                    "text": "I mean, I just think back to probably 15 years ago when people said that the biggest context of the [neuro] would never move to the cloud, right?"
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:27:49",
+                                    "text": "And now you guys have customers that are over 10,000 seats and some of the largest Fortune 50 companies that are out there."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:27:56",
+                                    "text": "So people have been wrong before in the context in our industry about what's coming next."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:28:02",
+                                    "text": "I mean, as you kind of take a step back today, what do you think people are missing right now in terms of the contact center opportunity?"
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:28:09",
+                                    "text": "Like I know it feels like the (inaudible) or question and like where some of these interactions will be."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:28:17",
+                                    "text": "But like what do you think the contact center of five years from now means for Five9?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelburkland",
+                            "segments": [
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:28:22",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:28:23",
+                                    "text": "Thanks, Ryan."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:28:23",
+                                    "text": "I appreciate the comments."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:28:25",
+                                    "text": "And look, I think you're absolutely right."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:28:29",
+                                    "text": "I mean I remember when we went public in 2014, how everyone really just question whether or not large enterprise would shift to the cloud."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:28:40",
+                                    "text": "And obviously, we're 40% cloud today, 60% still are on-prem, and it's going to be a multiyear opportunity for us to continue that trend."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:28:49",
+                                    "text": "But look, things have changed."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:28:51",
+                                    "text": "The AI opportunity is massive."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:28:55",
+                                    "text": "We've invested."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:28:56",
+                                    "text": "We were early in this investment with our Inference acquisition."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:28:59",
+                                    "text": "We've built a lot of capabilities on top of that."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:29:03",
+                                    "text": "And I think what I think what people are starting to realize, and I'm not sure -- I think we're just at the very beginning of this realization, quite frankly, across the investor set and across -- I think our customers already see this, but I think the investor community is starting to learn that this end-to-end platform advantage that we have and some other players have."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:29:28",
+                                    "text": "Think of, again, Five9 is the system of engagement of the system of interaction, the system of Acqueon as opposed to, say, a CRM system, which is kind of a system of record."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:29:40",
+                                    "text": "And I think it's important to understand that we're on the front lines, we're right there at the moment of truth with a customer and a brand."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:29:48",
+                                    "text": "And we have an unfair advantage because of that and providing both AI-driven solutions, as well as solutions for the human agents in an orchestrated fashion."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:30:00",
+                                    "text": "That is our power, that is the power of our platform and results in, again, these personalized contextual and connected experiences that only a platform like Five9 can deliver."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:30:13",
+                                    "text": "And I think that is what -- it's showing up in the numbers, but I think we're starting to talk more explicitly about those numbers, Ryan."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:30:20",
+                                    "text": "And that is our core CCaaS revenue growth accelerated from 7% to 8%, and our AI revenue accelerated from 41 to 50."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:30:29",
+                                    "text": "And that is the recipe for success."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:30:31",
+                                    "text": "I'll stop there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacwilliams",
+                            "segments": [
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:30:33",
+                                    "text": "You really want to trust the system to give you the right answer, because it's not fun to be on the other side of the wrong answer."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:30:39",
+                                    "text": "But thank you, guys."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:30:41",
+                                    "text": "I appreciate it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:30:45",
+                                    "text": "Terry Tillman, Truist."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "giancarlosecchiano",
+                            "segments": [
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:30:49",
+                                    "text": "Hey, guys."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:30:50",
+                                    "text": "It's Giancarlo on for Terry."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:30:51",
+                                    "text": "And I appreciate the question."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:30:52",
+                                    "text": "Congrats on the strong quarter."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:30:54",
+                                    "text": "And I think you guys were talking about the strong adoption for the newer features that you guys rolled out."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:30:59",
+                                    "text": "And I was just wondering, what sectors we're seeing the highest uptake for those features?"
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:31:05",
+                                    "text": "And maybe can you talk about what customers are kind of saying was our biggest pain point?"
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:31:11",
+                                    "text": "And like how is that showing over the last few months?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andydignan",
+                            "segments": [
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:31:13",
+                                    "text": "Yeah, I can take that one."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:31:16",
+                                    "text": "So we're seeing a lot of success in healthcare and retail."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:31:20",
+                                    "text": "And we've talked to a lot of expansion within our customer base."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:31:23",
+                                    "text": "And so I think what -- really what we're seeing is customers wanting to take that next evolution from their CX strategy to AI."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:31:32",
+                                    "text": "And the challenges that most of them or have historically seen is data is not in a good spot, right?"
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:31:37",
+                                    "text": "We've talked about this for a while."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:31:38",
+                                    "text": "You actually do is only good as your data strategy."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:31:41",
+                                    "text": "And so we put a lot of effort into focusing on making sure that our customers understand where their data needs to be to go deliver on those use cases."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:31:49",
+                                    "text": "And over time, as we've talked about, like the customer example today, a customer expanding their AI, we've proved that time and time again over the last couple of years."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:31:57",
+                                    "text": "And so now they're making their bets for three- and five-year renewals based on what we demonstrated and our success and their confidence in us going into the future."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "giancarlosecchiano",
+                            "segments": [
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:32:08",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:32:12",
+                                    "text": "Thanks, guys."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:32:13",
+                                    "text": "Catharine Trebnick, Rosenberg."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "catharinetrebnick",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:32:15",
+                                    "text": "Congratulations, Mike and Amit and back to the AI question."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:32:24",
+                                    "text": "So what percentage of your enterprise base is adopting the AI, especially looking at AI agent assist and genius routing."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:32:33",
+                                    "text": "What I'm trying to really understand is what's the runway going forward for enterprise adoption?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelburkland",
+                            "segments": [
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:32:40",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:32:41",
+                                    "text": "I'm happy to start, Catharine."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:32:43",
+                                    "text": "Look, I think it's early days in terms of kind of end-to-end full penetration within our base."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:32:50",
+                                    "text": "Almost every single one of our customers is obviously, right?"
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:32:54",
+                                    "text": "Every enterprise in the world is looking at AI and making AI decisions, but it's early in terms of the rollout in a lot of these cases."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:33:04",
+                                    "text": "And again, I talked about our end-to-end platform a lot."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:33:08",
+                                    "text": "And the fact that our customers are rolling out our AI and our CCaaS in production environments, not just in proof of concept, not just in slick demos, but in real production environments."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:33:23",
+                                    "text": "And -- but it's still early days in this opportunity."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:33:28",
+                                    "text": "As I talked about, we've crossed $100 million in ARR and AI, but we're just getting started."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "catharinetrebnick",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:33:39",
+                                    "text": "Okay, thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:33:40",
+                                    "text": "Peter Levine, Evercore."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "peterlevine",
+                            "segments": [
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:33:48",
+                                    "text": "Mike, best of luck and I'm on the board."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:33:52",
+                                    "text": "Maybe how do you think about the risk that the LLM native platforms bypass the traditional CCaaS architecture entirely, right?"
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:34:02",
+                                    "text": "Like in what scenario does an enterprise build their own AI agent directly on top of like an OpenAI, Anthropic, right?"
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:34:10",
+                                    "text": "And I guess, the question is like what core functionality does Five9 provide that can't be replicated, meaning, like what's the hardest to kind of disintermediate from you guys?"
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:34:20",
+                                    "text": "Is it the workflow, the infrastructure, the compliance, the data?"
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:34:23",
+                                    "text": "Like help us think through think the risk that these platforms are going to come in overnight and replace you guys?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelburkland",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:34:30",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:34:30",
+                                    "text": "Very good question, Peter, and I'll start, and you guys feel free to chime in."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:34:34",
+                                    "text": "Again, we talk about our platform advantages, mainly the data advantage is number one, and it's conversational data, and its historical, and real-time conversational data."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:34:47",
+                                    "text": "It's also this orchestration capability across all channels across any back end, whether it's AI on the back end, handling this interaction or whether it's a human agent being able to orchestrate across this entire interaction set is an absolute competitive moat."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:35:06",
+                                    "text": "And look, we're going to continue to have advancements by LLM, but I've said this even two years ago."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:35:14",
+                                    "text": "You cannot run a customer service organization on an LLM."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:35:18",
+                                    "text": "LLMs are a foundational technology that we're all leveraging to deliver applications, solutions for customer experience."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:35:29",
+                                    "text": "And the bar is always going to be."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:35:34",
+                                    "text": "There's an orchestration capability of these on-premise solutions that we replace."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:35:41",
+                                    "text": "They're supporting thousands of human agents and now thousands of AI agents in the future."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:35:48",
+                                    "text": "And that orchestration capability is really isolated to these end-to-end platforms like Five9."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "peterlevine",
+                            "segments": [
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:35:56",
+                                    "text": "Maybe, Bryan, can you just help us understand the $100 million in AI revenue?"
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:36:00",
+                                    "text": "What percentage of that is like fee-based, usage-based."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:36:02",
+                                    "text": "But just help us understand what makes up that"
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:36:05",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryanlee",
+                            "segments": [
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:36:05",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:36:05",
+                                    "text": "So our $100 million of enterprise ad revenue is all consumption or capacity based."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:36:11",
+                                    "text": "So the way it works is that we charge for a block of committed units, whether that's minutes or gigabytes or whatever it may be."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:36:18",
+                                    "text": "And then anything above that would be overage."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:36:22",
+                                    "text": "So it is absolutely consumption-based and yet and gaining a lot of traction there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:36:34",
+                                    "text": "Samad Samana, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samadsamana",
+                            "segments": [
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:36:39",
+                                    "text": "Good evening."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:36:40",
+                                    "text": "I'll echo the words of my peers."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:36:42",
+                                    "text": "So congrats, Mike, and great to be working with you Amit."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:36:46",
+                                    "text": "Just I guess a question Bryan, as I think about the guidance and how you're thinking about kind of the first half versus the second half, how much of that is influenced by the timing of either large logos that were still in the backlog, whether, let's call it, the large pharmaceutical company or the large logistics company being fully live versus how much of that is AI revenue ramping?"
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:37:11",
+                                    "text": "And have you made any adjustment to the guidance algorithm to account for maybe the change in revenue being more consumption-based versus seat-based?"
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:37:22",
+                                    "text": "Just help us understand kind of the guidance mechanics."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmathradas",
+                            "segments": [
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:37:25",
+                                    "text": "Yeah, absolutely."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:37:26",
+                                    "text": "So if you think about point places revenue, we're guiding to a midpoint of $1.254 billion."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:37:32",
+                                    "text": "So that essentially for the year implies incremental revenue of $105 million."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:37:38",
+                                    "text": "So I'll kind of talk about that in the form of contributions from DBRR versus backlog versus new logo go gets for the year."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:37:46",
+                                    "text": "So if you look at DBRR first, the LTM rate we exited 2025 at 105%, and we expect that to stabilize in the first half with minor fluctuations in either direction, but then inflect in the second half, right?"
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:38:01",
+                                    "text": "And that alone makes up about two-thirds of that $105 million of incremental revenue."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:38:07",
+                                    "text": "So the remaining one-third is actually fully covered by the backlog that we have."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:38:12",
+                                    "text": "And so essentially, there's -- and that has contingencies built in as well."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:38:16",
+                                    "text": "So there's essentially no dependencies on the new logo go gets for the year."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:38:21",
+                                    "text": "And the backlog, as you said, it is combined with both new logo bookings that we've already won as well as installed base bookings that we've got to have ramp associated with it."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:38:32",
+                                    "text": "And those are turning into revenue throughout the year."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:38:35",
+                                    "text": "We have great visibility into those, but every single customer in that backlog is a unique schedule brand."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:38:41",
+                                    "text": "And it's this year happens to be much more back-end loaded, which is why there's an acceleration to double-digit growth in the back half of the year."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:38:50",
+                                    "text": "And if you think about consumption versus seat based, so our AI portfolio is all consumption and capacity as I talked about earlier."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:39:01",
+                                    "text": "And that's going to continue to be a significant driver of growth throughout the year."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:39:05",
+                                    "text": "It's got ebb and flows as mentioned earlier, but it will be the fastest-growing part of our portfolio."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samadsamana",
+                            "segments": [
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:39:09",
+                                    "text": "And then maybe just a follow-up."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:39:12",
+                                    "text": "On the AI revenue, the $100 million for enterprise AI is very impressive."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:39:16",
+                                    "text": "Can you just maybe help us understand how much of that is maybe allocated towards, let's call it, like next-gen solutions that you guys have rolled out and maybe like, call it, the last 12 to 18 months versus maybe what was foundationally from like an inference or something that you had kind of in a prior period, just to help understand where the momentum is inside of the portfolio."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmathradas",
+                            "segments": [
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:39:37",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:39:39",
+                                    "text": "I'm happy to start and then others can chime in."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:39:42",
+                                    "text": "So if you look at the composition of our AI revenue, the two biggest ones are our AI agents, as well as agent assist and then followed by workflow automation and a lot of other smaller products that are growing very fast."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:39:56",
+                                    "text": "But still, very small in nature."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:39:58",
+                                    "text": "So -- and AI agents, of course, we're getting significant traction in terms of the GenAI based, as well as age and assist that's using GenAI as well."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:40:07",
+                                    "text": "So we haven't given the exact mix."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:40:09",
+                                    "text": "But of course, there's really strong momentum and acceleration that is happening across the board."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:40:15",
+                                    "text": "DJ Hynes, Canaccord."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidhynes",
+                            "segments": [
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:40:26",
+                                    "text": "Awesome, hey, guys. well observed, Mike, we'll miss you on these calls, but I know clearly you still have an impact on the business from the Chairman seat."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:40:35",
+                                    "text": "So look forward to that."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:40:37",
+                                    "text": "Good to see you again."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:40:38",
+                                    "text": "Look forward to working with you."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:40:40",
+                                    "text": "I got two questions."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:40:41",
+                                    "text": "Bryan, I'm going to start with you."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:40:42",
+                                    "text": "The AI revenue growth acceleration, I suspect that's just a function of what we talked about last quarter, right, that lag between bookings to kind of when it hits the P&L."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:40:53",
+                                    "text": "And if that's right, I mean, AI bookings have been growing quite a bit faster, right?"
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:40:57",
+                                    "text": "I think 80% last quarter, 10% this quarter."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:41:00",
+                                    "text": "That tells me AI revenue growth should continue to accelerate."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:41:03",
+                                    "text": "So, a, is that correct?"
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:41:05",
+                                    "text": "And then the second question, I don't know if it's for you, Mike or Andy, but just talk a little bit more about the Google partnership, right?"
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:41:11",
+                                    "text": "Like what that could mean for the business?"
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:41:13",
+                                    "text": "What are they using from you?"
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:41:14",
+                                    "text": "What are they -- what role does Gemini play on that?"
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:41:16",
+                                    "text": "Just how do the pieces fit together and what it could mean?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmathradas",
+                            "segments": [
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:41:19",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:41:19",
+                                    "text": "So I'll start, DJ."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:41:21",
+                                    "text": "So thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:41:23",
+                                    "text": "So yes, you're exactly right."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:41:24",
+                                    "text": "We've been talking about enterprise Ad bookings growing 80% plus for the last three quarters."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:41:30",
+                                    "text": "And we've said if we string together multiple quarters like that, we'll start to see the acceleration happen and we are starting to see that in Q4, where it accelerated from 41% to 50%."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:41:42",
+                                    "text": "Now going forward, as I mentioned earlier, there will be ebbs and flows, but we do anticipate that if we can continue that momentum on the booking side, they sit in backlog for a little bit, then they start converting into revenue, and that's what's baked into our guidance."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:41:55",
+                                    "text": "And the acceleration that we're seeing in the back half of 2026, is driven by not just AI though, also by core CCaaS in our backlog that's converting to revenue as well."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:42:07",
+                                    "text": "So we're seeing momentum on both sides."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelburkland",
+                            "segments": [
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:42:09",
+                                    "text": "And I'll start on Google, and Andy, please chime in."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:42:12",
+                                    "text": "And I'll just give you one high-level comment."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:42:15",
+                                    "text": "DJ, thanks for the comments, too."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:42:18",
+                                    "text": "Look, it's been a pleasure working with you and the rest of the analyst community."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:42:23",
+                                    "text": "Look, the Google partnership, in my opinion, is something very significant for Five9."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:42:28",
+                                    "text": "And what I love about the partnership is it was born out of success that we were having together in the market with large enterprises."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:42:36",
+                                    "text": "And it was more than just an alignment on paper."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:42:41",
+                                    "text": "This was driven, as I said, by success in the market that we're having with them."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:42:45",
+                                    "text": "And that's the -- in my opinion, at least those are the kind of partnerships that really flourish long run -- in the long run."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:42:50",
+                                    "text": "So Andy, feel free to"
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:42:52",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andydignan",
+                            "segments": [
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:42:52",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:42:52",
+                                    "text": "If I look at the technical side of it, the solution -- I mean this is a real joint solution."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:42:56",
+                                    "text": "This is hands-on keyboard, engineers at Google and Five9 building this joint solution together."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:43:02",
+                                    "text": "We've already had to Mike's point, success."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:43:04",
+                                    "text": "And we look at the opportunity that feeling the pipeline from this coming together is really, really strong."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:43:11",
+                                    "text": "And so you're going to -- obviously, it's going to be our CCA environment."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:43:14",
+                                    "text": "We've been leveraging the Google and GEMINI application and foundational miles to build our own AI products, and we're going to continue to build out what that joint solution looks like together."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidhynes",
+                            "segments": [
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:43:26",
+                                    "text": "Thank you, guys."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:43:32",
+                                    "text": "Will Power, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:43:37",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:43:38",
+                                    "text": "This is [Yane Simulson] on for Will Power, and I'll echo the congratulations to Mike and Amit."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:43:45",
+                                    "text": "And I'd love to hear a little bit about what you're seeing across the different verticals that you serve if you could just discuss, if any, are the strengthening more than others or if there are any of that you expect to help power that second half acceleration more than others?"
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:44:00",
+                                    "text": "And in particular, like for some of your bigger verticals like your health care vertical, maybe consumer, it would be great to get an update on what you're seeing and then what you're factoring into the guide for 2026."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmathradas",
+                            "segments": [
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:44:11",
+                                    "text": "So thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:44:12",
+                                    "text": "In seasonality, if you look at our consumer and healthcare vertical in Q4, which are the two seasonally strongest ones, typically, now if you recall, we mentioned that we are expecting minimal seasonal uptick in Q4."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:44:27",
+                                    "text": "In reality, what happened was the uptick was a little bit more favorable than what we were anticipating, but still weaker if you compare it to Q4 of '24."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:44:36",
+                                    "text": "And if you break that down between subscription and telecom usage revenue, the usage portion -- telecom usage portion was much weaker than last year, which is why as a percent of revenue, you saw a step down by 1 percentage point quarter to quarter versus revising back to Q4 '24, it actually stepped up as a percent of revenue, right?"
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:44:55",
+                                    "text": "But these dynamics means that in Q1, the seasonal downtick that always happens in those two verticals are actually going to be a little bit more muted than what we saw a year ago."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:45:05",
+                                    "text": "And that's exactly what's baked into our guidance."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:45:07",
+                                    "text": "If you look at our Q1 revenue guide, the sequential change is flat this year."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:45:12",
+                                    "text": "But if you compare that to a year ago, it was a negative 2% sequential guide, right?"
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:45:17",
+                                    "text": "And so going forward for the rest of 2026 -- and by the way, the non -- all the other we track 17 verticals, the other 15, they're pretty much in line with typical sequential growth rates for -- and going throughout 2026, what we're assuming is that the seasonality, the macro conditions are all very similar to what we saw in the fourth quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andydignan",
+                            "segments": [
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:45:40",
+                                    "text": "I can add in on some of the segments."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:45:42",
+                                    "text": "I mean, our three biggest verticals are financial services, healthcare, retail, and we're seeing the adoption in those spaces, right?"
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:45:49",
+                                    "text": "And I think what it points to is the platform advantage that we do have health care, financial services, just from a regulatory perspective, security integration, and we talk about the complexity of the CCaaS deployment."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:46:01",
+                                    "text": "On average, we do 24 integrations, up to 100 integrations at times."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:46:05",
+                                    "text": "And so I think the bar is really high for them to adopt AI."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:46:08",
+                                    "text": "And I think it just shows the fact that we're building true scalable enterprise AI solutions."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:46:13",
+                                    "text": "It's a testament to this causes the teams have built in the products."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:46:25",
+                                    "text": "Jackson Ader, KeyBanc."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jacknichols",
+                            "segments": [
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:46:29",
+                                    "text": "This is Jack Nichols on for Jackson Ader."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:46:35",
+                                    "text": "I was wondering if you could talk about new logo large customer pipeline and how influential Five9 AI features help land new customers."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:46:46",
+                                    "text": "And then as a follow-up, could you talk about how AI helps dollar-based gross retention and then the dynamics of upselling in renewal contracts?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andydignan",
+                            "segments": [
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:46:57",
+                                    "text": "Yeah, we feel good about our -- in terms of our large deal pipeline, we feel good about the levels continuing to be strong."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:47:04",
+                                    "text": "And obviously, AI is a big part of why they're choosing Five9."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:47:08",
+                                    "text": "And so both in landing new logos."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:47:10",
+                                    "text": "And then as you've heard us talk about $10 million-plus deals over the last couple of quarters that are expanding their spend with us."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:47:17",
+                                    "text": "And so I think it's kind of across both segments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryanlee",
+                            "segments": [
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:47:20",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:47:20",
+                                    "text": "And I'll just say from a financial perspective for DBRR, when we talked about enterprise a bookings doubling during the quarter."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:47:27",
+                                    "text": "It wasn't just on the new logo side."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:47:29",
+                                    "text": "It was both new logos and installed base."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:47:31",
+                                    "text": "So we're seeing a lot of momentum there."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:47:34",
+                                    "text": "And that's part of what's going into the backlog and then driving that acceleration on a total revenue basis, but also from a DBR perspective in terms of the inflection upward in the second half."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:47:56",
+                                    "text": "Arjun Bhatia."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "arjunbhatia",
+                            "segments": [
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:48:01",
+                                    "text": "Right."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:48:02",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:48:05",
+                                    "text": "I had two -- I guess, two questions."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:48:08",
+                                    "text": "First, just on the NRR uptick, how -- like when you're expecting to inflect in the back half, obviously, that's a trailing 12-month metric."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:48:16",
+                                    "text": "But where exactly kind of are you seeing the upsell cross-sell."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:48:20",
+                                    "text": "Is that coming through -- on the AI front, is it core CCaaS continuing to pick up pace or on-prem migrations, right, from legacy kind of Cisco, Avaya."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:48:35",
+                                    "text": "And then just a follow-up on the Google question."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:48:38",
+                                    "text": "Are you -- like is it exclusive with Gemini?"
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:48:41",
+                                    "text": "Are you using multiple models?"
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:48:42",
+                                    "text": "Can you just talk about how you built your stack a little bit?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmathradas",
+                            "segments": [
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:48:46",
+                                    "text": "Yes, Arjun, I'll answer the first part of the question."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:48:49",
+                                    "text": "So if you look at DBRR, I do want to point out that -- the spot rate in Q4 actually stepped up from Q3 to Q4."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:48:58",
+                                    "text": "And that was driven by the conversion of installed base bookings and our backlog to revenue during the quarter. even though the last 12 months coming until last quarter, actually stepped down around the basis from 107 to 105, which in actuality was only a little bit over 1 percentage point."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:49:13",
+                                    "text": "That was more of a calculation where that's an LTM figure like you said, right, where it was dropping off Q4 '24, where it benefited from very strong seasonality and our largest customer finishing is multiyear ramp at that time."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:49:27",
+                                    "text": "We're already going into the year with a step up from Q3 to Q4."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:49:31",
+                                    "text": "And of course, it will stabilize and fluctuate in either direction slightly."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:49:35",
+                                    "text": "But the driver of that inflation upward is really driven by both core CCaaS and AI."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:49:42",
+                                    "text": "So we saw the momentum in Q4, we talked about the acceleration on both sides."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:49:46",
+                                    "text": "And if you look at the backlog, yes, AI has been gaining significant momentum, and it's consistently been above 20% of enterprise net new bookings."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:49:55",
+                                    "text": "But of course, it's always attached to core CCaaS in a vast majority of deals, and that's also sitting in our backlog."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:50:03",
+                                    "text": "So really an acceleration will be coming from both."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andydignan",
+                            "segments": [
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:50:06",
+                                    "text": "And on the LLM question, the Gemini, I mean we made a decision 7 years ago, and that, that rings true that we believe that sort of a multiple engine, multiple LLM is the way to build the products."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:50:18",
+                                    "text": "We sort of saw where this was going, which is these LLMs are continuing to kind of one up each other, right?"
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:50:23",
+                                    "text": "And the other thing that's really important is each one of them sometimes deliver specific capabilities, right?"
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:50:29",
+                                    "text": "You could have a single use case and use multiple LLM as part of that."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:50:33",
+                                    "text": "Now certainly, as part of the joint go-to-market with Google."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:50:36",
+                                    "text": "We're going to be leveraging Gemini, right?"
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:50:38",
+                                    "text": "There's a lot of really strong performance."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:50:40",
+                                    "text": "We have a team within engineering and our services teams that are constantly benchmarking the LLMs as well."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:50:45",
+                                    "text": "And so that brings us really to allow us to really continue to innovate on top of what's going on in the market."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:50:58",
+                                    "text": "Elizabeth Porter, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "elizabethporter",
+                            "segments": [
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:51:05",
+                                    "text": "And I just want to echo the congratulations to Mike and Amit."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:51:09",
+                                    "text": "I guess the question from our side is, like I think in the past, you guys have described kind of an AI fog among enterprise customers that having kind of lifted through 2025."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:51:19",
+                                    "text": "And I guess just in light of some of the splashing, now it's been from the Frontier labs or some of the upstarts in the space."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:51:25",
+                                    "text": "Has that fogs stayed clear as we enter 2026?"
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:51:28",
+                                    "text": "Or are you seeing any sort of lengthening in sales cycles as a result?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelburkland",
+                            "segments": [
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:51:32",
+                                    "text": "Yes, I'll start, Andy, please chime in."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:51:34",
+                                    "text": "Look, I think it's safe to say that every company in the world is prioritizing their AI decisions, right?"
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:51:43",
+                                    "text": "And that's not going away."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:51:44",
+                                    "text": "The fog that we saw predominantly in the kind of middle of '24 is that -- or sorry -- yes. a while back was really just the lack of CCaaS decision-making because of that."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:52:00",
+                                    "text": "But we still obviously every enterprise out there is thinking about AI first, and we're now part of those conversations."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:52:09",
+                                    "text": "It's so important for us to be front and center in the CX part of those AI decisions, and our sellers have become the experts."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:52:18",
+                                    "text": "We've got solutions that can -- we can lead with from an AI perspective."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:52:24",
+                                    "text": "And it's a great way for us to go to market. to a market that is pulling a lot of attention around AI."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andydignan",
+                            "segments": [
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:52:32",
+                                    "text": "Yes, in terms of the lengthening of sales cycles, I mean, outside of that fog, which was a lot of times customers were coming off of doing a lot of proof of concepts, right, that weren't successful."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:52:42",
+                                    "text": "We kind of saw that as an opportunity, like Mike said, to really help our game in terms of enabling our teams, but really more so very focused on having specific vertical-driven outcomes that we have customers who deployed it before."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:52:55",
+                                    "text": "And so that really kind of came through."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:52:57",
+                                    "text": "And so that's allowed us to, in my opinion, accelerate some of our sales cycles, both on the new logo side."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:53:03",
+                                    "text": "And obviously, the installed base side of customers continuing to just buy more of our AI."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:53:17",
+                                    "text": "Gil Luria, D.A. Davidson."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clarkwright",
+                            "segments": [
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:53:20",
+                                    "text": "This is Clark right on for Gil Luria."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:53:24",
+                                    "text": "Thinking about the medium-term financial framework."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:53:27",
+                                    "text": "You already are effectively in line with all the metrics, excluding gross margins and revenue growth."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:53:32",
+                                    "text": "How do you think about the impact of AI adoption on revenue growth and the inferencing cost way on gross margins going forward?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmathradas",
+                            "segments": [
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:53:41",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:53:41",
+                                    "text": "So I'm happy to answer that."
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:53:42",
+                                    "text": "So if you think about enterprise AI revenue growth, what we've always said is that there is a significant opportunity out there. we've been very successful in terms of the bookings growth rate that you've seen."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:53:56",
+                                    "text": "And if we can continue that is definitely upside to the revenue forecast and guidance that we have out there."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:54:02",
+                                    "text": "And we -- it's a huge TAM expander for us, right?"
+                                },
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:54:07",
+                                    "text": "And we continue to execute very strongly there."
+                                },
+                                {
+                                    "sync_id": "L458",
+                                    "time": "00:54:10",
+                                    "text": "Now in terms of margins, if you look at our AI agents, which is the biggest part of our enterprise AI portfolio, they actually we have gross margins in the high 70s and 80s."
+                                },
+                                {
+                                    "sync_id": "L459",
+                                    "time": "00:54:22",
+                                    "text": "And so -- and that AI portion is because of a bigger mix of our revenue, we expect that to be an accretive part of our overall gross margin trajectory going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L460",
+                                    "time": "00:54:39",
+                                    "text": "This concludes the Q&A portion of our call."
+                                },
+                                {
+                                    "sync_id": "L461",
+                                    "time": "00:54:42",
+                                    "text": "I will now hand the call back over to CEO, Mike Burkland, for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelburkland",
+                            "segments": [
+                                {
+                                    "sync_id": "L462",
+                                    "time": "00:54:47",
+                                    "text": "[Burkland], to be correct."
+                                },
+                                {
+                                    "sync_id": "L463",
+                                    "time": "00:54:50",
+                                    "text": "Amit is our new CEO."
+                                },
+                                {
+                                    "sync_id": "L464",
+                                    "time": "00:54:51",
+                                    "text": "And look, I just want to thank everybody for joining us."
+                                },
+                                {
+                                    "sync_id": "L465",
+                                    "time": "00:54:54",
+                                    "text": "I also want to just say personally thank you to all the analysts and all our shareholders."
+                                },
+                                {
+                                    "sync_id": "L466",
+                                    "time": "00:54:59",
+                                    "text": "It's been a pleasure."
+                                },
+                                {
+                                    "sync_id": "L467",
+                                    "time": "00:55:00",
+                                    "text": "My pleasure to work with all of you."
+                                },
+                                {
+                                    "sync_id": "L468",
+                                    "time": "00:55:03",
+                                    "text": "And Amit, welcome aboard again."
+                                },
+                                {
+                                    "sync_id": "L469",
+                                    "time": "00:55:06",
+                                    "text": "I am so bullish on our future and a big part of that bullishness is because you're here as our next CEO."
+                                },
+                                {
+                                    "sync_id": "L470",
+                                    "time": "00:55:12",
+                                    "text": "So welcome."
+                                },
+                                {
+                                    "sync_id": "L471",
+                                    "time": "00:55:13",
+                                    "text": "Welcome."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmathradas",
+                            "segments": [
+                                {
+                                    "sync_id": "L472",
+                                    "time": "00:55:14",
+                                    "text": "Thanks, everyone."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andydignan",
+                            "segments": [
+                                {
+                                    "sync_id": "L473",
+                                    "time": "00:55:15",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

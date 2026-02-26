@@ -1,0 +1,71 @@
+{
+    "EventId": 16639145,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Blackbaud Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T16:30:01.847000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Blackbaud Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BLKB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774073088 ",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B1EB8CEA-0F74-41D8-9B3D-83546F290B5E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1EB838B7-9A5F-427E-94AC-CA879F4A06CA"
+    },
+    "Transcript": {
+        "TranscriptId": "8197DF67-F0CA-4193-BB2D-B4A261B2517A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

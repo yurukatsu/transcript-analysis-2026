@@ -1,0 +1,60 @@
+{
+    "EventId": 16649448,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Cinemark Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-18T16:36:54.263000",
+    "Duration": {
+        "StartDateTime": "2026-02-18T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-18T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cinemark Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CNK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DA566D34-E467-4F26-9BC3-C59D66897863"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-19T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "82A65F8C-6F5F-40CF-A8C7-E9824C1F3674"
+    },
+    "Transcript": {
+        "TranscriptId": "5EAE6717-96B5-44A1-8119-4247B00CF6D5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

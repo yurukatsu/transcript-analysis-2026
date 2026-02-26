@@ -1,0 +1,60 @@
+{
+    "EventId": 16658175,
+    "EventType": "ConferencePresentations",
+    "Name": "Planet Labs PBC at Barclays Industrial Select Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-23T04:54:37.257000",
+    "Duration": {
+        "StartDateTime": "2026-02-18T17:10:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-18T17:10:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Planet Labs PBC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T17:10:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T19:10:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F453B503-EE98-4571-B5B9-42397D2B0154"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T19:10:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-19T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "323DEAD6-367C-42B5-B473-940D1712BB70"
+    },
+    "Transcript": {
+        "TranscriptId": "0886C062-1E8F-4021-8176-A16C6AFA0319",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

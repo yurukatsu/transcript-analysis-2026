@@ -1,0 +1,2561 @@
+{
+    "event_id": "16620057",
+    "last_edited": "2026-02-06T07:49:17",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138274624357\nEvent Name: Q3 2026 Gen Digital Inc Earnings Call\nEvent Date: 2026-02-05T22:00:00 UTC\n\nP: Operator;;\nC: Jason Starr;Gen Digital Inc;Head of Investor Relations\nC: Vincent Pilette;Gen Digital Inc;Chairman of the Board, President, Chief Executive Officer\nC: Natalie Derse;Gen Digital Inc;Chief Financial Officer\nP: Roger Boyd;UBS AG;Analyst\nP: Meta Marshall;Morgan Stanley;Analyst\nP: Matthew Hedberg;RBC Capital Markets Inc;Analyst\nP: Saket Kalia;Barclays Services Corp;Analyst\nP: Robert Coolbrith;Evercore Inc;Equity Analyst\nP: Joseph Gallo;Jefferies LLC;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "jasonstarr": {
+                "id": "jasonstarr",
+                "first_name": "Jason",
+                "last_name": "Starr",
+                "company_name": "Gen Digital Inc",
+                "position": "Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "vincentpilette": {
+                "id": "vincentpilette",
+                "first_name": "Vincent",
+                "last_name": "Pilette",
+                "company_name": "Gen Digital Inc",
+                "position": "Chairman of the Board, President, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "nataliederse": {
+                "id": "nataliederse",
+                "first_name": "Natalie",
+                "last_name": "Derse",
+                "company_name": "Gen Digital Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "rogerboyd": {
+                "id": "rogerboyd",
+                "first_name": "Roger",
+                "last_name": "Boyd",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "metamarshall": {
+                "id": "metamarshall",
+                "first_name": "Meta",
+                "last_name": "Marshall",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "matthewhedberg": {
+                "id": "matthewhedberg",
+                "first_name": "Matthew",
+                "last_name": "Hedberg",
+                "company_name": "RBC Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "saketkalia": {
+                "id": "saketkalia",
+                "first_name": "Saket",
+                "last_name": "Kalia",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "robertcoolbrith": {
+                "id": "robertcoolbrith",
+                "first_name": "Robert",
+                "last_name": "Coolbrith",
+                "company_name": "Evercore Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "josephgallo": {
+                "id": "josephgallo",
+                "first_name": "Joseph",
+                "last_name": "Gallo",
+                "company_name": "Jefferies LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:38",
+                                    "text": "Good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:39",
+                                    "text": "Thank you for standing by."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:41",
+                                    "text": "My name is Tamia, and I will be your conference operator today."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:44",
+                                    "text": "Today's call is being recorded"
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:46",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:46",
+                                    "text": "At this time, for opening remarks, I would like to pass the call over to Jason Starr, Head of Investor Relations."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasonstarr",
+                            "segments": [
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:01",
+                                    "text": "Thank you, Tamia, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:03",
+                                    "text": "Welcome to Gen's third quarter fiscal year 2026 earnings call."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:07",
+                                    "text": "Joining me today are Vincent Pilette, CEO; and Natalie Derse, CFO."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:11",
+                                    "text": "As a reminder, there will be a reminder of this call posted on the Investor Relations website along with our slides and press release."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:20",
+                                    "text": "I'd like to remind everyone that during this call, all references to the financial measures are non-GAAP, and all growth rates are year over year unless otherwise stated."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:29",
+                                    "text": "A reconciliation of non-GAAP to GAAP measures is included in our press release and earnings presentation. both of which are available on our IR website at investor.gendigital.com. We encourage investors to monitor this website as we routinely post investor-oriented information such as news and events and financial filings."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:50",
+                                    "text": "Today's call contains statements regarding our business, financial performance and operations, including the impact on our business and industry that may be considered forward-looking statements, and such statements involve risks and uncertainties that may cause actual results to differ materially from our current expectations."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:07",
+                                    "text": "Those statements are based on our current beliefs, assumptions and expectations as of today's date, February 5, 2026."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:14",
+                                    "text": "We undertake no obligation to update these statements as a result of new information or future events."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:20",
+                                    "text": "For more information, please refer to the cautionary statements in our press release and the risk factors in our filings with the SEC, and in particular, our most recent reports on Form 10-K and Form 10-Q."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:30",
+                                    "text": "And now I'll turn the call over to Vincent."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentpilette",
+                            "segments": [
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:33",
+                                    "text": "Thanks, Jason, and thanks, everyone, for joining us."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:37",
+                                    "text": "We continue to make steady progress toward our long-term vision building a trusted AI-powered platform that keeps people safe online and helps them manage their financial lives."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:48",
+                                    "text": "Our results show the strategy is working."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:51",
+                                    "text": "We delivered another quarter of double-digit bookings growth, grew our paid customer base to more than 78 million and increased non-GAAP EPS 14% year over year."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:04",
+                                    "text": "What matters most is what these results represent, growing trust."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:09",
+                                    "text": "Millions of people choose Gen to stay safe online, protect their identity and manage their financial lives."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:16",
+                                    "text": "Everything we build is designed to earn that trust every day."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:21",
+                                    "text": "Today, I'll focus on three things: how AI is reshaping the threat landscape, how cyber safety and financial wellness needs are converging, and how our unified AI-driven platform underpins durable long-term growth."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:38",
+                                    "text": "And after that, Natalie will review our financials."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:42",
+                                    "text": "So let's start with the threat landscape."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:44",
+                                    "text": "The most dangerous attacks today no longer look like traditional hacking."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:49",
+                                    "text": "They are embedded into everyday digital experiences: shopping, social feeds, search or payments."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:57",
+                                    "text": "Consumers are not being breached through technical exploits."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:01",
+                                    "text": "They're being redirected from trusted behaviors into outcomes that look legitimate and feel safe."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:08",
+                                    "text": "Sponsored ad, a realistic video endorsement, a QR code at checkout, a device pairing prompt, any one of these can trigger a scam that compromises both digital identity and financial health."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:23",
+                                    "text": "We see this shift clearly in our data."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:26",
+                                    "text": "Across Gen, we block tens of millions of scam attempts every quarter, most tied to financial fraud."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:33",
+                                    "text": "Last quarter alone, we blocked more than 45 million fake online shop attacks, up over 60% year over year."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:41",
+                                    "text": "These scams mirror exactly how people shop today and scammers are following consumers in those same channels."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:50",
+                                    "text": "As a result, fake ads now represent more than 40% of all consumer cyber threats that are visually indistinguishable from legitimate brands, and the fraud often is not revealed until credentials are stolen and payments are made."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:06",
+                                    "text": "Speed is the second major shift."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:08",
+                                    "text": "AI has compressed the life cycle of attacks from months to days, sometimes hours."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:14",
+                                    "text": "It has lowered the cost and effort required to launch personalized scams at scale."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:20",
+                                    "text": "The implications are clear: more attacks, faster execution and higher success rates."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:28",
+                                    "text": "And Gen is built for this reality."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:31",
+                                    "text": "Because of our scale and the depth of our telemetry, Gen has a unique view into how threats emerge, spread and intersect with real consumer behavior."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:42",
+                                    "text": "We analyze real-time signals across security, identity, devices, platforms and financial activities."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:50",
+                                    "text": "This lets us go beyond blocking threats to understanding risk as it evolves and adapting protection dynamically."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:58",
+                                    "text": "Cyber safety today is no longer about blocking malware or bad website after the fact."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:04",
+                                    "text": "It is about understanding behavior, intent, context in the moment across identity devices, platforms and money."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:11",
+                                    "text": "And Gen's platform is built for exactly that."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:15",
+                                    "text": "This approach is resonating."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:17",
+                                    "text": "Cyber safety bookings grew 5% year over year with double-digit growth in our most comprehensive Norton 360 with LifeLock offerings."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:25",
+                                    "text": "Customers are choosing broader protection because of the risks they face are broader."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:32",
+                                    "text": "Looking ahead, AI agents represent the next major shift and the next major consumer risk."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:39",
+                                    "text": "Millions of people already use AI agents to browse, shop, manage accounts and make decisions on their behalf, and adoption is accelerating."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:49",
+                                    "text": "These systems act like humans online but at far greater speed and scale, creating new vulnerabilities."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:57",
+                                    "text": "AI agents can be received the same way people can through fake ads, impersonation sites or misleading messages, but the speed and impact are amplified."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:08",
+                                    "text": "We're already seeing agents click on fraudulent ads and the credentials into impersonation sites and authorized transaction based on manipulated information."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:19",
+                                    "text": "Take Openflow as an example."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:21",
+                                    "text": "It runs locally and performs tasks on your behalf, like managing e-mails and automating daily activities."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:07:28",
+                                    "text": "To work, these agents access your files, your messages and credentials."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:07:33",
+                                    "text": "And if something goes wrong, the consequences can be severe."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:07:37",
+                                    "text": "A single malicious e-mail could prompt an AI agent to scan a device, extract sensitive data and send them out without exploiting any traditional software bug."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:07:47",
+                                    "text": "The AI is doing exactly what it was designed to do, just without enough safeguards."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:54",
+                                    "text": "Autonomous agents redefine what consumer cyber safety means."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:58",
+                                    "text": "Protection is no longer just about protecting users."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:01",
+                                    "text": "It's about protecting the autonomous systems people rely on."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:06",
+                                    "text": "Security cannot be optional, but the providers of these innovations are not focused on making it foundational."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:08:13",
+                                    "text": "That is a gap Gen is uniquely positioned to fill."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:08:17",
+                                    "text": "Earlier this week, Gen Threat Labs introduced a beta version of the world's first agent, Trust Hub."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:23",
+                                    "text": "It allows users both humans and AI bots to scan skills for risk before execution, control what agents access and verify safety before it's used."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:08:35",
+                                    "text": "It also includes a curated marketplace of skills maintained by Gen security researchers, effectively the world's first trusted app store for agent skills."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:08:47",
+                                    "text": "Also in December, we launched Norton Neo, the world's first safe AI browser."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:08:52",
+                                    "text": "Adoption has been strong in our installed base, reinforcing demand for AI experiences that are secured by design."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:01",
+                                    "text": "AI agents will go through hype cycles, of course, but the trend is permanent."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:07",
+                                    "text": "As AI have becomes embedded in daily life, people need a trusted partner to protect them."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:09:12",
+                                    "text": "The AI economy cannot scale without safety and confidence, and that's where Gen comes in."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:09:20",
+                                    "text": "Our competitive advantage is based on AI combined with and powered by the unmatched breadth of signals that we bring together across security, identity and financial risks."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:09:33",
+                                    "text": "At our skills, those signals allow us to retrain our defenses continuously, detect scams earlier, adapt faster and stop attacks in real time."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:09:43",
+                                    "text": "That allows us to deploy enhanced anti-scam protection across our portfolio, including on-device deepfake detection that can stop an attack during a video playback."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:09:54",
+                                    "text": "These are practical defenses designed to protect consumers against real-world threats."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:01",
+                                    "text": "We also recognize that identity threats and financial risks are no longer separate."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:06",
+                                    "text": "They are deeply interconnected."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:10:08",
+                                    "text": "That is where Gen delivers true peace of mind, and our customers recognize this shift, trusting us more every day."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:10:16",
+                                    "text": "Across our portfolio, we're approaching 100 million active financial accounts monitored and over 500 million protected endpoints."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:10:24",
+                                    "text": "Each month, customers take millions of financial actions, allowing us to strengthen protection, personalization and recommendations."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:10:33",
+                                    "text": "Within LifeLock, we continue to expand beyond traditional identity protection."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:10:38",
+                                    "text": "Financial accounts monitored grew double digits year over year to nearly 50 million."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:10:43",
+                                    "text": "We are redesigning the LifeLock experience to deliver clear and expanded alerts, personalized insights and more actionable recommendations reinforcing its position as the most trusted financial protection partner."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:10:58",
+                                    "text": "MoneyLion also continues to perform strongly, with nearly 40% revenue growth in Q3."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:04",
+                                    "text": "More importantly, it is evolving into an always-on financial hub."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:11:09",
+                                    "text": "Beyond short-term liquidity solutions, we're helping consumers manage cash flow, build confidence and protect financial progress they're working hard to achieve."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:11:17",
+                                    "text": "Later this year, we will launch Money One, a new subscription, combining the best of MoneyLion with scam and identity protection currently in close beta and moving towards early access."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:11:29",
+                                    "text": "This quarter, we introduced a new feature like Found Money, our savings optimization assistant."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:11:35",
+                                    "text": "Early engagement has been strong. 60% of user engaging with Found Money interacted with an offer and 30% linked at least one additional account, strengthening the data foundation that powers personalized guidance."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:11:49",
+                                    "text": "Leveraging the strength of Gen, we also embedded scam security and risk detection directly into MoneyLion's transaction insights."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:11:58",
+                                    "text": "And as adoption grows, this reinforces the flywheel between engagement, insight and value."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:12:03",
+                                    "text": "And as a result, we delivered record highs in Instacash usage, RoarMoney deposits and card activity, prove that trust, safety and growth scale together."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:12:16",
+                                    "text": "Our marketplace, Engine, continues to scale under the Gen brand."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:12:20",
+                                    "text": "This quarter, Engine processed a record number of inquiries as we expanded into new credit cards and mortgage categories and integrated Engine more deeply into our consumer brands, helping insights turn into action more often."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:12:35",
+                                    "text": "Yesterday, we announced an expanded partnership with Equifax using Equifax' differentiated data to enable enhanced alerts and insights for our customers across our entire portfolio."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:12:47",
+                                    "text": "It also enables Equifax to offer more personalized financial offer on myequifax.com powered by Engine."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:12:57",
+                                    "text": "Stepping back."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:12:58",
+                                    "text": "Our platform strategy is a real differentiator."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:13:01",
+                                    "text": "Across Norton, Avast, LifeLock and MoneyLion, we operate leading consumer brands that generate high-value signals on behavior, risk and intent that are amplified by our marketplace."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:13:13",
+                                    "text": "Engine alone now processed over 360 million inquiries annually with expanding financial product verticals and improving conversion."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:13:22",
+                                    "text": "What sets Gen apart is how we connect these inputs to create value for our customers and the business."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:13:30",
+                                    "text": "Unifying AI and our data-driven platform to bring together security telemetry, identity events, financial behavior and marketplace interactions is at the core of our strategy."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:13:42",
+                                    "text": "This shared foundation allows us to move beyond static protection and deliver personalized contextual guidance when it matters the most."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:13:51",
+                                    "text": "After building our modular cyber safety tech stack, we're now focused on expanding our unified data platform and automation trust layer, turning vast amounts of data into actionable intelligence that helps consumers make better digital and financial decisions."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:08",
+                                    "text": "In an AI-driven world, where outputs can be biased or manipulated, Gen's ability to anchor guidance in verified identity and trusted data is a durable competitive advantage."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:14:20",
+                                    "text": "And our strategy is simple: turn proprietary signals into trusted recommendation and scale them across our products and partners."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:14:29",
+                                    "text": "We are already seeing early benefits."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:14:31",
+                                    "text": "Our AI life cycle agent is orchestrating customer life cycle communication, engagement and personalization across the portfolio."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:14:40",
+                                    "text": "Our real-time data platform powers customer-facing features like protection score, giving consumers a clear actionable view of their protection."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:14:49",
+                                    "text": "And shared LLM frameworks are accelerating innovation across products with new agent capabilities deployed in MoneyLion and Norton Money app."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:00",
+                                    "text": "So in closing, success for Gen is defined by trust, earning it, scaling it and delivering it in the moments that matter the most, helping people make safer, smarter digital financial decisions."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:15:13",
+                                    "text": "Cyber safety remains foundational, and it's not just a category."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:15:17",
+                                    "text": "It's a promise."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:15:18",
+                                    "text": "And as awareness of Gen portfolio grows, we are increasingly recognized not only as a cybersecurity leader but is a trusted partner across consumers' digital and financial lives."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:15:30",
+                                    "text": "We are executing well in a rapidly changing environment."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:15:33",
+                                    "text": "Our platform is scaling."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:15:35",
+                                    "text": "Our strategy is working, and we are focused on long-term value creation by earning our customers' trust every single day."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:15:42",
+                                    "text": "And with that, I'll turn it over to Natalie."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nataliederse",
+                            "segments": [
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:15:46",
+                                    "text": "Thank you, Vincent, and hello, everyone."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:15:47",
+                                    "text": "For today's call, I will walk through our Q3 results and also provide some additional color on our performance metrics."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:15:55",
+                                    "text": "I'll then conclude by providing an outlook for Q4 and fiscal year 2026."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:16:01",
+                                    "text": "I will focus on non-GAAP financials and year over year growth rates, unless otherwise stated."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:16:06",
+                                    "text": "I will also include commentary on our pro forma growth, which includes MoneyLion's results from the prior year for comparative purposes."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:16:14",
+                                    "text": "Now on to our results."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:16:16",
+                                    "text": "Q3 was another strong quarter for Gen, with results coming in at the high end of our guidance, driven by record revenue and bookings, double-digit EPS growth and exceptional free cash flow generation."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:16:28",
+                                    "text": "On a reported basis, Q3 bookings was $1.3 billion, up 27% year over year and up 10% on a pro forma basis, with revenue of $1.2 billion, up 26% year over year and up 8% on a pro forma basis."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:16:47",
+                                    "text": "In our Cyber Safety segment, bookings grew 5% and revenue grew 3%."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:16:52",
+                                    "text": "Our strong bookings reflects ongoing demand for our cyber safety subscriptions and is a leading indicator for future revenue."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:17:01",
+                                    "text": "Operating margins remained strong at 61%, as we drive increased leverage in this segment."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:17:09",
+                                    "text": "Growth continues to be supported by secular tailwinds from rising scam activity, driving strong adoption of our Norton 360 memberships across both desktop and mobile."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:17:21",
+                                    "text": "Our higher tier memberships continue to grow double digits, where customers choose the most comprehensive security, privacy and identity protection and our newest capability Genie Pro Scam Protection."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:17:35",
+                                    "text": "Through our expanded features, we are strengthening our product relevancy and driving increased membership conversion now nearing 45%."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:17:44",
+                                    "text": "We will continue to strengthen life cycle messaging and upsell pathways, improving the customer lifetime value across all cohorts."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:17:53",
+                                    "text": "In our customer success organization, our product recommender continues to scale with select customer cohorts."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:18:00",
+                                    "text": "This is an internally developed AI model that analyzes customer product ownership, feature usage and behavioral signals to deliver more relevant and timely offers."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:18:13",
+                                    "text": "This approach allows us to better match customers with the services that they are most likely to need, improving conversion rates and increasing product penetration across our installed base."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:18:25",
+                                    "text": "Early results are encouraging, particularly across our privacy add-on products, with Norton cross-sell penetration now exceeding 26%, which reflects our continued progress towards the targets we set out at our last Analyst Day."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:18:42",
+                                    "text": "Based on this performance, we plan to expand this capability to additional cohorts in Q4 and continue to drive more commercial benefits from our Gen platform."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:18:53",
+                                    "text": "In our Trust-Based Solutions segment, on a pro forma basis, bookings and revenue grew 23% and 22%, respectively, and more than doubled on a reported basis."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:19:06",
+                                    "text": "Operating margins remained stable at 30%, in line with expectations, as we make targeted investments in MoneyLion and other AI-related initiatives."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:19:16",
+                                    "text": "Performance this quarter was led by nearly 40% revenue growth in MoneyLion, well balanced across strong customer demand for personal financial products like Instacash and further scaling of our Engine marketplace, which enriches the Gen platform through tens of millions of inquiries taking place every quarter."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:19:39",
+                                    "text": "Double clicking a bit more, Instacash delivered record originations during the quarter, supported by targeted marketing investments to capture elevated demand during the holiday season."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:19:49",
+                                    "text": "At the same time, Engine continued to gain traction as we added new partners across leading financial brands and top online publishers."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:19:57",
+                                    "text": "The strength of the Gen brand and our scaled audience is increasingly elevating Engine as a premium marketplace partner."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:20:07",
+                                    "text": "Growing adoption of third-party financial products on Engine reinforces our mission to help consumers make better financial decisions through embedded experiences across both financial and nonfinancial platforms."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:20:22",
+                                    "text": "And we continue to deliver a steady growth in our Identity offerings."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:20:26",
+                                    "text": "We remain our -- which remain our highest value customer cohort with the highest retention."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:20:32",
+                                    "text": "We are also advancing our secure financial wellness strategy with the initial rollout of a LifeLock-branded marketplace that now includes offers from leading credit card issuers and high-yield savings accounts."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:20:45",
+                                    "text": "While still early, initial test results are encouraging, particularly in driving offer engagement with our LifeLock cohorts."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:20:53",
+                                    "text": "And across the segments, our direct channels continue to reflect the strength of our first-party portfolio and innovation efforts with revenue growing 18% as reported and 6% pro forma."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:21:07",
+                                    "text": "Our partner business continues to scale impressively, growing revenue 88% as reported and 23% pro forma, supported by diversified growth across the portfolio, led by Engine marketplace, retail channels, particularly in Japan, and employee benefits, which delivered another strong double-digit quarter of growth driven by continued new logo acquisition during open enrollment season."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:21:35",
+                                    "text": "We continue to drive broad-based growth in our paid customer base, now totaling over 78 million customers and up 1 million sequentially."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:21:46",
+                                    "text": "Cyber Safety direct customers were up 0.5 million as we continue to expand across the regions and channels, consistent with prior quarters."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:21:56",
+                                    "text": "And we are acquiring new customers through MoneyLion and Engine marketplace as we add new verticals, all with sustainable, healthy returns."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:22:05",
+                                    "text": "Now turning to profitability."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:22:07",
+                                    "text": "Q3 operating income was $629 million, translating to a 51% operating margin, in line with our expectation."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:22:17",
+                                    "text": "Our margins remain robust across our segments as we scale and diversify."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:22:22",
+                                    "text": "We remain committed to operating in a disciplined fashion as our results demonstrate, scrutinizing our cost envelope proactively."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:22:31",
+                                    "text": "We have and will continue to invest in our strategic AI opportunities."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:22:35",
+                                    "text": "We will invest in our long-term strategic growth initiatives while remaining steadfast in driving efficiencies."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:22:43",
+                                    "text": "Q3 net income was $394 million, and diluted EPS was $0.64, up 14% year over year as reported and at the high end of our guidance."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:22:54",
+                                    "text": "This represents our ninth consecutive quarter of achieving or exceeding our 12% to 15% EPS growth target, reflecting consistent execution and capital allocation."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:23:07",
+                                    "text": "During the quarter, we reduced our weighted average ending share count to 618 million, down 5 million shares year over year."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:23:16",
+                                    "text": "Interest expense was $131 million in Q3, and our non-GAAP tax rate remained steady at 22%."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:23:25",
+                                    "text": "Turning to our balance sheet and cash flow."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:23:27",
+                                    "text": "Q3 ending cash balance was $619 million, representing over $2.1 billion of liquidity, including our $1.5 billion revolver."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:23:38",
+                                    "text": "During the quarter, we generated $541 million in operating cash flow and $535 million in free cash flow."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:23:47",
+                                    "text": "This robust free cash flow enabled us to deploy nearly $700 million of capital for shareholders, including $300 million towards share repurchases, which is 11 million shares as well as $300 million of debt repayment and $77 million of regular quarterly dividend."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:24:10",
+                                    "text": "We exited the quarter with net leverage at 3.1 times EBITDA, which puts us ahead of schedule for our goal to drive net leverage below 3 times in fiscal year 2027 while maintaining flexibility to continue investing in growth and additional capital returns."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:24:30",
+                                    "text": "Please note, we are currently exploring refinancing options for our TLA, our Term Loan A, which matures in September of fiscal 2028."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:24:41",
+                                    "text": "Early market discussions have been encouraging, and we expect to complete this before it becomes current."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:24:47",
+                                    "text": "For Q4 fiscal 2026, the Board of Directors approved a regular quarterly cash dividend of $0.125 per common share to be paid on March 11, 2026, for all shareholders of record as of the close of business on February 16, 2026."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:25:06",
+                                    "text": "These strong quarterly results underscore our commitment to driving profitable growth with disciplined execution, generating strong free cash flow and returning capital to shareholders that have become hallmarks for Gen."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:25:21",
+                                    "text": "Now let me share our Q4 and fiscal year 2026 outlook."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:25:26",
+                                    "text": "We are raising our revenue and EPS guidance again for fiscal 2026 based on our strong results and the momentum we're seeing."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:25:34",
+                                    "text": "Our business remains resilient, bolstered by a highly recurring revenue base further supported by solid customer retention and substantial free cash flow generation."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:25:46",
+                                    "text": "For fiscal year 2026, we are raising our annual guidance and now expect full year revenue in the range of $4.955 billion to $4.975 billion, up from our prior expectation of $4.92 billion to $4.97 billion."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:26:07",
+                                    "text": "We expect non-GAAP EPS to be in the range of $2.54 to $2.56, representing our continued commitment to achieving a 12% to 15% annual EPS growth."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:26:23",
+                                    "text": "This implies an expected Q4 non-GAAP revenue in the range of $1.24 billion to $1.26 billion and EPS in the range of $0.64 to $0.66. Our Q4 and full year guidance assumes high single-digit pro forma growth and disciplined cost management while funding targeted longer-term growth initiatives and investments in the Gen platform and additional AI capabilities."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:26:52",
+                                    "text": "This guidance range also assumes current FX rates for Q3."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:26:58",
+                                    "text": "We're now well into our final quarter of a very strong fiscal year."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:27:02",
+                                    "text": "We've successfully integrated MoneyLion and continue to accelerate our growth profile while maintaining the same operating discipline that has long defined our strategy."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:27:13",
+                                    "text": "With many opportunities ahead, we are driving healthy growth across both our operating segments and focused on unlocking top line synergies through our secure financial wellness strategy."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:27:25",
+                                    "text": "Operating margins remain strong, and we're continuing to invest in scalable innovation without compromising returns."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:27:33",
+                                    "text": "Our free cash flow generation is robust, creating capacity for growth investments, ongoing opportunistic share repurchases and further delivering -- delevering to drive strong returns for our shareholders."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:27:49",
+                                    "text": "We continue to hit the mile markers we've laid out as we navigate towards our long-term growth objectives."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:27:55",
+                                    "text": "I want to thank the entire team for staying focused and delivering great value to our customers and to our shareholders."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:28:02",
+                                    "text": "As always, thank you for your time today, and I will now turn the call back to the operator to take your questions."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:28:07",
+                                    "text": "Operator?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:28:29",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:28:29",
+                                    "text": "Roger Boyd, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rogerboyd",
+                            "segments": [
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:28:36",
+                                    "text": "I wanted to come back to consumer AI and what we saw with OpenClaw, Moltbot."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:28:44",
+                                    "text": "I know you touched upon this a little bit, but I think we're becoming more aware of how much trust individuals are going to need to place in the hands of AI that's going to touch all accesses of their digital lives."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:28:54",
+                                    "text": "And I'm just curious how you're thinking about the role Gen can play there in helping consumers."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:28:59",
+                                    "text": "I know you mentioned the agent Trust Hub, AI web cycle, the Neo browser."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:29:03",
+                                    "text": "But do you feel like this could be a material kind of tailwind to demand for cyber safety moving forward?"
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:29:09",
+                                    "text": "And are you seeing any sort of uptick in pipeline around that so far?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentpilette",
+                            "segments": [
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:29:15",
+                                    "text": "Very good question, and I confirm, Roger, that the trend is happening."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:29:19",
+                                    "text": "The revolution of AI is happening, and everybody saw it with the virality of OpenClaw in the last two weeks or even last weekend."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:29:29",
+                                    "text": "I would say I see it in a sequential way suddenly exponential growth."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:29:35",
+                                    "text": "We initially -- as you know, we're protecting in the initial days of the Internet the device and protecting against weakness in the operating systems and then later on protecting against the flurry of website that existed in the early days of uncategorized search tools."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:29:55",
+                                    "text": "All of that create opportunity, as you know, and that's the root of Avast and Norton brands."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:30:01",
+                                    "text": "If you take today this revolution of AI, it is happening in front of us."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:30:05",
+                                    "text": "We're agents in the case of OpenClaw and do your task."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:30:09",
+                                    "text": "As you know, you can send a WhatsApp text to your machine at home and ask them to go and book a restaurant or do other activities, and they will do it."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:30:19",
+                                    "text": "And the agency, if they don't know how to do it or cannot do it via e-mail, may go and download other agents or skills if you want and do it that way."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:30:28",
+                                    "text": "And so then you have an explosion of players around you that are going to try to complete the task you've asked them."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:30:36",
+                                    "text": "Today, like any new innovations, a super fund is an early adopter."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:30:40",
+                                    "text": "Security is not the mindset."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:30:42",
+                                    "text": "It's really about how cool it is to be more efficient to be delegating your tasks to those agents."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:30:50",
+                                    "text": "And similarly that, at the beginning, the operating system were not fully secured and Norton created the antivirus, we feel there's a huge gap here to singly focus on bringing that trust and security and verification inside this environment."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:31:07",
+                                    "text": "As you mentioned, we launched the agent Trust Hub at Gen from our lab."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:31:12",
+                                    "text": "It actually comes from the fact that, over the last two weeks, we saw many of our Norton users starting to use some agents, cascading those activities to other agents and so exposed to risk."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:31:25",
+                                    "text": "There's over 18,000 skills that have exposure to the Internet that can be pulled by your agents."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:31:31",
+                                    "text": "Some of them could be malicious."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:31:33",
+                                    "text": "Some of them could leak some of your information like password or other things if you give them access to your machine."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:31:38",
+                                    "text": "And people don't always know what they will do."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:31:41",
+                                    "text": "This Trust Hub will enable to really validate whether an agent or skills will have a set of risks and decide whether it's an acceptable risk or not."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:31:53",
+                                    "text": "And actually, very uniquely, we built it for bots and agents."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:31:57",
+                                    "text": "So website normally designed for humans and you can if you want to program it yourself."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:32:01",
+                                    "text": "But it's also for the agent to go and look at it."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:32:04",
+                                    "text": "You see what's verified or risky, and then where the marketplace is to see which other skills can be used."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:32:10",
+                                    "text": "Similarly that when the Internet and the different websites were not fully categorized and search organized, we can play that role of helping what is safe and secure to give confidence for you or your agents to go and delegate those tasks."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:32:25",
+                                    "text": "So now it's not only anymore about protecting a machine, then we were moving to protecting a user with multiple surface exposure."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:32:32",
+                                    "text": "Now it's about protecting a user plus an infinite amount of agents that can represent that users."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:32:40",
+                                    "text": "And so we definitely see this as a renewed need for our mission to play right in that center and that revolution."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rogerboyd",
+                            "segments": [
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:32:53",
+                                    "text": "Awesome."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:32:55",
+                                    "text": "I appreciate all the color there."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:32:56",
+                                    "text": "And just a quick follow-up on the MoneyLion business."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:32:59",
+                                    "text": "Again, very solid growth there, 40%."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:33:02",
+                                    "text": "I just want to confirm, where are you kind of in that shift over to kind of more subscriptions in that business?"
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:33:08",
+                                    "text": "I think you noted that some of those are trending towards early access."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:33:11",
+                                    "text": "But it seems like still very early days."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:33:14",
+                                    "text": "But how at all is that impacting the growth in that business and then your outlook for trust-based services for the rest of the year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentpilette",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:33:22",
+                                    "text": "Yeah. 100%, and we said the mark for a very, how could I say, cautious pace, it doesn't mean a slow pace, but a cautious pace to make sure that we follow the consumer needs where they are, and we do not compromise the customer experience."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:33:40",
+                                    "text": "MoneyLion itself in the financial wellness sector is growing ahead of market, continue to be very strong on both leg, the personal consumer offering led within Instacash but also membership savings account."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:33:56",
+                                    "text": "And then with Engine, that's really outgrowing the rest."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:34:00",
+                                    "text": "And today, the ratio is roughly 60% on the consumer side or the personal financial side and then 40% on the Engine side."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:34:09",
+                                    "text": "We continue to see steady growth."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:34:12",
+                                    "text": "You mentioned 40%."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:34:13",
+                                    "text": "We do have a good business responsible management where we set the long-term business growth at around 30% as we scale for a margin that is above 20%."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:34:22",
+                                    "text": "And then when we see pocket of acceleration, we'll, of course, capture them as we saw this quarter."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:34:28",
+                                    "text": "As we continue to scale this business, the biggest opportunity for us is really to drive the revenue synergies across the portfolio."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:34:35",
+                                    "text": "As we see our customers, already when they come to cyber safety, their number one concern is to protect against a financial damage, to protect their financial health."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:34:44",
+                                    "text": "And now with MoneyLion, as we embedded white label and created into our Norton and Avast, LifeLock applications, we enable the consumers to not only be protected but improve that position."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:34:56",
+                                    "text": "We have a few activities put in."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:34:58",
+                                    "text": "We started -- created Engine version into LifeLock, where we're redesigning the experience here."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:35:07",
+                                    "text": "We've seen an increase -- a double-digit growth in LifeLock customer connecting their bank account into the LifeLock app to be able to detect anomalies and give advice on that."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:35:18",
+                                    "text": "And that will continue as we said."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:35:21",
+                                    "text": "We launched last quarter Norton Money both in the employee benefit channel, which will only, as you know, show up materially at time of benefit inscription at the end of the calendar year."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:35:34",
+                                    "text": "And then we also launched it into our own installed base to really refine and connect between cyber safety and financial wellness."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:35:42",
+                                    "text": "And we see early adoption of -- and convergence of the need between the cybersecurity and the financial health position."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:35:50",
+                                    "text": "Those are really good fact patterns."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:35:53",
+                                    "text": "We said that we'll start sizing revenue synergies and then overall long-term growth after this fiscal year, so probably in the May time frame for the next fiscal year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:36:13",
+                                    "text": "Meta Marshall, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "metamarshall",
+                            "segments": [
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:36:18",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:36:20",
+                                    "text": "Maybe I just wanted to spend a second on -- if you could kind of go more into the Equifax partnership and just how that can help drive incremental MoneyLion product adoption, if there's any kind of economics of the partnership that we should be mindful of."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentpilette",
+                            "segments": [
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:36:39",
+                                    "text": "Yeah, very good."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:36:40",
+                                    "text": "So you referred to our partnership we just announced two days ago with Equifax."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:36:44",
+                                    "text": "Up to now and before we penetrated financial wellness, our relationship with the credit bureaus was essentially a vendor to customer relationship."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:36:56",
+                                    "text": "We were consuming some of their data, some of their information to embed that into our proprietary algorithm and modules to give alerts to our customers, help them restore and serve them that peace of mind that their financial profile in the digital world was fully protected."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:37:13",
+                                    "text": "With MoneyLion, especially the Engine now, we're able to match financial institution offers with consumer traffic."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:37:21",
+                                    "text": "And then, as you know, we already embedded in that some of the LifeLock benefits, some of the identity protection, and we have very strong momentum."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:37:28",
+                                    "text": "That enabled us to have a very strong strategic discussion with Equifax, a two way discussion, and their strategy is essentially positioned on the financial institution, the SMB, the enterprise side if you want."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:37:42",
+                                    "text": "And as we are very strongly and uniquely focused on the consumer side, coming together, if you want, we can bring more value to the customer."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:37:51",
+                                    "text": "So on one way, we now have deep access to their differentiated data set, not just credit monitoring but the credit block and some utilities and really expand the alerts and visibility for the consumers on their risk profile out there."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:38:07",
+                                    "text": "And then they're going to use Engine on myequifax.com to bring all of their traffic a more personalized, both safety and financial solutions offering, which will increase, over time, obviously, monetization."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:38:21",
+                                    "text": "And then that strategic partnership will also enable to enrich the offers on the Engine as the financial partners that Equifax has relationship with will also then use that Engine platform."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:38:33",
+                                    "text": "So feel pretty excited about that."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:38:36",
+                                    "text": "We obviously look with -- to partner with many others in the industry to really provide this unique value proposition, this matchmaker, if you want, between financial solutions, safety at the core and then consumer with their needs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "metamarshall",
+                            "segments": [
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:38:53",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:38:53",
+                                    "text": "And maybe just as a follow-up."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:38:55",
+                                    "text": "I know you touched on it but kind of expanding on that last answer."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:38:59",
+                                    "text": "Just any trends between first-party products and third-party products on the MoneyLion marketplace?"
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:39:06",
+                                    "text": "Any material shifts in any direction?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentpilette",
+                            "segments": [
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:39:10",
+                                    "text": "So the short answer is all of the trends you've seen for the last two, three quarters for money have continued and continued."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:39:16",
+                                    "text": "And that's what we embedded in our guidance, and January was no different either."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:39:22",
+                                    "text": "We have grown, as I mentioned, our first-party product, which essentially was not from the Engine only but some of -- from the engine at the somewhat same growth rate at the Engine."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:39:33",
+                                    "text": "And we cite Engine is pretty balanced on the first party and third party."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:39:39",
+                                    "text": "Obviously, where we're strong, like short-term lending and some of the credit builder, we lead in that subcategory."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:39:47",
+                                    "text": "And in others where we don't have, of course, an offering, it could be a credit card or an insurance, we are obviously all third party."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:40:10",
+                                    "text": "Matt Hedberg, RBC."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewhedberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:40:11",
+                                    "text": "Congrats on the results, really, really impressive."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:40:15",
+                                    "text": "Natalie, you didn't talk about fiscal '27 and obviously, you're not guiding to it yet."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:40:21",
+                                    "text": "But when we think about anniversarying MoneyLion, you talked a lot on this call about cross-sell and AI, additives."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:40:28",
+                                    "text": "Are there any sort of high-level kind of early guardrails or kind of building blocks that we should think in reference to profitability?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nataliederse",
+                            "segments": [
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:40:37",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:40:38",
+                                    "text": "In the overall business, I would point you to, outside of MoneyLion, we had said we wanted to drive a sustainable mid-single-digit rate of growth over the long term, and we have now done that for several quarters in a row."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:40:54",
+                                    "text": "And so as we go into fiscal year '27 in that same type of period of long-term Analyst Day targets, I would point you to that."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:41:06",
+                                    "text": "Now parts of our business are growing faster than others, especially as you see the MoneyLion results and some of the areas of partner."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:41:14",
+                                    "text": "But all of that's embedded in the guide."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:41:16",
+                                    "text": "All of that is embedded in the mile markers that we put out there."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:41:21",
+                                    "text": "Specific guardrails as it pertains to fiscal year '27, I would point you back to that overarching growth and profitability architecture."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:41:32",
+                                    "text": "Don't forget that we had the extra week in this fiscal year, so you definitely want to keep that in mind."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:41:37",
+                                    "text": "Don't forget that the special tax is now behind us, and so that will give us a couple of hundred million dollars of additional capital allocation to go after and to deploy in a productive fashion."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:41:51",
+                                    "text": "And then other than that, it's going to be balancing, making sure that we're investing for the long term while capturing the current demand and continuously driving a very efficient business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewhedberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:42:05",
+                                    "text": "That's great."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:42:06",
+                                    "text": "That's super helpful."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:42:07",
+                                    "text": "And then, Vincent, I wanted to double click back on MoneyLion synergies."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:42:12",
+                                    "text": "It sounds like you're doing a lot right now."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:42:14",
+                                    "text": "You talked about Money One, and it sounds like synergies maybe later in the year -- fiscal year here."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:42:19",
+                                    "text": "I guess, when we start to think a little bit more broadly about some of these synergies, how do you think about bridging the gap between kind of the historical MoneyLion cohort and kind of your premium base?"
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:42:33",
+                                    "text": "It feels like there could be a lot of synergies there."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:42:34",
+                                    "text": "But could you see not only cross-selling synergies but also sort of benefiting your premium base?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentpilette",
+                            "segments": [
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:42:43",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:42:43",
+                                    "text": "Actually, we see synergies across the entire cohort as we see the convergence between cyber safety and financial wellness needs from a customer perspective."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:42:55",
+                                    "text": "I mentioned the customer come to our portfolio for about four key reasons, and the number one is always protect me against financial damage."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:43:02",
+                                    "text": "That space, of course, has to run its course."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:43:04",
+                                    "text": "And part of it is us educating, but of course, they have to realize our offering and experiences, et cetera."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:43:10",
+                                    "text": "That's why sometimes you may feel it's slow, but we want to make sure we follow that customer experience."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:43:14",
+                                    "text": "Obviously, LifeLock customers, a little bit more -- or further away in that convergence because they already had organically in our portfolio moved from basic credit monitoring to monitoring your key assets like your home for home title, your bank account for anomalies, and we continue to expand that pool."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:43:35",
+                                    "text": "And so that awareness, if you want, is strong."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:43:38",
+                                    "text": "And now we can bring other additional value."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:43:42",
+                                    "text": "I think I had mentioned to you that one of the first realization that financial wellness was coming closer and closer is as we were monitoring those anomalies and we introduced our AI assistant into the environment, most of the question was not too much please spot the anomaly, was what can I do with it."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:43:58",
+                                    "text": "Can I consolidate this?"
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:43:59",
+                                    "text": "Can I save money here?"
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:44:01",
+                                    "text": "And we didn't have at the time the value to deliver it."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:44:04",
+                                    "text": "Today with MoneyLion, which, of course, we're creating for a LifeLock customer journey experience, we'll be able to address all of that."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:44:12",
+                                    "text": "So it's expanding that view."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:44:15",
+                                    "text": "We're not approaching it as a cross-sell the same way that maybe a traditional cross-sell has been, and so it's much more customer-driven from a customer adoption using our assistants into the platform."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:44:36",
+                                    "text": "Saket Kalia, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "saketkalia",
+                            "segments": [
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:44:42",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:44:42",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:44:44",
+                                    "text": "And great to see the consistency."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:44:47",
+                                    "text": "Vincent, maybe we'll start with you."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:44:54",
+                                    "text": "There's clearly a lot of success on driving the top of the funnel, right, with various offerings, right?"
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:45:02",
+                                    "text": "And of course, MoneyLion is the newest one."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:45:05",
+                                    "text": "I'm curious how the addition of all these businesses and the growing membership mix is contributing to retention."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:45:13",
+                                    "text": "I know that's not maybe the perfect metric to look at right now, but I'm just curious how you think about that just as you kind of build this flywheel."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentpilette",
+                            "segments": [
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:45:21",
+                                    "text": "Yeah, absolutely."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:45:22",
+                                    "text": "So before I talk about retention, I would say the customer experience is the most important."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:45:27",
+                                    "text": "That's why very early on in our strategy, we took a modular white label approach in our stack."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:45:32",
+                                    "text": "The second view is it's good to have your modular white label, so you can curate the user interface and experience to your brands."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:45:41",
+                                    "text": "So it's part of your own journey as a special LifeLock customer or a Norton customer or an Avast customer, which is different in adoption of innovations and other things."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:45:51",
+                                    "text": "And then you really drive that."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:45:55",
+                                    "text": "Now our second step is to drive that with intelligence."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:45:58",
+                                    "text": "And so unifying our data set across all of our applications to drive intelligence and leverage those intelligence pools, of those LLMs across the different apps is adding more value, personalized, contextualized, finding that right moment of your needs, and that also is a big impact, a big driver in this multi-application or multi-brand portfolio."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:46:24",
+                                    "text": "And then to answer your question, if you do really well in customer experience and you find the right moment and the right intelligence, if you want to do it, you're going to have improved retention."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:46:35",
+                                    "text": "Today, we have our cohort by cohort that continue to improve in retention."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:46:41",
+                                    "text": "Of course, MoneyLion doesn't have subscriptions, so we do know about MoneyLion yet in terms of material retention pool."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:46:50",
+                                    "text": "As we'll grow subscription, we'll be able to tell you more at that time."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:46:54",
+                                    "text": "And overall, Gen retention has been stable."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "saketkalia",
+                            "segments": [
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:47:01",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:47:01",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:47:01",
+                                    "text": "Very helpful."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:47:02",
+                                    "text": "Natalie, for my follow-up, maybe for you."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:47:05",
+                                    "text": "It was great to see the strong capital return, I think, in $300 million in the quarter in both delevering and in buybacks."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:47:13",
+                                    "text": "I was just wondering if there are any guardrails that you would have us think about for kind of how you'll deploy kind of going forward beyond Q3."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nataliederse",
+                            "segments": [
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:47:22",
+                                    "text": "Yeah, we were happy about this quarter."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:47:26",
+                                    "text": "It's -- we generate such a substantial amount of free cash flow, and we really challenge ourselves to deploy that in a balanced fashion as fast and as efficiently as we can."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:47:39",
+                                    "text": "And I think Q3 was reflective of that."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:47:41",
+                                    "text": "And Q3 is going to continue in terms of as we look into Q4 and we look into the fiscal year."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:47:48",
+                                    "text": "The tenants are the same."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:47:49",
+                                    "text": "We'll continue the dividend."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:47:50",
+                                    "text": "We'll have a balanced approach across accelerated debt paydown and opportunistic share buyback."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:47:56",
+                                    "text": "We have lots of room left in our buyback program."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:48:01",
+                                    "text": "And as we look to the future, it's going to be a balance across the two."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:48:05",
+                                    "text": "Keep in mind what I mentioned earlier."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:48:07",
+                                    "text": "We will have a couple of hundred million more than we even did in fiscal year 2026 because we're through the transition tax that kind of hits us and has hit us for the last six years in Q2."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:48:19",
+                                    "text": "So even though we already, on an annualized basis, generate enormous amount of free cash flow to deploy, we'll have even more next year to deploy."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:48:28",
+                                    "text": "We'll do it in a balanced fashion."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:48:31",
+                                    "text": "We stay very committed to -- yes."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:48:35",
+                                    "text": "And we stay very committed to -- like we put that under 3 times net target out there for ourselves."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:48:42",
+                                    "text": "We're really, really close."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:48:43",
+                                    "text": "I mean, even if I look at -- in the next quarter or two, we're going to organically be there through mandatory debt pay down and a little bit of accelerated debt."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:48:52",
+                                    "text": "And so we'll continue the balanced approach."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:48:55",
+                                    "text": "It's working for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:49:06",
+                                    "text": "Rob Coolbrith, Evercore."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcoolbrith",
+                            "segments": [
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:49:12",
+                                    "text": "Congratulations to the team on the strong results and outlook."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:49:15",
+                                    "text": "Just wanted to ask on some of the investments you're making operationally in the business."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:49:19",
+                                    "text": "Sales and marketing seem to be accelerated a bit in the quarter."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:49:22",
+                                    "text": "I was just wondering if that's something that's reflective of inflation in the media cost environment or if that's in response to anything you're seeing in the business, maybe faster payback periods, stronger LTVs maybe on the Norton 360 mix shift, which sounds quite positive."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:49:40",
+                                    "text": "And then on R&D, it looks like you're seeing even stronger efficiency and productivity growth there."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:49:46",
+                                    "text": "Just wanted to ask, anything new you could add on the use of AI within the organization, if that makes a strong contribution, just maybe better synergy realization."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:49:57",
+                                    "text": "Anything more you might be able to add on that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nataliederse",
+                            "segments": [
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:49:59",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:50:01",
+                                    "text": "Thanks for the questions."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:50:02",
+                                    "text": "We appreciate it."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:50:02",
+                                    "text": "On sales and marketing, let me take that one."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:50:04",
+                                    "text": "We have increased our sales and marketing."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:50:06",
+                                    "text": "We continue to deploy in the market where we see the highest and the most efficient return."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:50:12",
+                                    "text": "There's a few."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:50:12",
+                                    "text": "We're definitely investing in capturing more on an acquisition front the bigger higher ROAS on the membership adoption, so the 360 memberships, to your point."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:50:28",
+                                    "text": "We see that really taking off in the mobile, the customers that are being acquired through the App Store."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:50:36",
+                                    "text": "That's driven by a lot of the new functionality that our team has built and expanded into the mobile channels."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:50:43",
+                                    "text": "But it doesn't stop there."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:50:44",
+                                    "text": "We're seeing the demand for the 360 memberships across the board."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:50:47",
+                                    "text": "That's fantastic."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:50:49",
+                                    "text": "We continue to invest in MoneyLion, both on the first and the third party."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:50:56",
+                                    "text": "We see well-balanced growth, even higher than we had indicated to you guys, higher than our expectations, higher than the average industry growth."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:51:05",
+                                    "text": "So we saw both first party and third party growing at approximately 40% in the quarter and so continuously investing in healthy returns to shore that up."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:51:17",
+                                    "text": "And then just generally across the board, we're very, very diversified across the channels."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:51:22",
+                                    "text": "We really just operate in a disciplined fashion to create the capacity to invest more and more in sales and marketing because we want those healthy returns."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:51:31",
+                                    "text": "We want to make sure that we're acquiring the right cohorts at the right high so that we continue to sustainably grow at that mid-single-digit rate of growth."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:51:40",
+                                    "text": "And so yes, for Q3, I'm proud of the team."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:51:43",
+                                    "text": "And then every quarter, we just get smarter and smarter through the analytic and the tools that we're using on those returns on that CLV over CAC, and that continues to be a horse that we'll ride to drive our revenue growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentpilette",
+                            "segments": [
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:51:57",
+                                    "text": "Cool."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:51:57",
+                                    "text": "And then maybe I'll take the R&D."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:51:59",
+                                    "text": "And then, Rob, as you analyze it, also keep in mind that the MoneyLion business and you have the public data from prior acquisition versus a core security business have different profiles."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:52:12",
+                                    "text": "Obviously, the MoneyLion is more -- a little bit more in cost of goods sold, a little bit more in S&M, a little bit less in R&D."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:52:18",
+                                    "text": "And I would say our security business is exactly the reverse."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:52:22",
+                                    "text": "So you do have a little bit of a mix impact."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:52:24",
+                                    "text": "On R&D, though, we're doing pretty cool things."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:52:26",
+                                    "text": "I mentioned, I think a few times, that we have two big buckets of AI initiatives."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:52:32",
+                                    "text": "One, we call them AI-native portfolio, and it's really about rebuilding many of our new applications or features with, first, an AI lens as opposed to introducing AI feature into it, redesigning it from an AI native view."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:52:49",
+                                    "text": "And then the second one is changing our functions to be AI first."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:52:53",
+                                    "text": "And there are three buckets that are making really progress."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:52:55",
+                                    "text": "One is in our support area."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:52:57",
+                                    "text": "The second one is in our marketing area, and the third is in R&D."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:53:00",
+                                    "text": "And there is no order of priorities on those."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:53:02",
+                                    "text": "We're making really good progress on redesigning how we approach software development and product from ideation to product launch."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:53:11",
+                                    "text": "We have a set of seeds, I would call that we say -- we call Gen acorn, and it's basically a squad of three, a PM, an R&D developer and a design person, and they have to drive everything from ideation to product using only AI tools."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:53:28",
+                                    "text": "And we're running experiment."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:53:29",
+                                    "text": "We're still in the learning phase, but super exciting by how the capacity, if you want, to test, learn and put to market new products at the speed of -- never equaled before."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:53:41",
+                                    "text": "That will continue to lower your cost of overall R&D."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:53:46",
+                                    "text": "We're trying to bring that approach into our more infrastructure, so into the licensing system, into the billing system, which takes a little bit more time versus the ideation."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:53:56",
+                                    "text": "But I think the world is here to change, and we've got to be at the forefront of it and leverage the full benefit of it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:54:12",
+                                    "text": "Joseph Gallo, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephgallo",
+                            "segments": [
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:54:17",
+                                    "text": "I really appreciate it."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:54:20",
+                                    "text": "Earlier in the call, you talked about protecting the user and the incident amount of agents that represent that user."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:54:28",
+                                    "text": "How should we think about the ASP uplift or monetization opportunity there?"
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:54:32",
+                                    "text": "Just can you share a little bit more details on that opportunity?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentpilette",
+                            "segments": [
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:54:36",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:54:37",
+                                    "text": "We are absolutely not yet the level of discussing an ARPU, an ASP."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:54:43",
+                                    "text": "This is really a fast evolving -- I was going to say evolution."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:54:48",
+                                    "text": "I should say, revolution happening."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:54:51",
+                                    "text": "Even people who are not technically savvy, like some of my dear Board members, are calling and say, Oh my God, I use OpenClaw and now I've connected my e-mail and my calendars, and I don't know what's working."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:55:04",
+                                    "text": "Can we please undo it?"
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:55:05",
+                                    "text": "I'm worried."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:55:06",
+                                    "text": "And so we see that real time, real life with people adopting it."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:55:11",
+                                    "text": "Right now, there is a gap to fill, which is providing that safety the same way that antivirus suddenly provided safety into the operating system at the beginning of its life that was not focusing on security, more on all the features."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:55:26",
+                                    "text": "We believe there's a similar need here into the AI economy, and we were going to move super-fast on that."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:55:32",
+                                    "text": "There is no doubt in our mind that as we continue to expand that and able to protect not only the users but now the exponential amount of agents they may use, they would be willing to pay for that pain point because we see it real life that it is a pain point and a worry for those who are using it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephgallo",
+                            "segments": [
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:55:54",
+                                    "text": "That's really helpful."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:55:55",
+                                    "text": "Maybe just as a follow-up, I mean, you guys have done a tremendous job of beating the expectations you've laid out."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:56:02",
+                                    "text": "As we think about 4Q guidance, is there anything we should consider in terms of macro or as we're getting used to MoneyLion, just anything to call out in terms of seasonality there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nataliederse",
+                            "segments": [
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:56:11",
+                                    "text": "I think just from a current consideration standpoint, everything is baked into either our actuals or we're just -- we're responding to what we know of right now."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:56:26",
+                                    "text": "I don't really look at macro factors and try and fold in or weave in anything specific with the unknown."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:56:34",
+                                    "text": "And I would include FX in that."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:56:36",
+                                    "text": "So the currencies that we assume are what we already know and what's already in the Q3 actuals."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:56:43",
+                                    "text": "Anything else that you"
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:56:43",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentpilette",
+                            "segments": [
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:56:43",
+                                    "text": "Well, if I can add, obviously, you've seen the consumer sentiment being at a multiyear low."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:56:48",
+                                    "text": "But I would say the last months, maybe the last few months have been stable at that level."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:56:54",
+                                    "text": "And obviously, the need we address, whether it's security or, frankly, financial health to be able to survive in that are all super relevant in that environment."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:57:03",
+                                    "text": "So notwithstanding a onetime special, crazy environment that could happen in the world, we do feel that even though it's low, it's stable."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:57:20",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:57:21",
+                                    "text": "This concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:57:23",
+                                    "text": "Thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:57:24",
+                                    "text": "You may now disconnect your line."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

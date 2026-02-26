@@ -1,0 +1,64 @@
+{
+    "EventId": 16641253,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Amdocs Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T01:35:38.167000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "356111F9-8093-4466-B254-78244975BC0D",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Amdocs Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DOX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "99EF90E1-98FB-4A62-95CA-0C337E4455DA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "ED415B9A-763B-483C-8EFA-E621AC49D13B"
+    },
+    "Transcript": {
+        "TranscriptId": "2B79843B-F166-4144-9EBD-20B431AA18F0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

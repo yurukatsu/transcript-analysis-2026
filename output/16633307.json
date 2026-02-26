@@ -1,0 +1,49 @@
+{
+    "company": "H & R Block Inc",
+    "date": "2026-02-03 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Curtis Campbell (organizer)",
+            "quote": "Our paid SKUs feature AI tax assist and human health providing real-time guidance to help clients navigate complexity",
+            "interpretation": "Positions AI as a product feature enhancing DIY experience; no job-loss framing."
+        },
+        {
+            "speaker": "Curtis Campbell (organizer)",
+            "quote": "Our tax ports have entered this season with enhanced training and advanced AI tools... our nationally launched AI-enabled tax pro system which provides real-time guidance during client interactions.",
+            "interpretation": "AI is described as enabling tax professionals to be more effective, indicating opportunity/productivity rather than displacement."
+        },
+        {
+            "speaker": "Curtis Campbell (organizer)",
+            "quote": "Because the real advantage comes when technology enhances not replaces the judgment of tax pros",
+            "interpretation": "Explicitly rejects replacement framing; downplays job-threat narrative."
+        },
+        {
+            "speaker": "Curtis Campbell (organizer)",
+            "quote": "we're piloting automation capabilities that streamline work behind the scenes... By embedding AI into workflows, we can extract data from documents prepopulate returns and automate repetitive back-office tasks.",
+            "interpretation": "Signals automation of repetitive work and efficiency gains; implies workflow change and potential labor-efficiency effects, but no explicit headcount reduction."
+        },
+        {
+            "speaker": "Curtis Campbell (organizer)",
+            "quote": "Today, our tax pros spend a large majority of their time on data collection and data entry. Our focus... is our tax growth spend more time on relationship building, guidance and coaching",
+            "interpretation": "Frames AI as shifting work mix (from data entry to higher-value advisory), implying workforce task reallocation rather than job elimination."
+        },
+        {
+            "speaker": "Curtis Campbell (organizer)",
+            "quote": "So we don't think about AI as a disruptor. We absolutely think about it as an opportunity.",
+            "interpretation": "Clear overall framing of AI as opportunity, not threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

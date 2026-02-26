@@ -1,0 +1,71 @@
+{
+    "EventId": 16627160,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Moelis & Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T03:18:59.100000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Moelis & Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883004150",
+        "Password": "8014191",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "69BB7DD7-2603-4CEB-A8E6-C7E01C5ED21A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3AE859F9-9250-4283-B358-B63938B7627C"
+    },
+    "Transcript": {
+        "TranscriptId": "A92366AE-355C-41B7-83E3-6838258C0FA7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,34 @@
+{
+    "company": "TrueBlue Inc",
+    "date": "2026-02-18 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Taryn Owen (organizer)",
+            "quote": "\"We've made significant progress enhancing the capabilities of our digital ecosystem with advancements that include embedded AI-powered job matching, predictive analytics, and behavioral insights across the talent life cycle.\"",
+            "interpretation": "Management explicitly discusses AI capabilities as part of product/technology enhancement, framing AI as a value-added tool rather than a disruptive threat."
+        },
+        {
+            "speaker": "Taryn Owen (organizer)",
+            "quote": "\"Recently we launched an AI enabled bill rate feature... providing personalized data-driven bill rates in seconds\"",
+            "interpretation": "Shows concrete AI feature deployment, indicating operational/product innovation rather than concern about job displacement."
+        },
+        {
+            "speaker": "Taryn Owen (organizer)",
+            "quote": "\"Our technology is a key contributor... while supporting efficiency at scale. It enables us to reduce operating costs, extend our reach...\"",
+            "interpretation": "AI/technology is linked to efficiency and cost reduction, but without explicit statements about headcount reduction or job loss; only mild/implicit workforce impact signal."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

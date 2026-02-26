@@ -1,0 +1,44 @@
+{
+    "company": "8x8 Inc",
+    "date": "2026-02-03 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Samuel Wilson (organizer)",
+            "quote": "We are also seeing an acceleration in the adoption of digital channels and AI-based offerings, as customers move beyond pilot projects into production at scale.",
+            "interpretation": "Management describes AI adoption as a growth driver moving into scaled production, framing AI primarily as a commercial/product opportunity rather than a threat."
+        },
+        {
+            "speaker": "Samuel Wilson (organizer)",
+            "quote": "...AI-driven automations that allow us to scale our customer success organization.",
+            "interpretation": "Signals internal operational use of AI to change how work scales; implies efficiency/workforce-structure implications but without explicit headcount reduction language."
+        },
+        {
+            "speaker": "Samuel Wilson (organizer)",
+            "quote": "We got a big healthcare deal. All it does is book appointments. But it books it 7 by 24.That took four agents -- and move those agents into more productive roles.",
+            "interpretation": "Explicit example of AI automating a task previously done by agents; framed as redeployment rather than job elimination, indicating mild workforce impact signal."
+        },
+        {
+            "speaker": "Samuel Wilson (organizer)",
+            "quote": "One of the questions we've gotten with all this AI stuff is, oh my God, all the agents are going away. Well, if they're going away, for some reason, our customers are buying more seats. Total seats -- I'm going to repeat this -- for contact center, up quarter on quarter and year-on-year.",
+            "interpretation": "Management directly rebuts the notion that AI is eliminating contact-center jobs in the near term, downplaying job-threat concerns."
+        },
+        {
+            "speaker": "Samuel Wilson (organizer)",
+            "quote": "Maybe? I'm not opposed to seat counts coming down, if they're not being used.",
+            "interpretation": "Acknowledges a possible future reduction in seat counts (workforce-related demand) but does not present it as a current or major strategic threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

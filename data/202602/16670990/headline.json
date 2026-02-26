@@ -1,0 +1,60 @@
+{
+    "EventId": 16670990,
+    "EventType": "MergerAndAcquisitionCallsAndPresentations",
+    "Name": "Rezolve AI PLC To Acquire Reward Loyalty UK Limited",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-19T18:51:22.220000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Rezolve AI PLC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RZLV.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0DCA84B3-AAC6-4559-983A-64FBD8238B00"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "851A07BD-C404-4AD0-BCAD-2249DFCCC844"
+    },
+    "Transcript": {
+        "TranscriptId": "AC2B1C99-2863-4BE9-BB43-A1901B7DC2A7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

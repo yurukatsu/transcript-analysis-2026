@@ -1,0 +1,44 @@
+{
+    "company": "Hercules Capital Inc",
+    "date": "2026-02-12 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Scott Bluestein",
+            "quote": "Over the coming years, we believe that AI will be a net positive for our business and investment portfolio...",
+            "interpretation": "Management explicitly frames AI as beneficial overall (opportunity framing rather than a threat to their business model)."
+        },
+        {
+            "speaker": "Scott Bluestein",
+            "quote": "The software companies that are most susceptible to AI disruption are the legacy providers... Hercules factors this into our technology underwritings...",
+            "interpretation": "Acknowledges AI as disruptive for some companies (risk in portfolio/market), but discussed as a credit selection/underwriting consideration rather than an existential business-model threat to Hercules."
+        },
+        {
+            "speaker": "Scott Bluestein",
+            "quote": "This deliberate positioning allows us to avoid the highest volatility, highest risk segments of the market while still constructing a portfolio of companies that we believe will benefit from the operating efficiencies and productivity gains emerging across the broader AI ecosystem.",
+            "interpretation": "Highlights AI-driven productivity/efficiency gains (general benefit) and a deliberate strategy to manage AI-exposed risk, without linking it to job losses at Hercules."
+        },
+        {
+            "speaker": "Scott Bluestein",
+            "quote": "there should be no ambiguity that AI is a disruptive technology that does not mean that it has to be a destructive technology for all software businesses... There are software companies that aren't doing that, and we think that those companies will be negatively impacted.",
+            "interpretation": "Clear recognition of AI disruption in the software landscape, but the negative impact is attributed to certain portfolio/company types\u2014not Hercules\u2019 own workforce."
+        },
+        {
+            "speaker": "Scott Bluestein",
+            "quote": "Our continued success is attributable to the tremendous dedication, efforts and capabilities of our 115-plus employees",
+            "interpretation": "Only explicit workforce reference is positive; no suggestion that AI reduces headcount or changes workforce structure."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

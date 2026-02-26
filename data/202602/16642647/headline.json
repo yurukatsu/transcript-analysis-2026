@@ -1,0 +1,64 @@
+{
+    "EventId": 16642647,
+    "EventType": "ConferencePresentations",
+    "Name": "Marketaxess Holdings Inc at UBS Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T14:25:54.310000",
+    "Duration": {
+        "StartDateTime": "2026-02-09T18:50:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-09T18:50:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C50C002E-8309-46F6-BA7E-B4D568D30946",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Marketaxess Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MKTX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T18:50:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-09T20:50:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E69701C0-E3B9-4083-BDF7-85F565CA3653"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T20:50:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "303AC81C-3145-4AF6-8B2E-83241A9DE53B"
+    },
+    "Transcript": {
+        "TranscriptId": "C7935319-275A-418F-BD84-A3DFF0364637",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

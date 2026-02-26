@@ -1,0 +1,39 @@
+{
+    "company": "TPG Inc",
+    "date": "2026-02-05 17:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Jon Winkelried (organizer)",
+            "quote": "\"the question of where AI is an opportunity in technology and where poses a risk is deeply embedded in our investment approach\"",
+            "interpretation": "Management explicitly discusses AI in terms of both opportunity and risk, but framed as an investing-underwriting lens rather than an operational/job threat."
+        },
+        {
+            "speaker": "Jon Winkelried (organizer)",
+            "quote": "\"Some companies will be disrupted by the AI evolution while others will be empowered and accelerate.\"",
+            "interpretation": "Acknowledges AI-driven disruption risk at the portfolio/company level, but not described as an existential business-model threat to TPG itself or as a jobs/workforce issue."
+        },
+        {
+            "speaker": "Nehal Raj (organizer)",
+            "quote": "\"we've identified a number of characteristics that we believe will largely determine AI winners from AI losers, where there's opportunity and where there's a threat for software companies.\"",
+            "interpretation": "Positions AI as an investment risk/opportunity segmentation topic (winners vs. losers), indicating active analysis but not linking AI to job loss or workforce restructuring."
+        },
+        {
+            "speaker": "Nehal Raj (organizer)",
+            "quote": "\"where there is disruption. I think it's starting to become evident in results... the disruption when it is happening is happening now.\"",
+            "interpretation": "Signals that AI disruption is current and observable in the software market, implying moderate investment risk relevance; still no explicit workforce/job displacement discussion."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

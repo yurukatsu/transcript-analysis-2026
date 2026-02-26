@@ -1,0 +1,75 @@
+{
+    "EventId": 16639417,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Pegasystems Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T15:55:59.763000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "BF717741-2334-4FC3-A274-CA78063A9259",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Pegasystems Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PEGA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "6226958",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "94837083-EF70-418F-AAAF-22E818E202F6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7DBEC5FB-71D3-4DA2-928F-A9F279FDB8FE"
+    },
+    "Transcript": {
+        "TranscriptId": "62660F30-964E-44BF-A6A4-30D9DAD86BBE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

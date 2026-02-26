@@ -1,0 +1,71 @@
+{
+    "EventId": 16646814,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 ReposiTrak Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-19T04:37:06.633000",
+    "Duration": {
+        "StartDateTime": "2026-02-17T21:15:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-17T21:15:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Repositrak Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TRAK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T21:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-17T21:15:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774079716",
+        "Password": "13757946",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T21:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-17T23:15:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6039D6F8-448A-4454-9368-70133371630C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T23:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FCC563EE-9FAB-4428-981D-2FCC1EE0C6FE"
+    },
+    "Transcript": {
+        "TranscriptId": "D443F8AF-4B02-4FCC-8CD4-EA990FF9424E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

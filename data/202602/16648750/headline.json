@@ -1,0 +1,60 @@
+{
+    "EventId": 16648750,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Donnelley Financial Solutions Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-17T18:40:59.873000",
+    "Duration": {
+        "StartDateTime": "2026-02-17T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-17T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Donnelley Financial Solutions Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DFIN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-17T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0F385EA7-03F8-481D-9CFC-B2E80846F62E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "685FE9E9-3C55-47B0-BAA2-A9709BE13549"
+    },
+    "Transcript": {
+        "TranscriptId": "4F5D9948-B0BC-48D9-8CDD-E085E73ACA30",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

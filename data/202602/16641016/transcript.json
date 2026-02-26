@@ -1,0 +1,713 @@
+{
+    "event_id": "16641016",
+    "last_edited": "2026-02-03T03:15:34",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138902168808\nEvent Name: Q4 2025 IDW Media Holdings Inc Earnings Call\nEvent Date: 2026-02-02T21:30:00 UTC\n\nP: Operator;;\nC: Davidi Jonas;IDW Media Holdings Inc;Executive Chairman of the Board, Chief Executive Officer\nP: Jeff Silver;Corrado Advisors LLC;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "davidijonas": {
+                "id": "davidijonas",
+                "first_name": "Davidi",
+                "last_name": "Jonas",
+                "company_name": "IDW Media Holdings Inc",
+                "position": "Executive Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "jeffsilver": {
+                "id": "jeffsilver",
+                "first_name": "Jeff",
+                "last_name": "Silver",
+                "company_name": "Corrado Advisors LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Greetings."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:01",
+                                    "text": "Welcome to IDW Media Holdings' fourth-quarter and full-fiscal year 2025 conference call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:15",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:15",
+                                    "text": "Davidi Jonas, CEO; and Andrew DeBaker, CFO, will be available to answer questions and provide company insight."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:23",
+                                    "text": "Please note, this conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:26",
+                                    "text": "Before we begin, I'd like to read you the company's abbreviated Safe Harbor statement:"
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:31",
+                                    "text": "I'd like to remind you that statements made during this conference call concerning future revenues, results from operations, financial position, markets, economic conditions, product releases, partnerships, and any other statement that may be construed as a prediction of future performance or events are forward-looking statements, which may involve known and unknown risks and uncertainties and other factors, which may cause actual results to differ materially from those expressed or implied by such statements."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:01",
+                                    "text": "Non-GAAP results will also be discussed on the call."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:05",
+                                    "text": "The company believes the presentation of non-GAAP information provides useful supplementary data concerning the company's ongoing operations and is provided for informational purposes only."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:18",
+                                    "text": "We will now begin the question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:21",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:21",
+                                    "text": "Jeff Silver, Corrado Financial Group."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffsilver",
+                            "segments": [
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:32",
+                                    "text": "(technical difficulty)"
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:32",
+                                    "text": "Hello?"
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:33",
+                                    "text": "There we go."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:43",
+                                    "text": "Can you hear me now?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:45",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:46",
+                                    "text": "You're coming through, Jeff."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffsilver",
+                            "segments": [
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:47",
+                                    "text": "Sorry, sounds like Verizon commercial."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:49",
+                                    "text": "It seems as though you have more activity now as you enter into 2026 than you had in quite some time, Davidi; probably since you assumed the leadership of the company."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:07",
+                                    "text": "Maybe, first of all, I'd like to just get a sense of whether you could confirm that."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:14",
+                                    "text": "And then, more specifically, thinking about the TV and film projects, my understanding is there are half a dozen of them that you're working on."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:29",
+                                    "text": "Can you talk about how these will be funded/financed?"
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:35",
+                                    "text": "Are you taking on the risk of production on your balance sheet?"
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:41",
+                                    "text": "I know a while back that that was the case, prior to you taking the management role."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:50",
+                                    "text": "And then, I think the asset-light model was really the preferred model."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:58",
+                                    "text": "Maybe you can talk a little bit about those two things."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidijonas",
+                            "segments": [
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:03",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:04",
+                                    "text": "IDW has had a number of projects that have been in the, we'll call it, development phase for a number of years; different projects that have been optioned for TV and for film, not that I take credit for any of it because it really is more of the creators in our team."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:24",
+                                    "text": "But, certainly, the ones that predated me, I can't take any credit for."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:29",
+                                    "text": "But, in terms of any of those projects that we've optioned and that we're hoping to advance to the next stages in development and, hopefully, production, IDW is acting in the projects that are active."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:45",
+                                    "text": "IDW is acting as a non-writing executive producer, where we provide value to the production by being part of the -- not being a financier but being more of a producer, participating in creative development, working with -- we know the material incredibly well so being a resource to work with the creators, work with the writers; put together the writing team, together with the creator of the book; make sure that there's a cross-pollination of ideas."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:15",
+                                    "text": "We bring value as a creative partner."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:18",
+                                    "text": "But we don't have the sufficient resources nor the expertise."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:26",
+                                    "text": "Historically, I'd say we also don't have the barometer of success to demonstrate that it would be wise for us, at this time, to take on the financial risk of participating in the financial investment in those projects."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:42",
+                                    "text": "We reserve the right for the possibility to do that in the future, if we see an opportunity that we think justifies it."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:49",
+                                    "text": "We feel that we have the right people in place to drive that."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:55",
+                                    "text": "But, at this moment, we're just going to continue acting as -- I think you had used the word, sounds like asset-light."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:03",
+                                    "text": "So I think we'll continue to be asset-light and continue to act as a non-writing executive producer on those projects."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffsilver",
+                            "segments": [
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:12",
+                                    "text": "Just general question, in terms of in terms of strategy, going forward: When you assumed the CEO role, the first order of business was to really stabilize the company."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:40",
+                                    "text": "That took a few quarters."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:43",
+                                    "text": "The question I have is the -- as you look forward, in terms of organic and inorganic growth, what can you tell or share with shareholders about whether or not -- or to what extent you're focusing more on growth at this stage, growing the business than, I would say, a status quo?"
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:25",
+                                    "text": "Are you looking at potential acquisitions?"
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:33",
+                                    "text": "Again, the initial question I had was: Is the pace of content creation growing?"
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:46",
+                                    "text": "Just a sense of whether or not the long-term shareholders are looking at a situation where maybe the company begins to grow meaningfully over the, I'll call it, short-, intermediate-term period of time?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidijonas",
+                            "segments": [
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:05",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:06",
+                                    "text": "I think that there's -- I'd differentiate between -- I don't want to say quality because that feels like a subjective measure and might not be fair to creative partners."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:19",
+                                    "text": "But that's probably the easiest phraseology to use to differentiate between quantity and quality of growth."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:28",
+                                    "text": "The growth that I'm most interested in is growth that creates value for long-term shareholders."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:36",
+                                    "text": "And so, in terms of growth, I wouldn't necessarily say we're expecting major growth in revenue or top-line or bottom-line profitability."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:50",
+                                    "text": "I do think that we'll achieve growth in those areas, too."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:54",
+                                    "text": "I just don't think that that there's much we can do, outside of just getting lucky; and being in the right place at the right timel; and having a hit book, which -- we'd love for that to happen."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:09:08",
+                                    "text": "But it's not really -- nothing we can plan for."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:09:13",
+                                    "text": "So I think we'll see modest growth, in terms of profitability."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:19",
+                                    "text": "I think you've probably have seen for IDW in the last number of years is a decrease in revenue but an increase in profitability and effective spending, effective management."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:09:33",
+                                    "text": "The growth that we're looking for and that you'll see are things that create value for shareholders; for instance, creating new imprints, new imprints where, specifically, we're focused on generating internally generated content, where IDW will have, pretty much for the first time, company-owned content."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:58",
+                                    "text": "So we're working with creative partners, creative partners who are working with us have meaningful upside potential and royalties to earn."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:10:07",
+                                    "text": "And so we want our partners to benefit, alongside."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:10:10",
+                                    "text": "But, in terms of the ownership of that IP, the ownership will reside 100% with IDW."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:10:18",
+                                    "text": "Are those projects likely to succeed?"
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:10:21",
+                                    "text": "The're new stories being told."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:10:24",
+                                    "text": "They don't yet have an audience."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:10:25",
+                                    "text": "We're really seeding from the ground up but they're excellent stories."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:30",
+                                    "text": "They're compelling enough to pass the sniff test of our internal team who, thankfully, have been doing this for combined, probably, hundreds of years and have excellent storytelling intuition."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:45",
+                                    "text": "And so we'll be creating crime stories, hero stories, new horror stories."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:54",
+                                    "text": "I'd say it's not so much that we're going to be doing more, which, I think, was what you may have seen from IDW five, six years ago; four, five years ago, where the idea was we're going to do a lot more content."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:11:07",
+                                    "text": "There was a lot more spending -- I think of something of a spending spree to go out and create a lot of that content."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:11:16",
+                                    "text": "But it was a little bit of a spray-and-pray method, at least from my observation."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:11:23",
+                                    "text": "I think what we're trying to do is be much more thoughtful and pre-emptive, in terms of what stories we want to tell, what genres we want to focus on; and wanting to have as much upside potential for IDW; and to think about these stories, not just in terms of is it a good story, is it a cool story, but how would it function as a franchise, how would it work to create long-term value for us to be able to continue to service the fan audience?"
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:11:55",
+                                    "text": "Those, I think, are the types of strategic approaches that we're looking at."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:12:01",
+                                    "text": "It's hard for me to say that shareholders can expect some great delivery on this investment."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:12:10",
+                                    "text": "It's nascent."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:12:13",
+                                    "text": "I'd say we don't have a history to build upon, in terms of demonstrating success with internally generated IP and creating new imprints."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:12:23",
+                                    "text": "But I personally think it's probably one of the most exciting things that we've done since I started at IDW, something I wanted to do pretty much from day 1."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:12:34",
+                                    "text": "Just, publishing is a slow cycle."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:12:37",
+                                    "text": "It takes time to generate ideas."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:12:38",
+                                    "text": "It takes time to contract talent."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:12:42",
+                                    "text": "But I'm very excited to see those imprints come to -- that some of those are going to start to come out in our fiscal '26."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:12:50",
+                                    "text": "I don't know if we'll see immediately the effects of it."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:12:54",
+                                    "text": "But those are some of the investments that I think we'll be making that, hopefully, will build meaningful long-term shareholder value."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffsilver",
+                            "segments": [
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:13:05",
+                                    "text": "Just the last question, as is the obligatory question on AI, given the rapidity (inaudible) which -- just, the speed of adoption and the use for use of AI and the models -- large language models -- of creating content of all kinds."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:13:27",
+                                    "text": "Disney had their call this morning."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:13:29",
+                                    "text": "They have got their deal with OpenAI on their characters."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:13:37",
+                                    "text": "Can you talk a little bit about whether or not this is something that you're looking at as a potential positive factor?"
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:13:48",
+                                    "text": "Or do you see it as a threat?"
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:13:52",
+                                    "text": "How engaged is the team with what's going on in the AI space?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidijonas",
+                            "segments": [
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:14:05",
+                                    "text": "I'm not sure."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:14:05",
+                                    "text": "In terms of the team, I wouldn't say that AI is widely used in IDW."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:14:14",
+                                    "text": "I'd have to ask every single person who works at IDW if they use it."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:14:20",
+                                    "text": "There's no mandate to use it."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:14:22",
+                                    "text": "There's no preclusion from using it."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:14:25",
+                                    "text": "We trust our staff to effectively manage their workload."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:14:30",
+                                    "text": "My expectation is that very few people are using it in any creative way, if at all."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:14:39",
+                                    "text": "I think AI is a tool like any other tool."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:14:44",
+                                    "text": "I think there will be use cases that might make sense."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:14:48",
+                                    "text": "There will be use cases that don't make sense."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:14:51",
+                                    "text": "I think, for a creative industry, it's particularly a conversation."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:15:00",
+                                    "text": "That requires even more reflection because we're dealing with human creativity."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:15:05",
+                                    "text": "I think if we decided that we were going to put out AI-generated material, I think that would probably not be well received because this is such a creative-driven industry."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:15:22",
+                                    "text": "It's an industry where there's a real relationship between fans and creators."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:15:27",
+                                    "text": "I think there's an expectation of relationship between fans and creators."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:15:31",
+                                    "text": "We honor that."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:15:33",
+                                    "text": "So I think bringing AI into as an intermediary in that relationship is a potentially dangerous consideration."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:15:47",
+                                    "text": "I think this will be a conversation for a long time to come in the industry, at large."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:15:56",
+                                    "text": "I don't see any immediate areas where IDW would plan to employ AI in any commercial or creative way."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:16:10",
+                                    "text": "If people want to use it for task management or anything like that, certainly up to individuals to use technology as they see fit."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:16:23",
+                                    "text": "But I just think that our team is not -- doesn't see it as being of creative benefit."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:16:31",
+                                    "text": "If anything, I think our team sees it as potentially being detrimental to the relationship between the creators and the fans; and detrimental to creators, even before it gets to the fans, because it could undermine the work that they bring because then, there's just a bot that's trying to mimic what they do."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:16:57",
+                                    "text": "But, like, you can't recreate the Mona Lisa."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:17:03",
+                                    "text": "You can try to aggregate and create something that's like it."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:17:07",
+                                    "text": "But part of what makes art special is this human touch."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:17:14",
+                                    "text": "We're a creative company."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:17:16",
+                                    "text": "We create art."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:17:18",
+                                    "text": "We create stories."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:17:20",
+                                    "text": "We do it with people."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:17:21",
+                                    "text": "I think that's going to continue to be how IDW tells stories."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:17:35",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:17:35",
+                                    "text": "We have reached the end of the question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:17:49",
+                                    "text": "This concludes today's conference."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:17:51",
+                                    "text": "You may disconnect your lines at this time."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:17:54",
+                                    "text": "Thank you for your participation."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

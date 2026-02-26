@@ -1,0 +1,71 @@
+{
+    "EventId": 16634172,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Cellebrite DI Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T18:48:39.303000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cellebrite DI Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CLBT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-2035189814 ",
+        "Password": "CLBTQ425",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "131696C9-F594-4E01-AC7F-B874CF459272"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1AC15B31-64C7-489F-BA05-4BE3294F6A3B"
+    },
+    "Transcript": {
+        "TranscriptId": "ABB1A492-AE8B-4314-9A37-EA04C160367A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

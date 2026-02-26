@@ -1,0 +1,2753 @@
+{
+    "event_id": "16634739",
+    "last_edited": "2026-02-12T09:23:42",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139778635660\nEvent Name: Q4 2025 Paycom Software Inc Earnings Call\nEvent Date: 2026-02-11T22:00:00 UTC\n\nP: Operator;;\nC: James Samford;Paycom Software Inc;Head of Investor Relations\nC: Chad Richison;Paycom Software Inc;Chairman of the Board, President, Co-Chief Executive Officer\nC: Robert Foster;Paycom Software Inc;Chief Financial Officer\nP: Raimo Lenschow;Barclays Services Corp;Analyst\nP: Samad Samana;Jefferies LLC;Equity Analyst\nP: Mark Marcon;Robert W. Baird & Co Inc;Analyst\nP: Unidentified Participant;;\nP: Jason Celino;KeyBanc Capital Markets Inc;Equity Analyst\nP: Patrick O'Neill;Wolfe Research LLC;Equity Analyst\nP: Daniel Jester;Bank of Montreal;Analyst\nP: Jared Levine;Cowen and Company LLC;Analyst\nP: Kevin McVeigh;UBS AG;Analyst\nP: Bhavin Shah;Deutsche Bank AG;Analyst\nP: Jacob Smith;Guggenheim Securities LLC;Equity Analyst\nP: Joshua Reilly;Needham & Company LLC;Analyst\nP: Siti Panigrahi;Mizuho Securities USA LLC;Analyst\nP: Allan Verkhovski;BTIG LLC;Equity Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "jamessamford": {
+                "id": "jamessamford",
+                "first_name": "James",
+                "last_name": "Samford",
+                "company_name": "Paycom Software Inc",
+                "position": "Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "chadrichison": {
+                "id": "chadrichison",
+                "first_name": "Chad",
+                "last_name": "Richison",
+                "company_name": "Paycom Software Inc",
+                "position": "Chairman of the Board, President, Co-Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "robertfoster": {
+                "id": "robertfoster",
+                "first_name": "Robert",
+                "last_name": "Foster",
+                "company_name": "Paycom Software Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "raimolenschow": {
+                "id": "raimolenschow",
+                "first_name": "Raimo",
+                "last_name": "Lenschow",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "samadsamana": {
+                "id": "samadsamana",
+                "first_name": "Samad",
+                "last_name": "Samana",
+                "company_name": "Jefferies LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "markmarcon": {
+                "id": "markmarcon",
+                "first_name": "Mark",
+                "last_name": "Marcon",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": "Unidentified",
+                "last_name": "Participant",
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            },
+            "jasoncelino": {
+                "id": "jasoncelino",
+                "first_name": "Jason",
+                "last_name": "Celino",
+                "company_name": "KeyBanc Capital Markets Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "patricko'neill": {
+                "id": "patricko'neill",
+                "first_name": "Patrick",
+                "last_name": "O'Neill",
+                "company_name": "Wolfe Research LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "danieljester": {
+                "id": "danieljester",
+                "first_name": "Daniel",
+                "last_name": "Jester",
+                "company_name": "Bank of Montreal",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jaredlevine": {
+                "id": "jaredlevine",
+                "first_name": "Jared",
+                "last_name": "Levine",
+                "company_name": "Cowen and Company LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kevinmcveigh": {
+                "id": "kevinmcveigh",
+                "first_name": "Kevin",
+                "last_name": "McVeigh",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "bhavinshah": {
+                "id": "bhavinshah",
+                "first_name": "Bhavin",
+                "last_name": "Shah",
+                "company_name": "Deutsche Bank AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jacobsmith": {
+                "id": "jacobsmith",
+                "first_name": "Jacob",
+                "last_name": "Smith",
+                "company_name": "Guggenheim Securities LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "joshuareilly": {
+                "id": "joshuareilly",
+                "first_name": "Joshua",
+                "last_name": "Reilly",
+                "company_name": "Needham & Company LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "sitipanigrahi": {
+                "id": "sitipanigrahi",
+                "first_name": "Siti",
+                "last_name": "Panigrahi",
+                "company_name": "Mizuho Securities USA LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "allanverkhovski": {
+                "id": "allanverkhovski",
+                "first_name": "Allan",
+                "last_name": "Verkhovski",
+                "company_name": "BTIG LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:02:23",
+                                    "text": "Good afternoon."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:02:25",
+                                    "text": "My name is Cameron, and I will be your conference operator today."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:02:28",
+                                    "text": "At this time, I would like to welcome everyone to Paycom's fourth quarter and year-end 2025 financial results conference call."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:02:42",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:02:42",
+                                    "text": "I will now turn the call over to James Samford, Head of Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:56",
+                                    "text": "You may begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamessamford",
+                            "segments": [
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:59",
+                                    "text": "Thank you, and welcome to Paycom's earnings conference call for the fourth quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:03:04",
+                                    "text": "Certain statements made on this call that are not historical facts, including those related to our future plans, objectives and expected performance, are forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:03:18",
+                                    "text": "These forward-looking statements represent our outlook only as of the date of this conference call."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:03:23",
+                                    "text": "While we believe any forward-looking statements made on this call are reasonable, actual results may differ materially because the statements are based on our current expectations and subject to risks and uncertainties."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:03:34",
+                                    "text": "These risks and uncertainties are discussed in our filings with the SEC, including our most recent annual report on Form 10-K."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:03:42",
+                                    "text": "You should refer to and consider these factors when relying on such forward-looking information."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:03:48",
+                                    "text": "Any forward-looking statement made speaks only as of the date on which it is made, and we do not undertake and expressly disclaim any obligation to update or alter our forward-looking statements, whether as a result of new information, future events or otherwise, except as required by applicable law."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:04:05",
+                                    "text": "Also during today's call, we will refer to certain non-GAAP financial measures, including adjusted EBITDA, non-GAAP net income and certain adjusted expenses."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:04:15",
+                                    "text": "We use these non-GAAP financial measures to review and assess our performance and for planning purposes."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:04:21",
+                                    "text": "A reconciliation schedule showing GAAP versus non-GAAP results is included in the press release that we issued after the close of the market today and is available on our website at investors.paycom.com."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:04:34",
+                                    "text": "I will now turn the call over to Chad Richison, Paycom's CEO and President."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:04:39",
+                                    "text": "Chad?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:04:42",
+                                    "text": "Thanks, James, and thank you to everyone joining our call today."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:04:45",
+                                    "text": "I'll comment on our 2025 achievements and our areas of focus for 2026."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:04:51",
+                                    "text": "I'll then turn it over to Bob for a review of our fourth quarter and full year results, along with our full year guidance."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:04:57",
+                                    "text": "We will then take your questions."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:59",
+                                    "text": "Let's get started."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:05:00",
+                                    "text": "We executed well against our 2025 plan, exceeding our strategic and financial goals by focusing on full solution automation, client ROI achievement and providing world-class service."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:05:12",
+                                    "text": "We delivered strong results, including double-digit recurring revenue growth and near-record adjusted EBITDA margins."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:05:19",
+                                    "text": "We advanced our full solution automation strategy with the launch of many automated decisioning tools that complement our command-driven AI product, IWant, and other award-winning automation solutions, Beti and GONE."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:05:35",
+                                    "text": "Our focus on client ROI achievement and world-class service strengthened revenue retention in 2025, which increased to 91%."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:05:45",
+                                    "text": "This is a testament to the success that our clients are achieving through full solution automation as well as the world-class service we are providing across our client base."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:55",
+                                    "text": "In addition, we experienced a record number of clients returning to the Paycom platform in 2025."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:06:03",
+                                    "text": "Automation is the future of our industry, and Paycom is leading the way with the most automated solution in the market."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:06:10",
+                                    "text": "While I'm excited about the momentum in client retention, we still only have approximately 5% of the total addressable market and the opportunities ahead of us are robust."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:06:21",
+                                    "text": "Paycom is a truly differentiated company."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:06:24",
+                                    "text": "Our single database architecture and employee-first technology allow us to offer automated decisioning that is unmatched in our industry."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:06:33",
+                                    "text": "This architecture enables us to deliver greater accuracy and efficiency, eliminating the need for complex integrations while driving strong ROI and satisfaction for our clients and their employees."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:06:46",
+                                    "text": "Our automation tools across our full solution are clear examples of our commitment to innovation."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:53",
+                                    "text": "Beti is one of these and reduces payroll processing labor by up to 90% while cutting the time spent correcting payroll errors by up to 85%."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:07:05",
+                                    "text": "Another is GONE, which automates PTO, fully streamlining time off requests."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:10",
+                                    "text": "These are just a few solutions that eliminate duplicative tasks, reduce redundancies and contribute directly to unparalleled ROI for our clients."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:07:21",
+                                    "text": "Our most advanced AI solution, IWant, is designed to accelerate the speed to value by allowing anyone to become an expert in the system without any training."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:07:32",
+                                    "text": "Forrester's recent analysis of a composite organization with more than 500 employees found that organizations using IWant experienced an ROI of over 400%, driven by productivity gains at every level."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:47",
+                                    "text": "Managers save as many as 600 hours per year, executives up to 60 hours, HR teams up to 240 hours and employees across the organization collectively reclaim 3,600 hours annually."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:08:02",
+                                    "text": "Leaders describe IWant as a catalyst for deeper insight and one CEO remarked, I get immediate value."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:08:10",
+                                    "text": "Without any training or knowledge of Paycom, I can go in and immediately understand more about my business."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:08:16",
+                                    "text": "Since our founding, we have led the way in innovation and automation."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:08:20",
+                                    "text": "With full solution automation and decisioning logic, we are again transforming our industry."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:26",
+                                    "text": "Payroll and HCM are critical solutions in the enterprise that require 100% accuracy, and Paycom is delivering on that expectation every day."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:37",
+                                    "text": "As we look to 2026 and beyond, we will continue to extend our technological lead and focus on delivering unparalleled value to our clients while continuing to attack the remaining 95% of the addressable market that is available to us."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:54",
+                                    "text": "I want to thank our employees who have been diligently focused on leading our clients, executing our goals and delivering strong results in 2025."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:09:03",
+                                    "text": "With that, let me turn it over to Bob."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:09:06",
+                                    "text": "Bob?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertfoster",
+                            "segments": [
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:09:09",
+                                    "text": "Thank you, Chad."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:09:10",
+                                    "text": "We delivered strong fourth quarter results with total revenue of $544 million up 10% over the comparable prior year period and recurring and other revenue of $517 million up 11% year over year."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:09:29",
+                                    "text": "Looking at 2025 full year results, we are very pleased with the execution throughout the year."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:09:36",
+                                    "text": "Total revenue in 2025 came in at $2.05 billion, ahead of our initial outlook with recurring and other revenue growth of 10% year over year to $1.94 billion compared to our initial expectation of 9% growth."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:55",
+                                    "text": "We delivered even stronger fourth quarter and full year profit metrics that were driven by stronger revenues and operational efficiencies gained from automation and cost discipline initiatives."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:10:06",
+                                    "text": "Adjusted EBITDA margin remained strong in Q4 at 43.4% or $236 million."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:10:16",
+                                    "text": "Full year 2025 adjusted EBITDA grew 14% year over year to $882 million representing a 180 basis point year over year margin expansion to 43%."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:10:31",
+                                    "text": "Turning to GAAP results."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:10:33",
+                                    "text": "GAAP net income in the fourth quarter was $114 million or $2.07 per diluted share based on 55 million shares."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:10:44",
+                                    "text": "Full year 2025 GAAP net income was $453 million or $8.08 per diluted share based on 56 million shares."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:10:57",
+                                    "text": "Non-GAAP net income for the fourth quarter increased 4% year over year to $135 million or $2.45 per diluted share."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:11:10",
+                                    "text": "Full year 2025 non-GAAP net income was $519 million or $9.24 per diluted share based on 56 million shares."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:11:23",
+                                    "text": "Margin strength in the quarter and full year was broad-based, driven by our continued focus on automation."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:11:30",
+                                    "text": "We continue to invest in sales and marketing to drive future growth, and we maintain our commitment to world-class service."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:11:38",
+                                    "text": "With that said, we are also finding significant opportunities to streamline processes across our organization while still expanding our sales capacity and maintaining a human approach to world-class service."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:11:53",
+                                    "text": "Operating cash flow increased 27% year over year in 2025 to $679 million, representing 33% margin, up 470 basis points over the prior year."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:12:08",
+                                    "text": "Total CapEx of $275 million in 2025 represented approximately 13% of total revenues compared to $197 million or approximately 10% of total revenues in 2024."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:12:27",
+                                    "text": "We invested approximately $100 million to expand our data center footprint and capabilities to support our automation and AI initiatives."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:12:37",
+                                    "text": "Free cash flow, defined as operating cash flow less CapEx was $404 million in 2025, up 20% year over year."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:12:49",
+                                    "text": "Free cash flow margin expanded 180 basis points year over year to approximately 20%."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:12:57",
+                                    "text": "In 2025, we repurchased over 1.7 million shares of common stock or approximately 3% of our shares outstanding for a total of $370 million, and we paid approximately $85 million in cash dividends."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:13:15",
+                                    "text": "Since the beginning of 2023, we repurchased nearly 4.2 million shares or approximately 7% of shares outstanding for approximately $815 million."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:13:28",
+                                    "text": "We had approximately $1.1 billion remaining under our buyback authorization as of December 31st, 2025, and we continue to be opportunistic buyers of our stock."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:13:41",
+                                    "text": "In addition, the Board has approved our next quarterly dividend of $0.375 per share payable in mid-March."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:13:49",
+                                    "text": "Turning to the balance sheet."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:13:51",
+                                    "text": "Even after returning capital to stockholders through buybacks and dividends paid in 2025, we ended the year with a very strong balance sheet, including cash and cash equivalents of $370 million and zero debt."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:14:06",
+                                    "text": "The average daily balance on funds held for clients was approximately $2.8 billion in the fourth quarter of 2025, up 11% over the prior year period."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:14:19",
+                                    "text": "We grew our client count to approximately 39,200 clients as of the end of 2025, representing growth of 4% compared to 2024."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:14:29",
+                                    "text": "On a parent company grouping basis, we ended the year with approximately 20,300 clients, up 5%."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:14:39",
+                                    "text": "Revenue growth was broad-based as we added clients across the various target client sizes, but we continue to have success upmarket with revenue from clients over 1,000 employees growing faster than total revenue."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:14:54",
+                                    "text": "Total employee records stored in our system in 2025 was 7.4 million, up 5% year over year."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:15:03",
+                                    "text": "Paycom's annual revenue retention rate in 2025 increased to 91% compared to 90% in 2024, and we believe our significant efforts and investments in automation and world-class service are contributing to the value and overall satisfaction that our clients are experiencing."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:15:24",
+                                    "text": "Now let me turn to guidance for 2026."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:15:28",
+                                    "text": "We have a highly predictable, profitable and resilient recurring revenue model."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:15:33",
+                                    "text": "Similar to last year, we are providing our initial full year outlook, which represents our best estimate for certain key metrics based on what we can see today for revenues and budgeted expenses."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:15:47",
+                                    "text": "For fiscal 2026, we expect total revenue to be between $2.175 billion and $2.195 billion or between 6% and 7% year over year growth."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:16:03",
+                                    "text": "We expect full year recurring and other revenues to be up between 7% and 8% year over year."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:16:11",
+                                    "text": "We expect full year adjusted EBITDA in the range of $950 million to $970 million, representing an adjusted EBITDA margin of approximately 44% at the midpoint of the range."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:16:26",
+                                    "text": "Included in total revenue outlook is interest on funds held for clients of approximately $103 million and is based on the consensus assumption of two rate cuts in 2026. 2025 was a year of solid execution with very strong fundamentals."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:16:44",
+                                    "text": "We will continue to focus on delivering the best product and service to our clients and enhance long-term stockholder value through attractive top line growth, operational discipline and opportunistic buybacks."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:16:59",
+                                    "text": "We have less than 5% share of a large and growing total addressable market, and we believe our differentiated full solution automation strategy can drive long-term sustainable growth for years to come."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:17:29",
+                                    "text": "With that, let's open the line for questions."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:17:32",
+                                    "text": "Operator?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:17:32",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:17:32",
+                                    "text": "Raimo Lenschow, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raimolenschow",
+                            "segments": [
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:17:51",
+                                    "text": "Chad, like there's a lot of positive things on the product side coming out of you with kind of IWant, et cetera."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:17:58",
+                                    "text": "Customer retention got better."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:18:01",
+                                    "text": "But your guidance growth looks a little bit like a slowdown for many people."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:18:06",
+                                    "text": "Can you just kind of bring these two kind of sites together?"
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:18:11",
+                                    "text": "On the one hand, a lot of positivity, positive news."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:18:14",
+                                    "text": "On the other hand, it looks -- is that kind of macro?"
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:18:17",
+                                    "text": "Or how should we think about that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:18:20",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:18:20",
+                                    "text": "Well, first, I'd say we've continued to automate our product rapidly as we -- now the product begins to decision itself in many different areas, and you don't have to log into it and use it as much as it will actually decision things."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:18:37",
+                                    "text": "I feel good but not satisfied with our growth for last year."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:18:41",
+                                    "text": "We have opportunities in sales, and that's an area of focus that we have right now, as we talked about, Raimo, at your conference in December."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:18:49",
+                                    "text": "The good thing is that our clients are happy and retention is improving, and we have the most automated product in the industry."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:18:56",
+                                    "text": "So I do think that when you look at it, I mean, bookings have been up every year."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:19:01",
+                                    "text": "They were up 2025, continued that trend."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:19:04",
+                                    "text": "And our expectation is no different from 2026."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:19:08",
+                                    "text": "We'll have some inflection opportunities throughout the year."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:19:11",
+                                    "text": "And as those materialize, those will be reflected in our numbers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raimolenschow",
+                            "segments": [
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:19:17",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:19:18",
+                                    "text": "And then the follow-up I had was like with the change in sales leadership at the beginning of the year, should we think about like significant changes of go-to-market, et cetera?"
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:19:28",
+                                    "text": "Or is this just fine-tuning?"
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:19:30",
+                                    "text": "I know you have a very good sales organization in place anyway."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:19:34",
+                                    "text": "But like -- how do we think about changes with the new leadership?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:19:41",
+                                    "text": "A lot of this is the replating of the value."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:19:46",
+                                    "text": "Consumers and clients oftentimes have a more difficult time of digesting full solution automation."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:19:55",
+                                    "text": "And so a lot of this is how we play them."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:19:57",
+                                    "text": "And so we have been bringing in our salespeople over the last three months to make sure that they're all trained on the new product enhancements that we've made just since November, which automates a lot of our system."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:20:11",
+                                    "text": "As we've been talking about for the last couple of years, full solution automation has been a goal of ours, and we continue to move our product toward that goal."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:20:22",
+                                    "text": "Samad Samana, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samadsamana",
+                            "segments": [
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:20:24",
+                                    "text": "Maybe sticking on the guidance theme."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:20:27",
+                                    "text": "Just as I think about the recurring revenue outlook and contextualize that last year, the initial guide was for 9%, and you guys ended up doing about 1 point and change better than that."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:20:47",
+                                    "text": "So as I think about this year's 7% to 8% outlook, is there any change to the guidance methodology?"
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:20:53",
+                                    "text": "Should we think about it as a similar construct?"
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:20:56",
+                                    "text": "And then kind of similarly thinking about maybe what are the upside nodes maybe as the year progresses?"
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:21:01",
+                                    "text": "And then I have one follow-up."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:21:05",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:21:05",
+                                    "text": "And so Samad, last year, we guided at 7% to 8% total revenue growth, and we just reported that we finished at 9%."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:21:14",
+                                    "text": "This year, we're guiding to 6% to 7% total revenue growth."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:21:20",
+                                    "text": "So about 1% difference this year versus last year."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:21:25",
+                                    "text": "Again, last year, we focused very much on sales, but also on the full value achievement of our client world-class service."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:21:32",
+                                    "text": "We were able to see a retention gains through that."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:21:35",
+                                    "text": "Clients are happy."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:21:37",
+                                    "text": "And as we focus on the new way to utilize our software, we've been focused on our go-to-market strategies here."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertfoster",
+                            "segments": [
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:21:49",
+                                    "text": "And Samad, I'll add that there has been no change."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:21:52",
+                                    "text": "We're guiding to what we can see right now, and we'll continue to update throughout the year as we see that change."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samadsamana",
+                            "segments": [
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:21:59",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:22:00",
+                                    "text": "And then maybe just understanding just kind of the growth algorithm."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:22:03",
+                                    "text": "If I think about that the client count growth in '25 being around 5% and use that kind of as a unit growth number and if I think about the '26 growth kind of that, again, 7% to 8% of recurring revenue, should we think about that kind of similar unit growth and then any ARPU expansion opportunities?"
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:22:24",
+                                    "text": "Just help us understand what the different contributors are to that 7% to 8% growth and maybe where you see the room for either most conservatism or outperformance?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:22:36",
+                                    "text": "New logo adds is going to be our biggest opportunity for growth."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:22:42",
+                                    "text": "We have other opportunities as well now with adjacencies that are available to us."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:22:49",
+                                    "text": "But new logo adds, that's what we're focused on."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:22:52",
+                                    "text": "Our sales primarily come from our outside sales organization."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:22:57",
+                                    "text": "They only focus on new logo adds."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:23:01",
+                                    "text": "And again, after a client has been with us for 30 days, that's when we move toward the CRR group."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:23:06",
+                                    "text": "Mark Marcon, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:23:10",
+                                    "text": "So you're coming off of a quarter where sequentially, your year over year growth rate ended up accelerating, at 11.3% on the recurring side against a tough comp, which was up 14.5% the year before."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:23:40",
+                                    "text": "And the guide basically does imply a bit of a slowdown."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:23:46",
+                                    "text": "I'm wondering what are you seeing in the field?"
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:23:52",
+                                    "text": "And you did make a change with regards to sales leadership."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:23:55",
+                                    "text": "So I'm wondering, what are you seeing in the field?"
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:23:58",
+                                    "text": "Obviously, all of the stocks across all of SaaS have been hit."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:24:04",
+                                    "text": "Are clients expressing any sort of hesitation or longer decision cycles anything that you're seeing that's different or that would suggest that things are going to slow down?"
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:24:20",
+                                    "text": "Perhaps it's employment and just fewer seats, I don't know."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:24:23",
+                                    "text": "Just wondering if you can give us any sense there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:24:27",
+                                    "text": "No, we're not."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:24:28",
+                                    "text": "We're not seeing any change in the desire to buy our product."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:24:34",
+                                    "text": "Again, we did for the last three months."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:24:36",
+                                    "text": "We have been going through bringing everybody into training and going through what our product does now."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:24:45",
+                                    "text": "We released a lot of automation just since November."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:24:48",
+                                    "text": "And a lot of the product decisions itself."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:24:50",
+                                    "text": "I mean you do not have to log in, you do not have to move data."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:24:54",
+                                    "text": "And so we're making decisions on things."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:24:57",
+                                    "text": "And so we've been talking about that for a long time."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:24:59",
+                                    "text": "It was important for us to make sure our salespeople are going to market with that message."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:25:04",
+                                    "text": "But no, we have not seen any reluctance from people and prospects to make changes out there in the marketplace."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:25:15",
+                                    "text": "That's great."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:25:15",
+                                    "text": "And can you talk a little bit about the usage with regards to IWant at this point?"
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:25:20",
+                                    "text": "I mean it looks really slick."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:25:23",
+                                    "text": "So I'm just wondering what the usage patterns are there and what the customer feedback has been?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:25:30",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:25:30",
+                                    "text": "So I definitely think IWant definitely contributed to help with our retention last year."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:25:37",
+                                    "text": "As I mentioned in the prepared remarks, we're having a record number of clients returned to Paycom as they left for maybe something that they felt was a lower price, but ended up being 10 times our cost."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:25:49",
+                                    "text": "And so specific to IWant usage is up 80% in January alone just based and that's from fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:26:00",
+                                    "text": "And so IWant continues to generate greater and greater usage."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:26:05",
+                                    "text": "And I think, especially at the employee level, it's really becoming the predominant way to access data."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:26:11",
+                                    "text": "As well as for the C-suite level."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:26:14",
+                                    "text": "I think that you still have user buyers and administrators that are used to certain parts of the system."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:26:19",
+                                    "text": "And although they're gaining value through IWant, I also think that you have certain creatures of habits that are also continuing to give value by utilizing our system."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:26:35",
+                                    "text": "The other way, which was also"
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:26:45",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:26:45",
+                                    "text": "Steve"
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:26:49",
+                                    "text": "(inaudible)"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:26:49",
+                                    "text": "I guess one of just kind of the fusion out of it wondering the region over the past impact in terms of incremental or the appointments or kind of the leading that look at when you use the pipeline."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:27:23",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:27:25",
+                                    "text": "I would say I was shifted on quality, something that's been very important to us."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:27:31",
+                                    "text": "I mean it's hard to say that we're in a sales environment that quality over quantity, but it is very, very important that we're out there doing things the right way because like I said, we lost some clients that we just shouldn't have lost because the value is there for them."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:27:47",
+                                    "text": "And then as we brought those clients back on and as we look at going to market to sell new clients, we want to make sure that all the clients get the full solution automation available to them upfront, and they purchased for the right reasons."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:28:01",
+                                    "text": "And so as a sales organization, we've got gotten together over the last 3 months, gone through all of our training to come out the other side of this."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:28:11",
+                                    "text": "And so we are excited about that."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:28:13",
+                                    "text": "We're also excited about what we see in the pipeline."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:28:17",
+                                    "text": "Our opportunity hasn't changed."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:28:19",
+                                    "text": "We only have 5% of the total addressable market available to us."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:28:22",
+                                    "text": "We do have the most automated product."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:28:25",
+                                    "text": "And we are beginning to see people crave that in a way that they're willing to digest automation."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:28:38",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:28:39",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:28:39",
+                                    "text": "And then I guess just in terms of the guide, just wondering what you're assuming from an underlying kind of employee level perspective?"
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:28:49",
+                                    "text": "And maybe how does that compare versus what you saw in Q4?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:28:57",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:28:57",
+                                    "text": "Stabilization is what our expectation is, and that's what we saw in Q4, too."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:29:03",
+                                    "text": "Without some dramatic change in unemployment, really what's going to impact us would be our execution of our strategy."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:29:24",
+                                    "text": "Jason Celino, KeyBanc Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasoncelino",
+                            "segments": [
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:29:26",
+                                    "text": "This was the biggest new customer adds here since I think, 2022."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:29:32",
+                                    "text": "How much of this is maybe due to those new sales offices that have been ramping or for those new returning customers that you talked about?"
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:29:40",
+                                    "text": "And then what are some new incremental initiatives that are targeted toward new customers for 2026, if you have anything to share?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:29:49",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:29:49",
+                                    "text": "I mean the new offices definitely spun up quicker than any offices in the past."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:29:55",
+                                    "text": "To say that they were the largest contributor to the gain, I think, would be false there."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:30:01",
+                                    "text": "But we've done very well with our product throughout the year, and we continue to have strong go-to-market."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:30:09",
+                                    "text": "I mean, in some areas, we have offices that do well over $9 million in sales."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:30:15",
+                                    "text": "In some areas, we have offices that do much, much, much lower than that."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:30:21",
+                                    "text": "In some areas, we have a sales rep that will sell $4 million as they did last year."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:30:26",
+                                    "text": "And so all these are opportunities for this."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:30:28",
+                                    "text": "And so we've had both pockets of success and pockets of opportunity."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:30:33",
+                                    "text": "And as we've looked at our organization as a whole, we're very confident on the go forward of capturing all that opportunity and continue to maximize those pockets of success that we see across the board."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasoncelino",
+                            "segments": [
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:30:50",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:30:50",
+                                    "text": "And then retention, 91%, nice to see the improvement."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:30:55",
+                                    "text": "I think with IWant, part of that product was to improve retention."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:30:59",
+                                    "text": "So it's nice to see."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:31:00",
+                                    "text": "But maybe it was unrealistic for me to have wanted to see more improvement, no pun intended."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:31:07",
+                                    "text": "And it sounds like you're doing some training, but you might have some more room to chop on getting kind of retention back to it was in years past."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:31:16",
+                                    "text": "But maybe talk about the strategy there and how to think about improvement in the years to come?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:31:22",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:31:23",
+                                    "text": "Well, providing world-class service to clients and making sure that they achieve the full value that's available to us to them, excuse me, has been our focus."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:31:34",
+                                    "text": "And so I did expect retention would go up last year because of how hard we focused and how well the clients now are using and getting value from the product."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:31:44",
+                                    "text": "Do I think retention still has room to raise?"
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:31:47",
+                                    "text": "Absolutely."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:31:48",
+                                    "text": "And that not only do I think it has an opportunity."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:31:52",
+                                    "text": "I mean, I think there's an expectation there across the Board with all the work that we've done, and we have that momentum going in the right direction right now."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:32:00",
+                                    "text": "So that's definitely a focus of ours."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:32:08",
+                                    "text": "Patrick O'Neill, Wolfe Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "patricko'neill",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:32:14",
+                                    "text": "Can you just elaborate a little bit on how AI is improving internal productivity and efficiencies and maybe which areas you are specifically seeing improvement?"
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:32:25",
+                                    "text": "And then how are you thinking about sort of balancing the benefits between bottom line expansion and reinvesting in the business for growth?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:32:36",
+                                    "text": "I mean AI is helping us across the board."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:32:39",
+                                    "text": "I mean, while we can talk about specific products, we can talk about speed of processing and all the different types of things that we've been able to do on our back end to really speed things up."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:32:51",
+                                    "text": "I think there's a little misjudgment about the AI thesis materializing as a threat weapon that will be used against us."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:32:58",
+                                    "text": "I mean AI is our friend at Paycom."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:33:01",
+                                    "text": "And I've worked very hard to ensure that the misunderstanding of AI's impact on us isn't on our end."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:33:06",
+                                    "text": "And I just believe as you look into the future, we have opportunities now that we didn't have in the past, right?"
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:33:14",
+                                    "text": "Like the speed of development has increased, the pace of the user buyer being able to digest it might lag a little bit, but we can develop a lot more today than what we've been able to in the past."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:33:27",
+                                    "text": "We're in this age of software development and in some instances, replacement of specific software."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:33:35",
+                                    "text": "Paycom can get into every adjacent industry now within weeks or months."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:33:40",
+                                    "text": "And I'll remind everybody that I was the first Bob coater back in 1998."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:33:46",
+                                    "text": "So there are several easy-to-displace industries that don't just sit ancillary to our industry, but they're dependent upon our industry of where the data starts."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:33:57",
+                                    "text": "And so now that we can develop anything very quickly and use all these technologies to replace other industries in a matter of weeks or months, we're excited about how that -- what that looks like for our future as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:34:19",
+                                    "text": "Daniel Jester, BMO."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danieljester",
+                            "segments": [
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:34:29",
+                                    "text": "I think maybe I'll just piggyback a little bit off the answer that you just gave there, Chad."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:34:33",
+                                    "text": "I think in your prepared remarks, you talked about building some tools maybe around IWant."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:34:40",
+                                    "text": "And so if there's any examples you could share there, that would be great."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:34:44",
+                                    "text": "And I know that part of the thesis, though not the biggest ones, was about the ability to cross-sell as customers use IWant and want access to all the data and functionality."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:34:54",
+                                    "text": "So are you seeing any evidence of that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:34:58",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:34:59",
+                                    "text": "The way I would look at IWant is IWant allows someone to access the value that's there."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:35:05",
+                                    "text": "They do not have to be an expert in the system."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:35:07",
+                                    "text": "They do not have to be trained in the system."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:35:10",
+                                    "text": "And through the other automation that we've built throughout our system with IWant it's just much, much easier to access that."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:35:17",
+                                    "text": "And so we continue to build out the IWant system."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:35:22",
+                                    "text": "We continue to add more and more functionality to it."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:35:25",
+                                    "text": "It continues to get stronger and stronger."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:35:29",
+                                    "text": "And we're putting out more products."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:35:30",
+                                    "text": "We're putting out more products now than we ever have."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:35:33",
+                                    "text": "And we don't even -- we don't necessarily announce it to the market, but our clients are experiencing it every day as we call them and turn them on, on these products and this automation."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:35:44",
+                                    "text": "And so that's going to be our focus from this point forward."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:35:48",
+                                    "text": "The goal of the Paycom software is truly full solution automation to where you buy it, you configure it, and it does everything else for you."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:35:57",
+                                    "text": "And so we've been focused on that."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:35:59",
+                                    "text": "It's something I've been talking about with the AI tools that we have right now and additional that we've become aware of and begun to start using also, there's faster opportunities for us there."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:36:16",
+                                    "text": "I'm going to say that there's still things you have to do on the back end with these types of things, but we're excited about what's happening within our industry and definitely within our product and how this is all materializing for strong ROI for clients that utilize Paycom."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danieljester",
+                            "segments": [
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:36:35",
+                                    "text": "That's great."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:36:36",
+                                    "text": "And then maybe, Bob, to you, I know that there was a lot of onetime capital spending this past year."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:36:44",
+                                    "text": "Any color you can share with us about how we should expect CapEx and free cash flow to look in 2026?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertfoster",
+                            "segments": [
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:36:54",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:36:54",
+                                    "text": "So we did have that onetime expenditure, like you mentioned."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:37:00",
+                                    "text": "The way we look at that, though, is we do run this business with the long-term outlook."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:37:05",
+                                    "text": "If we do see an opportunity again like that to invest and help our clients achieve even more ROI, we would take that."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:37:14",
+                                    "text": "And the positive thing there is we do have the EBITDA margins and the cash to do that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:37:28",
+                                    "text": "Jared Levine, TD Cowen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jaredlevine",
+                            "segments": [
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:37:33",
+                                    "text": "Can you give us a sense in terms of your January retention performance, just given the significance of that churn for the full year?"
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:37:40",
+                                    "text": "And then as we kind of look at the '26 guidance here, what are you assuming in terms of retention versus '25?"
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:37:46",
+                                    "text": "Are you assuming any improvement or relatively stable?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:37:51",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:37:52",
+                                    "text": "So we disclosed retention once a year."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:37:54",
+                                    "text": "We did just disclose it for 2025."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:37:57",
+                                    "text": "I'll let my prior comments kind of speak for themselves as far as how important usages and value attained is for a client in order to increase retention and how well I thought we did last year with this initiative and how more and more usage should be accretive for us into the future."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jaredlevine",
+                            "segments": [
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:38:20",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:38:20",
+                                    "text": "And then can you give us your latest thoughts in terms of new sales office openings here?"
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:38:24",
+                                    "text": "Is the kind of change in sales leadership going to impact potentially the pace of additional sales office this year over the near term?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:38:33",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:38:33",
+                                    "text": "So as I disclosed in the Barclays conference, we have expanded our sales teams to 10 from 8."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:38:39",
+                                    "text": "So that puts an extra 100 salespeople in the field."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:38:43",
+                                    "text": "All salespeople now are experiencing a different level of training through our program."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:38:49",
+                                    "text": "That's happening right now."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:38:51",
+                                    "text": "And we're hiring as many salespeople as we can right now."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:38:56",
+                                    "text": "We would expect that those would give us an opportunity in the future to open up more offices."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:39:02",
+                                    "text": "It is a goal of ours, and it is also a goal of ours to capture the opportunity available to us in the offices that we have opened."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:39:15",
+                                    "text": "Kevin McVeigh, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinmcveigh",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:39:21",
+                                    "text": "Chad, your comments on GenAI were pretty helpful."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:39:25",
+                                    "text": "I wonder, could you give us a sense of have you seen client behavior patterns in terms of consumption across any modules change as a result of the GenAI adoption?"
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:39:36",
+                                    "text": "I mean, obviously, one of the questions we get a lot is the perpetual displacement risk, which we don't subscribe to."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:39:43",
+                                    "text": "But is there anything you can help kind of the market understand that helps alleviate some of that concern, whether it's clients that have these tools that are still using Paycom or leveraging different parts of your platform that they haven't in the past, just to help dimensionalize and calibrate some of this concern."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:40:05",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:40:06",
+                                    "text": "I would say there are some clients that will run toward the full automation or what you might be calling a GenAI consumption."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:40:15",
+                                    "text": "But I will tell you, it's much more important that you meet them further than halfway there if you want to get them full -- fully utilized and actually getting the value out of it."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:40:29",
+                                    "text": "You've got to make it easy for people to digest."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:40:32",
+                                    "text": "And that's what we've spent a lot of time doing."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:40:35",
+                                    "text": "You release something great, you're like, why aren't they using it?"
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:40:38",
+                                    "text": "Well, it's not good enough for them to understand how to digest it or plug into it."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:40:45",
+                                    "text": "And so those are the things that we've been working on, both with our software as well as our go-to-market to make sure that we're bridging all of those gaps."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinmcveigh",
+                            "segments": [
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:40:57",
+                                    "text": "That's helpful."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:40:58",
+                                    "text": "And then just one quick question on the guidance."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:41:01",
+                                    "text": "What retention numbers embedded in the '26 guidance?"
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:41:04",
+                                    "text": "And then how much buyback do you have in the '26 estimates as well?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:41:11",
+                                    "text": "We haven't disclosed what type of retention."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:41:13",
+                                    "text": "I mean, obviously, we're happy with the retention, and I would be very disappointed if retention reversed."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:41:21",
+                                    "text": "And I think with all the work that we are doing and all the value and happiness that clients are achieving right now, I think we're in a pretty good position for that."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:41:32",
+                                    "text": "We just finished up January and retention is a measurement throughout the year."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:41:35",
+                                    "text": "And so we're going to continue to do our work this year to make sure that we finish strong at the end of 2026."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertfoster",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:41:45",
+                                    "text": "On the buyback side, those are opportunistic as we're going through and taking a look at where the stock is and what we think if there's a displacement."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:41:54",
+                                    "text": "So those are just opportunistic, and we don't put anything into the guide on that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:42:04",
+                                    "text": "Bhavin Shah, Deutsche Bank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bhavinshah",
+                            "segments": [
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:42:10",
+                                    "text": "Chad or Bob, there's clearly a lot of positives here with better client growth versus last year, along with an improvement in retention."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:42:17",
+                                    "text": "But I'm just trying to reconcile that with the recurring revenue guide for next year that would imply the smaller dollar adds in several years."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:42:24",
+                                    "text": "Is there a change in sales training or an increased emphasis on client service impacting growth next year?"
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:42:32",
+                                    "text": "Or is it maybe I want slowing down decision-making processes?"
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:42:35",
+                                    "text": "Any insights in terms of what could be impacting growth would be helpful, especially as industry dynamics seem to be somewhat stable."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:42:44",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:42:44",
+                                    "text": "I mean you guys kind of know what's going on in fourth quarter there."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:42:48",
+                                    "text": "You can kind of see the sequential change, and you know kind of how revenue comes in week by week, day by day."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:42:56",
+                                    "text": "You can see the sequential change as it goes into this year and look at kind of how that sequential change also normalizing for the things I just mentioned, what that looked like for last year."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:43:09",
+                                    "text": "And I think when you come to that, you'll kind of see that our guide here is not incredibly dissimilar to last year's guide."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:43:17",
+                                    "text": "It may be different than where we ended."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:43:19",
+                                    "text": "But from where we started last year, we took the same approach, and we're comfortable with the guide as we go into this year."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:43:26",
+                                    "text": "As I mentioned, we do have inflection opportunities throughout the year."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:43:31",
+                                    "text": "And as those materialize, we will make sure we report those."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:43:41",
+                                    "text": "Jacob Smith with Guggenheim."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jacobsmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:43:50",
+                                    "text": "You talked about seeing momentum upmarket and winning larger deals, which is really encouraging to see."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:43:56",
+                                    "text": "First, is this an area where you're expanding sales capacity for 2026?"
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:44:00",
+                                    "text": "Also, as you move upmarket to organizations that often have greater integration needs, is there a road map to expand API access while also balancing your core single database advantages?"
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:44:11",
+                                    "text": "And do you view monetization of APIs as a growth lever in the future?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:44:17",
+                                    "text": "I think helping upmarket digest the importance of full solution automation is critical for them, and it's critical for us."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:44:25",
+                                    "text": "I mean most of your upmarkets, they're only used to ordering food from the buffet."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:44:30",
+                                    "text": "And you go to the table and you're like, hey, I'd like to take your order."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:44:34",
+                                    "text": "And they're like, well, where is the buffet, hand me my plate."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:44:38",
+                                    "text": "And so there's a whole different world here in how you plate these items to the upmarket and how they can easily plug into it."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:44:49",
+                                    "text": "We've made it easier for ourselves to do that."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:44:51",
+                                    "text": "And through full solution automation and what we're doing right now, evaluating Paycom is very simple."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:44:59",
+                                    "text": "It's very simple to evaluate it."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:45:01",
+                                    "text": "I would say in the past, with certain strategies that we had, it may have been simple to evaluate, but we still kind of kept a little bit of it in the buffet line kind of as we've gone through this and we're dealing with full solution automation and decisioning logic, the system is decisioning everything."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:45:22",
+                                    "text": "So before, just to give you an example, and I've talked about time off, you could talk about demotions, promotions, hiring."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:45:29",
+                                    "text": "I mean, I can go through our entire system."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:45:31",
+                                    "text": "But just with time off, you have an employee that request time off tonight at 7 at night, they're trying to request next week off."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:45:38",
+                                    "text": "A manager the next day is dealing with overlapping decisions, who's going to be at the office to actually work because for some of us, paid time off is about who gets off work."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:45:49",
+                                    "text": "But for the shift manager, time off is about who showed up to work."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:45:54",
+                                    "text": "And we've all been there where you didn't have enough staff, so now you're losing revenue."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:45:58",
+                                    "text": "And these managers have to go through all types of decisions, and they have decision fatigue."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:46:03",
+                                    "text": "Does the person even have enough time to request off?"
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:46:07",
+                                    "text": "Do I have coverage?"
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:46:08",
+                                    "text": "Do I have any overlapping shift?"
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:46:10",
+                                    "text": "Who asked first?"
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:46:11",
+                                    "text": "Are any of these people on a writeup?"
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:46:14",
+                                    "text": "Is anybody of this that I let off going to hit over time?"
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:46:18",
+                                    "text": "If I have to pull somebody else, you got to connect it to their schedule."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:46:21",
+                                    "text": "You got to connect it to their shift, you got to connect it to time and attendance."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:46:25",
+                                    "text": "The point is it's impossible to make good decisions on this on a regular basis unless you've implemented the Paycom system and the Paycom system will decision all of that."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:46:36",
+                                    "text": "So the employee who, by the way, already expects their time off as soon as they request it."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:46:42",
+                                    "text": "The employee gets what they need."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:46:43",
+                                    "text": "The manager does not have to go through all the decisioning of these policies."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:46:48",
+                                    "text": "The policy administrator, who's the person that set all this stuff up in the beginning, gets consistent behaviors as well across the board."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:46:55",
+                                    "text": "And so it is a way, and that's just one item."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:46:58",
+                                    "text": "I mean, I can take you through all many different items where the system now will decision everything for a client and everything for an employee."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:47:09",
+                                    "text": "The problem that oftentimes comes up is -- they don't -- oftentimes, clients and people, they don't have full documentations of the decisions that would be made in those scenarios."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:47:20",
+                                    "text": "And so those are the processes that before we were going through manually with them to discuss."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:47:26",
+                                    "text": "And now we can go through even those in a more automated process to move them in toward full decision automation through decisioning logic, which gives them full solution automation."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:47:37",
+                                    "text": "And so that's what we've been working on."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:47:41",
+                                    "text": "We have the system."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:47:42",
+                                    "text": "We're making sure that all of our current clients understand that and what's available to them."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:47:48",
+                                    "text": "So they don't just get sold on something and then go through another conversion process to come back with us."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:47:56",
+                                    "text": "And then also our go-to-market, it's very important that we're doing it correct now."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:48:00",
+                                    "text": "We've made it easier."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:48:02",
+                                    "text": "We've made it easier for a prospect to decide on Paycom's value and use it."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:48:09",
+                                    "text": "It's very easy to evaluate Paycom these days."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:48:13",
+                                    "text": "It's only four simple steps, and we look forward to walking through that with every prospect out there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:48:34",
+                                    "text": "Joshua Reilly, Needham."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshuareilly",
+                            "segments": [
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:48:34",
+                                    "text": "Most of my questions have been asked, but any update on how the CRR team performed in 2025 relative to 2024 sales productivity?"
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:48:45",
+                                    "text": "And how much room do you see for improvement in 2026 cross-sell activity?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:48:55",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:48:55",
+                                    "text": "I mean I think CRRs have done a good job."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:48:57",
+                                    "text": "They did exactly what we expected them to do last year."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:49:00",
+                                    "text": "They're doing a good job this year."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:49:02",
+                                    "text": "CRR is a big part of the play when we talk about full solution automation and helping clients understand that value that's available to them."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:49:11",
+                                    "text": "And absolutely, in some cases, there's products that clients don't currently have, which are needed to get to full solution automation."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:49:20",
+                                    "text": "In addition to that, we're rapidly continuing to put out new products, and many of those have revenue opportunities associated with them."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:49:28",
+                                    "text": "So CRRs are part of the play as we move forward through 2026 and beyond."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshuareilly",
+                            "segments": [
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:49:35",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:49:36",
+                                    "text": "And then just on the overall competitive landscape, just curious, have you seen any impact on just your overall win rates or price competition from the marketplace as growth hasn't really decelerated significantly in the industry, but it's kind of I would say, gone sideways."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:49:52",
+                                    "text": "And just curious if that's leading to any changes in competitive dynamics."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:49:58",
+                                    "text": "We're ambitious with what our expectations are for win rates, both this year and going forward."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:50:05",
+                                    "text": "When I look into last year, I would say they were up to core to consistent with what they've kind of been in the past."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:50:12",
+                                    "text": "But we have a new view on what close rates should look like these days just because of the major differentiation between our product and what we see out there."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:50:24",
+                                    "text": "And we've made it again easier to sell and easier for a client to understand and achieve its full value."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:50:30",
+                                    "text": "So we are bullish on those opportunities this year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:50:35",
+                                    "text": "Siti Panigrahi, Mizuho."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sitipanigrahi",
+                            "segments": [
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:50:48",
+                                    "text": "Chad, just a follow-up to the prior question."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:50:52",
+                                    "text": "ADP also talked about improving their retention rate slightly."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:50:57",
+                                    "text": "How is that -- are you seeing any kind of changes to your business from that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:51:06",
+                                    "text": "No."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sitipanigrahi",
+                            "segments": [
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:51:07",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:51:09",
+                                    "text": "And then other question that investors says is the AI impact to overall employment."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:51:15",
+                                    "text": "How do you see that impacting Paycom business?"
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:51:19",
+                                    "text": "Are you well diversified?"
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:51:21",
+                                    "text": "Do you expect it to be more in certain kind of industry?"
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:51:25",
+                                    "text": "Any color would be helpful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:51:28",
+                                    "text": "Well, one, I'd say we're not seeing it."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:51:31",
+                                    "text": "I'm not going to dismiss potential impacts for us to the future."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:51:37",
+                                    "text": "I would say that we are not overexposed to any one industry, any one client, client size."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:51:46",
+                                    "text": "And again, we only have 5% of the market."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:51:49",
+                                    "text": "And so you could do some calculations and we're the most automated product in the industry and the best product for the best value that someone is going to achieve throughout the industry."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:52:00",
+                                    "text": "And so when you look at that, I think that you could do some adjustments in employment, which again, we have not seen."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:52:08",
+                                    "text": "But I mean, even if you did, I still think our opportunities intact for us."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:52:14",
+                                    "text": "So I'll just leave it at that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:52:25",
+                                    "text": "Allan Verkhovski, BTIG"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "allanverkhovski",
+                            "segments": [
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:52:33",
+                                    "text": "Strong margins."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:52:35",
+                                    "text": "Can you share what the size and scope of the layoffs you did the past month was as well as how you're thinking about the company's headcount trajectory over the next year in the context of just realizing more and more AI efficiencies over time?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:52:51",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:52:51",
+                                    "text": "So we did announce a restructuring last year and ended the year with about 5,800 employees."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:52:58",
+                                    "text": "We don't -- we aren't going to discuss internal employment trends or strategies associated with that, but that will be the number that you'll see in the K."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:53:18",
+                                    "text": "This concludes the question-and-answer portion of today's call."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:53:21",
+                                    "text": "I will now turn the call back over to Mr. Chad Richison for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chadrichison",
+                            "segments": [
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:53:27",
+                                    "text": "Thanks, everyone, for joining the call today."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:53:29",
+                                    "text": "I want to congratulate the 2025 Jim Thorpe Award winner, Caleb Downs from Ohio State University."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:53:37",
+                                    "text": "This award recognizes the most outstanding defensive back in college football."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:53:42",
+                                    "text": "It also memorializes one of the greatest all-around athletes in history and a fellow Oklahoma, Jim Thorpe."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:53:49",
+                                    "text": "I'd also like to thank our employees for their contribution to Paycom's success in 2025."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:53:55",
+                                    "text": "We remain focused on world-class service, full solution automation and the client ROI achievement, which is resonating across our client base."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:54:04",
+                                    "text": "With that, operator, you may disconnect."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:54:06",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:54:08",
+                                    "text": "And this concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:54:11",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

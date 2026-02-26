@@ -1,0 +1,39 @@
+{
+    "company": "Commerce.com Inc",
+    "date": "2026-02-12 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Travis Hess (organizer)",
+            "quote": "...building the infrastructure to scale as AI and agentic Commerce reshapes how merchants engage with buyers.",
+            "interpretation": "Frames generative/agentic AI as a major market shift the company is preparing for; not described as a job threat."
+        },
+        {
+            "speaker": "Travis Hess (organizer)",
+            "quote": "We also expanded partnerships with OpenAI, Microsoft CoPilot, Google Gemini and Perplexity to position Commerce is an AI-ready infrastructure layer.",
+            "interpretation": "Clear, proactive AI product/integration strategy\u2014opportunity framing and indicates strategic priority."
+        },
+        {
+            "speaker": "Travis Hess (organizer)",
+            "quote": "And we are doing this in a commerce environment that is rapidly fragmenting across AI services. Buyers are increasingly starting their journey in AI interfaces, not on a brand site.",
+            "interpretation": "Acknowledges business-model/channel disruption risk from AI-driven discovery, but discussed as a market evolution Commerce can support (not as workforce/job displacement)."
+        },
+        {
+            "speaker": "Travis Hess (organizer)",
+            "quote": "AI is obviously accelerating all of those things. So it's allowing us to go at a much faster, more efficient pace which is allowing us to do more with less.",
+            "interpretation": "Only explicit workforce/productivity implication; suggests efficiency gains, but does not explicitly tie AI to headcount reductions or layoffs."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

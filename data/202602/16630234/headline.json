@@ -1,0 +1,60 @@
+{
+    "EventId": 16630234,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Rapid7 Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T03:43:16.040000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Rapid7 Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RPD.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "530CD918-4898-422E-99A4-B26EC2B18D59"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3555F391-C7BC-461E-BAAA-86B728AA58D7"
+    },
+    "Transcript": {
+        "TranscriptId": "11249011-E477-4195-87DC-73AA44B55D8F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

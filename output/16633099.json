@@ -1,0 +1,44 @@
+{
+    "company": "ASGN Inc",
+    "date": "2026-02-04 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Theodore Hanson (organizer)",
+            "quote": "\"AI is now a dominant driver of demand with nearly 80% of enterprises planning to increase their AI spending in 2026.\"",
+            "interpretation": "Frames AI primarily as a demand catalyst and growth driver, not as a threat to the company\u2019s business model or jobs."
+        },
+        {
+            "speaker": "Sadasivam Iyer (organizer)",
+            "quote": "\"Quinnox deploys cutting-edge technologies, including AI across its delivery model. Quinnox's proprietary assets combined with an AI-first workforce, help promote automation, compliance, speed to value for every single client.\"",
+            "interpretation": "Positions AI-led automation as an internal delivery enabler; the language is about productivity and delivery speed rather than job displacement or restructuring."
+        },
+        {
+            "speaker": "Sadasivam Iyer (organizer)",
+            "quote": "\"Ultimately, scaling AI from concept to production requires addressing long-standing challenges of fragmented tools, governance complexity and resource constraints. In response... we launched our AI factory, a unified framework...\"",
+            "interpretation": "Shows a structured, productized response (AI Factory) aimed at helping clients deploy AI\u2014evidence of strategic commitment, not fear of labor disruption."
+        },
+        {
+            "speaker": "Theodore Hanson (organizer)",
+            "quote": "\"...with that being impacted by AI, I really don't think it is...\"",
+            "interpretation": "In response to an analyst question about AI offsets and staffing impact, management explicitly downplays AI as a driver of staffing-volume changes, reducing threat interpretation."
+        },
+        {
+            "speaker": "Sadasivam Iyer (organizer)",
+            "quote": "\"we're not seeing large client signals that say that they're stopping implementation projects because they think AI can do what those platforms can do for them\"",
+            "interpretation": "Directly rejects a potential AI-driven substitution threat to core implementation/consulting work; suggests limited perceived business-model risk from AI displacing traditional projects."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,39 @@
+{
+    "company": "Lazard Inc",
+    "date": "2026-02-10 14:40:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 3,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Peter Orszag (organizer)",
+            "quote": "AI is omni present in almost all of these discussions. Every executive is wondering what its impact will be, both on the revenue side and on the cost side",
+            "interpretation": "Management highlights AI as a pervasive force affecting both growth and cost structures, setting context for efficiency-driven change (but not framed as an existential threat)."
+        },
+        {
+            "speaker": "Peter Orszag (organizer)",
+            "quote": "At Lazard, we are very much focused on taking advantage of these new technologies to become more efficient, more productive, more value-added for our clients.",
+            "interpretation": "Frames generative AI primarily as an opportunity for productivity/efficiency and client value creation, not as a business-model threat."
+        },
+        {
+            "speaker": "Peter Orszag (organizer)",
+            "quote": "one of his priorities...is to take some of our corporate functions and look for increased efficiencies there...AI is becoming increasingly relevant to many of those functions for us to improve efficiency there.",
+            "interpretation": "Links AI adoption to corporate-function efficiency initiatives, implying potential restructuring of how work is done (without stating layoffs)."
+        },
+        {
+            "speaker": "Peter Orszag (organizer)",
+            "quote": "So I think what you should expect is deal teams that are smaller in the future, two or three years out, [and] the non-managing director, the managing director ratios will probably change.",
+            "interpretation": "Explicitly signals workforce-structure change (smaller teams; changing leverage ratios) attributable to AI-enabled productivity\u2014strongest job-structure impact language in the transcript."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

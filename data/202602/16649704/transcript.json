@@ -1,0 +1,1625 @@
+{
+    "event_id": "16649704",
+    "last_edited": "2026-02-19T12:48:28",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139738243514\nEvent Name: Q4 2025 TrueBlue Inc Earnings Call\nEvent Date: 2026-02-18T22:00:00 UTC\n\nP: Operator;;\nC: Taryn Owen;TrueBlue Inc;President, Chief Executive Officer, Director\nC: Carl Schweihs;TrueBlue Inc;Chief Financial Officer, Executive Vice President\nP: Marc Riddick;Sidoti & Company LLC;Analyst\nP: Mark Marcon;Robert W. Baird & Co Inc;Analyst\nP: Jessica Luce;Northcoast Research;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "tarynowen": {
+                "id": "tarynowen",
+                "first_name": "Taryn",
+                "last_name": "Owen",
+                "company_name": "TrueBlue Inc",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "carlschweihs": {
+                "id": "carlschweihs",
+                "first_name": "Carl",
+                "last_name": "Schweihs",
+                "company_name": "TrueBlue Inc",
+                "position": "Chief Financial Officer, Executive Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "marcriddick": {
+                "id": "marcriddick",
+                "first_name": "Marc",
+                "last_name": "Riddick",
+                "company_name": "Sidoti & Company LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "markmarcon": {
+                "id": "markmarcon",
+                "first_name": "Mark",
+                "last_name": "Marcon",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jessicaluce": {
+                "id": "jessicaluce",
+                "first_name": "Jessica",
+                "last_name": "Luce",
+                "company_name": "Northcoast Research",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:36",
+                                    "text": "Greetings and welcome to the TrueBlue 4th quarter 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:40",
+                                    "text": "At this time, all participants are in a listen-only mode."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:47",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:47",
+                                    "text": "As a reminder, this conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:51",
+                                    "text": "At this time, I want to remind everyone that today's call and slide presentation contain forward-looking statements, all of which are subject to risks and uncertainties, and management assumes no obligation to update or revise any forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:08",
+                                    "text": "These risks and uncertainties, some of which are described in today's press release and SEC filings, could cause actual results to differ materially from those in the forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:18",
+                                    "text": "Management uses non-GAAP measures when presenting financial results."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:21",
+                                    "text": "You are encouraged to review the non-GAAP reconciliations in today's earnings release or at trueblue.com under the investor relations section for a complete understanding of these terms and their purpose."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:33",
+                                    "text": "Any comparisons made today are based on a comparison to the same period in the prior year unless otherwise stated."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:40",
+                                    "text": "Lastly, a copy of the company's prepared remarks will be provided on TrueBlue's investor website at the conclusion of today's call, and a full transcript and audio replay will be available soon after the call."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:52",
+                                    "text": "It is now my pleasure to turn the call over to Taryn Owen, President and Chief Executive Officer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tarynowen",
+                            "segments": [
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:58",
+                                    "text": "Thank you, operator, and welcome everyone to today's call."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:02",
+                                    "text": "I am joined by our Chief Financial Officer, Carl Schweiss."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:06",
+                                    "text": "Before we discuss our fourth quarter results, I'd like to take a step back and reflect on the year."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:12",
+                                    "text": "During 2025, we executed on our strategic priorities with discipline and focus, forming a strong foundation to build upon as we advanced towards sustainable, profitable growth."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:24",
+                                    "text": "We restructured our business model to expand our sales capability, unlock additional growth opportunities, and improve profitability while tightly managing costs."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:34",
+                                    "text": "For our on-demand staffing business, we executed a comprehensive reorganization of our operating model, transitioning to a more efficient territory-based structure and investing in sales resources to expand our reach in key markets."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:48",
+                                    "text": "This structure and increased sales capacity enable more targeted, localized sales strategies and deeper client engagement."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:56",
+                                    "text": "As a result, our sales enabled territories continue to deliver stronger sequential performance."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:02",
+                                    "text": "We've also focused on strategic partnerships and cross-selling initiatives as we continue to prioritize our return to growth."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:10",
+                                    "text": "We launched an enterprise-wide strategic partnership with a leading group purchasing organization, unlocking new client acquisition channels and fuelling a growing pipeline of multi-brand opportunities across our portfolio."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:23",
+                                    "text": "This partnership has led to approximately $15 million of annualized new business wins and continues to build momentum as we expand the relationship into new sectors."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:34",
+                                    "text": "We are also fostering stronger partnerships across our brand portfolio."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:38",
+                                    "text": "Greater enterprise alignment and collaboration continue to create more cross-selling opportunities, allowing us to better serve client needs and accelerate growth with our full spectrum of specialized workforce solutions."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:51",
+                                    "text": "For example, collaboration between our people ready and people management teams continues to deliver results with our commercial driver business securing three additional new locations serving a leading energy solutions manufacturer."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:06",
+                                    "text": "Market expansion was a significant performance contributor over the past year as we leveraged our strong market position and expertise to capture demand and attractive verticals with strong growth drivers."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:19",
+                                    "text": "Our energy sector revenue grew 60% while our commercial driver business continued to outperform the broader market, delivering its second consecutive year of double-digit growth."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:29",
+                                    "text": "Structural labor shortages and strong secular forces in the energy space signal further growth potential as we continue to capture market share with our skilled businesses, both geographically as well as in adjacent subsectors such as the construction of energy storage facilities and data centers."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:47",
+                                    "text": "Our RPO solutions continue to expand coverage and attractive verticals such as engineering and technology through higher skilled roles."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:56",
+                                    "text": "We increased our professional hires this year, building momentum as we diversify our business mix to grow market share."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:03",
+                                    "text": "Healthcare also remains a significant long-term market opportunity with strong secular growth drivers."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:09",
+                                    "text": "We have made meaningful progress expanding our presence in the healthcare market with new business wins spanning across our brands, as well as the addition of healthcare staffing professionals to the TrueBlue portfolio."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:21",
+                                    "text": "Since joining TrueBlue, HSB has expanded into three new states, and we are committed to thoughtfully scaling this business to capture sustained demand."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:30",
+                                    "text": "Leveraging our deep expertise, extensive reach, and sophisticated technology, we continue to strengthen our position in the US healthcare market."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:39",
+                                    "text": "A key factor in our ability to deliver a differentiated user experience while also driving operational efficiencies is our portfolio of proprietary technology platforms."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:49",
+                                    "text": "We've made significant progress enhancing the capabilities of our digital ecosystem with advancements that include embedded AI-powered job matching, predictive analytics, and behavioral insights across the talent life cycle."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:03",
+                                    "text": "Recently we launched an AI enabled bill rate feature within our job stack app that provides personalized data-driven bill rates in seconds, supporting businesses and making faster, more confident staffing decisions."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:16",
+                                    "text": "Our technology is a key contributor in delivering smarter workforce solutions, creating greater value for the customers and talent we serve, while supporting efficiency at scale."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:27",
+                                    "text": "It enables us to reduce operating costs, extend our reach, and continue investing in strategic sales initiatives as we accelerate growth."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:36",
+                                    "text": "We are confident our strategic plan to enhance our sales model, expand our share in attractive in markets, and accelerate efficiency with technology and operational excellence positions us well to capitalize on the growth opportunities ahead."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:51",
+                                    "text": "Our continued actions to drive top-line growth and margin expansion underpin our overarching commitment to realize long-term sustainable value for our shareholders."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:01",
+                                    "text": "Our ability to execute this strategy is strengthened by the experience and expertise of our board and leadership team who are committed to serving the best interests of all shareholders and positioning TrueBlue for long-term success."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:15",
+                                    "text": "Now let's review our fourth quarter performance."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:18",
+                                    "text": "We delivered our second consecutive quarter of organic revenue growth driven by continued success, growing our skilled businesses and greater stability in general demand trends."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:28",
+                                    "text": "While we further grow the top-line, we remain committed to driving improved profitability, as evidenced by our continued cost discipline, leading to reduced operating costs for the quarter."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:39",
+                                    "text": "As our strategic focus drives improved results, we are well positioned to capitalize on the untapped potential of the staffing market and deliver greater shareholder value."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:50",
+                                    "text": "I will now pass the call over to Carl, who will share further details around our financial results and outlook."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:56",
+                                    "text": "Thank you, Karen."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:57",
+                                    "text": "Total revenue for the quarter was $418 million up 8% and near the high end of our outlook range."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:04",
+                                    "text": "Organic revenue increased 5% with the acquired HSP business contributing 3% points of growth."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:11",
+                                    "text": "Robust results in skilled trades fueled organic growth as overall market conditions showed ongoing signs of stabilization."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:18",
+                                    "text": "Our skilled businesses continue to outperform the broader market, delivering double-digit growth for the 3rd consecutive quarter, driven by our team's success in capturing rising demand in the energy vertical."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:29",
+                                    "text": "Our other business lines are also showing improved trends and solid momentum going into 2026 as we maintain our strategic focus on accelerating growth."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:40",
+                                    "text": "Gross margin was 21.5% for the quarter, down from 26.6% in the prior year period, primarily due to less favorability in the prior year workers' compensation reserve adjustments and the changes in revenue mix."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:54",
+                                    "text": "As you may recall, last year's gross margin benefited from a significant reduction in workers' compensation costs due to favorable development of prior year reserves."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:09:04",
+                                    "text": "As expected, that degree of favorability did not repeat this year."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:08",
+                                    "text": "For the revenue mix impact, this stems from more favorable trends in our staffing businesses and outsized growth in people ready renewable energy work."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:16",
+                                    "text": "As a reminder, renewable energy work carries a lower gross margin than the general people ready business due to pass through travel costs involved."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:24",
+                                    "text": "Outside of these costs, the underlying margin for renewable energy work is consistent with other large people ready accounts."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:31",
+                                    "text": "We successfully reduced SG&A by 11% even while revenue grew 8% for the quarter."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:37",
+                                    "text": "This improved leverage demonstrates our continued commitment to managing costs and delivering enhanced profitability."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:43",
+                                    "text": "We have made significant progress, creating greater flexibility to scale and driving efficiencies that position us well to deliver strong incremental margins as industry demand rebounds and we further advance our growth initiatives."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:56",
+                                    "text": "We reported a net loss of $32 million this quarter, which included a non-cash long-lived asset impairment charge of $18 million associated with the sublease of our Chicago support office."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:07",
+                                    "text": "As a reminder, this reduction in corporate office space unlocks over $30 million of cash flow over the remaining 10 years of the lease, providing greater flexibility as we target compelling growth opportunities."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:19",
+                                    "text": "Our results also included a small amount of income tax expense primarily associated with our foreign operations and essentially zero income tax benefit on US operations due to the valuation allowance in effect on our US deferred tax assets."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:35",
+                                    "text": "As a reminder, the impairment charge and valuation allowance have no impact on our operations or liquidity."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:10:41",
+                                    "text": "Adjusted net loss was $8 million while adjusted EBITA was $2 million for the quarter."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:10:47",
+                                    "text": "Now let's turn to our segments."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:52",
+                                    "text": "PeopleReady grew 11%, driven by continued outperformance in the energy sector."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:10:57",
+                                    "text": "Revenue more than doubled in the energy vertical for the second consecutive quarter as our strong market position and deep client relationships continue to drive success in this growing market."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:07",
+                                    "text": "Our on-demand business is also showing improved trends, especially in our local business where we have invested in sales resources, signalling building momentum as we enter 2026."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:18",
+                                    "text": "People already segment profit margin was down 370 basis points, mainly due to the favorable prior year workers' compensation reserve adjustments, not repeating at the same level, as well as changes in business mix with outsized growth in renewable energy work as I mentioned earlier."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:11:34",
+                                    "text": "PeopleManagement revenue declined 2% due to lower on-site volumes, primarily in the retail vertical and consistent with the macro conditions in that space."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:11:44",
+                                    "text": "While client volumes decline for the quarter, our teams are building momentum with 13 new sites launched during the quarter and continued success and new wins, positioning the business well to drive revenue expansion in 2026."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:11:57",
+                                    "text": "Our commercial driver business also continues to outperform, delivering its eighth consecutive quarter of growth as we leverage our strong client relationships and expertise to capture rising demand."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:12:10",
+                                    "text": "People management segment profit margin was up 50 basis points due to discipline cost management actions to drive improved efficiencies and greater scalability."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:12:21",
+                                    "text": "PeopleSolutions revenue grew 42%, with HSP performing in line with expectations and driving the year over year growth."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:12:28",
+                                    "text": "On an organic basis, People's Solutions was flat to the prior year as overall hiring volumes remained subdued."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:12:35",
+                                    "text": "While clients continue to navigate budget restraints and evolving workforce needs, we are encouraged to see signs of stabilization with our new business winds and expansions."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:12:45",
+                                    "text": "We continue to win and expand with new clients, especially with higher skilled roles and serving growing end markets with long-term secular tailwinds."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:12:54",
+                                    "text": "PeopleSolutions segment profit margin was up 180 basis points, primarily driven by cost actions to deliver efficiencies and greater operating leverage."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:13:04",
+                                    "text": "Now let's turn to the balance sheet."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:13:06",
+                                    "text": "We finished the quarter with $25 million in cash, $66 million of debt, and $68 million of borrowing availability, resulting in total liquidity of $92 million."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:13:17",
+                                    "text": "During the quarter we reduced our debt position by $2 million while increasing working capital by $2 million."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:13:23",
+                                    "text": "As we maintain our focus on delivering operational efficiency and enhanced financial flexibility."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:13:29",
+                                    "text": "With the recent amendment to our credit facility effective January 30, we have increased our borrowing availability for the remainder of the agreement term by transitioning to an asset-backed structure."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:13:40",
+                                    "text": "We remain committed to managing a strong liquidity position and financial foundation to ensure we are well positioned to capitalize as market demand rebounds."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:13:50",
+                                    "text": "Looking ahead to the first quarter of 2026, we expect revenue growth of 3% to 9% year over year."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:13:56",
+                                    "text": "As we continue to build on the success we've achieved in recent quarters, this includes 1% point of inorganic growth from HSP."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:14:05",
+                                    "text": "I'd also like to provide additional context around workers' compensation headwind reflected in our 1st quarter margin outlook."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:14:11",
+                                    "text": "As we've discussed, prior year periods benefited from outsized favorability and workers' compensation reserve adjustments."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:14:18",
+                                    "text": "These trends have since normalized, resulting in year over year margin compression for the 4th quarter and a similar headwind expected for the first quarter of 2026."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:14:28",
+                                    "text": "This represents a return to a more normalized run rate rather than a change in underlying trends."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:14:34",
+                                    "text": "Given the expected revenue mix and the fact that the 1st quarter is seasonally our lowest revenue quarter, we expect a lower margin in the 1st quarter, but our lean cost structure will drive improved margins as we move through the year."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:14:46",
+                                    "text": "Additional information on our outlook can be found in our earnings presentation shared on our website today."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:14:51",
+                                    "text": "Before we open up the call for questions, I want to turn it back over to Tren for some closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tarynowen",
+                            "segments": [
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:14:56",
+                                    "text": "Thank you, Carl."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:14:58",
+                                    "text": "Before turning to Q&A, I want to touch briefly on the recent announced changes to our board of directors."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:15:03",
+                                    "text": "Over the course of several months, TrueBlue engaged with shareholders as part of a deliberate board refreshment process."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:15:10",
+                                    "text": "In early 2026, we welcomed two highly qualified independent directors with deep operational and commercial experience and announced that two current directors would step down at or before our 2026 annual meeting."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:15:23",
+                                    "text": "This refreshment strengthens and broadens the board's capabilities while reinforcing our commitment to shareholder engagement and effective oversight."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:15:32",
+                                    "text": "As you have heard from us today, we have a clear strategy to drive long-term sustainable value, and it is producing results."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:15:39",
+                                    "text": "We have executed on this strategy with discipline and focus, strengthening our market position, diligently managing our cost structure, and building momentum to fuel future growth."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:15:49",
+                                    "text": "In 2026, we are acutely focused on capturing market share as we further strengthen our sales reach and expand and growing markets, leveraging our efficient and scalable operating structure to deliver improved profitability."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:16:03",
+                                    "text": "We are confident we have the right people, structure, and strategy to drive Pier Blue forward, accelerating our growth, enhancing shareholder value, and advancing our mission to connect people and work."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:16:15",
+                                    "text": "This concludes our prepared remarks."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:16:17",
+                                    "text": "Operator, please open the call now for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:16:21",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:16:22",
+                                    "text": "We'll now be conducting a question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:16:25",
+                                    "text": "(Operator Instructions) Mark Riddick, Sidoti & Company."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:16:28",
+                                    "text": "Hey."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marcriddick",
+                            "segments": [
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:16:29",
+                                    "text": "Good Evening"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tarynowen",
+                            "segments": [
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:16:30",
+                                    "text": "Hey Mark."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marcriddick",
+                            "segments": [
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:16:33",
+                                    "text": "So I wanted to maybe start where you left off there with the margin discussion."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:17:02",
+                                    "text": "Maybe you could talk a little bit about how, given the sort of the different rates that we're seeing of business recovery and client demand improvements, how that might impact the overall firmwide margin trajectory as we sort of move forward through the year."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:17:22",
+                                    "text": "This is we're putting aside the prior year workers' comp part of the conversation, but maybe you sort of talk about the margin trajectory going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:17:30",
+                                    "text": "Yeah, thanks for the question, Mark."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:17:32",
+                                    "text": "I'll take that."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:17:34",
+                                    "text": "We've done a really good job managing costs and controlling what we can in this market."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:17:38",
+                                    "text": "And you know we've mentioned this in the past; we feel like with the optimized cost base that we have, we're poised for significant incremental margins and expanding our profitability, as demand rebounds."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:17:50",
+                                    "text": "Just historically our incremental margins been between 15% and 20% kind of across the portfolio."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:17:56",
+                                    "text": "But with the actions that we've made, we believe we'll do a little bit of that range, and depending on obviously the segment which it comes in."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:18:04",
+                                    "text": "So kind of all told if we're in that, normalized industry growth rates we'd expect to expand our EBITA margin percentage upon, those sorts of growth rates."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:18:16",
+                                    "text": "Right now, though our entire focus is really around controlling what we can control whether or not we see a faster recovery or slower recovery."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:18:23",
+                                    "text": "We're going to continue to be driving growth and productivity and focused on driving increased profitability in the business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marcriddick",
+                            "segments": [
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:18:32",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:18:32",
+                                    "text": "And then maybe we could sort of shift over to the energy activity and renewables in particular with the top-line growth that you are seeing there."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:18:42",
+                                    "text": "Can you talk a little bit about the visibility and sustainability of that."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:18:47",
+                                    "text": "Growth and activity and then maybe to talk a little bit about what you are seeing as far as new business wins and the current pipeline and maybe sort of the strategic approach that you are taking there to sort of to maintain growth going forward there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tarynowen",
+                            "segments": [
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:19:03",
+                                    "text": "Yeah, thanks for the question, Mark."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:19:06",
+                                    "text": "We're very encouraged by the momentum in our energy business, especially in renewables."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:19:12",
+                                    "text": "Expanding in high-growth under penetrated markets is a key strategic priority for us across the brand portfolio, and energy is a great example, of this."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:19:22",
+                                    "text": "We're seeing strength across commercial solar and full-scale renewable projects and we're also, focused on expanding into non-renewable energy sectors as well."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:19:33",
+                                    "text": "As mentioned in our prepared remarks, our energy business more than doubled for the second quarter in a row, really driven by our expertise and the strong client relationships that we've built with these clients over the past decade."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:48",
+                                    "text": "In quarter four alone, we secured several multi-million-dollar, project wins and our pipeline remain very healthy, positioning us, very well for continued growth, in this space."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:20:02",
+                                    "text": "Yeah, if I could just add a couple of points here, and Tren mentioned kind of that decade of experience here, so we feel good about kind of what we've done, but it does expand just beyond the renewables."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:20:11",
+                                    "text": "And energy as an end market for us reached 15% of our portfolio at the end of 25 here, it was 10% as of 2024."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:20:20",
+                                    "text": "So, we don't think the energy usage here in the US is going down anytime soon, so we feel good about that opportunity as we move forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marcriddick",
+                            "segments": [
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:20:29",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:20:29",
+                                    "text": "And then you made a commentary during your prepared remarks around the contributions and with HSP and what you are seeing in healthcare was."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:20:38",
+                                    "text": "Can you maybe talk a little bit about how you view that vertical and sort of as an offshoot."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:20:46",
+                                    "text": "As far as prepared, potential cash usage, is there room for, inorganic pursuits in that space or any that you see as as attractive at this point."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:21:02",
+                                    "text": "Yeah, thanks for the question, Mark."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:21:03",
+                                    "text": "Let me take that first one."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:21:04",
+                                    "text": "So yeah, in Q4, HSB delivered about $14 million of inorganic growth, reflecting really our growing traction."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:21:11",
+                                    "text": "In that market and strong progress of our integration work."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:21:14",
+                                    "text": "We remain confident in the strategic value of the acquisition and intend to continue our expansion in the high growth and markets."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:21:23",
+                                    "text": "This acquisition was accretive to us."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:21:24",
+                                    "text": "It allows us to continue to capitalize on secular growth opportunities, in the healthcare space and I think that's going to be a long-term term driver for our business."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:21:33",
+                                    "text": "As we just kind of look back on the original kind of strategy with our HSB acquisition."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:21:38",
+                                    "text": "It was a regional West Coast based firm that we had plans to expand into, more states and more geographies, and as Taryn mentioned on prepared remarks, we added another state, so we're in our 3rd new state since launched and feel good about this one continuing to be a good driver for us going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tarynowen",
+                            "segments": [
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:21:55",
+                                    "text": "And Mark, to answer your question regarding M&A right now we're not prioritizing M&A but instead focusing on managing the business to cash flow positive."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:22:04",
+                                    "text": "We'll continuously, of course, evaluate any opportunities to maximize shareholder value and position TrueBlue for long-term success."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marcriddick",
+                            "segments": [
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:22:12",
+                                    "text": "Great, thank you very much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:22:19",
+                                    "text": "Mark Maron, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:22:23",
+                                    "text": "Good afternoon and thanks for taking my questions."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:22:26",
+                                    "text": "Just want to start with the energy business."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:22:29",
+                                    "text": "So, Carl, you said it's 15% of the total portfolio at this point, is that correct?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:22:35",
+                                    "text": "That's energy as an end mark."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:22:37",
+                                    "text": "So that's kind of across all of our portfolios."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:22:39",
+                                    "text": "It's 15% across people solutions, people management, people ready as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:22:44",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:22:45",
+                                    "text": "And what about just the renewable energy within people ready."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:22:52",
+                                    "text": "Yeah, that's about, third of our business probably."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:23:02",
+                                    "text": "And just trying to dig down into the gross margins."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:23:10",
+                                    "text": "If we take a look at the that that business because you've got, some pass through, how much of the that business is passed through?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:23:21",
+                                    "text": "Yeah, no, great question."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:23:22",
+                                    "text": "It does have pass through costs and that's what we kind of called out in the remarks as well, Marge, as you kind of think about that significant growth, it resulted in about 200 bits of gross margin contraction, as we've got those pass-through costs that go into that business."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:23:38",
+                                    "text": "So, our on-demand business obviously has a bit higher gross margin, but it's important to note that this is still a high EBITA margin business for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:23:48",
+                                    "text": "And what percentage of the revenue from that is passed through?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:23:56",
+                                    "text": "What percentage of the revenue of that has passed through?"
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:23:59",
+                                    "text": "Is that the question?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:24:00",
+                                    "text": "Yeah"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:24:01",
+                                    "text": "Yes, it's I don't have the numbers in front of me, Mark, but it's about a third, and I'd say the gross margins."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:24:12",
+                                    "text": "Probably 60% of the rate of our on-demand business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:24:19",
+                                    "text": "Okay.That's awful, right?"
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:24:22",
+                                    "text": "And then can you talk just in people ready, we're starting to hear and see some signs of economic recovery, if we strip out that renewable energy business."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:24:37",
+                                    "text": "And maybe even stripping out, the commercial driver business."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:24:43",
+                                    "text": "On the people ready side, what are you seeing in terms of organic growth outside of those two spaces?"
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:24:52",
+                                    "text": "Are you seeing any signs of improvement?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:24:56",
+                                    "text": "Yeah, thanks for the question, Mark."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:24:57",
+                                    "text": "So yeah, people already did see kind of improved trends, with our kind of weekly re sequential revenue growth during the quarter."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:25:04",
+                                    "text": "Now it was driven by that skilled businesses that we had talked about, just to kind of put this in perspective, we exited Q4 at a similar rate to Q3, so we're 16% in Q4 plus 18% in Q3."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:25:18",
+                                    "text": "I'll kind of give a couple other just trends across the portfolio."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:25:21",
+                                    "text": "As well, and our people management business, those kind of monthly trends were largely in line with our quarterly results."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:25:29",
+                                    "text": "And then as we kind of move into, January, I know this is tends to be one of the ones you guys are thinking about a strong results in January as well, then they were offset by a little bit of weather impact that we saw across the country."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:25:40",
+                                    "text": "The last thing that I just call out here too, Mark, is in our people ready on demand business, which is one of your questions, we did see stronger performance in our local business, versus our national accounts, so really driven by a lot of the sales investments that we've made."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:25:53",
+                                    "text": "In there and then from an end market perspective, I'd say that the biggest improvements we saw across our portfolio energy, hospitality, and manufacturing."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:26:02",
+                                    "text": "And then just going back to the gross margins."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:26:08",
+                                    "text": "What was the difference in terms of what changed the level of favorability in terms of the accrual reversals a year ago relative to this year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:26:22",
+                                    "text": "No change in our expectations, so we guided to that as well."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:26:25",
+                                    "text": "It had about a 290 basis points impact to Q4 results mark, but we had called those out in Q4 of 24 as well."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:26:35",
+                                    "text": "They were really our priority reserve credits that impacted it, so that's the impact."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:26:40",
+                                    "text": "I'm just trying to get to what caused the change."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:26:43",
+                                    "text": "In other words, are you starting to see a higher level of, workers' comp claims?"
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:26:52",
+                                    "text": "Are the cost of the claims potentially changing at all?"
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:26:57",
+                                    "text": "What, what's going on underneath the surface?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:27:00",
+                                    "text": "Oh yeah, great question."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:27:01",
+                                    "text": "So no, from a worker safety perspective, this is really important to our business."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:27:05",
+                                    "text": "We continue to manage our safety and claims processes very closely."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:27:10",
+                                    "text": "A lot of what we saw was some of the mixed shift in business that we have through kind of our energy business that we talked about, lower rev revenue models in our on demand versus our renewables, but nothing changed to the underlying fundamentals."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:27:24",
+                                    "text": "Once we work through Q1, which we guided to as well, this normalizes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:27:30",
+                                    "text": "Okay, so it'll normalize starting in Q2."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:27:34",
+                                    "text": "That's right."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:27:35",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:27:36",
+                                    "text": "And then you mentioned, the non-cash impairment charge of $18 million with regards to the Chicago Support Center."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:27:44",
+                                    "text": "How much is that going to save you in cash going forward?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:27:49",
+                                    "text": "$30 million over the next 10 years."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:27:52",
+                                    "text": "Is that $3 million per year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:27:55",
+                                    "text": "It will rend escalations a little bit, so I'd say between $3 million and $5 million through those terms."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:28:02",
+                                    "text": "The other thing to just call out on here is ongoing SG&A savings, about $1.5 million in 26."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:28:08",
+                                    "text": "We'll have about $3 million in 27, and then kind of following those cash things that we talked about is $3 million to $5 million thereafter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:28:16",
+                                    "text": "Okay, and then are you including [wotc] credit in your projections for 2026 or not?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:28:28",
+                                    "text": "We do, we have a small [wotc] credits, included in there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:28:35",
+                                    "text": "Why?"
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:28:38",
+                                    "text": "That hasn't passed legislation."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:28:40",
+                                    "text": "Yet, not in our guidance."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:28:41",
+                                    "text": "We don't have anything in our guidance, Mark."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:28:43",
+                                    "text": "We had that before."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:28:45",
+                                    "text": "Yeah, okay, great, thanks, I'll jump back in the queue."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:28:54",
+                                    "text": "Jessica Luce, North Coast Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jessicaluce",
+                            "segments": [
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:29:01",
+                                    "text": "Hi, good evening."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tarynowen",
+                            "segments": [
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:29:03",
+                                    "text": "Hi Jessica."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jessicaluce",
+                            "segments": [
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:29:05",
+                                    "text": "Hi, thank you for taking the question."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:29:08",
+                                    "text": "I wanted to come."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:29:09",
+                                    "text": "I know that you mentioned that there's some stronger, signs within the local business over national, and I'm curious how you would characterize your conversations with customers today versus if you look back about six months ago."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tarynowen",
+                            "segments": [
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:29:23",
+                                    "text": "Yeah, great question."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:29:23",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:29:24",
+                                    "text": "I would say overall our customer sentiment remains cautious due to ongoing uncertainties in the environment."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:29:34",
+                                    "text": "With that said, we're really encouraged to see the positive momentum in the business and signs of that stabilization, particularly in our on-demand business with our kind of second quarter of organic revenue growth here in."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:29:49",
+                                    "text": "In Q4, we are seeing momentum and a return to growth among some clients and, geographies with our teams, securing new wins, customer expansions really all good signs that customers are beginning to experience, positive momentum tempered with, some of that uncertainty we talked about."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jessicaluce",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:30:15",
+                                    "text": "Okay, perfect, thank you so much for the clarity and then just one brief follow-up how would you describe the current pricing environment?"
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:30:22",
+                                    "text": "Is there anything that stands out right now?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:30:27",
+                                    "text": "Yeah, thank you for the question."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:30:29",
+                                    "text": "From a pricing standpoint, that we continue to see kind of some pricing pressure, in the business."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:30:36",
+                                    "text": "We had, our pay rates were up about 3.8% in the quarter while bill rates were up 2.5%."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:30:42",
+                                    "text": "It led to about a 40 bits decline in our margin during the quarter."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:30:48",
+                                    "text": "Really pay rates were kind of largely in line with where they were in Q3, Jessica."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:30:54",
+                                    "text": "And really increasingly driven by kind of role specific skills rather than general labor shortages."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:30:59",
+                                    "text": "So while there's still some pricing pressure in the business that we'd expect in this environment, we continue to be disciplined with pricing, watchful to ensure that we're not pricing ourselves out of the market but feeling good about being able to pass through our bill rate increases."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jessicaluce",
+                            "segments": [
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:31:15",
+                                    "text": "All right perfect thank you guys so much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tarynowen",
+                            "segments": [
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:31:17",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlschweihs",
+                            "segments": [
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:31:19",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:31:20",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:31:21",
+                                    "text": "If there are no further questions at this time, I'd like to hand the floor back over to management for any closing comments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tarynowen",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:31:27",
+                                    "text": "Thank you, operator, and thank you everyone for joining us today."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:31:32",
+                                    "text": "I want to take this opportunity to thank the entire TrueBlue team for their tremendous efforts providing our customers and associates with exceptional service and their commitment to advancing our mission to connect people in work."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:31:44",
+                                    "text": "We look forward to speaking with you at upcoming investor events and on our next quarterly call."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:31:49",
+                                    "text": "If you have any questions, please don't hesitate to reach out."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:31:55",
+                                    "text": "This concludes today's conference."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:31:56",
+                                    "text": "You may disconnect your lines at this time."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:31:58",
+                                    "text": "Thank you for your participation."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

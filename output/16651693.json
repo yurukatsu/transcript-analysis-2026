@@ -1,0 +1,44 @@
+{
+    "company": "Nutanix Inc",
+    "date": "2026-02-25 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Rajiv Ramaswami (organizer)",
+            "quote": "We see this demand driven by businesses looking to modernize their IT footprints... and deploy cloud-native applications, including AI.",
+            "interpretation": "AI is explicitly referenced as part of customer workload demand, but not framed as a job/workforce threat."
+        },
+        {
+            "speaker": "Rajiv Ramaswami (organizer)",
+            "quote": "I'm excited to announce our strategic partnership with AMD, which focuses on the growth opportunity in agentic AI.",
+            "interpretation": "Management frames (agentic) AI primarily as a growth/product opportunity."
+        },
+        {
+            "speaker": "Rajiv Ramaswami (organizer)",
+            "quote": "More broadly, we see AI as driving a whole new set of new enterprise inferencing and agentic applications... We see this as a significant long-term growth opportunity for us.",
+            "interpretation": "Clear opportunity framing; no discussion of AI disrupting Nutanix\u2019s business model negatively."
+        },
+        {
+            "speaker": "Rajiv Ramaswami (organizer)",
+            "quote": "...a Nutanix-powered agentic AI platform for enterprises and service providers built on AMD accelerated compute infrastructure.",
+            "interpretation": "Shows a structured product/platform response (partnership, roadmap) indicating strategic seriousness."
+        },
+        {
+            "speaker": "Rajiv Ramaswami (organizer)",
+            "quote": "...there's going to be a whole new set of workloads... including gen AI as part of these applications. And so for us, the opportunity is to become the underlying platform to run those applications...",
+            "interpretation": "Reinforces AI as a demand driver for Nutanix\u2019s platform rather than a threat to jobs/workforce structure."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16640352,
+    "EventType": "ConferencePresentations",
+    "Name": "GCM Grosvenor Inc at UBS Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T07:32:14.840000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T16:20:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T16:20:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "GCM Grosvenor Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GCMG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T16:20:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T18:20:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F270DFE1-ECAD-4D91-AC70-371E547576E2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T18:20:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "62A888B0-AB53-46DD-85AF-E72B47102375"
+    },
+    "Transcript": {
+        "TranscriptId": "E0827165-E03A-44A5-B470-78FE908F0083",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

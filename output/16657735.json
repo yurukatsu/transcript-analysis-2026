@@ -1,0 +1,44 @@
+{
+    "company": "Onespaworld Holdings Ltd",
+    "date": "2026-02-18 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Leonard Fluxman (organizer)",
+            "quote": "\"...further buoyed by the implementation of emerging AI technologies that enhance our unique global positioning.\"",
+            "interpretation": "Frames AI as a supportive capability that strengthens competitive positioning (opportunity/positive framing), not as a disruption threat."
+        },
+        {
+            "speaker": "Stephen Lazarus (organizer)",
+            "quote": "\"we have implemented a machine-learning algorithmic engine to improve revenue and utilization...\"",
+            "interpretation": "Clear, concrete use of AI/ML to drive commercial performance; no job-loss framing."
+        },
+        {
+            "speaker": "Stephen Lazarus (organizer)",
+            "quote": "\"...adding these genetic AI tools will improve utilization and yields.\"",
+            "interpretation": "Positions generative AI as a revenue/yield optimization lever (opportunity), without explicit discussion of business-model displacement."
+        },
+        {
+            "speaker": "Stephen Lazarus (organizer)",
+            "quote": "\"we are seeing early success with our rollout of our onboard virtual assistant... meaningfully reduce help desk hours.\"",
+            "interpretation": "Signals labor-hour reduction via AI (implicit workforce efficiency impact), but does not explicitly connect to headcount reduction or restructuring."
+        },
+        {
+            "speaker": "Stephen Lazarus (organizer)",
+            "quote": "\"Automation and streamlining is part of our broad efficiency initiative... reduce manual work simplify operations shoreside and improved scalability...\"",
+            "interpretation": "Explicit intent to automate/streamline work implies potential workforce-structure implications, but remains described as early-stage productivity/scalability work rather than layoffs."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "Medium"
+}

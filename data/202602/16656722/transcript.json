@@ -1,0 +1,1558 @@
+{
+    "event_id": "16656722",
+    "last_edited": "2026-02-10T21:15:09",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   141118647201\nEvent Name: Interactive Brokers Group Inc at Bank of America Financial Services Conference\nEvent Date: 2026-02-10T18:50:00 UTC\n\nC: Thomas Peterffy;Interactive Brokers Group Inc;Chairman of the Board\nP: Craig Siegenthaler;Bank of America;Analyst\nP: Unidentified Participant;;\n  ",
+    "transcript": {
+        "speakers": {
+            "thomaspeterffy": {
+                "id": "thomaspeterffy",
+                "first_name": "Thomas",
+                "last_name": "Peterffy",
+                "company_name": "Interactive Brokers Group Inc",
+                "position": "Chairman of the Board",
+                "identified": true,
+                "organizer": true
+            },
+            "craigsiegenthaler": {
+                "id": "craigsiegenthaler",
+                "first_name": "Craig",
+                "last_name": "Siegenthaler",
+                "company_name": "Bank of America",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:06",
+                                    "text": "Thank you all for joining Bank of America's 34 Annual Financial Services Conference."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:12",
+                                    "text": "This is Craig Siegenthaler, North American Head of Diversified Financials at Bank of America, and it's my pleasure to introduce Thomas Peterffy."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:21",
+                                    "text": "Thomas is the Founder and Chairman of Interactive Brokers."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:25",
+                                    "text": "He founded the firm 49 years ago and is the pioneer of electronic trading."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:30",
+                                    "text": "Interactive Brokers is a digital investing platform that services its clients globally across multiple segments targeting not just individuals, but RIAs, hedge funds, prop traders and intrusion brokers, and it extends this to most international markets."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:49",
+                                    "text": "In our view, Interactive Brokers competitive advantage is its technology R&D effort, which allows them to offer multiple products in multiple markets, launch new capabilities quicker and also under price its competition."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:02",
+                                    "text": "Thomas, we're thankful that you're joining us again this year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:05",
+                                    "text": "It's a great pleasure."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:07",
+                                    "text": "So let's start on the macro front."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:11",
+                                    "text": "It's been a fairly Goldilock setup."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:13",
+                                    "text": "You've had a bull market, you've had relatively high rates, strong account growth, elevated client engagement."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:22",
+                                    "text": "I wanted your thoughts on the macro backdrop today."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:26",
+                                    "text": "On the economy?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:27",
+                                    "text": "Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:28",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:29",
+                                    "text": "Well, it's a -- there are two economies in this country."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:39",
+                                    "text": "If you listen to the BLS, the economy is doing great."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:01:45",
+                                    "text": "If you listen to the big firms that are making huge capital investments, the economy is doing great."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:01:55",
+                                    "text": "If you listen to the newspapers and the television, the economy is doing extremely poorly."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:03",
+                                    "text": "So I don't quite know how to interpret that."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:10",
+                                    "text": "But I believe that the economy is doing great, and it will continue to do great."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:17",
+                                    "text": "So I do not think that interest rates will come down by much."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:22",
+                                    "text": "Maybe they could come down at most half point to have Trump in the midterms."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:29",
+                                    "text": "And so I half a point drop in interest rates would hit IBKR's net income by $200 million for the year."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:02:43",
+                                    "text": "So it's not a huge impact."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:02:45",
+                                    "text": "But of course, it's the same."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:02:47",
+                                    "text": "If interest rates were to go up, it wouldn't be a tremendous boom either."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:02:53",
+                                    "text": "So -- and that's where I am on the interest rates."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:02:58",
+                                    "text": "And that's all short end and not long end."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:00",
+                                    "text": "Short end, short end."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:01",
+                                    "text": "Absolutely short end."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:03",
+                                    "text": "So Thomas, I wanted to talk about your strategic priorities."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:03:08",
+                                    "text": "What are you looking to do over the next three years?"
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:03:11",
+                                    "text": "What's most important in IBKR?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:03:14",
+                                    "text": "So our long-term goals are to grow the business at a healthy space."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:03:24",
+                                    "text": "As long as our clients and prospects know that IBKR is the best platform to achieve higher-than-average returns, we can be certain to do that."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:03:37",
+                                    "text": "What we need for that, of course, is best execution."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:03:40",
+                                    "text": "That's the most important."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:03:43",
+                                    "text": "And this is not difficult for us to achieve because our competitors, both the online brokers and the large prime brokers are basically one way or another are profiting for trading against or along with their customers and these trading profits by my -- as I counted them up, they are approaching $300 billion a year."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:04:17",
+                                    "text": "So it's no chump change."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:04:20",
+                                    "text": "And they all want to participate in that."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:04:23",
+                                    "text": "And therefore, they are basically frozen in place because they cannot compete on our turf by providing best execution because they are the better price they give to the customer the best price they get themselves."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:04:41",
+                                    "text": "So I think that we are extremely comfortable from that point of view."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:04:50",
+                                    "text": "We do not sell our order flow."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:04:52",
+                                    "text": "We do not trade our own account, except in very small ways to facilitate fractional shares or overnight orders or when we can provide a better price than any other available."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:09",
+                                    "text": "Client-to-client grossing, of course, is the best way to provide great executions and the more volume we have, the more we can convince our clients to use limit orders the better we can do with that."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:26",
+                                    "text": "In addition, we continue to pay interest on our clients' cash holdings of 50 basis points under the Fed funds and we pay interest on short proceeds."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:05:37",
+                                    "text": "We charge very low margin rates."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:05:39",
+                                    "text": "We try to lend at our clients fully play shares and share the interest with them."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:05:46",
+                                    "text": "We continue to build our research and trading tools, keep adding new products and trading venues."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:05:55",
+                                    "text": "So in other words, we do whatever we can do to make our clients as profitable as we can."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:04",
+                                    "text": "So Thomas, your first point was growth."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:06",
+                                    "text": "So account growth is around 20% a couple of years ago, but it accelerated up to 30%."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:11",
+                                    "text": "It's even been above 30% kind of recently."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:16",
+                                    "text": "The question is, what do you think about the longer-term trajectory of account growth over the next three to five years?"
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:23",
+                                    "text": "Can you keep it up at this level?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:06:25",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:26",
+                                    "text": "We -- I think there is no problem with keeping them at this level."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:06:32",
+                                    "text": "So 30% account growth is very fast, much faster than your peers."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:06:37",
+                                    "text": "One push back that we've been hearing is that there is a shift going towards accounts with smaller equity balances, they're less active."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:06:46",
+                                    "text": "Is that true?"
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:06:47",
+                                    "text": "And how do you think about that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:06:51",
+                                    "text": "So over the last 10 years, the mean value of a customer account, the liquidating value of a customer account has been fluctuating between $140,000 and $270,000."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:11",
+                                    "text": "Currently, it's about $180,000."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:07:15",
+                                    "text": "So it's not -- if it were -- if it were true, that the new accounts are always smaller than that number would be continuously going down, but that we don't see that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:07:33",
+                                    "text": "So let's talk about regulations."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:07:36",
+                                    "text": "So the regulatory backdrop has gotten a little more favourable for financials and the brokers."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:07:42",
+                                    "text": "And this could include changes to the SEC equity market structure proposal, but what are you expecting on the regulatory front in the US, including with crypto?"
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:07:52",
+                                    "text": "We may be near passage of the Clarity Act this year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:07:58",
+                                    "text": "So SEC Chairman, Atkins basic approach is let the free market and competition take care of the best execution."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:08:10",
+                                    "text": "That fits us perfectly."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:08:13",
+                                    "text": "It allows us to be flag carriers and the requirement for more detailed 605 reports may help us."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:08:25",
+                                    "text": "Although in my mind, nothing is as good as marking your customer traits to market and the brokers that are trade with the customers to mark their test to markets that I think would give you the real story, but that is not going to happen, I don't think."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:08:49",
+                                    "text": "Thomas, on the international side of things, are there any big regulatory initiatives outside the US that you guys are focused on that's impacting the business?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:09:02",
+                                    "text": "As I looked into the EU regulations, they mostly are focused on ESG, and they are not focused on the brokers, but they are focused on the companies whose shares people are investing in."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:09:17",
+                                    "text": "So that's where all the action seems to be."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:09:23",
+                                    "text": "So the US dollar has been weak over the last year."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:09:29",
+                                    "text": "And then we had Liberation Day trade war."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:09:32",
+                                    "text": "My question is investors outside the US hold a lot of US assets."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:09:38",
+                                    "text": "Your clients probably outside the US hold a lot of US assets."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:09:41",
+                                    "text": "Have you been seeing any mixing from US to non-US assets just given what's been going on recently?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:09:49",
+                                    "text": "Well, there is some -- there was some movement, especially in currencies."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:09:57",
+                                    "text": "So people have been keeping their money in dollars, foreign customers, keeping the cash in dollars and that change over the last several months."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:10:15",
+                                    "text": "So the stock holdings did not change much."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:10:20",
+                                    "text": "Most of the stock boarding's are still the big US stocks."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:10:25",
+                                    "text": "But the cash holdings certainly, they wandered into euros and mostly euros."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:10:38",
+                                    "text": "So you started for a -- this was an exciting new business where you started it before the 2024 presidential election -- sorry, 2024 residential election."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:10:54",
+                                    "text": "I'm losing time here."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:10:55",
+                                    "text": "But you also decided not to go into sports, which is a decent chunk of that market."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:11:04",
+                                    "text": "What are the prospects for that business longer term?"
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:11:06",
+                                    "text": "And why did you decide not to go into sports?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:11:11",
+                                    "text": "So I am extremely bullish on the prediction markets."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:11:17",
+                                    "text": "I think this is going to be the biggest thing that happened in our business in the last 100 years."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:11:27",
+                                    "text": "So I look at prediction markets as the ultimate synthesis of human imagination and economic incentive."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:11:37",
+                                    "text": "Our participants are rewarded for accuracy and penalized for error."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:11:44",
+                                    "text": "This transforms guessing about the future into rigorous analysis that forces a continuous real-time collaboration of expectations based on the new data."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:12:00",
+                                    "text": "If you aggregate a diverse pool of incentivized rational actors, the result in consensus is mathematically likely to be the most accurate proxy for reality available."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:12:22",
+                                    "text": "By assembling these forecasted facts, we are mapping the future with higher resolution."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:12:30",
+                                    "text": "We create a model on which we can plan our investments, our businesses, and our lives with better results."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:12:39",
+                                    "text": "This is the most significant utility of instantaneous global communication, decentralized voluntary collective that replace a government fit with three individual initiative."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:12:59",
+                                    "text": "Eventually, all traditional markets will operate within the framework established by the prediction markets."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:11",
+                                    "text": "We are building a centralized nervous system for global decision-making, the ultimate resolution to the dichotomy of free market capitalism and socialism."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:13:26",
+                                    "text": "You think about it."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:13:30",
+                                    "text": "It will take some time to develop as efficient, sophisticated, and large following for these markets and to develop the right contracts and to show participants the connections and inter dependencies among these contracts and other markets will take some time."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:13:53",
+                                    "text": "I think sports betting is a distraction from all this."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:00",
+                                    "text": "But to some degree, of course, we are all corruptible."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:03",
+                                    "text": "So when all the legal wrangling with the states eases a bit, we may enter in sports betting."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:14",
+                                    "text": "But I mean some people at the firm want to do it, I rather would leave it alone, but -- if they really want to do it, I'll do it."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:25",
+                                    "text": "But more importantly, we will need some regulatory help in distinguishing between securities and commodities as far as the prediction question go."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:14:37",
+                                    "text": "We know that the price of a share of Tesla is security, but it's a question about the number of cars sold by Tesla in any quarter or the dollar amount of Tesla sales for the company's income or profits in any quarter or the number of employees or the average wages security."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:02",
+                                    "text": "I'm not sure."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:05",
+                                    "text": "We know that the average wage is of a state or the number of new cars sold in a state or the quarterly profits of all the companies headquartered in the state together are not a security."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:19",
+                                    "text": "We know them."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:22",
+                                    "text": "How do we go from a region to a specific company in the region is a question that will need to be answered in order to establish clear connections between securities markets and the commodities markets, the prediction markets and the local economies."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:44",
+                                    "text": "So when you, Craig, publish your spreadsheet, about your predictions, about Interactive Brokers and the other companies that you analyze, I'm suggesting that you may have some company in the future in the forecast trader platform."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:16:12",
+                                    "text": "Eventually, the regulatory barriers will break down and early forward-looking spreadsheets will be created by the prediction markets."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:16:26",
+                                    "text": "That is no way a threat for your occupation, of course, because you may just as well earn even more money than you currently do, much more money if you tend to be right most of the time."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:42",
+                                    "text": "Right?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:16:45",
+                                    "text": "Thomas, how do you think about -- like right now, like Kashi, Polymarket big, CME has a new venture in this space, you have for ax."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:56",
+                                    "text": "What's the scale advantage?"
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:58",
+                                    "text": "Is it important to be first?"
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:17:00",
+                                    "text": "Now some of them are involved in sports, which could create some hurdles in the future."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:17:05",
+                                    "text": "But what does this market look like longer term?"
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:17:07",
+                                    "text": "Do you think there's a few big players."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:17:09",
+                                    "text": "There's lots of players?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:17:11",
+                                    "text": "I think there have been many players, but I think that there'll be -- so the brokers will be distinguished by whether they can offer, whether they can give their customers access to all the available markets and of course, whether they can give you the best price."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:35",
+                                    "text": "The app that is available at any one moment."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:17:38",
+                                    "text": "So from that point of view, those markets will be the same as the current stock or option markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:17:47",
+                                    "text": "Thomas, let's move into crypto."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:17:49",
+                                    "text": "Very quickly, and it's very impressive."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:17:52",
+                                    "text": "You went from not having lot in crypto to now having a lot."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:17:55",
+                                    "text": "And I still think you're in the process of launching a few things."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:18:00",
+                                    "text": "But you have a partnership with Paxos and Zero hash, that was helpful."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:18:04",
+                                    "text": "What capabilities do you offer today?"
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:18:08",
+                                    "text": "And what do you still plan to launch over the near term?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:18:13",
+                                    "text": "So we believe that crypto requires dedicated expertise and institutional-grade controls, which we do not have on our own."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:18:28",
+                                    "text": "That's why we partner up with Paxos and actually a matter of fact, IBKR owns 30% of Zero Hash."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:18:47",
+                                    "text": "So I think that's the stance we're going to take here."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:18:54",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:18:55",
+                                    "text": "You're working on crypto transfers in and out."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:18:57",
+                                    "text": "Is that live yet?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:19:00",
+                                    "text": "Crypto transfers are going to come live within the next couple of weeks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:19:08",
+                                    "text": "And is that -- like US DC and stable coins, is that some of the cryptocurrencies like ethereum, you can move in and out -- or is it kind of average."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:19:19",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:19:20",
+                                    "text": "But our strategy is not to offer every new token short-lived in coins and things like that."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:19:29",
+                                    "text": "We focus on serving sophisticated investors who want measured exposure to establish cryptocurrencies."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:19:39",
+                                    "text": "At the same time, we want IBKR to be a platform of choice for crypto investors who trade crypto on major exchanges but also want access to the broad range of traditional asset classes and global markets we offer."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:19:56",
+                                    "text": "To support this, we are building a seamless bridge between traditional and digital finance."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:20:03",
+                                    "text": "We recently enabled account funding."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:20:06",
+                                    "text": "We are stable on that will soon support crypto asset transfers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:20:15",
+                                    "text": "So Thomas, just circling back on that."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:20:18",
+                                    "text": "You have a large client base."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:20:20",
+                                    "text": "It's growing nicely."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:20:21",
+                                    "text": "Is Crypto really cross-sell to them?"
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:20:24",
+                                    "text": "Or are you actually trying to attract new investors that are really focused on sort of crypto first before stocks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:20:32",
+                                    "text": "No, our initiative was always to enable our existing clients to not to have to go elsewhere to gain crypto exposure."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:20:45",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:20:46",
+                                    "text": "Let's talk about capital management for a second."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:20:52",
+                                    "text": "Dividends, organic, buybacks?"
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:20:57",
+                                    "text": "How do you think about the various uses of capital?"
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:20:59",
+                                    "text": "Because I think since I've covered you over the last 10 years, kind of I watch that balance sheet, keep grow."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:21:04",
+                                    "text": "So is there ever an opportunity to do something with that capital?"
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:21:07",
+                                    "text": "I know it does partly help the Prime Brokerage business still."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:21:13",
+                                    "text": "I think if you keep watching you, you just keep seeing it grow."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:21:19",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:21:21",
+                                    "text": "And the issue with buybacks, is liquidity still an issue because it's -- obviously, it's a very large market cap now with a large flow, small relative to the total, but the flow is pretty big these days."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:21:33",
+                                    "text": "So the fruit is -- I mean, it's still relatively small given the size of the company."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:21:43",
+                                    "text": "So I do not regret selling the stock that I did sell, but I don't feel that I need to sell any more."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:21:55",
+                                    "text": "I wanted more float out there, but -- so currently, I don't think that I need to sell any more stock."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:22:02",
+                                    "text": "And the float is increasing a tiny bit every year by employee bonus shares."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:22:08",
+                                    "text": "And as the price keeps rising, some holders may think that they had enough and give others a chance to take a ride."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:22:19",
+                                    "text": "Let's come back to M&A."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:22:22",
+                                    "text": "You commented, I think it was a year ago in the earnings call that you were looking at a few things, maybe you didn't agree on price."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:22:28",
+                                    "text": "What type of deals do you look at?"
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:22:31",
+                                    "text": "What businesses are interesting to IBKR and when something sounds expensive, what does that mean?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:22:39",
+                                    "text": "To tell you frankly, we are so busy building the company, and we think that we are doing a really good job, and we're doing it very well and have a great deal of satisfaction doing so."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:22:57",
+                                    "text": "So we do not think that we really need to take a shot of a test that is much less well defined."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:23:08",
+                                    "text": "It's not to say that we never look at other things."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:23:12",
+                                    "text": "But every time we do so far, we always concluded that we better stick with what we know best."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:23:19",
+                                    "text": "We think that the opportunities we can create for ourselves are greater and easier to achieve than something else that would rise in somebody's business that they no longer want, right."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:23:45",
+                                    "text": "So your operating margin today is almost at 80%."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:23:51",
+                                    "text": "That's the highest margin of my coverage."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:23:53",
+                                    "text": "It might be the highest margin in the S&P 500 now."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:23:57",
+                                    "text": "But at 80%, and yet we're still forecasting good revenue growth."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:24:02",
+                                    "text": "So it looks like it could go up."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:24:04",
+                                    "text": "But how do you think about incremental margins and a potential ceiling because obviously, 80% is very high."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:24:10",
+                                    "text": "I don't think we're going to go over 80%."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:24:14",
+                                    "text": "I think we should probably start spending a little bit more money on new products and our white-glove service."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:24:30",
+                                    "text": "Let's talk about technology, which I said earlier, I thought it was one of your key competitive advantages."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:24:35",
+                                    "text": "If you look across your leadership team, how many have a background or even in the university studied computer science and besides that, what is else special about your ability to generate technology organically inside of IBKR rather than having to go out and buy or lease something from a third party."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:24:59",
+                                    "text": "So it's true that we started on the technology side and most of the executives of the company are computer people."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:25:16",
+                                    "text": "But the fact is that today, I don't think the major advantage that we have this technology, I think it is the culture."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:25:30",
+                                    "text": "And we basically have a very different culture than most other publicly health companies."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:25:38",
+                                    "text": "We are more like a privately held firm."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:25:42",
+                                    "text": "People do not come to Interactive Brokers as a career step and then move on."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:25:49",
+                                    "text": "Most people tend to come to us when they get out of school or soon thereafter and build their own specialty, their own expertise, they become proud of it and take responsibility for it and grow with the company."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:26:08",
+                                    "text": "At other firms, people build something and then they move on and do not much care if at the bill does not work any longer or maybe the new users do not know how to use it, and it ends up in storage."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:26:25",
+                                    "text": "I mean it's absolutely staggering how some of the largest, best-known firms have really very primitive back-office processes even after they have spent many billions and billions on building them over the decades."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:26:42",
+                                    "text": "I don't really know what how that happens."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:26:47",
+                                    "text": "So let's stick with technology and shift into artificial intelligence."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:26:52",
+                                    "text": "I know you've automated many processes inside of IBKR."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:26:55",
+                                    "text": "But how are you employing AI today."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:27:00",
+                                    "text": "And if you look -- think about the firm in three or five years, what else could you be using AI for?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:27:09",
+                                    "text": "So looking at the use of computers on a very long-term perspective."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:27:15",
+                                    "text": "I basically see a very long-term progression of how people get to use those chips to do more things with less effort."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:27:25",
+                                    "text": "When I started some 60 years ago, people were still using machine language, moving variables to them from specific memory locations and they had to keep track of it with pencil and paper, writing a routine to sort a column of numbers, optimized or of time was a huge project."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:27:47",
+                                    "text": "We came from there through assembler language to cobalt to C, to Java and now we have AI."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:27:56",
+                                    "text": "It can get out what you really want to get done from your not so precise description as the technology keeps getting better, the question moves from -- moves more and more to what you done from how to get it done."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:28:18",
+                                    "text": "That means that we really have to be thinking hard about how to transfer our technological advantage and focus more on products, enabling our customers to take advantage of the relationship among our unique collection of products and services."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:28:36",
+                                    "text": "We will -- that will continue to set us apart."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:28:40",
+                                    "text": "Inventing new products is key."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:28:42",
+                                    "text": "We must continue to provide an environment in which people can manage their money profitable -- profitably with satisfaction that is -- that all that interactive brokers is about."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:28:56",
+                                    "text": "We want our customers to make more money than any other brokers customers."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:29:03",
+                                    "text": "And the fact is that in 2025, our individual customers have outperformed the S&P by 1.3%."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:29:16",
+                                    "text": "Our wealth management customer people who wealth managers who run their accounts on our platform."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:29:29",
+                                    "text": "Those accounts have performed by 2.67% and hedge funds outperformed the S&P by 11% through 2025."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:29:44",
+                                    "text": "So I have a question here on."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:29:45",
+                                    "text": "Are beginning to lose the people."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:29:50",
+                                    "text": "Six of them just left in this sentence."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:29:53",
+                                    "text": "I think no, he was the photographer those."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:29:55",
+                                    "text": "So he's allowed to go."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:29:56",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:29:56",
+                                    "text": "Okay."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:29:58",
+                                    "text": "The margin loan usage, it's had a really nice growth here that normally happens in a bull market."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:30:05",
+                                    "text": "I think it's mostly driven by the hedge fund Prime business, the prop trading business, the active trader business."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:30:12",
+                                    "text": "What are your thoughts on the growth of that margin loan balance over time?"
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:30:17",
+                                    "text": "And is there anything else kind of special happening there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:30:20",
+                                    "text": "The margin loans have been on roughly 10% to 12% of client assets."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:30:27",
+                                    "text": "And to tell you, frankly, I get nervous when margin loans rice too quickly."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:30:35",
+                                    "text": "I'm not happy when I see that happening."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:30:40",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:30:41",
+                                    "text": "So with that, let me see if there's any questions from the audience, please raise your hand."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:30:47",
+                                    "text": "We got one up here in row two."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:30:50",
+                                    "text": "So just wait before you state your question because we'll get you the mic."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:30:59",
+                                    "text": "You guys are -- have presence in over 160 countries."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:31:06",
+                                    "text": "Most recently, you've enabled access to UAE, Taiwan, and Brazil."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:31:13",
+                                    "text": "Kind of like looking ahead, are there any other countries or region where you would like to expand or deepen your product offering?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:31:21",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:31:21",
+                                    "text": "Well, over the years, you will see us going into more and more countries."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:31:27",
+                                    "text": "We will always want to be covering all the exchanges that basically are important."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:31:36",
+                                    "text": "And as more and more exchanges come alive in different countries, we will become a member of those exchanges and as more new products are introduced, more different kind of exchanges will arise."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:31:54",
+                                    "text": "We will continue to become members."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:31:56",
+                                    "text": "It's very important for us that our customers can access all the products in the world that matter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigsiegenthaler",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:32:07",
+                                    "text": "I think with that, we are out of time."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:32:09",
+                                    "text": "But Thomas, on behalf of all of us at Bank of America, I just wanted to thank you for joining us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaspeterffy",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:32:14",
+                                    "text": "Thank you very much."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

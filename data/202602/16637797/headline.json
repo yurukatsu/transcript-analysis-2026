@@ -1,0 +1,75 @@
+{
+    "EventId": 16637797,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Trade Desk Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-26T05:40:27.260000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "B2246C26-3D17-4CBD-AC93-754DE0CCEA3D",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Trade Desk Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TTD.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "159997",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-26T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "98ADE521-D67B-495A-BA56-2075B042E575"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-26T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7B1AD985-6EAA-4C82-902B-987C70B050D5"
+    },
+    "Transcript": {
+        "TranscriptId": "E2BCDCA5-3A6D-4679-A529-62FBE86C007D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

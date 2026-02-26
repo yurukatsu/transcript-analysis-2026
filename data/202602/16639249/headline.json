@@ -1,0 +1,60 @@
+{
+    "EventId": 16639249,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 BlackLine Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T12:47:25.993000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Blackline Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E10C680C-E89F-4BF2-BB95-4B432CE96CAD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5810D685-36E7-46F2-B024-C0E5E33D248D"
+    },
+    "Transcript": {
+        "TranscriptId": "31546590-C8C3-4CF2-9DE3-F584809C3DE3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

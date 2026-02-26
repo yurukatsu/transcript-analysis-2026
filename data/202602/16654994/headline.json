@@ -1,0 +1,60 @@
+{
+    "EventId": 16654994,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 DigitalOcean Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-24T18:08:17.570000",
+    "Duration": {
+        "StartDateTime": "2026-02-24T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-24T14:30:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "DigitalOcean Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DOCN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-24T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "35A3D999-C5D0-4E9D-B8D1-F144271F0903"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A630E9E2-ADE8-40CC-B241-741F2EE6B642"
+    },
+    "Transcript": {
+        "TranscriptId": "701DBA1D-CF94-4402-A627-D6839CB29ADB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

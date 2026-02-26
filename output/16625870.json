@@ -1,0 +1,44 @@
+{
+    "company": "Atlassian Corp",
+    "date": "2026-02-05 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Michael Cannon Brookes",
+            "quote": "\"As I've said before, AI is the best thing to happen to Atlassian and the results we're seeing today are no accident.\"",
+            "interpretation": "Management explicitly frames AI as a major positive driver for Atlassian, not a threat."
+        },
+        {
+            "speaker": "Michael Cannon Brookes",
+            "quote": "\"We're seeing firsthand every day how AI is transforming the way that work gets done, and we are directly benefiting as a business.\"",
+            "interpretation": "AI is positioned as beneficial to the business model and demand dynamics."
+        },
+        {
+            "speaker": "Michael Cannon Brookes",
+            "quote": "\"At the same time, you're still going to need human beings in the process in lots of different places... They're not eliminating the human impact, right? The human AI collaboration is incredibly important\"",
+            "interpretation": "Directly downplays job displacement/replacement risk; frames AI as augmenting humans rather than replacing them."
+        },
+        {
+            "speaker": "Joe Binz",
+            "quote": "\"We expect to tap into large market opportunities to drive healthy revenue growth through our strategies around enterprise AI and system of work.\"",
+            "interpretation": "Signals a deliberate, strategic growth plan where AI is a core pillar."
+        },
+        {
+            "speaker": "Michael Cannon Brookes",
+            "quote": "\"We've long said our strength is in adapting and delivering those models to our customers through the value. Again, our customers don't use models, they use applications\"",
+            "interpretation": "Shows a mature, platform-level approach to AI integration (strategic seriousness) rather than ad-hoc experimentation."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,39 @@
+{
+    "company": "InterDigital Inc",
+    "date": "2026-02-05 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Lawrence Chen (organizer)",
+            "quote": "...expanding our AI research capability... completed a key acquisition to strengthen our AI research...",
+            "interpretation": "Management explicitly discusses AI as an area of investment and capability-building, framed as a growth/technology priority rather than a threat."
+        },
+        {
+            "speaker": "Lawrence Chen (organizer)",
+            "quote": "In 2025, we placed particular emphasis in deepening our AI expertise and strengthening our leadership in developing AI-based solutions for the next generation of standardized technologies.",
+            "interpretation": "Positions AI as a strategic technology opportunity tied to standards leadership and solution development."
+        },
+        {
+            "speaker": "Lawrence Chen (organizer)",
+            "quote": "Our recent acquisition of AI startup, Deep Render... is a perfect example of how we strengthened our engineering team to lead research in AI and video compression in years to come.",
+            "interpretation": "Shows a concrete, structured action (M&A) to build AI capability; also implies workforce strengthening, not displacement."
+        },
+        {
+            "speaker": "Lawrence Chen (organizer)",
+            "quote": "...already active contributing to 6G standard development, which is due to be the first native AI wireless standard.",
+            "interpretation": "AI is integrated into the future product/standards roadmap; no threat framing to jobs or the business model."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

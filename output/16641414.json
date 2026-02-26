@@ -1,0 +1,54 @@
+{
+    "company": "LegalZoom.com Inc",
+    "date": "2026-02-19 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Jeffrey Stibel (organizer)",
+            "quote": "\"Since I became CEO, we have been steadily refocusing our business to capture the AI opportunity...\"",
+            "interpretation": "Management explicitly frames generative AI primarily as an opportunity and a strategic focus area."
+        },
+        {
+            "speaker": "Jeffrey Stibel (organizer)",
+            "quote": "\"Our strategy is simple, automate what can be automated and then win through deep expertise and high-touch service where it matters most.\"",
+            "interpretation": "Positions AI/automation as central to operating model design; implies workflow redesign and shifting labor toward high-touch expertise rather than pure automation."
+        },
+        {
+            "speaker": "Jeffrey Stibel (organizer)",
+            "quote": "\"Defense alone is not a strategy. We believe durable growth will come from what AI cannot automate...\"",
+            "interpretation": "Acknowledges automation pressure from AI on parts of the business (a competitive/business-model threat), while asserting differentiation in human judgment/execution."
+        },
+        {
+            "speaker": "Noel Watson (organizer)",
+            "quote": "\"we continue to be disciplined with head count as our organization onboards more AI and technology into our processes. Relatedly, we recently completed a gross reduction in headcount of 5% earlier this month\"",
+            "interpretation": "Direct link between onboarding AI/technology and headcount discipline/reduction\u2014clear workforce impact signal."
+        },
+        {
+            "speaker": "Jeffrey Stibel (organizer)",
+            "quote": "\"we did an approximately 5% reduction of force... because we were able to do it with some of the technology efficiency that we've driven throughout the organization.\"",
+            "interpretation": "Explicitly attributes reduction in force to technology/AI-driven efficiencies; indicates job displacement/restructuring impact."
+        },
+        {
+            "speaker": "Jeffrey Stibel (organizer)",
+            "quote": "\"we're leveraging a variety of different AI systems... We're seeing huge efficiency gains...\"",
+            "interpretation": "Shows active, concrete deployment of AI for productivity and faster product deployment\u2014structured, material management response."
+        },
+        {
+            "speaker": "Jeffrey Stibel (organizer)",
+            "quote": "\"get the lawyer to leverage technology... to go from 10 customers to 100 to 1,000... such that we can expand margins and drive more throughput\"",
+            "interpretation": "AI-driven labor leverage model (same experts serving far more customers) implies structural workforce productivity changes and potential reduced staffing needs per unit of output."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

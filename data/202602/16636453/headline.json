@@ -1,0 +1,71 @@
+{
+    "EventId": 16636453,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 QuinStreet Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T09:49:02.990000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Quinstreet Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "QNST.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007171738",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FB73365C-42DC-45ED-87B8-18D310819866"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T07:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D8AFAD78-CFDB-4A14-BB94-6233DAFAA713"
+    },
+    "Transcript": {
+        "TranscriptId": "E26CB31E-4D9D-4897-9B64-E8EF67C906D8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

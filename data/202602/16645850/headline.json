@@ -1,0 +1,60 @@
+{
+    "EventId": 16645850,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Alarm.com Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T04:42:46.387000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Alarm.com Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ALRM.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "556FD008-A7BE-41FC-B044-8EB71A761F48"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "84C6A950-47BF-4A30-B0A6-009F8E14553E"
+    },
+    "Transcript": {
+        "TranscriptId": "F57E559A-AAF6-413D-887B-78548C49A97B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

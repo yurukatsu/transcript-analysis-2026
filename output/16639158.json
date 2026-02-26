@@ -1,0 +1,49 @@
+{
+    "company": "Morgan Stanley at UBS Financial Services Conference",
+    "date": "2026-02-10 20:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Jed Finn (organizer)",
+            "quote": "\"I think AI is going to enhance the quality of advice, and it's going to help advisers scale and be able to serve more clients more effectively with the same set of resources.\"",
+            "interpretation": "Frames AI primarily as an enabler of better advice and scalability; implies efficiency gains with a stable resource base rather than job loss."
+        },
+        {
+            "speaker": "Jed Finn (organizer)",
+            "quote": "\"The goal is to automate a lot of the routinized tasks so our CSAs can spend more time on the higher value-added tasks, i.e., interacting with clients.\"",
+            "interpretation": "Explicit automation of routine work (work redesign). Suggests task substitution and productivity, but the stated intent is redeployment to higher-value work rather than headcount reduction."
+        },
+        {
+            "speaker": "Jed Finn (organizer)",
+            "quote": "\"We've been innovating in the tech-enabled adviser space for the better part of the last 10 years.\"",
+            "interpretation": "Positions AI/tech as a long-running strategic initiative, not a sudden disruptive threat."
+        },
+        {
+            "speaker": "Jed Finn (organizer)",
+            "quote": "\"[There are] hundreds, in some cases, thousands of agents that are orchestrated by a super agent.\"",
+            "interpretation": "Indicates a large-scale, structured rollout of agentic AI capabilities across operations, client service, and adviser workflow."
+        },
+        {
+            "speaker": "Jed Finn (organizer)",
+            "quote": "\"[AI] is a efficiency play and I think it's an effectiveness play.\"",
+            "interpretation": "Reinforces productivity framing; no explicit concern expressed about AI destroying the advice model or forcing workforce reductions."
+        },
+        {
+            "speaker": "Jed Finn (organizer)",
+            "quote": "\"Our business model is based around the adviser-client relationship. And we think that that is going to persist long past new AI interaction tools that get created.\"",
+            "interpretation": "Directly downplays business-model disruption risk from AI, asserting durability of the human adviser relationship."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

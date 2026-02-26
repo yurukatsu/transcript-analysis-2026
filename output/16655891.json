@@ -1,0 +1,49 @@
+{
+    "company": "CACI International Inc",
+    "date": "2026-02-17 19:40:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Jeffrey MacLauchlan (organizer)",
+            "quote": "\u201cYeah. Good thing is the short answer.\u201d",
+            "interpretation": "Management explicitly frames AI as beneficial rather than a threat."
+        },
+        {
+            "speaker": "Jeffrey MacLauchlan (organizer)",
+            "quote": "\u201cif you're in the business of focusing and selling output, then it goes from being a threat to being an opportunity.\u201d",
+            "interpretation": "Acknowledges AI could be a threat in some models, but says CACI\u2019s output/outcome-based approach turns it into an opportunity."
+        },
+        {
+            "speaker": "Jason Bales (organizer)",
+            "quote": "\u201cGenerative AI... that's the transformative across business... it's in our blood to take advantage of disruptive technologies to enable efficiencies in our business.\u201d",
+            "interpretation": "Positions generative AI as a disruptive technology CACI intends to harness for efficiency (not framed as a labor threat)."
+        },
+        {
+            "speaker": "Jason Bales (organizer)",
+            "quote": "\u201cWe're not interested in selling you someone to write code for you... When AI comes along and says, hey, we can write code for you. That's great, write the code for us...\u201d",
+            "interpretation": "Signals potential substitution of human coding labor by AI tools, but framed as internal productivity/shift toward higher-value work rather than job loss."
+        },
+        {
+            "speaker": "Jeffrey MacLauchlan (organizer)",
+            "quote": "\u201cthe opportunity to use AI tools to increase that efficiency... and do more work and better work rather than less work.\u201d",
+            "interpretation": "Explicitly rejects a \u2018less work\u2019 framing; emphasizes efficiency and increased throughput instead of workforce reduction."
+        },
+        {
+            "speaker": "Jeffrey MacLauchlan (organizer)",
+            "quote": "\u201cpotential additions to revenue is related to some Agentic AI capabilities...\u201d",
+            "interpretation": "Links AI (agentic AI) to revenue synergies and expanded capabilities, indicating strategic/product seriousness."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16625455,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Acadian Asset Management Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T08:36:02.953000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Acadian Asset Management Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AAMI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "9046067",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E105E2D4-2698-4D2A-995B-FA52330293D8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CBC40807-12D8-474D-B1A1-C062915B2B81"
+    },
+    "Transcript": {
+        "TranscriptId": "76A4E4A1-32FD-4B04-8D6C-52096D5946DD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,44 @@
+{
+    "company": "Tyler Technologies Inc",
+    "date": "2026-02-12 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "H. Lynn Moore (organizer)",
+            "quote": "...the next wave of AI modernization. I'd like to provide a few brief updates on AI.",
+            "interpretation": "Management explicitly introduces AI as a strategic modernization theme, indicating clear discussion (not just a passing reference)."
+        },
+        {
+            "speaker": "H. Lynn Moore (organizer)",
+            "quote": "That level of sustained usage helps agencies manage a high volume of routine questions through self-service, reducing the need for manual responses and freeing staff time for higher-value work.",
+            "interpretation": "Signals AI-driven labor substitution at the task level (reduced manual responses), implying efficiency/workforce-structure impact, but without explicit headcount reduction or job-loss framing."
+        },
+        {
+            "speaker": "H. Lynn Moore (organizer)",
+            "quote": "we are transitioning agentic AI from concept to disciplined deployment. In Q1, we will initiate early access with select customers... Following validated performance with early adopters, we plan a phased expansion through 2026 and beyond.",
+            "interpretation": "Shows a structured, multi-phase go-to-market/productization plan for AI capabilities, reflecting seriousness beyond experimentation."
+        },
+        {
+            "speaker": "Brian Miller (organizer)",
+            "quote": "We do work with Anthropic and AWS and with Microsoft and OpenAI. We have active relationships with all of those major players in connection with the development work we're doing to bring AI into our products.",
+            "interpretation": "Partnerships with leading AI providers suggest committed resourcing and execution capacity (supporting management seriousness), not threat language."
+        },
+        {
+            "speaker": "Brian Miller (organizer)",
+            "quote": "I think in the current year, we're not seeing any meaningful impact of AI, either driving accelerated growth or slowing growth... we think more of the impact on sales comes further down the road.",
+            "interpretation": "Explicitly downplays near-term disruption risk from AI to demand/sales, keeping threat perception mild."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

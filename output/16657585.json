@@ -1,0 +1,39 @@
+{
+    "company": "Leidos Holdings Inc",
+    "date": "2026-02-18 18:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Thomas Bell (organizer)",
+            "quote": "Last year, we took the step to talk internally about being an AI-first company. That AI was going to have to be a part of everything we did... not a threat.",
+            "interpretation": "Management explicitly frames AI as an opportunity/technology to exploit rather than a strategic threat."
+        },
+        {
+            "speaker": "Thomas Bell (organizer)",
+            "quote": "we actually deployed Open AI on every desktop... and we said, play... how you make your business processes better, faster and cheaper.",
+            "interpretation": "Concrete, broad internal rollout of generative AI tools aimed at productivity/process improvement."
+        },
+        {
+            "speaker": "Thomas Bell (organizer)",
+            "quote": "I've stood up an enterprise transformation office... combine the power of AI... with business process reengineering to make Leidos and the overhead of Leidos far more efficient... take more Leidosians from the back office and put them closer to the customer.",
+            "interpretation": "Structured transformation program using AI explicitly tied to changing workforce mix (back office to front office) and efficiency\u2014strong job-structure impact signal though not framed as layoffs."
+        },
+        {
+            "speaker": "Thomas Bell (organizer)",
+            "quote": "How do we grow revenue without growing headcount?... Maybe what we have to do is crush the curve... it is back office headcount... you'll start to see our headcount to revenue change, and you'll see our back office to front office also change.",
+            "interpretation": "Explicit intent to decouple growth from headcount and reduce back-office staffing needs via transformation (AI-enabled), indicating meaningful workforce-structure impact without stating direct job losses."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

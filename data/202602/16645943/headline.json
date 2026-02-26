@@ -1,0 +1,64 @@
+{
+    "EventId": 16645943,
+    "EventType": "ConferencePresentations",
+    "Name": "Interactive Brokers Group Inc at UBS Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-09T22:40:44.220000",
+    "Duration": {
+        "StartDateTime": "2026-02-09T18:50:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-09T18:50:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "342B8084-49F2-4DB2-BA42-DAF2FD5AAC3D",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Interactive Brokers Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IBKR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T18:50:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-09T20:50:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "73B590A6-4010-4312-9F63-3F879B7C0C79"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T20:50:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CA9718DB-7B9E-40FB-82D4-FDF64BAAA087"
+    },
+    "Transcript": {
+        "TranscriptId": "67AC924D-8E29-4025-8F3D-733546716AF3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

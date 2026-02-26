@@ -1,0 +1,39 @@
+{
+    "company": "Digital Turbine Inc",
+    "date": "2026-02-03 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "William Stone (organizer)",
+            "quote": "our improving use of AI and machine learning tools, not only in our data and targeting that power revenue, but also for our operations that's driving improved efficiency in our coding, quality assurance, regression timelines and a variety of other administrative and back-office tasks.",
+            "interpretation": "Frames AI as an internal productivity/efficiency lever across engineering and back-office work; implies process automation but does not explicitly describe job losses."
+        },
+        {
+            "speaker": "William Stone (organizer)",
+            "quote": "in the December quarter, our gross profit dollars increased by more than 25%, while our operating expenses declined.",
+            "interpretation": "Connects operational improvements (contextually tied to AI/tooling in prior sentence) with better margin structure; however, no explicit headcount reduction is stated."
+        },
+        {
+            "speaker": "William Stone (organizer)",
+            "quote": "as more games come into the market, they're all going to need distribution... regardless of how they're generating the technology to make the game. So I view it as positive for our business.",
+            "interpretation": "Explicitly positions generative-AI-driven game creation (Google Gemini context) as demand-positive for Digital Turbine\u2019s distribution business model, not a threat."
+        },
+        {
+            "speaker": "William Stone (organizer)",
+            "quote": "It's driving revenue growth for us and is driving efficiencies in the back office. So I look at it as a net positive.",
+            "interpretation": "Summarizes management\u2019s view of AI as beneficial; acknowledges efficiency gains but without stating workforce reductions."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

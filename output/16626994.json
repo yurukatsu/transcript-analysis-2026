@@ -1,0 +1,39 @@
+{
+    "company": "Walt Disney Co",
+    "date": "2026-02-02 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Robert Iger (organizer)",
+            "quote": "\"...plans to introduce a curated slate of story generated content on Disney+ following our recently announced licensing agreement with OpenAI.\"",
+            "interpretation": "Clear management discussion of generative AI as a product/content initiative tied to Disney+."
+        },
+        {
+            "speaker": "Robert Iger (organizer)",
+            "quote": "\"...a license agreement between ourselves and OpenAI to enable people to prompt Sora to create 30-second videos of about 250 of our characters...\"",
+            "interpretation": "Shows concrete scope of generative AI deployment (Sora-generated short videos using Disney characters)."
+        },
+        {
+            "speaker": "Robert Iger (organizer)",
+            "quote": "\"We view AI as having a number of, obviously, possible advantages or opportunities for the company. One is as a tool to help the creative process... Another is productivity... And the third... connectivity...\"",
+            "interpretation": "Frames AI primarily as opportunity (creative enablement, productivity, consumer engagement), not as a threat; only a mild, non-specific productivity signal with no job-loss language."
+        },
+        {
+            "speaker": "Robert Iger (organizer)",
+            "quote": "\"...it's our hope that we will use the Sora tools to enable subscribers of Disney+ to create short-form videos on our platform through Sora.\"",
+            "interpretation": "Indicates an active, planned rollout (beyond licensing) to incorporate generative AI into the consumer product experience."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

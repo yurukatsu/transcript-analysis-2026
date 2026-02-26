@@ -1,0 +1,2561 @@
+{
+    "event_id": "16625870",
+    "last_edited": "2026-02-06T04:57:38",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137049888414\nEvent Name: Q2 2026 Atlassian Corp Earnings Call\nEvent Date: 2026-02-05T22:00:00 UTC\n\nP: Operator;;\nC: Martin Lam;Atlassian Corp;Head of Investor Relations\nC: Michael Cannon Brookes;Atlassian Corp;Chief Executive Officer, Co-Founder, Director\nC: Joe Binz;Atlassian Corp;Chief Financial Officer\nP: Robert Oliver;Robert W. Baird & Co Inc;Senior Research Analyst\nP: Sanjit Singh;Morgan Stanley;Analyst\nP: Gregg Moskowitz;Mizuho Securities USA LLC;Analyst\nP: Karl Keirstead;UBS AG;Analyst\nP: Alex Zukin;Wolfe Research LLC;Analyst\nP: Ryan MacWilliams;Wells Fargo Securities LLC;Equity Analyst\nP: Jason Celino;KeyBanc Capital Markets Inc;Equity Analyst\nP: Ittai Kidron;Oppenheimer & Co Inc;Analyst\nP: Koji Ikeda;Bofa Merrill Lynch Asset Holdings Inc;Analyst\nP: Keith Bachman;Bank of Montreal;Analyst\nP: Raimo Lenschow;Barclays Services Corp;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "martinlam": {
+                "id": "martinlam",
+                "first_name": "Martin",
+                "last_name": "Lam",
+                "company_name": "Atlassian Corp",
+                "position": "Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "michaelcannonbrookes": {
+                "id": "michaelcannonbrookes",
+                "first_name": "Michael",
+                "last_name": "Cannon Brookes",
+                "company_name": "Atlassian Corp",
+                "position": "Chief Executive Officer, Co-Founder, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "joebinz": {
+                "id": "joebinz",
+                "first_name": "Joe",
+                "last_name": "Binz",
+                "company_name": "Atlassian Corp",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "robertoliver": {
+                "id": "robertoliver",
+                "first_name": "Robert",
+                "last_name": "Oliver",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Senior Research Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "sanjitsingh": {
+                "id": "sanjitsingh",
+                "first_name": "Sanjit",
+                "last_name": "Singh",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "greggmoskowitz": {
+                "id": "greggmoskowitz",
+                "first_name": "Gregg",
+                "last_name": "Moskowitz",
+                "company_name": "Mizuho Securities USA LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "karlkeirstead": {
+                "id": "karlkeirstead",
+                "first_name": "Karl",
+                "last_name": "Keirstead",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "alexzukin": {
+                "id": "alexzukin",
+                "first_name": "Alex",
+                "last_name": "Zukin",
+                "company_name": "Wolfe Research LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "ryanmacwilliams": {
+                "id": "ryanmacwilliams",
+                "first_name": "Ryan",
+                "last_name": "MacWilliams",
+                "company_name": "Wells Fargo Securities LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jasoncelino": {
+                "id": "jasoncelino",
+                "first_name": "Jason",
+                "last_name": "Celino",
+                "company_name": "KeyBanc Capital Markets Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "ittaikidron": {
+                "id": "ittaikidron",
+                "first_name": "Ittai",
+                "last_name": "Kidron",
+                "company_name": "Oppenheimer & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kojiikeda": {
+                "id": "kojiikeda",
+                "first_name": "Koji",
+                "last_name": "Ikeda",
+                "company_name": "Bofa Merrill Lynch Asset Holdings Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "keithbachman": {
+                "id": "keithbachman",
+                "first_name": "Keith",
+                "last_name": "Bachman",
+                "company_name": "Bank of Montreal",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "raimolenschow": {
+                "id": "raimolenschow",
+                "first_name": "Raimo",
+                "last_name": "Lenschow",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:01:22",
+                                    "text": "Good afternoon, and thank you for joining Atlassian's earnings conference call for the second quarter of fiscal year 2026."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:30",
+                                    "text": "As a reminder, this conference call is being recorded and will be available for replay on the Investor Relations section of Atlassian's website following this call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:40",
+                                    "text": "I will now hand the call over to Martin Lam, Atlassian's Head of Investor Relations."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "martinlam",
+                            "segments": [
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:46",
+                                    "text": "Welcome to Atlassian's second quarter fiscal year 2026 earnings call."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:51",
+                                    "text": "Thank you for joining us today."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:53",
+                                    "text": "On the call with me today, we have Atlassian's CEO and Co-Founder, Mike Cannon-Brookes; and Chief Financial Officer, Joe Binz."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:02",
+                                    "text": "Earlier today, we published a shareholder letter and press release with our financial results and commentary for our second quarter of fiscal year 2026."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:02:10",
+                                    "text": "The shareholder letter is available on the Investor Relations section of our website, where you will also find our other earnings-related materials, including the earnings press release and supplemental investor data sheet."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:02:21",
+                                    "text": "As always, our shareholder letter contains management's insight and commentary for the quarter."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:26",
+                                    "text": "So during the call today, we'll have brief opening remarks and then focus our time on Q&A."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:32",
+                                    "text": "This call will include forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:34",
+                                    "text": "Forward-looking statements involve known and unknown risks, uncertainties and assumptions."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:38",
+                                    "text": "If any such risks or uncertainties materialize or if any of the assumptions prove incorrect, our results could differ materially from the results expressed or implied by the forward-looking statements we make."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:48",
+                                    "text": "You should not rely upon forward-looking statements as predictions of future events."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:52",
+                                    "text": "Forward-looking statements represent our management's beliefs and assumptions only as of the date such statements are made, and we undertake no obligation to update or revise such statements should they change or cease to be current."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:03:03",
+                                    "text": "Further information on these and other factors that could affect our business performance and financial results is included in filings we make with the Securities and Exchange Commission from time to time, including the section titled Risk Factors in our most recently filed annual and quarterly reports."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:21",
+                                    "text": "During today's call, we will also discuss non-GAAP financial measures."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:25",
+                                    "text": "These non-GAAP financial measures are in addition to and are not a substitute for or superior to measures of financial performance prepared in accordance with GAAP."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:35",
+                                    "text": "A reconciliation between GAAP and non-GAAP financial measures is available in our shareholder letter, earnings release and investor data sheet on the Investor Relations section of our website."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:45",
+                                    "text": "We'd like to allow as many of you to participate in Q&A as possible."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:48",
+                                    "text": "So out of respect for others on the call, we'll take one question at a time."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:53",
+                                    "text": "With that, I'll turn the call over to Mike for opening remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcannonbrookes",
+                            "segments": [
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:59",
+                                    "text": "Thank you all for joining us today."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:02",
+                                    "text": "As you've already read in our shareholder letter, we closed out Q2 with very strong enterprise sales execution and incredible momentum across our business."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:11",
+                                    "text": "We surpassed $6 billion in annual run rate revenue, delivered our first ever $1 billion cloud revenue quarter, up 26% year over year and grew our RPO 44% year over year to $3.8 billion."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:28",
+                                    "text": "We have strong momentum across our enterprise, AI and system of work transformations, and you can see this in our numbers."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:35",
+                                    "text": "Customers are choosing us for their future in bigger ways and bigger numbers than ever before."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:41",
+                                    "text": "Enterprises like Cisco, Expedia, Reddit and Synchrony Financial rely on Atlassian to power their most critical business processes and workflows."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:50",
+                                    "text": "Rovo surpassed 5 million monthly active users of our AI capabilities."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:57",
+                                    "text": "We're seeing firsthand every day how AI is transforming the way that work gets done, and we are directly benefiting as a business."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:04",
+                                    "text": "When we look at the thousands of customers in our software teams using AI code generation tools, we found that they create 5% more tasks with Jira, have 5% higher monthly active users and expand their Jira seats 5% faster than those who don't use these AI coding tools."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:22",
+                                    "text": "As I've said before, AI is the best thing to happen to Atlassian and the results we're seeing today are no accident."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:30",
+                                    "text": "As a long-term focused company, we're now benefiting from years of thoughtful investment across product, R&D and GTM, which have positioned us to capture this moment."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:41",
+                                    "text": "These investments are creating what we believe is a truly differentiated customer experience."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:46",
+                                    "text": "First, the data and domain expertise living inside our Teamwork Graph, which is now well more than 100 billion objects and connections across first and third-party tools, enables Rovo to deliver real business value that's context aware and actionable for customers across their search, chat and agentic experiences."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:05",
+                                    "text": "Second, our decade-long investments in enterprise-grade security, data governance, permissioning capabilities and compliance enable every organization to securely move work forward at scale while deploying these fantastic new AI capabilities with the trust that they need."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:20",
+                                    "text": "We provide a system of work built on deep integration into customer workflows with that compliance, security and support that enterprises trust built in."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:29",
+                                    "text": "Lastly, our unique distribution engine enables us to seamlessly deliver those incredible experiences to over 350,000 customers, including more than 80% of the Fortune 500 and 60% of the Forbes AI 50."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:43",
+                                    "text": "Customers are realizing the value of our unified system of work and want to continue to partner more closely with us than ever before."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:51",
+                                    "text": "And all of this is driving our results."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:53",
+                                    "text": "We closed a record number of deals greater than $1 million ACV in Q2, nearly doubling year over year again as enterprises are choosing to standardize on the Atlassian system of work."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:07",
+                                    "text": "In less than three quarters, more than 1,000 customers have upgraded to our main AI monetization driver, the Teamwork Collection, purchasing more than 1 million seats to get the best AI platform and many more AI credits for their agents."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:21",
+                                    "text": "As I look across our business, two things are clear."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:24",
+                                    "text": "We've never been more of a strategic partner to the biggest businesses in the world, empowering their AI and future of work transformations and our momentum is continuing to grow."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:34",
+                                    "text": "This gives us confidence in our road ahead and our long-term opportunity."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:38",
+                                    "text": "We are truly transforming how work gets done and solving the toughest human AI collaboration challenges for our customers, and we're doing it every day."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:46",
+                                    "text": "We're pushing ahead with strong conviction, and I could not be more bullish about the massive opportunities in front of us as we advance our mission to unleash the potential of every team."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:56",
+                                    "text": "With that, I'll pass over to the operator for Q&A."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:22",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:22",
+                                    "text": "Rob Oliver, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertoliver",
+                            "segments": [
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:24",
+                                    "text": "Mike, I appreciate the clarity and conviction in the letter."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:29",
+                                    "text": "Obviously, a ton of fear in the market right now on software."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:32",
+                                    "text": "So I thought I'd address it by asking you about some of the conversations you're having with your buyers right now."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:39",
+                                    "text": "Clearly, the numbers show, whether it be cloud NRR, $1 million deals, Rovo adoption that existing customers are expanding with you."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:50",
+                                    "text": "And in the letter, you called out some of those reasons, Cisco around data, Expedia around customer familiarity."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:57",
+                                    "text": "But can you talk about how those conversations have changed, if at all, recently with your customers?"
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:04",
+                                    "text": "And what's driving this motion towards Atlassian right now and if AI is at all changing those conversations?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcannonbrookes",
+                            "segments": [
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:15",
+                                    "text": "Thanks, Rob."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:15",
+                                    "text": "I appreciate the kind words in there."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:18",
+                                    "text": "The -- look, customer conversations have changed a lot over the last year."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:22",
+                                    "text": "There's no doubt about that, right?"
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:24",
+                                    "text": "And I would say all of those changes have been incredibly positive for us."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:28",
+                                    "text": "The customer conversations we're having are at a higher level than we've ever been having them before."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:09:35",
+                                    "text": "And those customers are looking for strategic partners to help them through AI."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:40",
+                                    "text": "They continue to appreciate our delivery of that AI value to them inside their processes and workflows."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:46",
+                                    "text": "They will call this out directly."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:48",
+                                    "text": "We get called out directly that AI capabilities are the reasons people are moving to the Teamwork Collection."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:53",
+                                    "text": "They're the reasons that people are upgrading to the cloud."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:56",
+                                    "text": "They're the reasons they see our R&D investments."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:59",
+                                    "text": "They use our chat capabilities, our agents in millions of workflows now per month."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:10:06",
+                                    "text": "They're able to deploy them, get them up and running and get value from them quicker."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:10:09",
+                                    "text": "We have so many customer quotes and examples where they see this, right?"
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:13",
+                                    "text": "We've long put software in our customers' hands for them to use and deliver on."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:17",
+                                    "text": "That, in return, makes those customer conversations about longer-term commitments, right?"
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:23",
+                                    "text": "As you pointed out, you see that in our numbers, right?"
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:26",
+                                    "text": "Our RPO at 44%, growing -- accelerating for the third quarter in a row is a really fantastic vote of confidence, I believe, from those customers, right?"
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:37",
+                                    "text": "Those are tens of thousands of seats signing multiyear deals, that are voting on not the platform for 2026 for them in AI, but the platform in '27, '28 and '29."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:49",
+                                    "text": "And those customers are seeing what we're doing, seeing our progress and voting with their feet."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:58",
+                                    "text": "There's a lot, obviously, of noise out there in the market, right?"
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:11:02",
+                                    "text": "As I said in my shareholder letter, there's no doubt about that."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:11:05",
+                                    "text": "But when I talk to customers, they believe that we're helping them through a lot of that noise."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:10",
+                                    "text": "We're delivering for their software teams, their business teams and their business process, and they're able to get efficiencies and improvements today."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:16",
+                                    "text": "And I would say they want all the same things they've wanted in the past."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:19",
+                                    "text": "Sometimes in these type of times when there's a lot of noise, right, we can forget the fundamentals, right?"
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:26",
+                                    "text": "Enterprise customers want a platform they can trust."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:30",
+                                    "text": "They need it to be compliant and secure and all the things they've always needed."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:33",
+                                    "text": "They want great ROI."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:34",
+                                    "text": "They want efficiency in their business."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:37",
+                                    "text": "AI enables us to do that better than we ever have before in our domain of helping their teams to collaborate and be better."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:11:45",
+                                    "text": "I think we're seeing it in all of our numbers across the Board."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:11:47",
+                                    "text": "So again, that's where you hear us feeling incredibly bullish, right, about what we're doing each quarter and seeing that real acceleration."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:11:59",
+                                    "text": "Keith Weiss, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sanjitsingh",
+                            "segments": [
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:04",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:04",
+                                    "text": "This is Sanjit Singh for Keith Weiss."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:06",
+                                    "text": "Congrats on the $1 billion quarter in Cloud and the progress with Teamwork Collection."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:12:11",
+                                    "text": "Really nice to see."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:12:13",
+                                    "text": "I want to follow up on Rob's question in terms of kind of the reality on the ground in terms of what the market is sort of asking and calling for versus what customers want and this is specifically around pricing."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:12:26",
+                                    "text": "And I'd love to hear your take on where does pricing go to and evolve over the next 1 to 3 years."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:12:35",
+                                    "text": "Market seems concerned on seat-based model, seat-based pricing."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:12:39",
+                                    "text": "Customers probably like seat-based pricing."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:12:41",
+                                    "text": "And so what -- where do you think this all shakes out in terms of where we're headed in terms of the pricing monetization story for Atlassian?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcannonbrookes",
+                            "segments": [
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:12:52",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:12:52",
+                                    "text": "Thanks, Sanjit."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:12:54",
+                                    "text": "Look, a totally valid and important question."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:12:59",
+                                    "text": "Let me start with the numbers that you can see it, and then I'll talk to our philosophy."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:13:02",
+                                    "text": "You can see in everything from the RPO to our NRR number, again, 120% ticking up for the third quarter and 120% plus, north of 120% and ticking up for the third quarter in a row."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:13:17",
+                                    "text": "The pricing we currently have is delivering, right, for the customers."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:13:21",
+                                    "text": "They are opting for more of what we are doing."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:13:25",
+                                    "text": "And price is not a huge part of any of these conversations that we're having with our customers."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:13:30",
+                                    "text": "It always is, they want to get good value."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:13:32",
+                                    "text": "They want to understand, but we're a very good value option."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:13:34",
+                                    "text": "We always have been and we continue to be so."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:13:38",
+                                    "text": "The conversations around consumption-based pricing and pricing models changing, again, our philosophy has always been to deliver the best value we can in the overall ROI sense to our customers."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:13:50",
+                                    "text": "It is our job, I believe, as an application vendor, not an infrastructure vendor, but an application vendor, a platform vendor to manage the costs of everything that we have in the envelope of what the customers pay."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:14:04",
+                                    "text": "We've done that in storage."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:14:05",
+                                    "text": "We've done that in network costs."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:14:06",
+                                    "text": "We're now doing it in AI costs."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:14:08",
+                                    "text": "And the customers' preferred method of payment is still an understandable, predictable pricing pattern, which tends to be a seat-based model in our category of software in terms of delivering collaboration tools for teams of people, how many people are collaborating is a best proxy at the moment for value, and I believe continues to be so."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:14:30",
+                                    "text": "You could worry about our AI costs."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:14:32",
+                                    "text": "Again, you can see in our gross margin improvements for, I think, probably the third or fourth quarter, don't quote me on that, continuing to improve our gross margin that we're able to deliver those 5 million Rovo seats and continue to improve gross margin."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:14:47",
+                                    "text": "That's a huge achievement on behalf of our engineering teams, but it shows that we can manage those AI costs inside for the vast majority of customers."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:14:55",
+                                    "text": "Now we do have consumption-based offerings, as you can see, everything from Forge to extra AI credits if you go over the limits to a Bitbucket pipelines, like there are consumption-based offerings."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:15:08",
+                                    "text": "So we are very clearly in a hybrid model of that, but we do try to make our pricing philosophy what is best for those customers, right?"
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:15:15",
+                                    "text": "They want to buy their applications, not on a consumption basis, but on a familiar predictable basis."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:15:22",
+                                    "text": "It goes into the total cost of ownership that they look at for that equation."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:15:26",
+                                    "text": "So we feel really good about where we're seeing it."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:15:29",
+                                    "text": "Lastly, you would see the 1 million seats we've passed in Teamwork Collection in under 9 months is a huge achievement on behalf of a lot of teams at Atlassian that has a predictable pricing pattern that is there."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:15:43",
+                                    "text": "That's gone from 0 to 1 million seats in under 9 months on this pricing pattern."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:15:47",
+                                    "text": "And those are customers who are upgrading."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:15:49",
+                                    "text": "Why?"
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:15:50",
+                                    "text": "Because of the pricing philosophy, but also because of what the Teamwork Collection gives them as an AI platform, and it gives them significantly more AI credits, right?"
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:15:57",
+                                    "text": "So when they look at that upgrade, AI is less is one of the reasons, but it's baked into the pricing plan that we have on Teamwork Collection."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:16:04",
+                                    "text": "And I think at 1 million seats, we'd argue it's working really well."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:16:07",
+                                    "text": "It's still early in that business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:16:14",
+                                    "text": "Gregg Moskowitz, Mizuho."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "greggmoskowitz",
+                            "segments": [
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:16:22",
+                                    "text": "Well, we are in a software twilight zone of sorts."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:16:25",
+                                    "text": "So when a company whose stock is down almost 40% in five weeks, no company-specific news just reports a strong quarter, raises guidance and makes a significant commitment to accelerate the buyback."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:16:37",
+                                    "text": "And yet the shares are right now indicated down a lower or an additional 10%."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:16:42",
+                                    "text": "So I really do sympathize with how frustrated you all must be."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:16:45",
+                                    "text": "Now as to my question, it's for you, Mike."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:16:48",
+                                    "text": "And what are your thoughts on the medium- to longer-term prospects of Anthropic Cowork as a competitive alternative to Jira."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:16:57",
+                                    "text": "Also, I think it's important to get your perspective on Cowork new plug-ins."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:17:00",
+                                    "text": "And so if we were to compare this to the most common Jira use cases, what could something like a Cowork plug-in automate for Jira, but also where would it fall short?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcannonbrookes",
+                            "segments": [
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:17:17",
+                                    "text": "Thanks, Gregg."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:17:18",
+                                    "text": "Again, I appreciate the sound the kind words."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:17:20",
+                                    "text": "You seem as frustrated as we are."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:17:22",
+                                    "text": "So that's great."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:17:25",
+                                    "text": "Look, firstly, I would say Anthropic is a great partner of Atlassian."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:17:28",
+                                    "text": "We use a lot of their models."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:17:30",
+                                    "text": "We use a lot of their coding tools and working tools."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:17:35",
+                                    "text": "We've just both become partners of Atlassian Williams Racing, which is wonderful."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:17:40",
+                                    "text": "We're both helping that team to get to the front of the grid with a combination of all of our software and tools."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:17:45",
+                                    "text": "And I think that's a great example, right?"
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:17:49",
+                                    "text": "There are going to be new tools that arrive with AI, and those new tools are going to deliver new capabilities."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:17:56",
+                                    "text": "We're seeing that every week, every month, and that is great for our customers."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:18:01",
+                                    "text": "Those tools continue to require data."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:18:03",
+                                    "text": "They continue to require places to exchange."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:18:06",
+                                    "text": "One of the greatest users of our MCP server, as an example, is a way to get to Atlassian's offering and the teamwork graph and the context we have in those other tools is through things like Cowork and use of Atlassian's MCP server."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:18:22",
+                                    "text": "That is really good for us, right?"
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:18:23",
+                                    "text": "Because it enables you to see how you can utilize and contribute back to the Teamwork Graph from lots of different tools used in lots of different contexts."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:18:33",
+                                    "text": "There is no doubt some of these tools are going to exist in different places with some overlaps."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:18:38",
+                                    "text": "There is significant value, I think, between our offerings and those offerings."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:18:43",
+                                    "text": "So we don't see that as being perhaps the challenge that others do out there."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:18:49",
+                                    "text": "There's a great partnership opportunity there, and we continue to explore that."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:18:53",
+                                    "text": "We continue to use their offerings really strongly internally."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:18:58",
+                                    "text": "There are always going to be a lot of differentiations out there."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:19:02",
+                                    "text": "Teamwork Graph is very differentiated."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:19:04",
+                                    "text": "The context we have across our applications and other applications is very useful for any of those agentic type tools."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:19:12",
+                                    "text": "At the same time, you're still going to need human beings in the process in lots of different places."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:19:16",
+                                    "text": "Approval workflows, business processes, they can be accelerated in lots of spots."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:19:20",
+                                    "text": "That's exactly what we see customers doing with Rovo agents and with all of the other agents that can now operate inside of Jira."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:19:28",
+                                    "text": "Those agents are accelerating business processes in lots of different ways."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:19:31",
+                                    "text": "They're not eliminating the human impact, right?"
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:19:34",
+                                    "text": "The human AI collaboration is incredibly important, and I think it continues to be so."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:19:41",
+                                    "text": "Lastly, I would just say that that's not new for us."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:19:44",
+                                    "text": "Our philosophy of integration goes to listening to customers."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:19:49",
+                                    "text": "The history of enterprise technology is about integrating with various different offerings, right?"
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:19:54",
+                                    "text": "We work with lots of different products to make sure that our data and our workflows are integrated with what the customers are using."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:20:01",
+                                    "text": "We'll continue to do that."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:20:03",
+                                    "text": "That is a very strong part of our philosophy, and I believe what customers really resonate with that we're integrated, we're deeply meshed in their processes and workflows, and we'll continue to help those workflows get more efficient."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:20:17",
+                                    "text": "Karl Keirstead, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "karlkeirstead",
+                            "segments": [
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:20:24",
+                                    "text": "Maybe I'll direct this one to Joe. I noticed in the shareholder letter, you talked about next year, just warning the street that the DC segment, obviously, on the back of a tough comp would be down meaningfully."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:20:37",
+                                    "text": "I guess the spirit of my question is if we go back to the medium-term guide that you offered 1.5 years or so ago, I think we would get to sort of an implied total revenue growth, if my math is right, of 19%, 20% next year."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:20:54",
+                                    "text": "If DC is meaningfully down, I guess I just wanted to test your confidence that the Cloud revenue can be up enough such that you still feel comfortable with hitting that previous guide through fiscal '27?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joebinz",
+                            "segments": [
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:21:07",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:21:10",
+                                    "text": "Thanks, Karl."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:21:11",
+                                    "text": "We do continue to have confidence in the long-term Cloud guide."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:21:17",
+                                    "text": "If you think about the short-term guidance, we've taken the same approach in Q3 and FY26 that we followed last year."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:21:24",
+                                    "text": "The growth drivers for the Cloud business going forward continue to be very consistent with what we shared at the last Investor Day."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:21:31",
+                                    "text": "We expect to tap into large market opportunities to drive healthy revenue growth through our strategies around enterprise AI and system of work."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:21:38",
+                                    "text": "All of that drives a great number of users, a higher ARPU and more opportunity for cross-sell and upsell to higher value additions."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:21:46",
+                                    "text": "And with AI, we believe we have a unique and differentiated position at this critical pivot point in the market with our Teamwork Graph around high-value mission-critical workloads, combined with our Cloud platform, and there's a lot of long-term opportunity in that space as well."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:22:00",
+                                    "text": "So overall, those are the big drivers, and we continue to expect to drive healthy revenue growth over the next two years in Cloud."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:22:17",
+                                    "text": "Alex Zukin, Wolfe Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexzukin",
+                            "segments": [
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:22:19",
+                                    "text": "I guess in the spirit of the first two questions."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:22:24",
+                                    "text": "Mike, it feels like you guys are continuing to see really solid growth and really solid progress on all the initiatives you've laid out."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:22:33",
+                                    "text": "But I guess my question would be, given the fact that you're probably already both benefiting from within Teamwork's Collection, a number of AI consumptative drivers, you're seeing Rovo and you're starting presumably to see your customers use Agentic interactions even from other systems to enhance the value that both Jira and Confluence provide to Teams."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:22:59",
+                                    "text": "At what point do you -- would you, at some point, expect to see monetization increase, improve and that greater value proposition to result in acceleration in stability of the Cloud numbers specifically?"
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:23:16",
+                                    "text": "And when do you think that will actually happen?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcannonbrookes",
+                            "segments": [
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:23:25",
+                                    "text": "Alex, I can definitely talk to that."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:23:27",
+                                    "text": "Look, I want to reiterate, firstly, what Joe just said in the last answer, we have our long-term guide."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:23:35",
+                                    "text": "We firmly believe in reiterating our confidence in that guide."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:23:40",
+                                    "text": "And hopefully, you can see in things like our RPO numbers and our NRR numbers, so our retention and our remaining performance obligations that there is a confidence in that long-term future that comes across."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:23:56",
+                                    "text": "And both of those RPO and NRR numbers are across both Cloud and DC competitive."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:24:03",
+                                    "text": "So that's important."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:24:07",
+                                    "text": "I think you're seeing it today."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:24:09",
+                                    "text": "So we run into this tricky bind."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:24:12",
+                                    "text": "You are seeing that acceleration today."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:24:15",
+                                    "text": "Our RPO number has ticked up for the third quarter in a row and is growing significantly faster than our Cloud revenue growth and the Cloud revenue growth also accelerated this quarter."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:24:29",
+                                    "text": "So I believe you're actually seeing that today, and it will flow through."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:24:33",
+                                    "text": "These customers are signing multiyear -- three year large-scale deals."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:24:38",
+                                    "text": "So in terms of at what point do we expect to see monetization, we're already seeing it and we'll continue to see it, right?"
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:24:46",
+                                    "text": "It's one of the number one reasons to move to the Cloud and to upgrade to our Cloud platform."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:24:52",
+                                    "text": "AI is one of the number one reasons to choose the Teamwork Collection as a higher offering, and that is a great economic equation for our customers and for us."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:25:03",
+                                    "text": "You're seeing more than 5 million AI now, as you pointed out, and millions of Agentic workflows now running every single month."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:25:11",
+                                    "text": "All of that is leading to our customers continue to expand their commitment to the Atlassian platform."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:25:17",
+                                    "text": "AI is a huge part of that platform."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:25:20",
+                                    "text": "Look, we should not mistake that."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:25:21",
+                                    "text": "It's one of our three big transformations."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:25:23",
+                                    "text": "We're heavily invested in delivering that AI to our customers."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:25:26",
+                                    "text": "That monetization is coming through in the Teamwork Collection numbers we're seeing in those long-term customer commitments."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:25:33",
+                                    "text": "They understand what we're building today."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:25:35",
+                                    "text": "They see the road map of what we're building tomorrow."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:25:38",
+                                    "text": "Customers have faith in our delivery."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:25:40",
+                                    "text": "Again, the things we announced at our conferences, we ship."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:25:43",
+                                    "text": "We ship those very, very quickly now, increasingly quickly after those conferences."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:25:48",
+                                    "text": "What that does is build this long-term customer trust."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:25:51",
+                                    "text": "We invest heavily in R&D, as you all know, and we build great AI solutions."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:25:57",
+                                    "text": "Our agents often in customers are the quickest thing they can get deployed with the highest value."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:26:03",
+                                    "text": "And so I think we're actually -- we're seeing that today."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:26:05",
+                                    "text": "It won't be a singular moment like a step change or a single thing."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:26:09",
+                                    "text": "We'll continue improvement, right, continued improvement every quarter, but we are seeing that today."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:26:17",
+                                    "text": "Ryan MacWilliams, Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacwilliams",
+                            "segments": [
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:26:26",
+                                    "text": "For Mike, as new models get released, we're hearing examples of developers switching between different models and different coding agents as they see better model improvements."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:26:38",
+                                    "text": "How do you view your position outside of the large AI labs working to Atlassian's advantage as customers can use Jira across their organization for the long term and then while still enabling their developers to use their favorite coding tool."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcannonbrookes",
+                            "segments": [
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:26:59",
+                                    "text": "Thanks, Ryan."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:26:59",
+                                    "text": "Look, there's a lot of answers to that question."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:27:03",
+                                    "text": "Firstly, we are big fans of model delivery."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:27:09",
+                                    "text": "Every time new models come out, we take those capabilities."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:27:13",
+                                    "text": "We've long said our strength is in adapting and delivering those models to our customers through the value."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:27:20",
+                                    "text": "Again, our customers don't use models, they use applications, right?"
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:27:25",
+                                    "text": "We don't sell chips, we sell apps."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:27:27",
+                                    "text": "And those apps have to deliver value and those models let us deliver better value."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:27:32",
+                                    "text": "We have a very good AI team, world-class in adopting new models, working out where they're stronger, where they're cheaper, where they're faster, where they deliver better quality results and getting those into our products really quickly."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:27:46",
+                                    "text": "That is our job to do."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:27:47",
+                                    "text": "The customers may not even notice that."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:27:50",
+                                    "text": "They probably don't."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:27:51",
+                                    "text": "They may notice that chat got a little better today than yesterday."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:27:54",
+                                    "text": "We continue to do that with continue to improve chat quality, agentic answer quality, et cetera."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:27:59",
+                                    "text": "And we are able to use all the models again."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:28:01",
+                                    "text": "We use models from multiple foundation labs within the customers' preferences and choices."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:28:08",
+                                    "text": "And our ability to do that, if we can pick the best model for the best purpose across multiple labs, that is a good thing."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:28:15",
+                                    "text": "And that's a good thing for our customers like fundamentally, right, in terms of their ability."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:28:20",
+                                    "text": "We take the same position when it comes to agents."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:28:23",
+                                    "text": "Again, we are shifting a whole set of capabilities for Jira directly that includes Jira Service Management, Jira Product Discovery and Jira itself to assign work to agents inside of any existing workflow or business process."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:28:38",
+                                    "text": "Now you can assign work to a Rovo agent out of the box, you can build your own agents, but you're also able to assign work to agents from all of the other big Agentic platforms."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:28:50",
+                                    "text": "And I think that's a real strength of ours because you can model your business process in Jira, you can model your workflow in Jira, and you can involve other agents from your agent platform of choice or as most enterprises will probably end up with multiple agent platforms, and we have an out-of-the-box offering that works for you for a simple quick cases."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:29:09",
+                                    "text": "This is a real strength for our customers because it means that they have one workflow and they can take the best of the best that makes sense."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:29:16",
+                                    "text": "Maybe they have one set of agents in finance and a different set in sales, fine."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:29:19",
+                                    "text": "We're able to help them across the Board, again, to our view of helping integrate with the tools they have."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:29:25",
+                                    "text": "Now lastly, you mentioned some of the software capabilities of those agents."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:29:34",
+                                    "text": "I just wanted to stress, as we've said for 20 years, we solve human problems."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:29:40",
+                                    "text": "We don't solve technology problems."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:29:42",
+                                    "text": "We've never solved technology problems."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:29:45",
+                                    "text": "And when we solve human problems, Jira is about the human reference to work."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:29:49",
+                                    "text": "It is a piece of work that is going through a workflow, a set of changes."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:29:54",
+                                    "text": "We use our own Rovo dev tool, sure."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:29:58",
+                                    "text": "We use old school coding where you just type the characters in, and we use many of the new AI code generation tools."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:30:05",
+                                    "text": "In our engineering team, which is very large and very world-class, we use all of these things."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:30:10",
+                                    "text": "We still use a lot of Jira."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:30:12",
+                                    "text": "Again, the statistics we're showing is that the more people use those tools, they create more issues."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:30:17",
+                                    "text": "They have more workflows."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:30:18",
+                                    "text": "They actually have more MAU in Jira, 5% more MAU at least, and they expand their seats at a faster rate because those are the most cutting-edge companies."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:30:26",
+                                    "text": "Those are growing the fastest, right?"
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:30:28",
+                                    "text": "And I think that shows that the world of collaboration and human challenge of teams getting together to decide what to do is still really important even among all of those technologies."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:30:40",
+                                    "text": "So I think we have a unique position to take all those models into our customers as they need the value from them."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:30:53",
+                                    "text": "Jason Celino, KeyBanc Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasoncelino",
+                            "segments": [
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:31:00",
+                                    "text": "Maybe switching topics a little bit, more of a simpleton kind of question, but curious to hear how migration activity is going, DC to cloud and if you're able to quantify how much that benefit was for the quarter?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joebinz",
+                            "segments": [
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:31:17",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:31:17",
+                                    "text": "Thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:31:19",
+                                    "text": "We saw very healthy cloud migrations in Q2."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:31:21",
+                                    "text": "It contributed a mid-to-high single-digit impact to Cloud revenue growth rates."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:31:26",
+                                    "text": "So given this, we continue to expect migrations to drive a mid-to-high single-digit contribution to cloud revenue growth for the full year."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:31:33",
+                                    "text": "So happy with the progress, and it continues to go very well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:31:43",
+                                    "text": "Ittai Kidron, Oppenheimer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ittaikidron",
+                            "segments": [
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:31:49",
+                                    "text": "Thanks, Joe, for resetting there on '27 data center."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:31:53",
+                                    "text": "I wanted to dig in into the seat expansion."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:31:58",
+                                    "text": "It clearly was an upside driver."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:32:00",
+                                    "text": "It came exceeded your expectations in the quarter."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:32:03",
+                                    "text": "But Joe, I was wondering if you could break down the seat expansion, if there's a way that internally you look at this in the context of new customer additions, expansion with existing customers, whether it's developers or other corporate functions."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:32:20",
+                                    "text": "I mean, every day, we're hearing about companies laying off more and more and more people, you're getting more and more seats."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:32:26",
+                                    "text": "I would love to get any insights as to the flavors."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:32:29",
+                                    "text": "Where is it that you're gaining seats?"
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:32:31",
+                                    "text": "Where are you still seeing kind of good momentum over there and your confidence level about your ability to sustain the seat growth?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joebinz",
+                            "segments": [
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:32:40",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:32:40",
+                                    "text": "Thanks for the question, Ittai."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:32:42",
+                                    "text": "In terms of where we see the expansion, I'd say it's broad-based."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:32:46",
+                                    "text": "It's across both tech and non-tech users."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:32:49",
+                                    "text": "We are making a lot of progress on what we call non-tech or business users, particularly with the TWC product."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:32:56",
+                                    "text": "Those seat expansion rates, both across the enterprise and SMB remain stable."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:33:01",
+                                    "text": "That's been the case for four to six quarters now."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:33:04",
+                                    "text": "So we feel really good about the continued progress on that."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:33:07",
+                                    "text": "And that's the way I would describe from a paid seat expansion perspective, sort of the color in terms of what we're seeing on that front."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcannonbrookes",
+                            "segments": [
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:33:19",
+                                    "text": "Ittai, if I can just chime in at sort of a nonfinancial and high level."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:33:26",
+                                    "text": "Look, we're very clear that the system of work is about a continued growth of Atlassian into the knowledge worker population, right?"
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:33:33",
+                                    "text": "When we talk about unleashing the potential of every team, our mission for over two decades, I would stress the every team part."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:33:40",
+                                    "text": "We've got the software collection, which does very, very well."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:33:44",
+                                    "text": "The DX and a lot of other things encompass and a bit like a pipeline, like there's a lot of great areas of that software collection."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:33:51",
+                                    "text": "We've also got the Service Collection."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:33:52",
+                                    "text": "So we're seeing great growth in Service Collection across HR teams, Finance teams, other areas outside of its traditional market in IT and Operations teams, but that's certainly an area of growth for us."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:34:04",
+                                    "text": "So there's HR and Finance teams, we're seeing a lot in the Service Collection, for example, and you've seen us ship a lot of features."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:34:08",
+                                    "text": "We also launched Customer Service this quarter as an application within that to go after a new set of teams we haven't been able to get to as well, you would say."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:34:19",
+                                    "text": "In the Core Teamwork Collection, look, as we said in our letter, we were seeing double-digit seat expansion, more than double-digit seat expansion compared to people who buy the stand-alone applications."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:34:32",
+                                    "text": "And that's baked into the Teamwork Collection packaging, but it's also because of the AI offering and how it works, right, in terms of getting -- you get -- you equate your Loom Confluence and Jira seats along with your additions, which often gains expansion."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:34:48",
+                                    "text": "But given the nature of our applications and our continued growth in business teams across an Enterprise sales, Marketing, HR, Finance, et cetera, what that licensing structure allows those teams to do is to collaborate more."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:35:03",
+                                    "text": "And collaboration is a very sticky and kind of viral activity."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:35:06",
+                                    "text": "So that's where you're seeing that expansion coming through in our MAU and in our AI MAU and also ultimately ending up in our NRR and RPO numbers in terms of long-term commitments from customers that, that is where they're seeing expansion across business teams of all struts."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:35:29",
+                                    "text": "Koji Ikeda, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kojiikeda",
+                            "segments": [
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:35:38",
+                                    "text": "I wanted to follow up on the point about customers that are using AI cogen tools are increasing Jira uses by 5%, 5% on the tasks on the MAU and expanding faster."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:35:54",
+                                    "text": "And so what I'm trying to get at is understanding how this squares with the productivity gains that we're hearing from the cogen tools, like 30% more developer efficiency driven by cogen, does that equate to 5% more Jira usage?"
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:36:10",
+                                    "text": "Maybe I have that completely wrong, but what I'm trying to understand is how one helps catalyze use of the other and how we can maybe use that plus 5% increase of Atlassian usage when Gen AI is being used as a good read for other parts of the Atlassian growth opportunity?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcannonbrookes",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:36:32",
+                                    "text": "Koji, great question."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:36:34",
+                                    "text": "I'll get into some specifics here."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:36:37",
+                                    "text": "Firstly, that's obviously within sort of the Software Team and Software Collection."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:36:41",
+                                    "text": "So the first thing I would say is to Ittai's question previously, that is a subset of our user base, right, in terms of software teams."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:36:49",
+                                    "text": "And those are generally broad technology teams as well, right?"
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:36:52",
+                                    "text": "So not just developers, but security folk and network analysts and operations teams and product managers and designers."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:36:59",
+                                    "text": "There's a lot of different roles involved in Software team well beyond just the coding itself."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:37:04",
+                                    "text": "But it is a subset of our total audience."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:37:07",
+                                    "text": "And again, Service Collection had an amazing quarter in a totally non-software sense."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:37:14",
+                                    "text": "I think what we're saying there is it's 5% higher or at least 5% higher than non-AI code generation-based companies."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:37:26",
+                                    "text": "It doesn't mean it's a 5% expansion rate."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:37:29",
+                                    "text": "It means they're expanding 5% higher than the rate of expansion of the other groups."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:37:33",
+                                    "text": "So that's where you see that it's not necessarily a 5% total expand rate."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:37:38",
+                                    "text": "You can see in our NRR and other stats, it's higher than that, right."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:37:44",
+                                    "text": "Secondly, there's a lot of reasons for that, I believe."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:37:47",
+                                    "text": "Firstly, these are the cutting-edge companies."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:37:50",
+                                    "text": "These are the companies that are pushing the boundaries the most."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:37:53",
+                                    "text": "They tend to be growth-oriented companies."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:37:55",
+                                    "text": "So they tend to be companies that are growing, which is great."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:37:58",
+                                    "text": "But guess who those largest companies are going to be in the future is those ones that are pushing the boundaries and driving forward in a generalized economic sense."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:38:06",
+                                    "text": "So that's really good."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:38:07",
+                                    "text": "Those are the leading companies for us."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:38:09",
+                                    "text": "Secondly, yes, they're getting more efficiency."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:38:12",
+                                    "text": "If you look at the actual delivery efficiency, coding speed is, again, 20% to 30% of the developer's job."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:38:19",
+                                    "text": "And so you may be getting 10%, 15%, 20% improvement in the overall productivity of your organization if you have 1,000 people in R&D, something like that."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:38:28",
+                                    "text": "But that innovation moving quicker, it doesn't mean you're finishing your road map."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:38:34",
+                                    "text": "You're coming up with more things to do."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:38:35",
+                                    "text": "So you're adding more tasks."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:38:37",
+                                    "text": "You're also creating a lot more technology, a lot more software and services, which makes your architecture more complicated."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:38:44",
+                                    "text": "It gives you more things to manage with something like Compass in terms of the different software code bases and models and pipelines and all the different data structures that you have to deliver your technology products and services as an organization as a customer of ours."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:39:01",
+                                    "text": "And lastly, you create more complexity, right, the security and compliance of a bank, the governance functions that have to happen, the structuring and the downtime, the operating of that software."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:39:14",
+                                    "text": "All of these things create Jira issues at large volumes, right?"
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:39:17",
+                                    "text": "So if you create more software, you're going to have more management, more overhead, more collaboration."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:39:23",
+                                    "text": "Some version of that is what we believe is happening underneath, right?"
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:39:27",
+                                    "text": "You have more collaboration to do because you end up with more technology, and that's a good thing."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:39:31",
+                                    "text": "More software in the world is a good thing for Atlassian."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:39:34",
+                                    "text": "I think we've said that for a couple of years now."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:39:39",
+                                    "text": "That is our belief that AI is unlocking sort of human creativity at the highest level, right?"
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:39:44",
+                                    "text": "It's allowing them to create more."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:39:46",
+                                    "text": "That means those humans have to interact and collaborate more and those created objects need to be managed, operated, maintained and that's generalized a good thing for Atlassian across software and non-software teams."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:40:06",
+                                    "text": "Keith Bachman, BMO."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "keithbachman",
+                            "segments": [
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:40:11",
+                                    "text": "Mike, I wanted to direct this to you, if I could."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:40:15",
+                                    "text": "And I wanted to get your perspective and update on JSM specifically, and I'll break that into a few parts."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:40:22",
+                                    "text": "If any kind of metrics you could give us on growth and what the trajectory is, there's a lot of consternation about workflow, broadly speaking."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:40:32",
+                                    "text": "Moskowitz mentioned your stock going down, it's not the only one."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:40:35",
+                                    "text": "ServiceNow goes down almost every day, given concerns around the underlying fundamentals of JSM."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:40:44",
+                                    "text": "The second part is just anything on the competitive dynamics."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:40:48",
+                                    "text": "And then the third is really, I wanted to focus on seats for a second within the context of JSM."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:40:54",
+                                    "text": "And is there any update you can give us on like-for-like?"
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:41:00",
+                                    "text": "What I mean by that is you have a JSM workload, a customer has, is that -- is there seat degradation within the confines of a given workload?"
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:41:10",
+                                    "text": "I understand you're still grabbing customers, so seats are probably going."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:41:13",
+                                    "text": "But really on a like-for-like basis, just want to understand some context on seats."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcannonbrookes",
+                            "segments": [
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:41:22",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:41:22",
+                                    "text": "Thanks, Keith."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:41:24",
+                                    "text": "Great question."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:41:24",
+                                    "text": "Love questions about Service Collection doing fantastically."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:41:29",
+                                    "text": "Look, we gave some stats in our shareholder letter, right?"
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:41:33",
+                                    "text": "We passed 65,000 customers, which is a big milestone, 50% of the Fortune 500 as a business in and out itself and the enterprise side of that world growing over 60% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:41:44",
+                                    "text": "So hopefully, from those sort of high-level statistics, Service collection is doing very, very well."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:41:50",
+                                    "text": "It is definitely our fastest-growing product at significant scale."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:41:55",
+                                    "text": "And that's a really important milestone for that business."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:41:59",
+                                    "text": "As I said earlier, yes, that growth is happening on a like-for-like customer base like your sort of same-store sale analogy, I get what you're asking there."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:42:06",
+                                    "text": "We're certainly seeing efficiencies coming in some of those customers."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:42:12",
+                                    "text": "At the same time, as a challenger brand, we are seeing great growth in HR."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:42:19",
+                                    "text": "We shipped to 12 months ago, a whole series of HR service management blueprints and other areas."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:42:25",
+                                    "text": "We're growing really well in that sort of part of helping operate a business."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:42:30",
+                                    "text": "Same in finance, same in other areas of operations, often like workplace management, these types of things."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:42:38",
+                                    "text": "Service collection is doing very, very well in."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:42:42",
+                                    "text": "And we feel very confident that we have a lot more growth to go get there."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:42:47",
+                                    "text": "Secondly, on the asset management side, you've seen us take assets out of the service collection and put them into the core platform."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:42:54",
+                                    "text": "That continues to be a big growth driver for us as we have a far more modern CMDB-like system as a graph compared to a lot of the legacy competitors."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:43:05",
+                                    "text": "And as we connect the assets graph that you have of physical objects often to the Teamwork Graph, we're seeing our agents and our AI capabilities get significantly more powerful, and we're seeing great growth there."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:43:18",
+                                    "text": "As such, in the last 6 months, more than 40% of the Agentic workflows that have been built are actually in Service Collection customers and Service Workflows."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:43:26",
+                                    "text": "It's a very natural area to deploy agents -- AI agents into your service workflows to help improve the human agentic experience or the human agent experience of delivering value to the customer or the customer just getting the value directly themselves."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:43:42",
+                                    "text": "So that is going very, very well."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:43:46",
+                                    "text": "More than two-third of our service collection customers are using it for non-IT use cases at the moment, which is a great sign that, that is happening."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:43:55",
+                                    "text": "Two other things maybe, one, you see we're a leader in our enterprise service management wave."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:44:03",
+                                    "text": "The analyst community continues to recognize us as a leader and a visionary, but also a significant challenger and growth brand."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:44:12",
+                                    "text": "And we continue to see a lot of migration from legacy service management platforms on to service collection for much higher ROI, much better cost equation with a much more modern stack and user experience, and that's really great for us."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:44:28",
+                                    "text": "Lastly, and it shouldn't be last, it's definitely not the most minor."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:44:32",
+                                    "text": "We only GA our customer service management app inside the last quarter."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:44:38",
+                                    "text": "So that's delivering great efficiency results for us in running parts of our customer service, as we've said, and very early in that journey, but really excited about how that can continue to grow the Service Collection as it continues to power a large part of the license growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:45:00",
+                                    "text": "Raimo Lenschow, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raimolenschow",
+                            "segments": [
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:45:02",
+                                    "text": "I have a question on the DC price increases and the gap we have to Jira Cloud now."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:45:12",
+                                    "text": "Like how do you think about that in terms of as a server incentive to move?"
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:45:18",
+                                    "text": "Do you think there's further action that can help you there to kind of accelerate that journey?"
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:45:24",
+                                    "text": "And then I had one quick follow-up."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joebinz",
+                            "segments": [
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:45:29",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:45:29",
+                                    "text": "Thanks, Raimo."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:45:30",
+                                    "text": "From a pricing perspective, on the Cloud, we invest quite a bit in R&D, and we're consistently delivering a lot of innovation and value to our customers."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:45:39",
+                                    "text": "And that fundamentally allows us the opportunity to increase prices over time commensurate with that value delivery."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:45:45",
+                                    "text": "We may do that through pricing or packaging of premium SKUs or through list prices."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:45:50",
+                                    "text": "In either case, our prices today remain significantly below many of our software peers and competitors across our portfolio."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:45:57",
+                                    "text": "And because of that and the pace of innovation and value delivery on mission-critical workflows, we still feel we have plenty of headroom for further pricing."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:46:04",
+                                    "text": "In terms of data center, we will ensure that any price changes on data center going forward fit into the deliberate and planful approach we're taking in providing the right incentives at the right time to help customers upgrade to the cloud."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:46:15",
+                                    "text": "Overall, however, we believe we remain competitively priced just relative to the value we deliver and competitive alternatives in that space as well."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:46:22",
+                                    "text": "So that's how we think about the pricing perspectives in terms of the interplay between Cloud and Data Center."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raimolenschow",
+                            "segments": [
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:46:30",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:46:30",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:46:31",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:46:31",
+                                    "text": "And then I had one question."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:46:33",
+                                    "text": "I might have missed it, but did you talk to the 20% revenue growth CAGR?"
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:46:38",
+                                    "text": "Or did you -- could you clarify that?"
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:46:40",
+                                    "text": "Because I had a couple of questions from the other audience, if you kind of reiterated it or not?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joebinz",
+                            "segments": [
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:46:46",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:46:46",
+                                    "text": "Sure, Raimo."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:46:47",
+                                    "text": "There's no change to our midterm outlook calling for 20% plus compounded annual revenue growth through FY27."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:46:53",
+                                    "text": "I'd say the same thing for our 25% plus non-GAAP operating margin commitment in FY27."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:46:59",
+                                    "text": "We remain confident in our ability to deliver healthy and accelerating Cloud revenue growth as we expand operating margin over time."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:47:06",
+                                    "text": "And I'd also highlight that with respect to our short-term guidance for FY26, we do continue to take a conservative and risk-adjusted approach."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:47:13",
+                                    "text": "So that's the way to think about that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:47:19",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:47:20",
+                                    "text": "That's all the questions we have time for today."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:47:23",
+                                    "text": "I will now turn the call over to Mike for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcannonbrookes",
+                            "segments": [
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:47:30",
+                                    "text": "Thank you, everyone, for joining our call today."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:47:32",
+                                    "text": "Thanks to all of the Atlassian teams for delivering a truly fantastic quarter."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:47:38",
+                                    "text": "And as always, we appreciate all your thoughtful questions and continued support from the investor and shareholder community."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:47:44",
+                                    "text": "Have a kickass weekend, everybody."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

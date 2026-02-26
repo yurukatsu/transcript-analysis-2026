@@ -1,0 +1,54 @@
+{
+    "company": "Verisk Analytics Inc",
+    "date": "2026-02-18 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Lee Shavel",
+            "quote": "I will also offer recent perspective on our industry engagement... developments around the uses of advanced technologies, including the evolution of AI.",
+            "interpretation": "Management explicitly sets AI as a planned topic and ties it to strategy/client discussions (clear, prominent mention)."
+        },
+        {
+            "speaker": "Lee Shavel",
+            "quote": "I have been part of many C-suite conversations... to discuss their AI strategies and how they'd like to work with Verisk...",
+            "interpretation": "Frames AI as a major client-facing strategic area and implies market demand (opportunity-oriented)."
+        },
+        {
+            "speaker": "Lee Shavel",
+            "quote": "we currently have more than 35 AI-powered projects and solutions for both internal and external purposes in use today, and we have plans to introduce many more throughout 2026.",
+            "interpretation": "Shows broad, structured deployment and pipeline\u2014AI is an active, scaled initiative (high seriousness)."
+        },
+        {
+            "speaker": "Lee Shavel",
+            "quote": "XactAI applies generative AI to the production of initial estimates... they are training thousands of their employees on the technology.",
+            "interpretation": "Generative AI is being productized and adopted; training indicates workflow change, but not framed as job loss."
+        },
+        {
+            "speaker": "Lee Shavel",
+            "quote": "This reduces the burden of on-site professionals as they are spending less time gathering and waiting for information and more time with the affected insured client... improve efficiency and help reduce resolution times",
+            "interpretation": "Explicit productivity/efficiency framing; mild workforce implications (task shifting) but no explicit headcount reduction or job displacement."
+        },
+        {
+            "speaker": "Lee Shavel",
+            "quote": "we are also implementing AI in a variety of contexts that improves the productivity of the functions, whether it's on the coding side or whether it's on the data ingestion or data normalization function",
+            "interpretation": "Internal productivity benefits are cited; again no direct linkage to layoffs or workforce cuts."
+        },
+        {
+            "speaker": "Lee Shavel",
+            "quote": "simply the function of AI-driven or vibe coding isn't -- doesn't, in our view, represent a threat to the fundamental data differentiation and connectivity differentiation that we provide.",
+            "interpretation": "Management explicitly downplays AI as a competitive/business-model threat (threat level kept low)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

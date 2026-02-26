@@ -1,0 +1,71 @@
+{
+    "EventId": 16648884,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 CS Disco Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T17:44:58.777000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "CS Disco Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LAW.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883004030 ",
+        "Password": "8394292",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A2FC123D-234B-4323-9DE9-EAF3C884F88C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "630A4557-92F6-4DCA-AF48-5A453204EA0E"
+    },
+    "Transcript": {
+        "TranscriptId": "5F9A03FB-7D5C-4C9F-B787-432DA47D3364",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

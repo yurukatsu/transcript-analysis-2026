@@ -1,0 +1,71 @@
+{
+    "EventId": 16652669,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Prospect Capital Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T18:49:07.293000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Prospect Capital Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PSEC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883387333",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "13892190-10B5-4349-9D18-6EF594508911"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "97056DB5-D6EA-4898-8BB5-2964F42C9721"
+    },
+    "Transcript": {
+        "TranscriptId": "CC2AE847-7330-4443-AAAC-1F5FF47E7C10",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

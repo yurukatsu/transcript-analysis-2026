@@ -1,0 +1,29 @@
+{
+    "company": "Prospect Capital Corp",
+    "date": "2026-02-10 14:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "John Barry (organizer)",
+            "quote": "So I really don't know what's happening or going to happen with AI software and I don't think anybody else does.",
+            "interpretation": "AI is mentioned only in passing, framed as uncertainty about the AI/software sector rather than as a threat to jobs, workforce structure, or Prospect\u2019s business model."
+        },
+        {
+            "speaker": "M. Grier Eliasek (organizer)",
+            "quote": "I don't think we're in a position to prognosticate on what's going to happen with AI impacting those software companies.",
+            "interpretation": "Management explicitly declines to assess AI\u2019s impact; no linkage is made to workforce displacement, restructuring, or business-model threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

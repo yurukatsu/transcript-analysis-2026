@@ -1,0 +1,64 @@
+{
+    "EventId": 16639158,
+    "EventType": "ConferencePresentations",
+    "Name": "Morgan Stanley at UBS Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T04:40:17.013000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "DF236417-372F-4BD1-821F-EA7EDD56ED06",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Morgan Stanley",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8EF79C73-9D1C-41C2-82EE-ECC085FA611E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E80F7222-B190-4AE3-B74C-17BF4F89D3FB"
+    },
+    "Transcript": {
+        "TranscriptId": "3359A3B1-9CD2-45C9-ACD3-D8E94DB5FDB1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

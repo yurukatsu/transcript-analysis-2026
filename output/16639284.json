@@ -1,0 +1,34 @@
+{
+    "company": "PJT Partners Inc",
+    "date": "2026-02-03 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Paul Taubman (organizer)",
+            "quote": "Geopolitical risks as well as debate surrounding the pace of AI development and capital deployment, and the economic returns associated with this investment continue to loom large.",
+            "interpretation": "AI is mentioned as a macro debate/risk factor affecting markets and capital allocation, but not framed as a direct threat to PJT\u2019s jobs/workforce or business model."
+        },
+        {
+            "speaker": "Paul Taubman (organizer)",
+            "quote": "Software is an area where there will be elevated focus just given events and pressures coming from AI. We've talked consistently about the fact that AI is going to be a disruptor.",
+            "interpretation": "AI is characterized as an industry disruptor (notably for software clients), implying potential business-model pressure in sectors PJT advises, but no explicit linkage to PJT headcount reduction, role replacement, or internal restructuring."
+        },
+        {
+            "speaker": "Paul Taubman (organizer)",
+            "quote": "we're dealing with some very large debates about the capital being deployed to AI and the pace of that capital deployment, what the returns are, the implications for industries and changing market winners and resultant market losers.",
+            "interpretation": "Frames AI as a driver of industry winners/losers (external disruption). Still does not indicate AI-driven workforce changes at PJT or a threatened advisory business model."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

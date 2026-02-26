@@ -1,0 +1,44 @@
+{
+    "company": "Oaktree Specialty Lending Corp",
+    "date": "2026-02-04 16:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Threat",
+    "key_evidence": [
+        {
+            "speaker": "Armen Panossian (organizer)",
+            "quote": "One area we are monitoring closely is the impact of AI on private credit and the broader economy.",
+            "interpretation": "Management explicitly flags AI as a monitored risk factor with potential macro/credit implications."
+        },
+        {
+            "speaker": "Armen Panossian (organizer)",
+            "quote": "we are mindful that current levels of AI-related spending are a meaningful driver of broader economic growth and that disappointment in realized returns or adoption time line could result in a pullback in the AI investment.",
+            "interpretation": "Frames AI as a potential source of volatility: a pullback in AI investment could negatively impact growth and, indirectly, credit conditions."
+        },
+        {
+            "speaker": "Armen Panossian (organizer)",
+            "quote": "the concern around the long run calls into question the refinanceability of these loans when they mature.",
+            "interpretation": "AI-driven disruption is positioned as a medium/long-term credit risk for software borrowers, affecting refinancing outcomes."
+        },
+        {
+            "speaker": "Armen Panossian (organizer)",
+            "quote": "if the business appears to be at risk of an AI... you could see a pretty rapid degradation of performance... and therefore... the recoveries could be quite problematic.",
+            "interpretation": "Explicitly connects AI competition to potential rapid deterioration and worse credit recoveries (business-model risk)."
+        },
+        {
+            "speaker": "Raghav Khanna (organizer)",
+            "quote": "[AI] has raised the quality bar for software investments. And as a result, we have added incremental criteria to our underwriting for both new investments and existing portfolio companies.",
+            "interpretation": "Shows an operational response (tightened underwriting framework) to perceived AI-driven risk in software credit."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

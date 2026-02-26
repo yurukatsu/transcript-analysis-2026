@@ -1,0 +1,39 @@
+{
+    "company": "SPS Commerce Inc",
+    "date": "2026-02-12 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Chadwick Collins (organizer)",
+            "quote": "We recently introduced our new agentic capabilities embedded into the SPS supply chain network, called MAX. Offering new AI functionality, MAX draws on hundreds of thousands of trading connections... to help our customers unlock greater value from AI.",
+            "interpretation": "Management frames generative/agentic AI as a product capability and competitive enhancement, not as a threat to jobs or the business model."
+        },
+        {
+            "speaker": "Chadwick Collins (organizer)",
+            "quote": "I absolutely believe this will be a competitive differentiator that will help us on the competitive side of the business and also help us with retention.",
+            "interpretation": "Positions AI as a differentiator for competition and retention (opportunity framing), without indicating job displacement or workforce restructuring."
+        },
+        {
+            "speaker": "Chadwick Collins (organizer)",
+            "quote": "we did a live demo... utilized, in this case, it was Claude... showing how that Claude was able to connect data out of the SPS network and this particular ERP provider's data... and... we'll be able to monetize over time those types of agent-to-agent communications.",
+            "interpretation": "Explicit discussion of LLM-enabled workflows and monetization plans indicates a structured product strategy around generative AI, not job-threat language."
+        },
+        {
+            "speaker": "Chadwick Collins (organizer)",
+            "quote": "we are doing a major technology replatforming to our Analytics product... to fit... on some more modern technologies in our customers' AI use cases a lot more effectively.",
+            "interpretation": "Shows meaningful investment/roadmap to support customers\u2019 AI use cases (seriousness), still not tied to workforce reduction."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

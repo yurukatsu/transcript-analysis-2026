@@ -1,0 +1,71 @@
+{
+    "EventId": 16619986,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 AllianceBernstein Holding LP Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T17:52:20.613000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "AllianceBernstein Holding LP",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8884403310 ",
+        "Password": "6072615",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "01086A89-D7DB-4676-98A9-2B8E8B2F4790"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "33E808BD-515D-4405-B166-907B64B060AA"
+    },
+    "Transcript": {
+        "TranscriptId": "C6185A79-E72E-449D-9A60-758DAE18BABD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

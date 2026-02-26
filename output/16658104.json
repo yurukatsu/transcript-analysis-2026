@@ -1,0 +1,44 @@
+{
+    "company": "Omnicom Group Inc",
+    "date": "2026-02-18 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 3,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "John Wren (organizer)",
+            "quote": "The key areas for these synergies are as follows: $1 billion from reductions in labor costs through the elimination of duplicative corporate network and operational functions... optimizing utilization by shifting to more unified resourcing model, including accelerating outsourcing and offshoring. Additionally, across every area of our business, we are evaluating and deploying automation and AI to improve how we service our clients and run our operations.",
+            "interpretation": "Links AI/automation to operational efficiency in the context of a large labor-cost synergy program (though much of the labor reduction is framed as post-merger duplication, not AI-driven displacement)."
+        },
+        {
+            "speaker": "Philip Angelastro (organizer)",
+            "quote": "AI is not necessarily the primary driver of how we looked at this.",
+            "interpretation": "Management explicitly downplays AI as the main driver of labor synergies, reducing the perceived AI threat intensity."
+        },
+        {
+            "speaker": "John Wren (organizer)",
+            "quote": "There are other categories where we believe there are technologies... which will allow us to eliminate certain positions that are done kind of manually today, but can be done in an automated fashion with generative AI.",
+            "interpretation": "Explicit statement that generative AI can eliminate certain roles/positions\u2014clear workforce impact signal."
+        },
+        {
+            "speaker": "Paolo Yuvienco (organizer)",
+            "quote": "It's not necessarily about how do we reduce the number of people around this. It's really about increasing the impact and output that we're driving for our clients.",
+            "interpretation": "Frames generative AI primarily as a capability and output enhancer rather than a jobs threat."
+        },
+        {
+            "speaker": "John Wren (organizer)",
+            "quote": "We're not looking it as a threat to our jobs, but embracing it as how we're going to be able to create a better product.",
+            "interpretation": "Directly characterizes AI as not a jobs threat; positions it as an opportunity/product improvement lever."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

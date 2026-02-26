@@ -1,0 +1,64 @@
+{
+    "EventId": 16638744,
+    "EventType": "ConferencePresentations",
+    "Name": "Blue Owl Capital Inc at Bank of America Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T20:53:08.503000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T15:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T15:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "EB17611D-D8B9-4DBC-B60A-9969877E1647",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Blue Owl Capital Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OWL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T17:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "83017639-9BAC-486D-B551-CF5CCA630313"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T17:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D6F8B914-C9FD-4B7B-BF20-C42D8754ED4E"
+    },
+    "Transcript": {
+        "TranscriptId": "D0385125-7A7A-44BC-A433-8FE28730447F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

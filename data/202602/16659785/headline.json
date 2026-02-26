@@ -1,0 +1,60 @@
+{
+    "EventId": 16659785,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 C3.ai Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-26T01:46:22.613000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "C3.ai Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-26T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3133259E-39E6-469D-826E-4F50BE2218D3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-26T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "14DEDF7A-069E-4423-9825-39CE0CDEF086"
+    },
+    "Transcript": {
+        "TranscriptId": "1110D533-C8AC-46DB-BE67-1E32115E3DE5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

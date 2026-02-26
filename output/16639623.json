@@ -1,0 +1,44 @@
+{
+    "company": "Moody's Corp",
+    "date": "2026-02-18 14:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Robert Fauber (organizer)",
+            "quote": "\"we closed the year with strong momentum in AI-related sales, ranging from specialized workflow agents to AI-ready data sets\"",
+            "interpretation": "Frames GenAI primarily as a growth and product commercialization opportunity (customer-facing AI offerings)."
+        },
+        {
+            "speaker": "Robert Fauber (organizer)",
+            "quote": "\"AI-enabled workflows such as automated credit memos and early warning systems are delivering some material efficiency gains\"",
+            "interpretation": "Highlights productivity/efficiency impacts for customers; implies workflow automation but does not explicitly frame it as a Moody\u2019s job threat."
+        },
+        {
+            "speaker": "Robert Fauber (organizer)",
+            "quote": "\"[A Tier 1 US bank]... can generate roughly 35% to 40% of each memo and saves analyst hundreds and hundreds and thousands of hours of time\"",
+            "interpretation": "Strong external workforce-efficiency signal (white-collar task automation) tied to Moody\u2019s AI solutions; still described as customer benefit rather than internal job cuts."
+        },
+        {
+            "speaker": "Noemie Heuland (organizer)",
+            "quote": "\"we're making structural changes to how roles are set up in our core processes... building out a single standard GenAI-led product development life cycle process... [and] embedding advanced analytics and GenAI into other core workflows... to scale impact... without proportional increases in headcount\"",
+            "interpretation": "Clear internal operating-model change using GenAI to increase productivity and avoid commensurate headcount growth (workforce-structure implication, but not layoffs)."
+        },
+        {
+            "speaker": "Robert Fauber (organizer)",
+            "quote": "\"if there is a substantial labor replacement... a combination of the model providers and the data providers... [will] capture... that upside\"",
+            "interpretation": "Acknowledges potential broader labor displacement from AI and positions Moody\u2019s to monetize it; suggests awareness of workforce disruption as a market dynamic, not as a direct threat to Moody\u2019s own jobs."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

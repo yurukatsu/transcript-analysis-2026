@@ -1,0 +1,34 @@
+{
+    "company": "Clear Secure Inc",
+    "date": "2026-02-25 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Caryn Seidman Becker (organizer)",
+            "quote": "We are delivering total identity integrity in a world of Deepfakes and AI-driven fraud...",
+            "interpretation": "Frames AI (deepfakes/AI-driven fraud) as an external risk vector that increases demand for CLEAR\u2019s identity solutions, not as a threat to jobs or CLEAR\u2019s business model."
+        },
+        {
+            "speaker": "Caryn Seidman Becker (organizer)",
+            "quote": "...the opportunities that AI is presenting for CLEAR, both to drive our own productivity but certainly to drive our CLEAR1 business.",
+            "interpretation": "Explicitly positions AI primarily as an opportunity (productivity and enterprise growth driver), with only general productivity language and no explicit headcount displacement."
+        },
+        {
+            "speaker": "Caryn Seidman Becker (organizer)",
+            "quote": "...the operating leverage and the flow-through that you see because of the automation when you can enroll on your phone with your passport...",
+            "interpretation": "Mentions automation tied to operating leverage/productivity; does not explicitly connect automation/AI to workforce reductions."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "Medium"
+}

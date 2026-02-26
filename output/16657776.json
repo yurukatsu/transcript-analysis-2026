@@ -1,0 +1,39 @@
+{
+    "company": "LiveOne Inc",
+    "date": "2026-02-12 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 4,
+        "management_seriousness": 3
+    },
+    "overall_label": "Threat",
+    "key_evidence": [
+        {
+            "speaker": "Robert Ellin (organizer)",
+            "quote": "Operating expenses reduced by over 52% year over year. Our organization was streamlined with the help of AI from 350 people to 88 team members.",
+            "interpretation": "Directly links AI to a dramatic headcount reduction and structural restructuring\u2014clear job/workforce impact attributed to AI."
+        },
+        {
+            "speaker": "Robert Ellin (organizer)",
+            "quote": "again, showcasing those cost savings and the use of AI to materially change the staffing of this company",
+            "interpretation": "Explicitly frames AI as enabling staffing changes and cost savings, reinforcing workforce displacement/reshaping."
+        },
+        {
+            "speaker": "Robert Ellin (organizer)",
+            "quote": "AI is not a feature. It's an infrastructure.",
+            "interpretation": "Positions AI as foundational/strategic, suggesting management views AI as materially changing how the business operates (business model implications)."
+        },
+        {
+            "speaker": "Robert Ellin (organizer)",
+            "quote": "This leader will also assume day-to-day operational roles, allowing me to dedicate 100% of my time to... accelerating, most important, our AI initiatives",
+            "interpretation": "Shows a structured management response\u2014reallocating leadership time and reshaping roles to prioritize AI initiatives."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

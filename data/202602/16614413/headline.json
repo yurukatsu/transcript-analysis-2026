@@ -1,0 +1,75 @@
+{
+    "EventId": 16614413,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 VeriSign, Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T02:55:55.233000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C79C3E26-3966-4B01-A8D1-C15EAC3480BF",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "VeriSign, Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VRSN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-6467699200",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E83C2AFC-524D-409F-B47F-2C9C395921A1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C8659CB4-7A7B-43A7-8D2A-3ADEC20D32D1"
+    },
+    "Transcript": {
+        "TranscriptId": "8B2AA437-8861-4664-B301-38C2E9AFA277",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

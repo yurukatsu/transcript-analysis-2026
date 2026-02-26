@@ -1,0 +1,64 @@
+{
+    "EventId": 16610770,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Spotify Technology SA Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T17:06:04.663000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "274224C8-84AA-4510-BA9B-5140AEE88E4A",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Spotify Technology SA",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SPOT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9CE368C0-05AF-4090-B6DA-E7034D955A02"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "67C2313A-D9F2-44A2-915E-CE7F1EE68114"
+    },
+    "Transcript": {
+        "TranscriptId": "12862779-7B15-4B1A-BB39-1713B02119D6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

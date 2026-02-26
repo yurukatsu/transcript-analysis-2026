@@ -1,0 +1,39 @@
+{
+    "company": "Fortinet Inc",
+    "date": "2026-02-05 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Ken Xie (organizer)",
+            "quote": "\"We will introduce the FortiOS 8.0 ... featuring significant and new capability... especially in AI security, such as agentic AI security in enterprise\"",
+            "interpretation": "Management positions generative/agentic AI as a driver of new security product capabilities (opportunity framing), not as a jobs/workforce threat."
+        },
+        {
+            "speaker": "Ken Xie (organizer)",
+            "quote": "\"we do see AI as an opportunity in the cybersecurity space... how to control some of the AI... control some of agentic AI or some other data leakage\"",
+            "interpretation": "Explicitly frames AI as a market opportunity and demand driver for cybersecurity controls around agentic AI and data leakage."
+        },
+        {
+            "speaker": "Christiane Ohlgart (organizer)",
+            "quote": "\"AI was a big driver.\"",
+            "interpretation": "AI is cited as a meaningful growth driver, with no discussion of headcount reduction or job displacement."
+        },
+        {
+            "speaker": "Christiane Ohlgart (organizer)",
+            "quote": "\"continued investment in R&D across... AI-driven security\"",
+            "interpretation": "Indicates a structured, ongoing investment program in AI-related security capabilities (seriousness), without threat-to-workforce language."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

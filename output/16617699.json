@@ -1,0 +1,39 @@
+{
+    "company": "KKR & Co Inc",
+    "date": "2026-02-05 14:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Scott Nuttall (organizer)",
+            "quote": "we've been focused on AI-driven competition and disruption risk for the last several years.",
+            "interpretation": "Management explicitly frames AI as a source of competitive disruption risk, though discussed in portfolio-risk terms rather than an existential business-model threat to KKR."
+        },
+        {
+            "speaker": "Scott Nuttall (organizer)",
+            "quote": "we did that inventory and said, okay, is AI an opportunity, a threat or a question mark? Where it was a threat or a question mark, we started selling assets several years ago.",
+            "interpretation": "Shows AI is treated as an investable risk factor that can render certain holdings vulnerable, prompting portfolio changes; indicates moderate threat perception at the asset level."
+        },
+        {
+            "speaker": "Scott Nuttall (organizer)",
+            "quote": "you can think of it as like 200 different labs where we can think about how AI can help improve efficiencies, drive growth",
+            "interpretation": "AI is also framed as an operational/value-creation opportunity across portfolio companies, balancing the disruption-risk framing."
+        },
+        {
+            "speaker": "Scott Nuttall (organizer)",
+            "quote": "part of the reason you hear so much optimism in our voice around continued improving operating leverage at KKR is on the back of this.",
+            "interpretation": "Signals internal productivity/operating leverage expectations from AI adoption, but without explicit discussion of headcount reductions or job displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

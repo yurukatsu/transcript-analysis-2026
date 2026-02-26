@@ -1,0 +1,44 @@
+{
+    "company": "Paycom Software Inc",
+    "date": "2026-02-11 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Chad Richison (organizer)",
+            "quote": "We advanced our full solution automation strategy with the launch of many automated decisioning tools that complement our command-driven AI product, IWant...",
+            "interpretation": "Management explicitly discusses AI-enabled products as a core part of strategy, framing AI primarily as product/automation leadership (opportunity)."
+        },
+        {
+            "speaker": "Chad Richison (organizer)",
+            "quote": "Beti is one of these and reduces payroll processing labor by up to 90% while cutting the time spent correcting payroll errors by up to 85%.",
+            "interpretation": "Strong automation claims imply meaningful labor displacement at clients (efficiency reducing work), though not framed as a risk to Paycom\u2019s own workforce."
+        },
+        {
+            "speaker": "Robert Foster (organizer)",
+            "quote": "...profit metrics... were driven by stronger revenues and operational efficiencies gained from automation and cost discipline initiatives.",
+            "interpretation": "Links automation to internal operational efficiency and margin expansion, suggesting some efficiency-driven workforce/process implications (not explicitly headcount-related)."
+        },
+        {
+            "speaker": "Chad Richison (organizer)",
+            "quote": "I think there's a little misjudgment about the AI thesis materializing as a threat weapon that will be used against us. I mean AI is our friend at Paycom.",
+            "interpretation": "Directly rejects the idea that AI is a strategic threat to Paycom; frames AI as beneficial."
+        },
+        {
+            "speaker": "Chad Richison (organizer)",
+            "quote": "Well, one, I'd say we're not seeing it. I'm not going to dismiss potential impacts for us to the future...",
+            "interpretation": "Acknowledges potential future AI-driven employment impacts on Paycom\u2019s end markets, but emphasizes no current impact and downplays material threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

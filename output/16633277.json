@@ -1,0 +1,44 @@
+{
+    "company": "Upwork Inc",
+    "date": "2026-02-09 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Hayden Brown (organizer)",
+            "quote": "we completed a three-year journey to fundamentally transform the business and position Upwork to extend our leadership in the AI era. ... enable Upwork to become the human plus AI solution for the market.",
+            "interpretation": "Management frames AI as a central opportunity and strategic positioning theme, not as a risk to jobs or the business model."
+        },
+        {
+            "speaker": "Hayden Brown (organizer)",
+            "quote": "AI and humans do their best work together. Our research... shows that human plus agent collaboration increases job completion rates by up to 70% compared to agents working alone.",
+            "interpretation": "Emphasizes complementary human+AI collaboration rather than displacement; no job-loss rhetoric."
+        },
+        {
+            "speaker": "Hayden Brown (organizer)",
+            "quote": "generated more than 50% GSV growth from AI-related work on the platform",
+            "interpretation": "Directly links AI (including generative AI categories) to demand growth on Upwork\u2014opportunity framing."
+        },
+        {
+            "speaker": "Hayden Brown (organizer)",
+            "quote": "we've made a few types of investments here that already started having impact... We're also been launching... conversational search... much more AI-powered... having a positive impact for customers",
+            "interpretation": "AI is treated as a product/UX investment with measurable benefits; indicates structured execution."
+        },
+        {
+            "speaker": "Hayden Brown (organizer)",
+            "quote": "we continue to see on the flip side, a minor impact from categories like reading and translation... declining due to automation broadly and AI more recently.",
+            "interpretation": "Only mild threat signal: AI/automation is reducing demand in specific categories on the marketplace, but described as limited ('minor impact') and not discussed as a jobs/workforce restructuring threat for Upwork itself."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

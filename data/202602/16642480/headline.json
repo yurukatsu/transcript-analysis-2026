@@ -1,0 +1,75 @@
+{
+    "EventId": 16642480,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Service Corporation International Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T17:25:27.557000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "3340AD33-9898-484B-AACD-BB94B53406D5",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Service Corporation International",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SCI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883176003",
+        "Password": "4533133 ",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6DFDD1DA-08EF-4C22-990D-1875FB8BB494"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B6CB0DE6-45B4-483A-AC55-13FED1220819"
+    },
+    "Transcript": {
+        "TranscriptId": "32370F6D-6B2B-4668-BE01-68DDECCB7FC4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

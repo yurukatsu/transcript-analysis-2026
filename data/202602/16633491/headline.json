@@ -1,0 +1,71 @@
+{
+    "EventId": 16633491,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Artisan Partners Asset Management Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T20:55:52.413000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Artisan Partners Asset Management Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "APAM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T18:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8773285507",
+        "Password": "10205135",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "692E5616-9017-43B9-BDB3-74041D6D771E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3F75D857-7CC7-455D-8C72-80AAE47FAE0D"
+    },
+    "Transcript": {
+        "TranscriptId": "D2879FD5-DF8D-4121-8698-DBDDF493F7CB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

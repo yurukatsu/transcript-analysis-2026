@@ -1,0 +1,64 @@
+{
+    "EventId": 16627466,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 IAC Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T19:30:50.903000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4615483F-529E-41B6-9C13-2B4BA48FE1B3",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "IAC Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IAC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CF2FE28E-C076-4C7E-8ADB-0E4B427B844D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1E083F81-9FFB-4054-AE9A-A131D3DD5AE6"
+    },
+    "Transcript": {
+        "TranscriptId": "25B2D84B-2208-4108-AD3A-8A3C70E5AD82",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

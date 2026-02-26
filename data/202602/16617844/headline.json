@@ -1,0 +1,71 @@
+{
+    "EventId": 16617844,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 A10 Networks Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T08:24:05.340000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "A10 Networks Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ATEN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "581285",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5C337F6A-CBF1-405A-82A0-5595B2B03AEE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-02-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AA75EAB1-7963-4F64-8137-34F0B9C866E1"
+    },
+    "Transcript": {
+        "TranscriptId": "E786A86D-37C4-472F-BA51-357A78D7B31E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,49 @@
+{
+    "company": "Forrester Research Inc",
+    "date": "2026-02-12 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "George Colony (organizer)",
+            "quote": "our clients are operating under a new paradigm shaped by AI... how to implement and scale generative AI",
+            "interpretation": "Management frames AI (including generative AI) as a major market shift driving client needs and Forrester positioning."
+        },
+        {
+            "speaker": "George Colony (organizer)",
+            "quote": "we have strongly pivoted over the last three years to align our research with the AI changes, to build AI technology for our clients and to leverage AI technology to help us create research in new ways.",
+            "interpretation": "Shows a multi-year strategic pivot and internal use of AI; implies AI is core to strategy rather than a peripheral topic."
+        },
+        {
+            "speaker": "George Colony (organizer)",
+            "quote": "we have offered Izola, our generative model to clients for 2.5 years... We have two development teams devoted to building our AI capabilities",
+            "interpretation": "Indicates sustained, organized investment and productization of generative AI capabilities (high seriousness)."
+        },
+        {
+            "speaker": "Christophe Favre (organizer)",
+            "quote": "I do not see churn as a result of AI replacements.",
+            "interpretation": "Directly addresses potential business-model displacement risk from LLMs and downplays it (threat acknowledged but described as not material in observed churn)."
+        },
+        {
+            "speaker": "Chris Finn (organizer)",
+            "quote": "we have reduced our workforce by approximately 8%... We plan to use a portion of the cost savings to fund focused investments in AI",
+            "interpretation": "Workforce reduction is discussed, but it is not explicitly attributed to AI-driven automation; AI is instead framed as an investment destination for savings."
+        },
+        {
+            "speaker": "George Colony (organizer)",
+            "quote": "The AI wave represents the biggest opportunity in the history of Forrester.",
+            "interpretation": "Overall framing is strongly opportunity-driven rather than threat-driven."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

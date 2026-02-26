@@ -1,0 +1,39 @@
+{
+    "company": "Roku Inc",
+    "date": "2026-02-12 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Anthony Wood (organizer)",
+            "quote": "\"I think AI is a significant opportunity for Roku. We view it as a powerful tailwind to our business. It's not a disruptor for us, and we're integrating it across our entire technology stack.\"",
+            "interpretation": "Management explicitly frames AI as an opportunity/tailwind rather than a business-model threat, and indicates broad integration."
+        },
+        {
+            "speaker": "Anthony Wood (organizer)",
+            "quote": "\"AI is going to reduce the cost of content significantly over time... that's going to grow engagement on our platform... So I view it as all very positive for our business.\"",
+            "interpretation": "AI is positioned as a positive driver of engagement (and therefore monetization), not as a competitive or structural threat."
+        },
+        {
+            "speaker": "Anthony Wood (organizer)",
+            "quote": "\"we're using AI internally across the company to drive operational efficiency and productivity.\"",
+            "interpretation": "Signals internal productivity use; however, there is no explicit linkage to headcount reduction, job displacement, or restructuring."
+        },
+        {
+            "speaker": "Anthony Wood (organizer)",
+            "quote": "\"we're integrating a lot of generative AI technology to help us achieve [advertising performance].\"",
+            "interpretation": "Shows concrete, product/monetization-oriented GenAI deployment tied to strategic goals (performance advertising)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

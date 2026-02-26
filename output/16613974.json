@@ -1,0 +1,39 @@
+{
+    "company": "Robinhood Markets Inc",
+    "date": "2026-02-10 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Vladimir Tenev",
+            "quote": "AI in customer support is really cranking. Now over 75% of our cases are solved by AI, including the complex cases that previously required licensed brokerage professionals.",
+            "interpretation": "Signals meaningful automation of work historically done by humans (including specialized roles). However, management frames it as operational success/efficiency rather than a job-loss risk."
+        },
+        {
+            "speaker": "Vladimir Tenev",
+            "quote": "we're continuing to automate and optimize the entire engineering pipeline from writing code, down to code review all the way to deployment and testing. And this is already turning into real savings and efficiency gains, estimated at 9 figures in 2025 alone.",
+            "interpretation": "Explicitly ties AI to large cost savings and automation across engineering workflows, implying efficiency-driven workforce/structure impact, but not framed as a threat."
+        },
+        {
+            "speaker": "Vladimir Tenev",
+            "quote": "I'm pushing every team at Robinhood to integrate AI into their operations with the goal of being best-in-class at AI across every function.",
+            "interpretation": "Shows AI is a core operational initiative company-wide (strategic seriousness), oriented toward productivity/efficiency rather than threat language."
+        },
+        {
+            "speaker": "Vladimir Tenev",
+            "quote": "I think AI is going to completely transform all aspects of financial services.",
+            "interpretation": "Positions AI as a broad industry transformation; still framed as a tailwind with Robinhood positioned to benefit."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

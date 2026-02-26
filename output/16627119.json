@@ -1,0 +1,44 @@
+{
+    "company": "PTC Inc",
+    "date": "2026-02-04 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Neil Barua",
+            "quote": "[T]he intelligent product life cycle is essential for staying competitive... [It] is based on three core elements... and AI embedded directly into enterprise workflows.",
+            "interpretation": "Frames AI as a competitive necessity embedded in PTC\u2019s product vision; no explicit job-loss framing."
+        },
+        {
+            "speaker": "Neil Barua",
+            "quote": "In Q1, we continued embedding AI across our portfolio... we introduced Codebeamer AI... [and] released Windchill AI parts rationalization...",
+            "interpretation": "Clear, detailed productization of AI across core offerings\u2014AI is a major theme and positioned as value-add for customers."
+        },
+        {
+            "speaker": "Neil Barua",
+            "quote": "[O]ver time, automate workflows within these systems of records...",
+            "interpretation": "Mentions automation of workflows, which could imply productivity impacts, but does not explicitly connect to headcount reduction or job displacement."
+        },
+        {
+            "speaker": "Neil Barua",
+            "quote": "In addition to embedding AI in our products, we are building a common AI infrastructure across our product portfolio... all backed by data governance and security standards.",
+            "interpretation": "Signals a structured, strategic AI program (infrastructure + governance), indicating high management seriousness."
+        },
+        {
+            "speaker": "Jennifer Dirico",
+            "quote": "[P]roduct companies want to leverage AI for their high-value use cases and workflows. The companies that succeed will be the ones that connect product data across the entire life cycle... to push AI-driven intelligence.",
+            "interpretation": "Reinforces opportunity framing: AI as a driver of customer success and PTC\u2019s positioning, not a workforce/job threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

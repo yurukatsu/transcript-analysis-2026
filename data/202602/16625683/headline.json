@@ -1,0 +1,71 @@
+{
+    "EventId": 16625683,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 InterDigital Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T23:02:51.167000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "InterDigital Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IDCC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "1851290 ",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "08A4868C-943F-4265-AD3A-3FEBA9E82F56"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A63C9CF8-6693-40A4-B852-DA243EA2741F"
+    },
+    "Transcript": {
+        "TranscriptId": "8538E41C-FAD5-40AE-BCC4-1302BA3F1E66",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

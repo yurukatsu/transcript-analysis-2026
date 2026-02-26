@@ -1,0 +1,44 @@
+{
+    "company": "Q4 2025 Q2 Holdings Inc Earnings Call",
+    "date": "2026-02-11 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Matthew Flake (organizer)",
+            "quote": "Before I hand it over to Jonathan, I want to spend a moment discussing our approach to AI, which we view as an important enabler of our long-term strategy...",
+            "interpretation": "Management explicitly elevates AI as a strategic topic and frames it as an enabler, not a disruption risk."
+        },
+        {
+            "speaker": "Matthew Flake (organizer)",
+            "quote": "Lastly, we believe AI will play a meaningful role in providing operating efficiency back to our business over the long term.",
+            "interpretation": "Signals internal efficiency benefits from AI; implies productivity improvements but does not explicitly frame AI as a job threat."
+        },
+        {
+            "speaker": "Matthew Flake (organizer)",
+            "quote": "We're already using AI to improve how Q2 operates across core functions like support, delivery and engineering, improving efficiency and scalability that we believe can support long-term margin expansion, while making our teams faster, more skilled and more productive.",
+            "interpretation": "Positions AI as operational leverage and capability-building for teams (productivity/upskilling), without referencing workforce reductions."
+        },
+        {
+            "speaker": "Matthew Flake (organizer)",
+            "quote": "we have a revenue-sharing model already in place... we think there's an opportunity to partner with people to build our own products... using AI to help us become more efficient, helping our customers use AI products to become more efficient.",
+            "interpretation": "Frames AI primarily as a commercialization and ecosystem opportunity plus productivity gains."
+        },
+        {
+            "speaker": "Jonathan Price (organizer)",
+            "quote": "we have conviction in those [margin expansion] regardless of AI efficiency... we do already see some early returns... As you look out beyond 2027 and the path to that 35% target, I think that's where you can assume that AI efficiencies will have a meaningful impact.",
+            "interpretation": "AI is incorporated into a longer-term profitability narrative, indicating a serious, programmatic management view; still not tied to headcount cuts."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

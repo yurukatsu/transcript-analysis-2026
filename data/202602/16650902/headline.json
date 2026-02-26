@@ -1,0 +1,64 @@
+{
+    "EventId": 16650902,
+    "EventType": "ConferencePresentations",
+    "Name": "Science Applications International Corp at TD Cowen Aerospace & Defense Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T01:15:39.703000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T21:20:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T22:00:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C863CC4A-DC52-4E69-9FBA-AAD656FC73C5",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Science Applications International Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SAIC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T21:20:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T23:20:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6783B5B8-027C-4493-861E-64E89BACEA0D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T23:20:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-12T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FF203BAC-6241-46F3-B294-5DABD53EEB1E"
+    },
+    "Transcript": {
+        "TranscriptId": "3798E799-98C8-4973-AA52-887B47493418",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

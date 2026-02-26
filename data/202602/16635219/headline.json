@@ -1,0 +1,60 @@
+{
+    "EventId": 16635219,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Amplitude Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T23:41:53.333000",
+    "Duration": {
+        "StartDateTime": "2026-02-18T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-18T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Amplitude Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMPL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6A8D3DC6-5C76-4FF0-B481-ED51B51B9F17"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T07:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C3685EB0-95B5-4B02-B194-41C84201C2D9"
+    },
+    "Transcript": {
+        "TranscriptId": "4A6E9372-9429-4D14-A56F-04AF445C1F15",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

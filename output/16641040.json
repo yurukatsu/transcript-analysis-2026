@@ -1,0 +1,54 @@
+{
+    "company": "HubSpot Inc",
+    "date": "2026-02-11 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Yamini Rangan (organizer)",
+            "quote": "Strong fundamentals matter, but what defined 2025 was our momentum in AI.",
+            "interpretation": "Positions AI as a major strategic driver (opportunity framing), not primarily as a threat."
+        },
+        {
+            "speaker": "Yamini Rangan (organizer)",
+            "quote": "More than 2,500 customers have already activated it, a clear signal that customers want AI to take on the manual work that slows teams down.",
+            "interpretation": "Explicit automation/productivity framing; implies efficiency gains but does not explicitly connect to job losses."
+        },
+        {
+            "speaker": "Yamini Rangan (organizer)",
+            "quote": "We have transformed how we build products and how we serve customers with AI",
+            "interpretation": "Signals broad internal operational change enabled by AI; indicates seriousness and organizational adoption."
+        },
+        {
+            "speaker": "Yamini Rangan (organizer)",
+            "quote": "97% of the code that was committed last year was done with AI assist.",
+            "interpretation": "Strong internal AI enablement; meaningful productivity implications, but no explicit headcount reduction is stated."
+        },
+        {
+            "speaker": "Yamini Rangan (organizer)",
+            "quote": "nearly 60% of our support is handled by AI, which means our teams are spending on much more complex cases.",
+            "interpretation": "Clear task substitution/redistribution; indicates workforce structure impact (role shifts), but framed as redeploying to complex work rather than job cuts."
+        },
+        {
+            "speaker": "Yamini Rangan (organizer)",
+            "quote": "Then they allocated another $50,000 of their budget for credit and treated it more like a work replacement.",
+            "interpretation": "Customer-level signal that AI agents can replace work; still not an explicit statement about reducing headcount, but stronger substitution language."
+        },
+        {
+            "speaker": "Yamini Rangan (organizer)",
+            "quote": "we will monitor it, we will meter it, and we will monetize it.",
+            "interpretation": "Shows management has a concrete plan to monetize AI-era platform access\u2014strategic, structured response."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

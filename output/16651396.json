@@ -1,0 +1,59 @@
+{
+    "company": "Unisys Corp",
+    "date": "2026-02-25 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Michael Thomson (organizer)",
+            "quote": "\"we believe artificial intelligence is poised to become a powerful driver of long-term demand in the solutions that are core to Unisys\"",
+            "interpretation": "Frames AI primarily as a demand/growth driver (opportunity), not a disruption to their business model."
+        },
+        {
+            "speaker": "Michael Thomson (organizer)",
+            "quote": "\"we will also continue expanding our existing use of agentic AI and expect AI agents to continue to be layered throughout our managed service offerings orchestrating increasingly complex and automated workflows.\"",
+            "interpretation": "Signals meaningful AI-driven automation in service delivery, but discussed as operational evolution rather than a threat narrative."
+        },
+        {
+            "speaker": "Debra McCann (organizer)",
+            "quote": "\"we think much of that is related to our agility in adopting artificial intelligence within delivery and solution frameworks.\"",
+            "interpretation": "Management claims AI adoption is already improving engagement/perception\u2014opportunity framing."
+        },
+        {
+            "speaker": "Debra McCann (organizer)",
+            "quote": "\"CA&I segment gross margin was 20.7%... due to workforce and labor market optimization and increased automation and AI use in solution development and delivery\"",
+            "interpretation": "Explicitly links AI/automation to efficiency and margins; implies potential structural labor-efficiency implications, but no explicit job-loss language."
+        },
+        {
+            "speaker": "Michael Thomson (organizer)",
+            "quote": "\"the agentic service desk that we're using is a lower cost of delivery, and some of that we have to share with our client base.\"",
+            "interpretation": "AI lowers cost-to-serve and creates pricing pressure; indicates business model/operating dynamics impact but not framed as a workforce threat."
+        },
+        {
+            "speaker": "Michael Thomson (organizer)",
+            "quote": "\"the adoption of a digital workforce working alongside our human workforce\"",
+            "interpretation": "Most direct workforce-structure signal: positioning AI as a complementary 'digital workforce' rather than replacement; still indicates evolving workforce model."
+        },
+        {
+            "speaker": "Michael Thomson (organizer)",
+            "quote": "\"we continue to be highly confident in the enduring value of our ClearPass Forward ecosystem despite hypothetical threats posted by AI development.\"",
+            "interpretation": "Acknowledges external/hypothetical AI-related threats to a platform, but dismisses them and expresses confidence\u2014mild threat recognition only."
+        },
+        {
+            "speaker": "Michael Thomson (organizer)",
+            "quote": "\"we are leveraging AI to help us quickly assess workforce skills, identify gaps and vulnerabilities, as well as assist in cross-training and upskilling talent for the future.\"",
+            "interpretation": "Shows workforce planning/upskilling response to AI; implies readiness efforts rather than fear of job displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

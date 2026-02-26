@@ -1,0 +1,1354 @@
+{
+    "event_id": "16659785",
+    "last_edited": "2026-02-26T01:45:06",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140933331322\nEvent Name: Q3 2026 C3.ai Inc Earnings Call\nEvent Date: 2026-02-25T22:00:00 UTC\n\nP: Operator;;\nC: Amit Berry;C3.ai Inc;Investor Relations\nC: Stephen Ehikian;C3.ai Inc;Chief Executive Officer\nC: Hitesh Lath;C3.ai Inc;Chief Financial Officer, Senior Vice President\nP: Kingsley Crane;Canaccord Genuity Corp;Analyst\nP: Brian Essex;JPMorgan Chase & Co;Analyst\nP: Oscar Saavedra;Morgan Stanley & Co Ltd;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "amitberry": {
+                "id": "amitberry",
+                "first_name": "Amit",
+                "last_name": "Berry",
+                "company_name": "C3.ai Inc",
+                "position": "Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "stephenehikian": {
+                "id": "stephenehikian",
+                "first_name": "Stephen",
+                "last_name": "Ehikian",
+                "company_name": "C3.ai Inc",
+                "position": "Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "hiteshlath": {
+                "id": "hiteshlath",
+                "first_name": "Hitesh",
+                "last_name": "Lath",
+                "company_name": "C3.ai Inc",
+                "position": "Chief Financial Officer, Senior Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "kingsleycrane": {
+                "id": "kingsleycrane",
+                "first_name": "Kingsley",
+                "last_name": "Crane",
+                "company_name": "Canaccord Genuity Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brianessex": {
+                "id": "brianessex",
+                "first_name": "Brian",
+                "last_name": "Essex",
+                "company_name": "JPMorgan Chase & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "oscarsaavedra": {
+                "id": "oscarsaavedra",
+                "first_name": "Oscar",
+                "last_name": "Saavedra",
+                "company_name": "Morgan Stanley & Co Ltd",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Good day, and thank you for standing by."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:02",
+                                    "text": "Welcome to the C3.ai third-quarter fiscal year 2026 earnings call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:09",
+                                    "text": "(Operator Instructions) Please be advised that today's conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:14",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:14",
+                                    "text": "I would now like to hand the conference over to your speaker today, Amit Berry."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitberry",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:23",
+                                    "text": "Good afternoon, and welcome to C3.ai's earnings call for the third-quarter of fiscal year 2026, which ended on January 31, 2026."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:22",
+                                    "text": "My name is Amit Berry, and I lead Investor Relations at C3.ai. With me on the call today are Stephen Ehikian, Chief Executive Officer; and Hitesh Lath, Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:33",
+                                    "text": "After the market closed today, we issued a press release with details regarding our third quarter results, which can be accessed through the Investor Relations section of our website at ir.c3.ai. This call is being webcast and a replay will be available on our IR website following the conclusion of the call."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:51",
+                                    "text": "During today's call, we will make statements related to our business that may be considered forward-looking under federal securities laws."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:57",
+                                    "text": "These statements reflect our views only as of today and should not be considered representative of our views as of any subsequent date."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:05",
+                                    "text": "We disclaim any obligation to update any forward-looking statements or outlook."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:09",
+                                    "text": "These statements are subject to a variety of risks and uncertainties that could cause actual results to differ materially from expectations."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:17",
+                                    "text": "For a further discussion of the material risks and other important factors that could affect our actual results, please refer to our filings with the SEC."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:24",
+                                    "text": "All figures will be discussed on a non-GAAP basis unless otherwise noted."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:29",
+                                    "text": "Also, during today's call, we will refer to certain non-GAAP financial measures."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:33",
+                                    "text": "A reconciliation of GAAP to non-GAAP financial measures to the extent reasonably available is included in our press release."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:40",
+                                    "text": "Finally, at times in our prepared remarks, in response to your questions, we may discuss metrics that are incremental to our usual presentation to give greater insight into the dynamics of our business or our quarterly results."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:52",
+                                    "text": "Please be advised that we may or may not continue to provide this additional detail in the future."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:56",
+                                    "text": "And with that, let me turn the call over to Stephen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephenehikian",
+                            "segments": [
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:00",
+                                    "text": "Thank you, Amit, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:04",
+                                    "text": "Our results this quarter were clearly inadequate and well below our objectives."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:09",
+                                    "text": "We failed to close business as planned and in particular, our performance in North America and Europe was disappointing."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:16",
+                                    "text": "I came to this company 2 quarters ago after 12 years building AI companies, followed by a fastening tenure leading a US government agency, deploying AI and fighting fraud, waste and abuse."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:27",
+                                    "text": "I joined with the expectation that there is an opportunity for C3.ai to win in enterprise AI."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:33",
+                                    "text": "Over the past 6 months, I spent nearly all of my time visiting customers, prospects, government agencies, partners and our employees and dealing with market participants and investors."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:47",
+                                    "text": "What I consistently hear is that every CEO is making AI a top strategic priority, and they want to realize measurable economic value from it."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:56",
+                                    "text": "That is exactly what our products deliver."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:59",
+                                    "text": "That said, it became clear to me that our cost structure was simply too high, and we were not organized correctly for the opportunity."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:08",
+                                    "text": "I have assessed the business with the management team, and we have built an exacting execution plan with five strategic initiatives."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:16",
+                                    "text": "First, we are immediately rightsizing our cost structure and reducing our cash burn."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:22",
+                                    "text": "Second, we are flattening our sales organization, realigning our strongest sales personnel with those sales leaders who are proven who now report directly to me."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:32",
+                                    "text": "Third, in product, we are focusing on those product areas where we have clear market leadership, a demonstrated track record of success and where we deliver fast economic value to our customers."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:45",
+                                    "text": "These include AI and automation across a business value chain, asset performance, supply chain optimization and procurement for industries such as energy, manufacturing, health care and public sector including defense, intelligence and government services."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:03",
+                                    "text": "Fourth, we are focusing our sales motion to prioritize large-scale enterprise-wide transformations with accelerated proof of value with a concerted focus on bookings and RPO."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:17",
+                                    "text": "And fifth, we are increasing the velocity of development and have fundamentally reengineered the way we design and deliver our product offerings."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:27",
+                                    "text": "In the past 5 weeks, I have restructured products, engineering, sales, marketing and customer services to leverage state-of-the-art agentic AI across these business entities to dramatically increase the productivity of our people."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:42",
+                                    "text": "In many cases, by up to 100 times."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:45",
+                                    "text": "For example, in sales, we are leveraging agentic AI to generate customer-specific, product-specific benefit-specific sales proposals at an order of magnitude faster and higher quality than previous pipeline generation technologies."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:02",
+                                    "text": "In marketing, we are leveraging agentic AI to design, develop and redeploy our website."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:09",
+                                    "text": "This process previously took 9 to 12 months and many millions of dollars."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:14",
+                                    "text": "It will now take weeks."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:16",
+                                    "text": "Additionally, in products and engineering, we are now leveraging agentic coding tools, including Claude Code to increase the productivity of our people and the quality of our platform, AI applications and agentic AI workflows by up to two orders of magnitude."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:34",
+                                    "text": "Considering these productivity enhancements, my management team and I have identified expense reductions of $135 million in non-GAAP operating expenses in the coming year."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:46",
+                                    "text": "Headcount-related changes are $60 million, which represents approximately a 26% reduction in head count."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:53",
+                                    "text": "All workforce-related changes tied to this restructuring are now substantially complete and we will continue to evaluate additional nonemployee expense reductions as necessary to attain profitability."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:09",
+                                    "text": "Yes, we have fewer people."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:10",
+                                    "text": "By expecting productivity of our business functions to increase multifold across the board."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:16",
+                                    "text": "To be clear, these actions will not impact our ability to serve our customers."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:22",
+                                    "text": "And in fact, they will increase our ability to serve."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:25",
+                                    "text": "We have taken a measured approach to ensure we preserve critical capabilities while substantially improving quality and speed of execution and value delivery."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:36",
+                                    "text": "With a more agile company, we are empowering employees to execute with ownership and speed as we concentrate resources on our highest value strategic priorities."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:46",
+                                    "text": "As we move forward, we'll be disciplined about taking additional costs out of the business across all functions by applying AI directly to our operations, including leveraging our own technology to automate work and simplify processes."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:02",
+                                    "text": "I'm doing this in engineering."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:03",
+                                    "text": "I'm doing this in marketing."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:05",
+                                    "text": "I'm doing this in F&A and in all aspects of the business."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:09",
+                                    "text": "I've also implemented a series of targeted changes to increase velocity across the business."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:15",
+                                    "text": "In sales, I have flattened the organization with sales leadership now reporting directly to me."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:22",
+                                    "text": "This change removes friction and increases accountability, allowing us to respond with greater speed to customers and more effectively align resources around market opportunities."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:33",
+                                    "text": "My goal is to instill greater sales discipline and force rigorous upfront qualification, demonstrate proof of value quickly and enable our teams to think bigger as they engage CXOs with a clear value-driven narrative."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:49",
+                                    "text": "Over the past 6 months, I have been deeply engaged in the federal business and have changed the way we operate."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:56",
+                                    "text": "And during this time, we I've seen firsthand is that demonstrating economic value early is a powerful accelerant."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:04",
+                                    "text": "It quickly establishes trust, builds credibility and shorten sales cycles."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:10",
+                                    "text": "We are now applying the same approach across our commercial business."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:09:14",
+                                    "text": "Our goal is to solve the highest value problems for the right customers."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:19",
+                                    "text": "Accordingly, we are prioritizing large-scale enterprise-wide transformation opportunities."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:25",
+                                    "text": "To do this, we will rapidly demonstrate value through accelerated proofs of concept in IPDs."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:31",
+                                    "text": "This is how we help the world's leading enterprises master AI at scale."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:38",
+                                    "text": "We are concentrating on areas where we have demonstrable leadership, proving success and the right to win especially industrial asset performance, supply chain optimization and generative AI."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:51",
+                                    "text": "In R&D, I want to fundamentally reinvent how we build with C3.ai. We are investing in the platform to dramatically reduce the time from idea to deployments, enabling both our teams and our customers to build AI-driven systems more effectively."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:10:10",
+                                    "text": "Ultimately, this allows the focus to ship from writing code to orchestrating, validating and scaling AI-driven systems to increase velocity immediately we have increased focus on a smaller number of high priority items while enforcing tighter ownership and higher execution standards."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:10:31",
+                                    "text": "This restructuring is a strategic reset that we believe will make the company stronger, more focused and allow us to win long term."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:10:42",
+                                    "text": "Notwithstanding the challenges of the past quarter, there continues to be strong customer validation."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:48",
+                                    "text": "We closed 44 agreements, including new and expansion agreements with the US Department of Agriculture, the US Department of Energy, the NATO Communications and Information Agency, the Royal Navy, GSK, Thales, ExxonMobil, US Steel, Seaspan and McLaren, among others."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:11:09",
+                                    "text": "We saw increased strong traction in the federal business."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:11:12",
+                                    "text": "Total bookings across federal defense and aerospace increased by 134% year-over-year, accounting for 55% of total bookings."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:11:22",
+                                    "text": "The federal opportunity is increasingly large and important."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:11:27",
+                                    "text": "We are leaning into this market as demand accelerates for secure commercial off-the-shelf enterprise-scale AI platforms designed to support mission-critical operations."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:39",
+                                    "text": "This quarter, the US Department of Agriculture selected C3.ai to deploy an enterprise scale AI solution to modernize the department's intergovernmental and public engagements."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:11:51",
+                                    "text": "By unifying its data environment with the C3 agentic AI platform, USDA is automating how large volumes of information are analyzed and processed enabling inquiries to be handled faster and more consistently."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:12:06",
+                                    "text": "In addition, the US Department of Energy selected C3.ai to centralize and unify data for the headquarters office of management."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:12:16",
+                                    "text": "This solution creates an AI-enabled decision platform designed to strengthen compliance oversight, improve real-time visibility and enhance efficiency across key functions."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:12:28",
+                                    "text": "At the same time, international demand for our solutions originally developed for US federal customers continues to grow."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:12:36",
+                                    "text": "During the quarter, the NATO Communications and Information Agency selected C3.ai to support logistics planning, and operations across its 32 member states."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:12:48",
+                                    "text": "Adoption is also expanding among allied defense organizations, including Japan's Ministry of Defense and the UK Royal Navy."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:12:56",
+                                    "text": "In the commercial sector, we have extended our long-standing partnership under a new multiyear agreement with one of the world's largest E&P companies."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:13:06",
+                                    "text": "This company has arguably built one of the largest and most successful enterprise AI reliability employments in any industry."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:13:15",
+                                    "text": "It is extending the C3.ai reliability application and introducing agentic AI capabilities with C3.ai agents acting as virtual subject matter experts that continuously identify issues, diagnosed root causes and initiate corrective actions to improve safety, reliability and utilization in real time."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:13:37",
+                                    "text": "At a European provider of subsea engineering and construction services for the offshore energy industry, we are applying C3 generative AI to automate complex engineering reporting, decreasing the time and effort from months and weeks to days."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:13:53",
+                                    "text": "After a successful IP they're now scaling the solution across additional report types, cutting report production time from weeks to hours while improving accuracy and consistency."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:14:07",
+                                    "text": "Overall, this quarter's results fell short but contain clear areas of strength, including strong federal, defense and aerospace bookings and continued expansion in leading global organizations."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:14:21",
+                                    "text": "From a market perspective, the demand for enterprise AI is massive and rapidly accelerating as AI CapEx approaches $500 billion."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:14:32",
+                                    "text": "The focus is on demonstrating return on that investment."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:14:35",
+                                    "text": "It is clear that the days of pilot purgatory are over as organizations plan to roll out AI in full enterprise scale production now."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:14:45",
+                                    "text": "Honestly, people, the day we have been talking about over the last 15 years has arrived, but we believe it's about 1,000x bigger than we could have imagined."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:14:55",
+                                    "text": "After 6 months in this role, and after speaking extensively with our customers, partners and employees, what I've heard firsthand only strengthened my conviction."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:15:05",
+                                    "text": "C3.ai is uniquely positioned to be a winner in enterprise AI."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:15:10",
+                                    "text": "In a market crowded with fragmented point solutions and widespread stagnation of pilot programs, our differentiation is unmistakable."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:15:19",
+                                    "text": "We operationalize AI at the core of the enterprise unifying data across systems to deliver scalable production-grade systems that drive measurable business outcomes."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:15:31",
+                                    "text": "LMs are extremely powerful, but they will not run your supply chain, manage our most valuable assets or run contest logistics for the US Navy."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:15:41",
+                                    "text": "We have built a strong foundation and are equipped with all the assets required to win."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:15:45",
+                                    "text": "The data fusion layer, the semantic layer, purpose-built AI workflows and applications and human capital."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:15:54",
+                                    "text": "These capabilities work together and enable customers to translate AI investments into tangible operational impact and economic value."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:16:05",
+                                    "text": "This is not accidental."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:16:07",
+                                    "text": "Tom had the foresight that enterprise AI would be a massive opportunity."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:16:12",
+                                    "text": "In over 15 years, we've invested in building proven technology that now underpins mission-critical operations at many of the world's largest organizations."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:16:23",
+                                    "text": "The opportunity ahead is clear and we are committed to capturing a greater share of the market."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:16:28",
+                                    "text": "As I outlined in the beginning of my remarks, we have launched an execution plan centered on 5 strategic initiatives."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:16:36",
+                                    "text": "First, to reduce the cost structure and reduce the burn; second, restructure the sales organization; third, concentrate efforts on fewer best-in-class applications; fourth, prioritize large-scale enterprise-wide transformations."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:16:53",
+                                    "text": "And fifth, increase the velocity of how we design and deliver our product offerings."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:17:00",
+                                    "text": "Most importantly, we are massively infusing our AI capabilities across all functions at C3.ai."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:17:06",
+                                    "text": "This is now complete."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:17:08",
+                                    "text": "And we are now moving forward."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:17:10",
+                                    "text": "C3.ai is at an inflection point."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:17:13",
+                                    "text": "We have made deliberate decisions to reposition the company with a long-term perspective."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:17:18",
+                                    "text": "The work ahead will require discipline urgency and exceptional execution."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:17:24",
+                                    "text": "I am counting on all of our employees for their focus, resilience and commitment and on our customers and partners for their continued trust."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:17:34",
+                                    "text": "I've implemented a new cost structure and implemented a path to non-GAAP profitability and a return to growth."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:17:41",
+                                    "text": "We're removing forward with speed enthusiasm and I very much look forward to providing the report of our progress next quarter."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:17:49",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:17:50",
+                                    "text": "And now let me turn it over to Hitesh Lath to talk about the specifics of the quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hiteshlath",
+                            "segments": [
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:17:56",
+                                    "text": "Thank you, Stephen."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:17:58",
+                                    "text": "I will share our financial results and provide additional color on our business."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:18:02",
+                                    "text": "All figures are non-GAAP unless otherwise noted."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:18:05",
+                                    "text": "Total revenue for the quarter was $53.3 million."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:18:10",
+                                    "text": "Subscription revenue for the quarter was $48.2 million, representing 90% of total revenue."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:18:17",
+                                    "text": "Professional services revenue was $5.1 million, of which $3.3 million was revenue from prioritized engineering services or PES."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:18:28",
+                                    "text": "Professional services represented 10% of total revenue during the quarter."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:18:32",
+                                    "text": "Our subscription and PES revenue combined was $51.5 million and accounted for 97% of total revenue."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:18:41",
+                                    "text": "Our bookings during the quarter were $46.9 million. Non-GAAP"
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:18:45",
+                                    "text": "gross profit for the quarter was $19.6 million and non-GAAP gross margin was 37%."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:18:53",
+                                    "text": "Non-GAAP gross margin for professional services was 82%."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:18:58",
+                                    "text": "Non-GAAP operating loss for the quarter was $63.4 million, Non-GAAP net loss for the quarter was $56.4 million and $0.40 per share."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:19:10",
+                                    "text": "Free cash flow for the quarter was negative $56.2 million."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:19:15",
+                                    "text": "We continue to be very well capitalized and closed the quarter with $621.9 million in cash, cash equivalents and marketable securities."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:26",
+                                    "text": "During the third quarter, we signed 14 IPDs, including 5 Gen AI IPDs."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:32",
+                                    "text": "At the end of the quarter, we had cumulatively signed 408 IPDs, of which 258 are still active."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:41",
+                                    "text": "This means they are either in their original 3- to 6-month time or extended for some duration or converted to ongoing subscription or consumption contract or are currently being negotiated for conversion to ongoing subscription or consumption contract."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:19:59",
+                                    "text": "As Stephen said, in Q4, we launched a restructuring plan to materially improve our operating efficiency and position the company for long-term success."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:20:09",
+                                    "text": "This plan includes expense reductions across our business to produce full year cost savings of approximately $135 million."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:20:19",
+                                    "text": "And more importantly, it also reduces the annual cash burn by approximately the same amount."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:20:26",
+                                    "text": "We expect to substantially complete the implementation of the plan by the second quarter of fiscal year '27."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:20:34",
+                                    "text": "And accordingly, the projected cost savings are expected to be fully realized starting the second half of fiscal year '27."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:20:43",
+                                    "text": "Included within our plan is reduction of our global workforce by about 26% or approximately 280 employees, this is comprised of headcount reduction of 25% in cost of revenue, 36% in sales and marketing, 25% in R&D and 13% in G&A."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:21:05",
+                                    "text": "This reduction in global workforce is substantially complete and will result in annualized cost savings of approximately $60 million."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:21:16",
+                                    "text": "The plan also includes eliminating approximately $75 million from nonemployee expenses, which we expect to fully realize starting the second half of fiscal year '27."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:21:31",
+                                    "text": "Now I'll move on to our guidance for Q4 fiscal year '26."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:21:36",
+                                    "text": "Our revenue guidance for Q4 of fiscal year '26 is $48 million to $52 million."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:21:44",
+                                    "text": "Our guidance for non-GAAP loss from operations for Q4 is $56 million to $64 million."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:21:53",
+                                    "text": "Our revenue guidance for fiscal year '26 is $246.7 million to $250.7 million."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:22:03",
+                                    "text": "Our guidance for non-GAAP loss from operations for fiscal year '26 is $219.5 million to $227.5 million."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:22:15",
+                                    "text": "Our guidance for non-GAAP loss from operations for Q4 and fiscal year '26 excludes pretax restructuring expenses of approximately $10 million to $12 million."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:22:27",
+                                    "text": "With that, I'd like to turn the call over to the operator to begin the Q&A session."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:22:34",
+                                    "text": "Operator?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:22:34",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:22:34",
+                                    "text": "Kingsley Crane, Canaccord Genuity."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kingsleycrane",
+                            "segments": [
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:23:02",
+                                    "text": "So I think you closed 8 Ginnie agreements, 5 or 6 IPDs within that segment."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:23:08",
+                                    "text": "The quantity is down a bit from quarter -- a couple of quarters ago."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:23:12",
+                                    "text": "So just how would you characterize the quality of those IPDs and then just sort of opportunity with those customers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hiteshlath",
+                            "segments": [
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:23:20",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:23:20",
+                                    "text": "In terms of IPDs, we have a much better qualification criteria in terms of our likelihood of generating enough economic customer as well as the likelihood of those IPDs converting to protection contracts."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:23:36",
+                                    "text": "So we are being selective with the IPDs we sign up for and we expect a higher likelihood of those converting to production contracts."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kingsleycrane",
+                            "segments": [
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:23:47",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:23:48",
+                                    "text": "And maybe just one for Stephen."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:23:51",
+                                    "text": "Given you're abstracting away complexity from customers, how are you evaluating models from various providers at various price points."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:23:58",
+                                    "text": "So whether that's Opus 4.6 or Haiku or Gemini or Minimax both from a functionality standpoint and in a cost structure standpoint, especially as it sounds like you're leaning in towards agent coating at this point?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephenehikian",
+                            "segments": [
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:24:13",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:24:13",
+                                    "text": "So there's two questions is what we're using internally and then what our customers are using -- maybe on the second point, we've built our architecture, so it's model agnostic."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:24:23",
+                                    "text": "It's really driven by the customer demands."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:24:25",
+                                    "text": "So depending on the exact use case and the capabilities they can select which model they want to drive this."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:24:32",
+                                    "text": "The full flexibility."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:24:34",
+                                    "text": "In terms of internally, we provide flexibility to our employees just like the model that works best for them."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:24:39",
+                                    "text": "We did this across engineering, products, marketing, sales, and we're seeing success across the white swap of the models today."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:24:56",
+                                    "text": "Brian Essex, JPMorgan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianessex",
+                            "segments": [
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:24:58",
+                                    "text": "Maybe start off one for Hitesh. 36% reduction in sales and marketing. pretty substantial."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:25:10",
+                                    "text": "I would love to get some thoughts about how you approach that cost reduction, where those reductions kind of manifested within the organization?"
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:25:20",
+                                    "text": "And what can we expect from an investment in growth versus cost efficiency mindset going forward?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hiteshlath",
+                            "segments": [
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:25:31",
+                                    "text": "Yes, sure. our cost reduction, it covers all locations and all functions across the company."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:25:38",
+                                    "text": "And we -- when we started on this exercise, we took a hard look at our cost by function and by location."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:25:45",
+                                    "text": "And identify opportunities where we could be more efficient."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:25:49",
+                                    "text": "We also compared our cost structure with other comparable companies in the software industry and that reinforce our view that the cost reduction had to be across the board."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:26:00",
+                                    "text": "And in terms of reduction in costs across sales and marketing and other areas, I provided some perspective on that from a headcount reduction standpoint."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:26:13",
+                                    "text": "And the reduction in sales and marketing is primarily coming from a reduction in our sales force as well as marketing spend."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianessex",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:26:26",
+                                    "text": "Very helpful."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:26:27",
+                                    "text": "Maybe for Stephen."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:26:30",
+                                    "text": "Maybe if you could frame out, how are your customer conversations changing with respect to adoption of the platform."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:26:38",
+                                    "text": "Is this purely an AI conversation?"
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:26:41",
+                                    "text": "Is it more of the cost management conversation or maybe conversely, is it a revenue-generating conversation?"
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:26:50",
+                                    "text": "And then are there any other budgets are these AI-specific budgets?"
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:26:54",
+                                    "text": "Or are these primarily projects within specific verticals and specific operations that are turning to AI to make themselves more efficient."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:27:03",
+                                    "text": "I'd love to just get your kind of take on what you've heard so far."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephenehikian",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:27:08",
+                                    "text": "It's a great question."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:27:09",
+                                    "text": "I think the market is moving extremely fast."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:27:11",
+                                    "text": "So let me just highlight, I've been here 6 months and spent all that time on the road talking to our customers, our partners, even our employees and so that conversation is changing in real time where every CEO is looking to make an investment in AI, but they're tired, and I kind of highlighted the pilot purgatory."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:27:29",
+                                    "text": "They don't want to just test out AI for the purpose of testing it and doing it for 6 months."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:27:33",
+                                    "text": "They want to move today and adopt an AI platform, not for a single solution, but they're looking for a transformational change across the departments."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:27:41",
+                                    "text": "I think of the customers we sell into, industrial, manufacturing, federal governments."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:27:48",
+                                    "text": "These are areas where there's massive transformation happening and it's to grow and drive revenue and really, really imagine the business."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:27:55",
+                                    "text": "So what I think is some of our leading companies, one of the largest biopharma companies in the world, they're talking with this -- we're solving a supply chain for them, but they're talking about this as a zero back office supply chain, right?"
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:28:07",
+                                    "text": "Where you have a human on the loop, it's more autonomy."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:28:10",
+                                    "text": "You think about asset performance and we have the idea of an autonomous site manager."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:28:14",
+                                    "text": "So this is a much bigger transformational story, which reflects the changes we're making in the organization to get started faster and be able to provide a road map to a large transformation change for our customers today."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:28:26",
+                                    "text": "So I think those are the conversations, I think I've been impressed with the speed and urgency to adopt and move beyond one use case in many use cases."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:28:34",
+                                    "text": "That's where we're seeing value today, and that's where I'm doubling down on to."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:28:39",
+                                    "text": "Sanjit Singh, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "oscarsaavedra",
+                            "segments": [
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:28:40",
+                                    "text": "This is Oscar on for Sanjit."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:28:47",
+                                    "text": "Thank you for -- we appreciate all the details around the operational restructuring and strategic initiatives."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:28:57",
+                                    "text": "But I wanted to maybe get a bit of color or insight into as we look at the decline in the top line, sort of a a pressure on the recurring nature of the business."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:29:16",
+                                    "text": "And so, I wanted to understand more how much of the business today is recurring in nature versus onetime?"
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:29:25",
+                                    "text": "And with that in mind, how should we think about guide visibility, particularly as we think about growth in fiscal year '27?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hiteshlath",
+                            "segments": [
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:29:35",
+                                    "text": "Yes, sure, Sanjit."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:29:38",
+                                    "text": "As you've heard in my commentary, 90% of our revenue this quarter came from subscription and the remaining 10% came from professional services."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:29:47",
+                                    "text": "And as it relates to subscription revenue, there was no nonrecurring subscription revenue in the quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "oscarsaavedra",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:29:59",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:29:59",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:30:00",
+                                    "text": "And then maybe as a follow-up, in terms of the performance in the quarter, you noticed some weakness in North America and Europe."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:30:09",
+                                    "text": "Maybe some more detail on what -- how particularly went wrong there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephenehikian",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:30:16",
+                                    "text": "I would just say simply it sales execution, full stop, and we're going to fix that. as part of as I mentioned, we're going to flatten the organization."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:30:24",
+                                    "text": "I did this in the federal space in Q2 with the sales team reporting to me."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:30:28",
+                                    "text": "We were able to drive faster execution there."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:30:31",
+                                    "text": "I'm going to take that same playbook and applied to North America and EMEA."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:30:34",
+                                    "text": "So I think sales position, first and foremost, that falls on main full stop."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:30:38",
+                                    "text": "I own that."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:30:39",
+                                    "text": "And I'm going to fix that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:30:46",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:30:47",
+                                    "text": "I would now like to turn the call back over to Stephen for any closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephenehikian",
+                            "segments": [
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:30:50",
+                                    "text": "Well, thank you all for joining us today and for your continued engagement."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:30:56",
+                                    "text": "We appreciate your questions and look forward to updating you on our progress next quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:31:04",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:31:05",
+                                    "text": "This concludes the conference."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:31:06",
+                                    "text": "Thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:31:07",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

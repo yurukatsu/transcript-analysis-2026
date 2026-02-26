@@ -1,0 +1,60 @@
+{
+    "EventId": 16634143,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Klaviyo Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T04:00:46.417000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Klaviyo Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KVYO.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3B07C83B-9C85-413B-8BF1-40510918EF6D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "81BCA878-1E3A-4518-A386-D3F08A7C3B88"
+    },
+    "Transcript": {
+        "TranscriptId": "D2BE8B60-0561-4330-8FED-19B1D2F310BA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

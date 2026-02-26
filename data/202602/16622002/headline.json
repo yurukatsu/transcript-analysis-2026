@@ -1,0 +1,71 @@
+{
+    "EventId": 16622002,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Varonis Systems Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T02:58:56.473000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Varonis Systems Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VRNS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774259470",
+        "Password": "13757870",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "08B144D0-08B0-49AB-A9B9-D5538130DCD3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-02-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8906270A-ECE2-4606-8C1C-7DAD40F9950F"
+    },
+    "Transcript": {
+        "TranscriptId": "DE7C6E8A-4274-44E7-9048-2AEFBAD817F5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

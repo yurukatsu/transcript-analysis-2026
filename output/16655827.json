@@ -1,0 +1,44 @@
+{
+    "company": "GitLab Inc",
+    "date": "2026-02-10 17:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "William Staples",
+            "quote": "With the help of AI, it's time to move from stage-based software life cycle... to continuous software development, where agents can run continually... while humans remain above the loop, intelligently orchestrating their agents across the software development process.",
+            "interpretation": "Frames AI agents as changing how work is done and workflows are redesigned; implies structural shift (humans orchestrate, agents execute), but not presented as a jobs threat."
+        },
+        {
+            "speaker": "William Staples",
+            "quote": "This changes more than developer productivity. It changes the economics of teams.",
+            "interpretation": "Signals potential workforce/operating-model implications (team economics), but remains broad\u2014no explicit headcount reduction or job-loss language."
+        },
+        {
+            "speaker": "William Staples",
+            "quote": "Hours of work, condensed to minutes, developers delegating work to agents and working in parallel across multiple stages to get things done faster.",
+            "interpretation": "Strong productivity/automation framing that could imply efficiency-driven labor impact, but management does not explicitly tie it to fewer jobs."
+        },
+        {
+            "speaker": "Manav Khurana",
+            "quote": "AI doesn't exist as a side experiment anymore. It becomes operational, shareable and governed across your organization.",
+            "interpretation": "Shows AI is a core strategic/operational program (governed, scaled across org), indicating high management seriousness rather than threat concern."
+        },
+        {
+            "speaker": "William Staples",
+            "quote": "...agentic AI across the entire software life cycle, shifting developers from drudgery to high-value work...",
+            "interpretation": "Explicitly positions AI as augmenting/reallocating human work toward higher-value tasks (opportunity framing), not replacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16630931,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Pinterest Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T01:25:36.463000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "8411B962-7574-4CD1-89F1-E855D75BF311",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Pinterest Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PINS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "467345B0-1FE2-44BB-AF3F-3E052E8ABD1F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "ECC6C3EA-C000-4D9E-9FC6-6A9A7AB0948D"
+    },
+    "Transcript": {
+        "TranscriptId": "31A74586-CF4B-4EF6-9BBC-F89013734C9B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

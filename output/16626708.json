@@ -1,0 +1,49 @@
+{
+    "company": "Unity Software Inc",
+    "date": "2026-02-11 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Matthew Bromberg (organizer)",
+            "quote": "We are displacing commoditized lower-margin ad network revenue for deeply differentiated AI platform revenue.",
+            "interpretation": "Frames AI as a strategic product/platform upgrade that improves business quality and margins (opportunity framing, not job threat)."
+        },
+        {
+            "speaker": "Matthew Bromberg (organizer)",
+            "quote": "As we increasingly integrate native AI into the creation process, Unity will become easier to use, which will draw more customers...",
+            "interpretation": "Positions AI as enabling adoption/market expansion rather than a disruptor of Unity\u2019s business model or workforce."
+        },
+        {
+            "speaker": "Matthew Bromberg (organizer)",
+            "quote": "AI inside Unity will lower the barrier to entry, raise productivity for existing users and democratize game development for noncoders.",
+            "interpretation": "Explicitly describes productivity and democratization benefits; no mention of workforce displacement at Unity."
+        },
+        {
+            "speaker": "Matthew Bromberg (organizer)",
+            "quote": "AI is going to make the creation of video games much more efficient and less expensive... remove some of the drudgery from the work... [with] human in the loop creators",
+            "interpretation": "Acknowledges efficiency gains but emphasizes augmentation (\u201chuman in the loop\u201d), limiting threat-to-jobs framing."
+        },
+        {
+            "speaker": "Jarrod Yahes (organizer)",
+            "quote": "We also experienced elevated R&D spend due to significant increases in cloud spend and additional AI hiring.",
+            "interpretation": "Shows investment and capability-building (hiring) rather than workforce reduction."
+        },
+        {
+            "speaker": "Jarrod Yahes (organizer)",
+            "quote": "opportunity over time for simplification of our business, streamlining of our business... leading to greater operating leverage",
+            "interpretation": "Signals operational efficiency ambitions; however, it is not explicitly tied to headcount reduction or job displacement from generative AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

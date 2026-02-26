@@ -1,0 +1,71 @@
+{
+    "EventId": 16634188,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Reservoir Media Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T03:43:16.010000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Reservoir Media Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RSVR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-2013890921",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "98391B27-F36E-4F25-A802-5D459FC332E9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AF2258DE-9AE3-4627-815A-F1E8D5D039AA"
+    },
+    "Transcript": {
+        "TranscriptId": "42F55723-FE35-43C7-BC43-64459DDC5E87",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

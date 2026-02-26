@@ -1,0 +1,71 @@
+{
+    "EventId": 16633352,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 DHI Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T15:43:38.963000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "DHI Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DHX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8448901790",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C1C1DAD1-121E-4AF2-9A97-7F8138B61385"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3ECBB3B4-8A01-4192-ABAB-C7D8F61FEAA0"
+    },
+    "Transcript": {
+        "TranscriptId": "67A831DD-1AB7-4A9A-A1C1-AA461A0FE6BD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

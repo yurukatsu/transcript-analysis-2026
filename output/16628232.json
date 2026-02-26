@@ -1,0 +1,49 @@
+{
+    "company": "Akamai Technologies Inc",
+    "date": "2026-02-19 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "F. Thomson Leighton (organizer)",
+            "quote": "\"we're starting to benefit from AI-related tailwinds as customers make greater use of AI applications and agents across their businesses.\"",
+            "interpretation": "Frames AI as a demand tailwind (opportunity), not as a job/workforce threat."
+        },
+        {
+            "speaker": "F. Thomson Leighton (organizer)",
+            "quote": "\"launch of Akamai Inference Cloud, our platform to support the growing demand to scale AI inference on the Internet.\"",
+            "interpretation": "Positions genAI/inference as a product growth initiative; strategic emphasis on enabling AI workloads."
+        },
+        {
+            "speaker": "Edward McGowan (organizer)",
+            "quote": "\"we intend to invest approximately $250 million of CapEx this year to augment our AI Inference Cloud.\"",
+            "interpretation": "Concrete, large investment indicates AI is a core strategic pillar (serious management response), not a defensive workforce measure."
+        },
+        {
+            "speaker": "Edward McGowan (organizer)",
+            "quote": "\"we recently completed a targeted reduction in our workforce to better align our talent with our long-term growth priorities.\"",
+            "interpretation": "Workforce reduction is described as strategic realignment/reinvestment; it is not explicitly tied to AI or automation replacing jobs."
+        },
+        {
+            "speaker": "F. Thomson Leighton (organizer)",
+            "quote": "\"We are not seeing risk from AI...\"",
+            "interpretation": "Explicitly denies AI as a risk (including competitive/product risk) in the discussed context; no threat framing to workforce or business model."
+        },
+        {
+            "speaker": "F. Thomson Leighton (organizer)",
+            "quote": "\"AI is having and will continue to have a positive impact for our security business in terms of our revenue\"",
+            "interpretation": "Explicitly frames AI-driven attack surface as increasing demand for Akamai security offerings (opportunity)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

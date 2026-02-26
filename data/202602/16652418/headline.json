@@ -1,0 +1,60 @@
+{
+    "EventId": 16652418,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 N-Able Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-23T11:13:13.840000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "N-Able Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NABL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "90C98184-3834-46C0-96BD-6E7E209E3026"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "33205229-597C-4904-B7D0-F3B18A9CFEED"
+    },
+    "Transcript": {
+        "TranscriptId": "D1E8179A-7178-42CC-B5E7-0687AF17F845",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

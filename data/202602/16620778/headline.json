@@ -1,0 +1,64 @@
+{
+    "EventId": 16620778,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Alphabet Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T05:25:31.537000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "5F1AF95E-0FB4-45CC-848D-1FC8704218BF",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Alphabet Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GOOGL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F44EF89C-AEDD-4B03-A98F-03F79B896202"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5D1715C0-CF4B-4C47-A0F1-A670D83BF6F9"
+    },
+    "Transcript": {
+        "TranscriptId": "2DE88BEF-36EE-4C63-B16B-A665E52C775F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

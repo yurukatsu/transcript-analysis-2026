@@ -1,0 +1,60 @@
+{
+    "EventId": 16627071,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 8x8 Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T00:19:53.363000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "8x8 Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EGHT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6ACB3F02-9DF1-438B-94D5-51BBF16A07FF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-04T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2E79B85E-DBA9-4F7D-9BB4-4762621A8D2B"
+    },
+    "Transcript": {
+        "TranscriptId": "0D0C21EE-249E-4623-A089-868D115E6096",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

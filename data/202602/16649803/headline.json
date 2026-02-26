@@ -1,0 +1,64 @@
+{
+    "EventId": 16649803,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2026 Salesforce Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-26T04:35:27.203000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F0142E3B-458B-4091-96C1-5CFC5B221F50",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Salesforce Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CRM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-26T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "82B52AAE-FA50-4F78-81E8-DE5C0F42076C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-26T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3D3F86AA-C9FC-4A96-B177-E267B91C6B9E"
+    },
+    "Transcript": {
+        "TranscriptId": "896ABCBA-EA5A-4575-93BF-8A0BAB4B47C0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

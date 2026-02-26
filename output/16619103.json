@@ -1,0 +1,39 @@
+{
+    "company": "BROOKFIELD ASSET MANAGEMENT LTD",
+    "date": "2026-02-04 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Connor Teskey (organizer)",
+            "quote": "Building on this foundation, last year, we launched a $100 billion global AI infrastructure program, anchored by our inaugural AI infrastructure fund with a $10 billion target.",
+            "interpretation": "Management frames AI primarily as an investment/growth theme (AI infrastructure) rather than a job or business-model threat."
+        },
+        {
+            "speaker": "Connor Teskey (organizer)",
+            "quote": "So there's really two punchlines from our side. First and foremost, this is a strong net positive for our business.",
+            "interpretation": "Explicitly characterizes AI-driven disruption as beneficial to Brookfield, not threatening to its business model."
+        },
+        {
+            "speaker": "Connor Teskey (organizer)",
+            "quote": "the punch line is our exposure across the organization is very minimal... within our private equity portfolio, we have less than 1% exposure to software businesses... within our credit business... we have no software exposure.",
+            "interpretation": "Addresses AI-related market anxiety as a risk-management/exposure issue (minimizing tech/software risk), but does not link AI to workforce displacement."
+        },
+        {
+            "speaker": "Connor Teskey (organizer)",
+            "quote": "The bottleneck to AI growth today is not capital, it is not demand; it is electricity supply.",
+            "interpretation": "Reinforces AI as a demand driver for Brookfield\u2019s power/digital infrastructure investments, again not framed in labor/workforce terms."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

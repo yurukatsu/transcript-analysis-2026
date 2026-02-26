@@ -1,0 +1,2906 @@
+{
+    "event_id": "16636200",
+    "last_edited": "2026-02-09T16:44:54",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140497958337\nEvent Name: Q3 2026 Dynatrace Inc Earnings Call\nEvent Date: 2026-02-09T13:00:00 UTC\n\nP: Operator;;\nC: Noelle Faris;Dynatrace Inc;Vice President of Investor Relations\nC: Rick McConnell;Dynatrace Inc;Chief Executive Officer, Director\nC: James Benson;Dynatrace Inc;Chief Financial Officer, Executive Vice President, Treasurer\nP: Raimo Lenschow;Barclays Services Corp;Analyst\nP: Sanjit Singh;Morgan Stanley;Analyst\nP: Gray Powell;BTIG LLC;Analyst\nP: William Power;Robert W. Baird & Co Inc;Analyst\nP: Koji Ikeda;Bofa Merrill Lynch Asset Holdings Inc;Analyst\nP: Unidentified Participant;;\nP: Eric Heath;KeyBanc Capital Markets Inc;Equity Analyst\nP: Keith Bachman;BMO Capital Market;Analyst\nP: Matthew Hedberg;RBC Capital Markets Inc;Analyst\nP: Patrick Colville;Scotiabank GBM;Equity Analyst\nP: Ittai Kidron;Oppenheimer & Co Inc;Analyst\nP: Mike Cikos;Needham & Company LLC;Analyst\nP: Brad Reback;Stifel Nicolaus & Company Inc;Analyst\nP: Miller Jump;Truist Securities;Analyst\nP: Andrew Sherman;Cowen and Company LLC;Analyst\nP: Brent Thrill;Jefferies;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "noellefaris": {
+                "id": "noellefaris",
+                "first_name": "Noelle",
+                "last_name": "Faris",
+                "company_name": "Dynatrace Inc",
+                "position": "Vice President of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "rickmcconnell": {
+                "id": "rickmcconnell",
+                "first_name": "Rick",
+                "last_name": "McConnell",
+                "company_name": "Dynatrace Inc",
+                "position": "Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "jamesbenson": {
+                "id": "jamesbenson",
+                "first_name": "James",
+                "last_name": "Benson",
+                "company_name": "Dynatrace Inc",
+                "position": "Chief Financial Officer, Executive Vice President, Treasurer",
+                "identified": true,
+                "organizer": true
+            },
+            "raimolenschow": {
+                "id": "raimolenschow",
+                "first_name": "Raimo",
+                "last_name": "Lenschow",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "sanjitsingh": {
+                "id": "sanjitsingh",
+                "first_name": "Sanjit",
+                "last_name": "Singh",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "graypowell": {
+                "id": "graypowell",
+                "first_name": "Gray",
+                "last_name": "Powell",
+                "company_name": "BTIG LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "williampower": {
+                "id": "williampower",
+                "first_name": "William",
+                "last_name": "Power",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kojiikeda": {
+                "id": "kojiikeda",
+                "first_name": "Koji",
+                "last_name": "Ikeda",
+                "company_name": "Bofa Merrill Lynch Asset Holdings Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            },
+            "ericheath": {
+                "id": "ericheath",
+                "first_name": "Eric",
+                "last_name": "Heath",
+                "company_name": "KeyBanc Capital Markets Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "keithbachman": {
+                "id": "keithbachman",
+                "first_name": "Keith",
+                "last_name": "Bachman",
+                "company_name": "BMO Capital Market",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "matthewhedberg": {
+                "id": "matthewhedberg",
+                "first_name": "Matthew",
+                "last_name": "Hedberg",
+                "company_name": "RBC Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "patrickcolville": {
+                "id": "patrickcolville",
+                "first_name": "Patrick",
+                "last_name": "Colville",
+                "company_name": "Scotiabank GBM",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "ittaikidron": {
+                "id": "ittaikidron",
+                "first_name": "Ittai",
+                "last_name": "Kidron",
+                "company_name": "Oppenheimer & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "mikecikos": {
+                "id": "mikecikos",
+                "first_name": "Mike",
+                "last_name": "Cikos",
+                "company_name": "Needham & Company LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "bradreback": {
+                "id": "bradreback",
+                "first_name": "Brad",
+                "last_name": "Reback",
+                "company_name": "Stifel Nicolaus & Company Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "millerjump": {
+                "id": "millerjump",
+                "first_name": "Miller",
+                "last_name": "Jump",
+                "company_name": "Truist Securities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "andrewsherman": {
+                "id": "andrewsherman",
+                "first_name": "Andrew",
+                "last_name": "Sherman",
+                "company_name": "Cowen and Company LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brentthrill": {
+                "id": "brentthrill",
+                "first_name": "Brent",
+                "last_name": "Thrill",
+                "company_name": "Jefferies",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Welcome to Dynatrace's fiscal third-quarter 2026 earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:05",
+                                    "text": "(Operator Instructions) Please note, this conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:09",
+                                    "text": "At this time, I'll turn the conference over to Noelle Faris, Vice President, Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:25",
+                                    "text": "Thank you, Noelle, you may now begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "noellefaris",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:28",
+                                    "text": "Good morning, and thank you for joining Dynatrace's third-quarter fiscal 2026 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:34",
+                                    "text": "Joining me today are Rick McConnell, Chief Executive Officer; and Jim Benson, Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:41",
+                                    "text": "Before we get started, please note that today's comments include forward-looking statements such as statements regarding revenue, earnings guidance and economic conditions."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:50",
+                                    "text": "Actual results may differ materially from our expectations due to a number of risks and uncertainties discussed in Dynatrace's SEC filings, including our most recent quarterly report on Form 10-Q and annual report on Form 10-K."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:07",
+                                    "text": "The forward-looking statements contained in this call represent the company's views on February 9, 2026."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:14",
+                                    "text": "We assume no obligation to update these statements as a result of new information, future events or circumstances."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:22",
+                                    "text": "Unless otherwise noted, the growth rates we discuss today are year over year and non-GAAP reflecting constant currency growth and per share amounts are on a diluted basis."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:32",
+                                    "text": "We will also discuss other non-GAAP financial measures on today's call."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:37",
+                                    "text": "To see reconciliations between non-GAAP and GAAP measures please refer to today's earnings press release and supplemental presentation, which are both posted in the Financial Results section of our IR website."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:49",
+                                    "text": "And with that, let me turn the call over to our Chief Executive Officer, Rick McConnell."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rickmcconnell",
+                            "segments": [
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:56",
+                                    "text": "Thanks, Noelle, and good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:59",
+                                    "text": "Thank you for joining today's call."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:01",
+                                    "text": "Dynatrace delivered very strong third quarter fiscal 2026 results, exceeding our guidance across every metric."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:10",
+                                    "text": "Through this fiscal year, we've driven a stabilization of ARR growth at 16%, three quarters of consistent double-digit net new ARR growth, annualized log consumption that has now surpassed $100 million, a strong balance sheet and a healthy cash flow generation that have allowed us to double the size of our share repurchase program while still investing aggressively in innovation, and finally, an increased ARR guide of 125 basis points at the midpoint that puts us on track to achieve $2 billion in ARR by the end of fiscal '26."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:49",
+                                    "text": "Our sustained strength underscores the increasing criticality of observability to the software ecosystem, accelerated demand for our end-to-end observability platform and successful execution of our go-to-market strategy."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:04",
+                                    "text": "Jim will share more details about our Q3 financial performance and guidance in a moment."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:09",
+                                    "text": "In the meantime, I'd like to start with some highlights from our annual customer conference perform illustrating the substantial evolution and differentiation of the Dynatrace platform in capturing the AI opportunity along with several customer and partner advancements."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:27",
+                                    "text": "For (inaudible) 2026, which took place just two weeks ago, was an invigorating event where we hosted roughly 2,000 people in person, including customers, prospects and partners plus thousands more virtually."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:42",
+                                    "text": "If you weren't able to join us, I encourage you to watch the replay of our main stage presentations."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:49",
+                                    "text": "Each year, Perform offers the opportunity to examine the larger forces shaping our industry."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:55",
+                                    "text": "And this year, the shift is more profound than ever."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:00",
+                                    "text": "I shared two primary takeaways from my opening keynote."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:04",
+                                    "text": "First, Observability is entering a new era, one in which it is foundational to resilient software and dependable AI environments."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:15",
+                                    "text": "Second, Dynatrace is unique in its ability to combine trustworthy deterministic AI with agentic AI to deliver reliable autonomous outcomes."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:28",
+                                    "text": "And this is why we see Dynatrace as the AI-powered observability platform for autonomous operations."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:37",
+                                    "text": "Let's unpack this a bit."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:40",
+                                    "text": "To start, in 2023, the AI market was estimated to be less than $200 billion and it is now on a path to be nearly $5 trillion in the next seven years."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:52",
+                                    "text": "Meanwhile, cloud and AI native workloads are exploding."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:57",
+                                    "text": "Hyperscaler growth continues to climb, now approaching $300 billion in annualized revenue from AWS, Azure and GCP alone growing in the high 20s."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:10",
+                                    "text": "That level of growth at this kind of scale is simply unprecedented."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:16",
+                                    "text": "But this astonishing scale and growth are also accelerating the challenges our customers face every day."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:25",
+                                    "text": "As we have often stated in the past, workloads and data are exploding along with a massive increase in their complexity."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:32",
+                                    "text": "Tools are fragmented and it's often difficult to know whether AI results can be trusted."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:39",
+                                    "text": "And without trustworthy insights, organizations understandably are hesitant to automate."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:45",
+                                    "text": "One ramification of all this has become abundantly clear, AI-powered observability has become essential in an AI first world."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:56",
+                                    "text": "The question then becomes, how do organizations harness the value of observability to help deliver on the promise of AI?"
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:06",
+                                    "text": "Dynatrace exists for this moment."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:11",
+                                    "text": "We are already helping organizations realize increased value from AI."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:16",
+                                    "text": "We have been driving to this point for many years, from initially enabling organizations to be reactive to issues to proactive through automated root cause analysis, to predictive by adding machine learning and anomaly detection allowing customers to anticipate and resolve issues before they become customer impacting."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:40",
+                                    "text": "This is our quest to help customers deliver software that works perfectly."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:47",
+                                    "text": "Our third-generation platform is fully available and built for the complexity and incredible scale of modern cloud and AI native environments."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:57",
+                                    "text": "Its advancements allow us to look ahead, predict issues and build resilience directly into the fabric of an organization."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:07",
+                                    "text": "So what makes Dynatrace unique?"
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:10",
+                                    "text": "Our differentiation is integrated deeply into the platform's architecture."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:16",
+                                    "text": "And it comes down to three things, Grail, Smartscape and AI."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:22",
+                                    "text": "First is Grail, our massively parallel processing Data Lake house and the only analytics engine purpose built to process exabytes of observability and security data in real time while preserving full context."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:39",
+                                    "text": "This isn't a general purpose data store retrofitted for observability."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:44",
+                                    "text": "Grail was architected from the ground up for modern software, where a single transaction can reverse hundreds of services across multiple clouds."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:54",
+                                    "text": "In the agentic era, where every AI-driven transaction can be unique and unpredictable, real-time contextual processing is essential."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:05",
+                                    "text": "Logs are a great example of why this architecture matters."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:10",
+                                    "text": "When logs are unified with traces, metrics, events, sessions and other telemetry in the same platform, they don't just add volume."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:19",
+                                    "text": "They add decisive context."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:22",
+                                    "text": "Once customers experience the increased value and lower cost of having logs in context with other data types, they are eager to replace their legacy logs tooling."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:33",
+                                    "text": "That's why we are delighted to have exceeded the $100 million logs consumption threshold with current growth of over 100% year over year."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:45",
+                                    "text": "Our second major differentiator is Smartscape, our real-time dependency wrap that continuously maps the entire technology stack."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:55",
+                                    "text": "Smartscape builds a living topology model that understands not just what exists but how everything connects and impacts everything else."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:04",
+                                    "text": "So the platform always has the current context of the environment itself."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:10",
+                                    "text": "And third is AI, and this is where the first two converge."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:15",
+                                    "text": "Grail provides unified data at scale and Smartscape provides the topology in context."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:09:23",
+                                    "text": "Together, they enable our causal and predictive AI, proven in the most demanding enterprise environment and continuously evolving to deliver optimal outcomes."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:36",
+                                    "text": "This leads to our announcement at Perform of Dynatrace Intelligence, one of the biggest innovations in our history."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:46",
+                                    "text": "Dynatrace Intelligence is the industry's first agentic operation system built for modern software ecosystems."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:54",
+                                    "text": "By fusing our determinantic AI foundation with a agentic AI across an ecosystem of agents, Dynatrace Intelligence delivers AI-powered observability that organizations can trust."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:10:09",
+                                    "text": "With Dynatrace Intelligence at its core, our platform is purpose-built for the agentic era, enabling a future where AI-powered observability can help customers auto prevent, auto remediate and auto optimize."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:26",
+                                    "text": "Similar to Grail, Dynatrace Intelligence is embedded in the platform and is not sold as a separate SKU."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:10:34",
+                                    "text": "It is available to every customer today."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:10:38",
+                                    "text": "We expect to monetize it in two ways."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:10:41",
+                                    "text": "First, through increased platform usage as customers adopt AI assistance across teams driving greater use of Grail."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:50",
+                                    "text": "And second, through usage-based agentic execution where AI-driven actions are delivered through workflows and ecosystem integrations."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:11:02",
+                                    "text": "The durability of infrastructure software comes from deeply engineered data planes and AI control planes that operate in highly dynamic production environments."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:11:14",
+                                    "text": "Dynatrace has developed broad domain expertise and is uniquely positioned with Grail, Smartscape and Dynatrace Intelligence that is built directly into the backbone of the platform."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:11:27",
+                                    "text": "Each of these capabilities is complex in its own right, but magnified in the Dynatrace platform as they are designed to operate as one system, applying AI to deliver answers and automation in environments that constantly shift in composition and workflow."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:11:46",
+                                    "text": "This foundation has been built over years of operating at scale in real-world production environments, making the Dynatrace platform, both highly differentiated and difficult to reproduce quickly or safely."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:12:02",
+                                    "text": "We, therefore, strongly view broad-based AI expansion as a tailwind for Dynatrace."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:12:09",
+                                    "text": "AI-assisted development with our wide code copilots or AI-driven software delivery, compresses release cycles and increases the rate of change across already complex enterprise stacks, that raises operational risk unless teams have an observability control plane with closed-loop feedback to protect reliability and user experience."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:12:36",
+                                    "text": "And as AI-driven systems become more probabilistic, outputs vary and issues can be harder to reproduce."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:12:44",
+                                    "text": "AI doesn't reduce the need for observability."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:12:47",
+                                    "text": "Rather, it makes observability essential for trusted insights and automation so organizations can operate with confidence."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:12:57",
+                                    "text": "I'd like to turn next to our customers."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:13:00",
+                                    "text": "At Perform, more than 70 customers shared how the Dynatrace platform has become an indispensable component of their software environments."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:13:11",
+                                    "text": "Here are just a few of their incredible stories."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:13:15",
+                                    "text": "One of the largest airlines shared how they're using Dynatrace to help them deliver 31% better reliability, 75% fewer incidents and a 10% reduction in mean time to resolution, leading the industry in on-time departures and arrivals for two years in a row."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:13:34",
+                                    "text": "Canadian communications giant, Telus, shared how they're using AI to move from firefighting to proactive reliability, reducing the average time to resolve issues from 40 minutes to 5 minutes."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:13:48",
+                                    "text": "Vodafone shared how they're using AI to modernize operations at massive scale, migrating more than 2,500 users, 8,500 dashboards and 8 terabytes of daily log ingest from their legacy logging provider to Dynatrace in just two months."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:14:07",
+                                    "text": "And Nationwide share how Dynatrace has helped them reduce Priority One incidence by 74%."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:14:15",
+                                    "text": "In addition, customers expressed very strong interest in our strategic collaboration with ServiceNow to advance autonomous IT operations and scale intelligent automation."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:14:27",
+                                    "text": "At Perform, ServiceNow's EVP and GM of technology workflow products reinforced our Better Together vision, highlighting use cases of how customers can integrate with Dynatrace to get greater efficiencies in their teams, accelerate agentic initiatives and drive automation with confidence."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:14:49",
+                                    "text": "In an agentic world, engaging in and integrating with an ecosystem of partners, including our long-standing relationships with global system integrators and hyperscalers, will be mandatory."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:15:02",
+                                    "text": "And we are investing to deepen and broaden those relationships."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:15:07",
+                                    "text": "In Q3, we announced deeper technical engagements with all of the major hyperscalers."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:15:13",
+                                    "text": "We're integrating with Amazon bedrock aging core embedding Dynatrace with Azure's SRE agent and serving as the launch partner for GCP Gemini command line interface extensions and Gemini enterprise."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:15:30",
+                                    "text": "Finally, as the velocity of software development continues to accelerate, we have advanced our strategy to extend left to developers with the acquisition of DevCycle last month, built on open feature, an open-source initiative originally created by Dynatrace."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:15:48",
+                                    "text": "DevCycle is a feature management platform that helps developers, SREs and platform teams bring progressive delivery for AI native applications directly into the Dynatrace platform."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:16:02",
+                                    "text": "This solution will enable customers to accelerate their ability to release features in a controlled manner and remediate issues faster."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:16:13",
+                                    "text": "To wrap up, we've seen impressive customer momentum over the last several quarters with dozens of seven-figure wins, rapid logs expansion and customers standardizing on our platform for end-to-end observability."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:16:27",
+                                    "text": "And we have delivered extraordinary innovation with Dynatrace Intelligence and the evolution of the Dynatrace platform to deliver significant customer value."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:16:37",
+                                    "text": "This momentum is a testament to our unique ability to provide precise and trustworthy answers that serve as the foundation for autonomous operations in delivering resilient software and reliable AI."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:16:51",
+                                    "text": "As I hope you can tell from my remarks, we are highly enthusiastic about our opportunity ahead."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:16:58",
+                                    "text": "Jim, over to you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:17:01",
+                                    "text": "Thank you, Rick, and good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:17:04",
+                                    "text": "Q3 marked another quarter of strong execution as we once again surpassed the high end of guidance across all our key metrics, showcasing the growing demand for our leading AI-powered observability platform and the durability of our balanced business model."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:17:24",
+                                    "text": "As Rick mentioned, we achieved three consecutive quarters of double-digit net new ARR growth, record new logo ARR, and we surpassed our goal of $100 million in annualized consumption for our log management solution."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:17:42",
+                                    "text": "The combination of our ongoing go-to-market maturity and execution, the increasing necessity of observability in an agentic AI world, our leadership position in the market and our unified platform differentiation give us confidence that the momentum in the business will continue as we look ahead."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:18:03",
+                                    "text": "Our conviction in the business is further evident in the Board's authorization of a new $1 billion share repurchase program, that is double the size of our inaugural program."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:18:16",
+                                    "text": "I will share more information on that later in my remarks."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:18:19",
+                                    "text": "Now let's review the third quarter results in more detail."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:18:24",
+                                    "text": "As the business has evolved with the introduction of DPS, we have continued to look for ways to provide investors with the best KPIs of our performance."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:18:35",
+                                    "text": "Given what we have learned as DPS has matured, and with the changes in the on-demand consumption accounting treatment, going forward, we will focus on ARR and its underlying growth driver, net new ARR."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:18:50",
+                                    "text": "This is the primary metric that drives our subscription revenue, and it's how we measure and track the business internally."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:18:59",
+                                    "text": "Turning now to ARR."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:19:00",
+                                    "text": "We ended the quarter at $1.97 billion, representing 16% growth and demonstrating stabilization of ARR growth for three straight quarters."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:19:13",
+                                    "text": "Q3 net new ARR was $75 million, adjusted for foreign exchange movements coming in well above our expectations."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:19:22",
+                                    "text": "Net new ARR was up 11% from a year ago and represents the third consecutive quarter of double-digit growth."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:19:32",
+                                    "text": "This strong performance was driven by both record new logo ARR and steady expansion ARR, including a number of seven-figure end-to-end observability deals."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:19:46",
+                                    "text": "In Q3, we added 164 new logos to the Dynatrace platform."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:19:52",
+                                    "text": "The average ARR per new logo was over $160,000 on a trailing 12-month basis."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:20:00",
+                                    "text": "We continue to target landing with high-quality new logos that have a greater propensity to expand."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:20:08",
+                                    "text": "The average land size in Q3 was particularly robust at over $200,000 and helped drive new logo ARR over 21% off a robust Q3 of fiscal '25."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:20:25",
+                                    "text": "Our value proposition continues to resonate with enterprise customers that are outgrowing their existing DIY or commercial tooling solutions."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:20:35",
+                                    "text": "They are seeking business value from tool consolidation and coming to Dynatrace for the depth, breadth and automation of our unified AI-powered observability platform."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:20:48",
+                                    "text": "Once customers experience the benefits of the Dynatrace platform, they are often quick to expand their usage."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:20:55",
+                                    "text": "Average ARR per customer continues to grow and is now nearly $500,000, highlighting the continued adoption of the platform and value we provide to customers."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:21:08",
+                                    "text": "As we have said in the past, given the significant cross-sell and upsell opportunities in our enterprise customer base, we believe the average ARR per customer opportunity could be $1 million or more over the medium to long term."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:21:25",
+                                    "text": "Gross retention rate in Q3 remained in the mid-90s, demonstrating the strategic relevance for the Dynatrace platform as mission-critical to our customers' operations."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:21:38",
+                                    "text": "Net retention rate or NRR on a trailing 12-month basis was 111% in the third quarter, consistent with the prior two quarters."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:21:49",
+                                    "text": "As Rick mentioned, we continue to see broader usage and deeper penetration of capabilities across the platform, notably in log management, which remains our fastest-growing product category and surpassing the $100 million annualized consumption milestone we set for ourselves."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:22:09",
+                                    "text": "With our log strike team in place now for nine months and our selling motion continuing to mature, we expect logs to be an ongoing source of significant ARR growth."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:22:22",
+                                    "text": "Moving on to revenue."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:22:23",
+                                    "text": "Total revenue for Q3 was $515 million, and subscription revenue was $493 million, both up 16% and exceeding the high end of guidance by 150 basis points driven by strong net new ARR."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:22:41",
+                                    "text": "Turning to profitability."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:22:43",
+                                    "text": "Non-GAAP operating margin was 30%, exceeding the top end of guidance by nearly 100 basis points, driven mostly by revenue upside flowing through to the bottom line."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:22:55",
+                                    "text": "Non-GAAP net income was $135 million or $0.44 per diluted share, $0.02 above the high end of our guidance."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:23:06",
+                                    "text": "We generated $27 million of free cash flow in the third quarter."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:23:11",
+                                    "text": "Due to seasonality and variability in billings quarter to quarter, we believe it is best to view free cash flow over a trailing 12-month period."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:23:21",
+                                    "text": "On a trailing 12-month basis, free cash flow was $463 million or 24% of revenue."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:23:30",
+                                    "text": "As a reminder, this includes over 600 basis point impact related to cash taxes."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:23:37",
+                                    "text": "Pretax free cash flow on a trailing 12-month basis was 30% of revenue."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:23:43",
+                                    "text": "Finally, as of today, we have substantially completed the $500 million share repurchase program announced in May 2024."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:23:53",
+                                    "text": "In Q3, we increased the pace of our repurchases, buying back 3.5 million shares for $160 million at an average price of just over $45 per share."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:24:08",
+                                    "text": "We believe the strength of our balance sheet and cash flow generation afford us the ability to continue to strategically invest in R&D innovation for our customers, while also returning capital to shareholders."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:24:22",
+                                    "text": "We announced today our Board has authorized a new $1 billion share repurchase program."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:24:29",
+                                    "text": "This program is the largest in our company's history and doubled the size of our previous program and underscores our confidence in the business, our conviction in the long-term growth opportunities and view that our shares are undervalued."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:24:45",
+                                    "text": "We intend to be active buyers in the market at current levels."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:24:50",
+                                    "text": "Moving now to guidance."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:24:52",
+                                    "text": "The demand environment for observability remains robust, and the growth drivers fueling the business continue to trend positively."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:25:00",
+                                    "text": "The landscape is benefiting from secular tailwinds of end and observability, cloud modernization and AI workload proliferation."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:25:10",
+                                    "text": "Our go-to-market strategy continues to build momentum and consistency as evidenced by three consecutive quarters of consistent double-digit net new ARR growth."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:25:23",
+                                    "text": "Our DPS licensing model continues to enable broader adoption and increased usage of the platform."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:25:31",
+                                    "text": "Logs continues to be a significant source of growth for both our installed base and new logos."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:25:38",
+                                    "text": "The combination of these strong underlying growth trends give us conviction in the ongoing momentum of the business."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:25:46",
+                                    "text": "As a result, we are raising full year guidance across the board."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:25:51",
+                                    "text": "Starting with ARR, we are raising ARR growth guidance 125 basis points to a range of 15.5% to 16%."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:26:01",
+                                    "text": "And expect to surpass our next milestone of delivering over $2 billion in ARR."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:26:09",
+                                    "text": "The high end of this ARR range implies another quarter of double-digit net new ARR growth."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:26:16",
+                                    "text": "Moving to revenue."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:26:18",
+                                    "text": "We are raising total revenue and subscription revenue growth guidance by 75 basis points at the midpoint to 16% growth."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:26:28",
+                                    "text": "Turning to the bottom line, we are raising full year non-GAAP operating income guidance by $9 million and free cash flow by $13 million."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:26:38",
+                                    "text": "This translates to a non-GAAP operating margin of 29% and free cash flow margin of 26%."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:26:46",
+                                    "text": "Finally, we are raising non-GAAP EPS guidance to a range of $1.67 to $1.69 per diluted share, representing an increase of $0.05 at the midpoint of the range."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:27:00",
+                                    "text": "This non-GAAP EPS is based on an expected diluted share count of 304 million shares."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:27:07",
+                                    "text": "In summary, we are very pleased with our Q3 and continued momentum through fiscal 2026."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:27:30",
+                                    "text": "We are focused on executing to close the year out strong."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:27:35",
+                                    "text": "And with that, we will open the line for questions."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:27:41",
+                                    "text": "Operator?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:27:42",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:27:43",
+                                    "text": "We'll now be conducting a question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:27:53",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:27:53",
+                                    "text": "Raimo Lenschow, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raimolenschow",
+                            "segments": [
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:27:56",
+                                    "text": "Hey, good morning, and congrats on a great quarter."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:28:01",
+                                    "text": "My question was if you think about what you see in the client base in terms of understanding how your automation stories coming together, how it's important to kind of bring all the decent data sources together in one place, what does it mean in terms of engagement levels decline, et cetera?"
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:28:21",
+                                    "text": "Is that, are we seeing an ongoing kind of bigger kind of the bigger, or bigger momentum they are building?"
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:28:29",
+                                    "text": "What do you see in the pipeline in terms of deal size, et cetera?"
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:28:32",
+                                    "text": "Just kind of seeing how that momentum is ongoing."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:28:34",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rickmcconnell",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:28:39",
+                                    "text": "Hey Raimo, thanks very much for the question."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:28:44",
+                                    "text": "I guess where I'd start is end-to-end observability is what we're seeing as being very, very strong in terms of the sales play and momentum at the moment, this is where our customers are looking to expand."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:28:57",
+                                    "text": "They are realizing that there is extraordinary tools for all that there is lack of expense management in that and poor outcomes."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:29:06",
+                                    "text": "And so this is, I'd say, the number one area where we're seeing momentum in the business is precisely that."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:29:14",
+                                    "text": "And as you look to an AI-first world that's coming it becomes even more pervasive that end-to-end observability is a mandatory foundation to be driving those kinds of outcomes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:29:31",
+                                    "text": "Sanjit Singh, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sanjitsingh",
+                            "segments": [
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:29:36",
+                                    "text": "Yeah, thank you for taking the question."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:29:38",
+                                    "text": "Congrats on the stabilization in AR growth for the last several quarters."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:29:42",
+                                    "text": "I wanted to ask a follow-up on Raimo's question."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:29:45",
+                                    "text": "In a world where agents are doing a lot of the investigating and the triaging on incidents versus human site reliability engineers, there's sort of two questions there."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:29:56",
+                                    "text": "What's the pace of that change?"
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:29:58",
+                                    "text": "Like how realistic are we going to see that sort of environment in the next a couple of years?"
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:30:03",
+                                    "text": "And then two, from a product perspective, how does that change observability?"
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:30:07",
+                                    "text": "And how does that change how customers will use Dynatrace?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rickmcconnell",
+                            "segments": [
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:30:16",
+                                    "text": "Hey Sanjit, so in terms of pace of change, I think that there is still a lot of apprehension about just how much conviction organizations have in driving AI and AI outcomes."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:30:31",
+                                    "text": "So I think it's going to evolve over a period of time."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:30:34",
+                                    "text": "Having said that, I do think that there is a significant change in observability as we look to the future and that it really becomes, in our view, the control plan for enterprise AI."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:30:46",
+                                    "text": "And what I mean by that is simply that observability becomes foundational through this agentic action without deterministic AI, without assuredness of understanding what the baseline problem is."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:31:00",
+                                    "text": "And of course, we use the notion of answers, not guesses here, you simply can't take agentic action."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:31:08",
+                                    "text": "So the steps that we see that organizations have to go through are, number one, you have to get the end-to-end observability because that's where you get the broadest, most concrete outcomes and answers."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:31:18",
+                                    "text": "Number two, you then use that deterministic AI to develop an understanding of what actions need to be taken."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:31:25",
+                                    "text": "And then number three and only then and agentic AI take over (technical difficulty) probably only with a portion of the actions required for auto production, auto remediation and auto optimization."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:31:42",
+                                    "text": "So it is going to be a journey, but that journey is beginning today and that journey begins with end-to-end observability followed by the leverage of deterministic AI as a mission-critical foundation for agentic AI to follow."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:32:00",
+                                    "text": "Gray Powell, BTIG."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "graypowell",
+                            "segments": [
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:32:04",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:32:06",
+                                    "text": "Thanks for taking the question."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:32:08",
+                                    "text": "So yeah, it's really good to see log monitoring consumption past the $100 million mark this quarter."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:32:16",
+                                    "text": "I guess a couple of questions there."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:32:18",
+                                    "text": "Like how quickly has that materialized over the last year?"
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:32:22",
+                                    "text": "I know that there was sort of a new iteration that you came out with in late '24?"
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:32:27",
+                                    "text": "And then what are your, what are the next milestones for the product?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:32:33",
+                                    "text": "Thanks for the question, Gray."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:32:36",
+                                    "text": "Again, we're very pleased."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:32:38",
+                                    "text": "We told you last quarter that we we're on the precipice of hitting this milestone, we exceeded it."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:32:44",
+                                    "text": "Our logs business is continuing to grow north of 100%."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:32:50",
+                                    "text": "So by far, the fastest-growing product category in the business that, you're right that we've seen a significant step function increase in the acceleration of the business from last fall to now, last fall was when we were able to get the log product use case complete."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:33:11",
+                                    "text": "We had the product packaging and pricing right, that evolved a little bit in the following quarter."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:33:17",
+                                    "text": "So you saw a step function increase and it continues to exceed our expectations."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:33:25",
+                                    "text": "Relative to the next milestone, we haven't necessarily set our next milestone publicly."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:33:30",
+                                    "text": "I can tell you that it will be a significant source of new ARR."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:33:35",
+                                    "text": "We're seeing this already."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:33:36",
+                                    "text": "Rick mentioned these end to end observability deals."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:33:40",
+                                    "text": "Nearly all of them have logs embedded with them."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:33:43",
+                                    "text": "So we expect this to be a huge source of ARR growth for the business going forward"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:33:51",
+                                    "text": "Will Power, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "williampower",
+                            "segments": [
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:33:56",
+                                    "text": "Great, thank you."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:33:57",
+                                    "text": "Yeah, I guess I'd echo the congratulations on the results."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:34:01",
+                                    "text": "Great to see the ARR growth, stabilizing the strength in net new ARR."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:34:08",
+                                    "text": "As we think about the net new ARR trends, the consumption commentary you just provided, the logs opportunity, the AI opportunity."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:34:18",
+                                    "text": "Maybe help us think about kind of the puts and takes that could contribute to ARR perhaps accelerating as we move into fiscal '27?"
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:34:29",
+                                    "text": "How do we think about the outlook there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:34:33",
+                                    "text": "I'll take that, Will."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:34:34",
+                                    "text": "Good question."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:34:36",
+                                    "text": "Again, we're focused on continuing the momentum."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:34:39",
+                                    "text": "As I said in my prepared remarks, third consecutive quarter of net new ARR, double-digit net new ARR growth, stabilizing ARR at 16%."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:34:50",
+                                    "text": "If you look at the high end of our guide, I'd suggests that continues into Q4."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:34:54",
+                                    "text": "So it will be four quarters of stabilizing growth for ARR and four quarters of double-digit ARR growth."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:35:02",
+                                    "text": "We've said that our objective is to show an acceleration in ARR."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:35:08",
+                                    "text": "Obviously, we'll have to continue to execute like we have."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:35:10",
+                                    "text": "The go-to-market momentum continues."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:35:13",
+                                    "text": "We continue to benefit from large-scale end-to-end observability deals."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:35:18",
+                                    "text": "So the changes we made are manifesting themselves in the results."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:35:21",
+                                    "text": "We're seeing traction with partners."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:35:25",
+                                    "text": "I'm not going to provide guidance on this call."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:35:27",
+                                    "text": "I can tell you we're very optimistic about the momentum in the business."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:35:31",
+                                    "text": "We'll have to see come May what the guide is, but our objective is to build an acceleration in the top line growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:35:44",
+                                    "text": "Koji Ikeda, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kojiikeda",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:35:49",
+                                    "text": "Yeah, hey guys, thanks so much for taking the question here."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:35:52",
+                                    "text": "Jim, in your prepared remarks, you mentioned net new ARR and ARR the core foundations and the building blocks of growth."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:36:00",
+                                    "text": "But last quarter, you did give a new metric, the annualized platform consumption dollar growth rate of 20% plus."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:36:08",
+                                    "text": "I wonder if you could share how that metric compared this quarter compared to fiscal second quarter?"
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:36:14",
+                                    "text": "Is it directionally higher?"
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:36:16",
+                                    "text": "Is it the same?"
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:36:17",
+                                    "text": "Or is it lower than the 20% plus that you gave last quarter?"
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:36:20",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:36:20",
+                                    "text": "It's a good question."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:36:23",
+                                    "text": "We've shared a lot of KPIs, and we've tried to share KPIs as investors try to understand our journey with DPS, which would certainly get them on the platform allow them to access the platform all offerings, and that's playing out nicely."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:36:40",
+                                    "text": "So relative to consumption, consumption continues to grow north of 20%."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:36:44",
+                                    "text": "So consumption is growing very healthy, consistently higher than ARR growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:36:54",
+                                    "text": "Ryan Mack, Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:36:57",
+                                    "text": "Hey, this is (inaudible) on for Ryan Mack."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:37:03",
+                                    "text": "This year, you've talked about some of the strength in large deals and large deal pipeline."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:37:08",
+                                    "text": "Is there any update you could provide on how those large deals are progressing and maybe whether your incremental confidence on those deals coming through has changed in the past couple of months?"
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:37:18",
+                                    "text": "I have a follow-up if there's time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:37:22",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:37:22",
+                                    "text": "I'll take that."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:37:25",
+                                    "text": "I think what I talked about in Q2 was we continue to see a robust pipeline."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:37:31",
+                                    "text": "That pipeline is very weighted to large deals, deals over $0.5 million, deals over $1 million."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:37:40",
+                                    "text": "And that makes sense relative to the go-to-market changes we made last year that we were focused on these accounts that had a large, or a high propensity to spend."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:37:52",
+                                    "text": "I think what you're seeing, you started in the Q3 results that we built consistency in close rates of these large deals."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:38:00",
+                                    "text": "Our expectation in Q4 is you'll see that again."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:38:03",
+                                    "text": "So I think what we've done is we build consistency in our execution."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:38:08",
+                                    "text": "You're seeing that through the first three quarters."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:38:11",
+                                    "text": "The expectation in the fourth quarter at the high end of our guidance, you'll see that again."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:38:15",
+                                    "text": "And it's heavily driven by this continued trend of very large enterprises looking to vendors to consolidate on."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:38:25",
+                                    "text": "And Dynatrace is in a very good position."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:38:30",
+                                    "text": "You saw even new logos, new logos, five of our new logos were over $1 million."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:38:36",
+                                    "text": "So this is both existing customers and new logos, looking to Dynatrace to be their provider of choice as this trend continues."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rickmcconnell",
+                            "segments": [
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:38:47",
+                                    "text": "I would just add to that also, that we see AI as an enormous tailwind to the observability business overall."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:38:56",
+                                    "text": "You have to have the observability in order to drive an AI first world."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:38:59",
+                                    "text": "We believe that fundamentally."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:39:02",
+                                    "text": "And the result of that is that you have to have end to end observability to get the best outcomes, the best underlying analytics and insights to be able to take agentic action."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:39:14",
+                                    "text": "So as the world shifts toward a move of autonomous operations, observability becomes foundational and end-to-end observability is fundamental to maximizing the success of that type of decline."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:39:34",
+                                    "text": "Eric Heath, KeyBanc."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ericheath",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:39:38",
+                                    "text": "Hey Rick, Jim, thanks for taking the question."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:39:41",
+                                    "text": "I guess, what stood out to me that was most impressive was the fiscal 4Q net new ARR guidance, there's a strong lift from what you're expecting previously."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:39:49",
+                                    "text": "So just maybe an extension of the prior question there but."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rickmcconnell",
+                            "segments": [
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:39:52",
+                                    "text": "Eric, could you just speak up a little bit?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ericheath",
+                            "segments": [
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:39:56",
+                                    "text": "Yeah, any better?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:39:58",
+                                    "text": "That's a little bit better."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:39:59",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ericheath",
+                            "segments": [
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:40:00",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:40:01",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:40:01",
+                                    "text": "So just to touch that question."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:40:03",
+                                    "text": "So the fiscal 4Q net new ARR guide was a strong lift from what you were expecting previously."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:40:09",
+                                    "text": "Just an extension from the prior question, your response there."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:40:11",
+                                    "text": "Just any more detail you could share on what has given you the confidence in the outlook, maybe some assumptions on the close rates in those large NN deals?"
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:40:20",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:40:22",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:40:22",
+                                    "text": "I mean one of the things I talked about in the last call is the, we had very healthy close rates in the first half of the year."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:40:30",
+                                    "text": "We saw a healthy close rates in Q3."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:40:34",
+                                    "text": "I'd say our visibility of the pipeline here, especially near term, is quite strong."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:40:39",
+                                    "text": "That doesn't mean we expect we're going to get every deal."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:40:42",
+                                    "text": "But we do believe that we have a very good line of sight to be able to deliver against this guide, the range that we're providing."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:40:50",
+                                    "text": "So I think some of it is the visibility and I think it's also what I think is a continued improvement in our go-to-market maturity around having an ability to call the ball on some of these large deals, I think our ability to do that continues to improve."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:41:12",
+                                    "text": "Keith Bachman, BMO Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "keithbachman",
+                            "segments": [
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:41:17",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:41:18",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:41:19",
+                                    "text": "I wanted to ask about new logo growth."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:41:23",
+                                    "text": "Jim, you had called out that I think you had 164 new logos, solid growth there."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:41:29",
+                                    "text": "And yet if I look at the numbers, it appears you're still getting about 70% of your ARRs coming from existing clients, 30s, 30% is coming from new logos."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:41:42",
+                                    "text": "And I'm just wondering, is that the way we should be thinking about as we look out over the next year, I think investors have some worry that the existing customer base may not sustain growth for a period of time."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:41:57",
+                                    "text": "And so trying to understand how you might be able to expand your new logo growth and particularly maybe going, not the small business, but maybe expanding the TAM a little bit."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:42:08",
+                                    "text": "As you talked about, AI is foundational."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:42:12",
+                                    "text": "So maybe that presents some opportunities for a broader customer audience."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:42:18",
+                                    "text": "At the same time, there are solutions out there that are less expensive that require more work."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:42:25",
+                                    "text": "And I'm not sure how DPS would fit into, is that a facilitator of new logos?"
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:42:31",
+                                    "text": "Or is it a hindrance in that you got to make a little bit larger commitment?"
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:42:34",
+                                    "text": "But just maybe talk about how we should be thinking about new logo growth over the next couple of years."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:42:41",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:42:41",
+                                    "text": "So I'd say near term, Keith, but, one, I would say we're very pleased with the new logo momentum that we're having, in particular, that there is a lot of momentum with just customers that are looking to Dynatrace to consolidate fragmented tools on."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:42:58",
+                                    "text": "So we continue to make good traction there."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:43:01",
+                                    "text": "You should expect in the near term, kind of over the next year, that it will be a, call it, roughly one-third new logo, two-third expansions."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:43:13",
+                                    "text": "I would clarify, we are not even close to exhausting our ability to expand within our installed base."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:43:21",
+                                    "text": "We continue to grow."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:43:24",
+                                    "text": "We almost have $0.5 million now per customer."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:43:26",
+                                    "text": "So, and we have many, many million-dollar customers."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:43:30",
+                                    "text": "So the propensity to expand is still pretty material."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:43:34",
+                                    "text": "But near term, I think we're going to be roughly one-third, two-third."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:43:37",
+                                    "text": "We do look at that, Keith, relative to what are the different velocity motions you can do to maybe land a little bit lower, I think, in this cloud AI native world, that's probably an area we continue to get some traction in."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:43:51",
+                                    "text": "But near term, you should expect kind of the mix that I just mentioned."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rickmcconnell",
+                            "segments": [
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:43:56",
+                                    "text": "Keith, I would just add that with sensibly the completion of the third-generation platform that is now out there, it does enable us to do a much better job of tuning and targeting to different personas, SRE, platform engineering, particular developers at our Perform conference a couple of weeks ago, we had a full developer day with a ton of developers working on the product and the solution overall."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:44:22",
+                                    "text": "We just did the dev cycle transaction, which enables us to extend a further with regard to feature management."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:44:30",
+                                    "text": "So you can expect us to be leaning into development teams and developers as an added persona with a primary intent of generating over the course of time, new logo momentum in unit volume, not just in ACV, which is what Jim was referring to by way of a record quarter in Q3"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:44:50",
+                                    "text": "Matt Hedberg, RBC Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewhedberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:44:52",
+                                    "text": "Great, thanks for taking my questions, guys."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:45:00",
+                                    "text": "Congrats on the consistency, really good to see."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:45:03",
+                                    "text": "I guess for either of you, I wanted to ask about the competitive environment."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:45:06",
+                                    "text": "I guess, both from smaller vendors like (inaudible) getting acquired."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:45:10",
+                                    "text": "But I know investors are also worried that large language model providers at some point might do everything in software."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:45:16",
+                                    "text": "I mean just given that concern, how do you think about the competitive risk from some of these frontier model providers as well?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rickmcconnell",
+                            "segments": [
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:45:25",
+                                    "text": "Matt, a lot in that question."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:45:29",
+                                    "text": "Let me start with the first part, which is some of the acquisitions in the industry."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:45:33",
+                                    "text": "And I would just say, as we look at [Kronas] and observe others, we really don't see them in the market very often on a direct competitive basis for us, simply because of our target segment typically being in the global 15,000, the largest accounts on the planet and what they're looking for is end-to-end observability and many of these solutions that you mentioned really have point solutions either focused on logs or focused on metrics, but really not an end-to-end solution that's at all comprehensive to be able to compete against Dynatrace at that level."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:46:08",
+                                    "text": "So we always are paranoid about competition."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:46:11",
+                                    "text": "We're looking at moving chess pieces, especially as larger players get into the market."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:46:16",
+                                    "text": "And so we're very observant of that, but at the same time, the smaller players haven't really been competitive in the past."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:46:24",
+                                    "text": "With respect to this dialogue around LLMs replicating, observability, that's a longer answer and something that we've been spending a lot of time thinking about to try to give you a succinct response to it, I would say, number one, we view there to be a very sizable difference between enterprise software with standard workflows and infrastructure software like ours with highly dynamic workflows, requiring variable evaluation of billions of interconnected data points."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:47:00",
+                                    "text": "Secondly, as I mentioned earlier, we really do see observability as the control plane for enterprise."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:47:07",
+                                    "text": "We don't believe that you can easily replace observability through vibe coding or an LLM instantiation that can do the same thing that we do."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:47:18",
+                                    "text": "Third, we really see our focus and our moat really is being architectural and not code based."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:47:26",
+                                    "text": "We have a platform with Smartscape, with Grail, with Dynatrace Intelligence, not just individual point products and the interaction of those becomes quite sophisticated."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:47:37",
+                                    "text": "We have AI increasing complexity across LLM and agentic systems, not reducing it."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:47:44",
+                                    "text": "And then finally, we've built an extraordinary amount of domain expertise over more than a decade of valuation of AI workflows or workflows based upon the AI analytics that we complete."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:47:58",
+                                    "text": "And we do believe that grounding AI actions in a deterministic and explainable system is much more powerful than using and relying only on probabilistic models."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:48:09",
+                                    "text": "So there's a lot to be had in there in terms of additional conversation."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:48:14",
+                                    "text": "But the net of that is we see Dynatrace has a very, very durable solution over the course of the long term for the overall environment we see for managing enterprise AI and sanitation."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:48:32",
+                                    "text": "Patrick Colville, Scotiabank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "patrickcolville",
+                            "segments": [
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:48:38",
+                                    "text": "Thanks Rick and Jim."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:48:40",
+                                    "text": "And I thought your answer just then, it was really fascinating."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:48:44",
+                                    "text": "I guess I just want to pivot back to the question earlier on the 4Q guide."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:48:50",
+                                    "text": "I mean I'm calculating the updated guide implies 22% net new ARR growth in constant currency in 4Q."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:49:01",
+                                    "text": "Which, if I'm calculating that correctly."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:49:04",
+                                    "text": "I mean, that would be the biggest net new ARR guide for a long, long time."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:49:10",
+                                    "text": "So just, can you just circle back, what gives you confidence there?"
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:49:14",
+                                    "text": "Because I know that's the number one question we're going to be receiving like why does Dynatrace have confidence in that number?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:49:22",
+                                    "text": "Well, I'll start with why we have confidence in the number, and then I'll clarify what the guide is as far as the growth rate."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:49:29",
+                                    "text": "We have confidence in the number because our pipeline is in incredibly robust."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:49:34",
+                                    "text": "We continue to have significant demand for observability."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:49:40",
+                                    "text": "And so the change we made in the go-to-market side are playing out."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:49:43",
+                                    "text": "So we have, this is just we have good visibility."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:49:45",
+                                    "text": "So our visibility is what drives our conviction, that's one."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:49:50",
+                                    "text": "I'd say relative to the guide, and this probably just puts and takes relative to FX."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:49:56",
+                                    "text": "At the high end of the guide, it would imply another quarter of double-digit growth."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:50:00",
+                                    "text": "It's not 20, it's like in the kind of 10% or 11% in the fourth quarter relative to the guide."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:50:06",
+                                    "text": "But still quite robust."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:50:07",
+                                    "text": "Again, four quarters of double-digit net new ARR growth which is continued in building momentum in the business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:50:21",
+                                    "text": "Ittai Kidron, Oppenheimer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ittaikidron",
+                            "segments": [
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:50:25",
+                                    "text": "Hello."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:50:25",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:50:26",
+                                    "text": "A couple of small ones."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:50:26",
+                                    "text": "First of all, if you could give us an update on how your security strike teams are doing, if there's any progress there?"
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:50:32",
+                                    "text": "And then, Rick, I want to go back to your answer about LLMs and what they can do to observability."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:50:39",
+                                    "text": "The opportunity is very clear."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:50:40",
+                                    "text": "Again, just on the cost side, you just announced Dynatrace Intelligence, which sounds fascinating."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:50:47",
+                                    "text": "I guess logically speaking, it would seem that customers would find this as the way to interact with your system longer term."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:50:57",
+                                    "text": "I guess the question is, again, could agent, third-party agents just intermediate you and actually replace Dynatrace Intelligence and third-party agents can do that?"
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:51:10",
+                                    "text": "And somehow, again, you get step removed from the customer system working in the background and customers only engaging with third-party agents to interact with your system."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:51:22",
+                                    "text": "Wouldn't that this intermediate the value that you bring to your customers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rickmcconnell",
+                            "segments": [
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:51:25",
+                                    "text": "Thanks, Ittai."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:51:29",
+                                    "text": "On security, it continues to be an important business for us."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:51:32",
+                                    "text": "It's growing nicely."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:51:33",
+                                    "text": "We said that it would take us longer to get to the $100 million level than logs a few quarters back, but we see ongoing progress there."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:51:44",
+                                    "text": "We do see the ongoing convergence of security and observability, so no change there."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:51:49",
+                                    "text": "And our security strategy remains to be focused on observability buyer as opposed to the CISO where we have relationships today."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:51:58",
+                                    "text": "So that continues to be our strategy, our focus and our evolution of security and the security strike team."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:52:04",
+                                    "text": "On the overall LLM environment, I think I covered it relatively completely."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:52:11",
+                                    "text": "I would only, I guess I would only add that no, we don't see it as highly likely that an LLM is going to be able to replicate Dynatrace for all the reasons I described."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:52:22",
+                                    "text": "In particular, we see that in a highly variable environment that is playing out on a day-to-day basis with all of these interconnections within that environment in large enterprises that it would be very, very difficult for any AI piece of solution or a piece of software to then replicate that environment for all the reasons I described."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:52:51",
+                                    "text": "Mike Cikos, Needham."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mikecikos",
+                            "segments": [
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:52:54",
+                                    "text": "Great, thanks for taking the questions here guys."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:52:59",
+                                    "text": "It was great to get some of the data points around average land and new logo growth, et cetera."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:53:05",
+                                    "text": "But maybe for Jim, I want to ask about DBNR with the stabilization we've been able to demonstrate here at the 111."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:53:13",
+                                    "text": "Can you help us think through where we are in driving an improvement in this metric, just given the go-to-market maturity that you are talking to in these observability deals as well as where are we in that DPS renewal cycle?"
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:53:27",
+                                    "text": "That would be terrific."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:53:28",
+                                    "text": "Thank you so much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:53:30",
+                                    "text": "Thanks, Mike."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:53:32",
+                                    "text": "So again, we're pleased to see a continued stabilization in dollar-based net retention rate at $1.11. I think I mentioned this in the past that our sales organization is focused on maximizing bookings."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:53:46",
+                                    "text": "So you're going to have some quarters where you're more new logo heavy, you're going to have some quarters where you're more expansion heavy."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:53:52",
+                                    "text": "But I would say, Mike, we are still in the building phase."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:53:58",
+                                    "text": "You mentioned EPS that in fiscal '27 will be kind of your first full three-year cohort classes coming, so that you'll have a one-year, two-year, three-year cohort classes."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:54:12",
+                                    "text": "So there is a building momentum going into fiscal '27 that to the extent we can continue to execute, you should see an inflection in that metric."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:54:29",
+                                    "text": "Brad Reback, Stifel."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bradreback",
+                            "segments": [
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:54:34",
+                                    "text": "Great, thanks."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:54:35",
+                                    "text": "Rick, in an increasingly agentic world, do you feel you'll need to evolve your pricing kind of paradigm in order to properly monetize."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:54:45",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rickmcconnell",
+                            "segments": [
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:54:48",
+                                    "text": "It's a good question, Brad."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:54:50",
+                                    "text": "The way that we articulated in my prepared remarks and the way that we see it evolving is that we monetize the agentic world in two ways."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:54:59",
+                                    "text": "Number one, through increased workloads and increased overall usage of the platform through Grail, through Smartscape and in delivery of the analytics that we provide on all day everyday basis."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:55:11",
+                                    "text": "Secondly is we do expect to monetize directly agentic workloads."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:55:17",
+                                    "text": "So with a combination of those two elements, we do believe that there is direct monetization of the agentic AI element."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:55:24",
+                                    "text": "And if you look at Dynatrace Intelligence, overall, it really does have both components that number one, it has the component deterministic AI to evaluate what's happening in your environment with certainty and through causation and context."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:55:41",
+                                    "text": "We then take those answers and then deliver those into an AI environment that is agentic in nature where either a Dynatrace agent or a third-party agent through an ecosystem that is essentially orchestrated by Dynatrace can take action."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:55:57",
+                                    "text": "And it is through that agenetic workflow that we can provide additional monetization."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:56:06",
+                                    "text": "Miller Jump, Truist Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "millerjump",
+                            "segments": [
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:56:12",
+                                    "text": "Hey, great."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:56:13",
+                                    "text": "Thank you for taking my question."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:56:15",
+                                    "text": "I know we aren't guiding to '27 right now, but I was just hoping to understand how you're thinking about hiring as we zoom out?"
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:56:21",
+                                    "text": "Specifically curious if there's AI efficiencies that you're potentially getting on head count or if some of the initiatives you've talked about are causing you to lean in further on hiring maybe in the year ahead?"
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:56:32",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:56:34",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:56:35",
+                                    "text": "We're not going to guide here for fiscal '27."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:56:37",
+                                    "text": "But I can tell you that, your point about leveraging AI or internal productivity is something we continue to leverage within Dynatrace."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:56:49",
+                                    "text": "And so in that regard, that will continue."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:56:52",
+                                    "text": "That will certainly be a source of kind of moderating hiring in certain areas, whether they be customer support, G&A, driving more sales productivity."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:57:03",
+                                    "text": "I don't think it's necessarily going to be a driver of us not hiring in the R&D space, even though we're leveraging heavily AI within that realm as well to make our developers more productive."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:57:14",
+                                    "text": "So we'll continue to hire in R&D notably."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:57:17",
+                                    "text": "And then I'd say hiring thereafter is going to be kind of more moderated"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:57:26",
+                                    "text": "Andrew Sherman, TD Cowen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewsherman",
+                            "segments": [
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:57:31",
+                                    "text": "Oh great."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:57:32",
+                                    "text": "Hey guys, thanks."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:57:33",
+                                    "text": "Jim, great to hear of the 20%-plus consumption growth continued."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:57:37",
+                                    "text": "How should we think about the gap of that between ARR and revenue growth?"
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:57:41",
+                                    "text": "What drives the convergence of those two over?"
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:57:44",
+                                    "text": "And what time frame would that look like?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:57:46",
+                                    "text": "Yeah, it's a good question."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:57:49",
+                                    "text": "We've gotten that, that was one of the reasons why in our prepared remarks, I didn't comment on consumption growth."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:57:54",
+                                    "text": "It's very healthy."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:57:55",
+                                    "text": "DPS is playing out the way we expected."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:57:59",
+                                    "text": "I would say there is going to be, there's certainly a lag between consumption growing at those rates and seeing it manifest itself in an expansion."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:58:07",
+                                    "text": "Sometimes you're seeing early expansion, sometimes you do not."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:58:10",
+                                    "text": "So I'd say that there's no simple answer to that."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:58:15",
+                                    "text": "I'd say there is an elongated time period between consumption growth and then seeing ARR acceleration that comes thereafter."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:58:23",
+                                    "text": "But again, the whole premise of getting customers onto the platform for DPS is get them to consume more."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:58:33",
+                                    "text": "Consuming more means they are getting more value."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:58:35",
+                                    "text": "More value means likely an early expansion because they're trialing something that maybe they weren't using before."
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:58:40",
+                                    "text": "And so even when consumption growth is healthy, there are other reasons why customers expand."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:58:46",
+                                    "text": "They expand because they're entirely new use cases that they're looking at."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:58:50",
+                                    "text": "And so again, look at our performance around driving double-digit net new ARR growth, our expectation is we want to continue to do that going into fiscal '27."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:59:04",
+                                    "text": "Brent Thrill, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brentthrill",
+                            "segments": [
+                                {
+                                    "sync_id": "L458",
+                                    "time": "00:59:10",
+                                    "text": "Great, thanks."
+                                },
+                                {
+                                    "sync_id": "L459",
+                                    "time": "00:59:11",
+                                    "text": "Just on the go-to-market side, if you can maybe talk through the plans on the sales hiring front rep capacity, how you're seeing, obviously, you're getting great production, good to see the good results."
+                                },
+                                {
+                                    "sync_id": "L460",
+                                    "time": "00:59:23",
+                                    "text": "But maybe if you could just walk through what you're seeing there and what you're expecting to do in terms of the overall distribution adds over the next year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesbenson",
+                            "segments": [
+                                {
+                                    "sync_id": "L461",
+                                    "time": "00:59:33",
+                                    "text": "I'll take that."
+                                },
+                                {
+                                    "sync_id": "L462",
+                                    "time": "00:59:35",
+                                    "text": "We continue to drive improvements in sales rep productivity."
+                                },
+                                {
+                                    "sync_id": "L463",
+                                    "time": "00:59:38",
+                                    "text": "So we will continue to hire reps."
+                                },
+                                {
+                                    "sync_id": "L464",
+                                    "time": "00:59:41",
+                                    "text": "It's important to remind investors that, it's not just reps that drive this productivity."
+                                },
+                                {
+                                    "sync_id": "L465",
+                                    "time": "00:59:46",
+                                    "text": "We've continued to get significant traction with leveraging our partner channels, notably GSIs and the hyperscalers continue to be a source."
+                                },
+                                {
+                                    "sync_id": "L466",
+                                    "time": "00:59:55",
+                                    "text": "So continued improvement in productivity per rep."
+                                },
+                                {
+                                    "sync_id": "L467",
+                                    "time": "00:59:58",
+                                    "text": "So hiring will continue."
+                                },
+                                {
+                                    "sync_id": "L468",
+                                    "time": "01:00:01",
+                                    "text": "We'll have more to say about what we're going to do in that space in the Q4 call, but that's what you should expect as you think about fiscal '27."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rickmcconnell",
+                            "segments": [
+                                {
+                                    "sync_id": "L469",
+                                    "time": "01:00:12",
+                                    "text": "Thanks very much to you all."
+                                },
+                                {
+                                    "sync_id": "L470",
+                                    "time": "01:00:15",
+                                    "text": "That brings us to the end of our call."
+                                },
+                                {
+                                    "sync_id": "L471",
+                                    "time": "01:00:17",
+                                    "text": "We very much appreciate your gauge questions, your ongoing support."
+                                },
+                                {
+                                    "sync_id": "L472",
+                                    "time": "01:00:21",
+                                    "text": "To close, we believe that observability is becoming increasingly critical to the overall software ecosystem in delivering reliable software and AI."
+                                },
+                                {
+                                    "sync_id": "L473",
+                                    "time": "01:00:32",
+                                    "text": "We have very strong conviction as we entered Q4 with momentum headed into FY27."
+                                },
+                                {
+                                    "sync_id": "L474",
+                                    "time": "01:00:38",
+                                    "text": "We are enthusiastic about what we see ahead from a customer standpoint and from the number of personas engaged in and requiring observability solutions to deliver the outcomes they seek."
+                                },
+                                {
+                                    "sync_id": "L475",
+                                    "time": "01:00:51",
+                                    "text": "We very much look forward to connecting with you at our events over the coming months, and we wish you all a very good day."
+                                },
+                                {
+                                    "sync_id": "L476",
+                                    "time": "01:00:57",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L477",
+                                    "time": "01:00:59",
+                                    "text": "Ladies and gentlemen, this concludes today's conference."
+                                },
+                                {
+                                    "sync_id": "L478",
+                                    "time": "01:01:01",
+                                    "text": "You may disconnect your lines at this time."
+                                },
+                                {
+                                    "sync_id": "L479",
+                                    "time": "01:01:03",
+                                    "text": "We thank you for your participation."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

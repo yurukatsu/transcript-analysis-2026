@@ -1,0 +1,44 @@
+{
+    "company": "Lazard Inc",
+    "date": "2026-02-11 15:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "(organizer)",
+            "quote": "I think AI is a really good example of that. Where we can leverage a lot of the investments that are being made on both sides of the business.",
+            "interpretation": "Frames AI as a firmwide investment area and synergy opportunity, not as a disruptive threat to the business model or jobs."
+        },
+        {
+            "speaker": "(organizer)",
+            "quote": "you won't be surprised, I'm quite excited about the opportunity for AI.",
+            "interpretation": "Explicitly positive framing (opportunity) rather than threat language."
+        },
+        {
+            "speaker": "(organizer)",
+            "quote": "we hired a terrific guy at the end of last year called Anthony Nicastro to be the AI lead for the asset management business.",
+            "interpretation": "Shows a structured management response (dedicated AI leadership) rather than ad-hoc experimentation."
+        },
+        {
+            "speaker": "(organizer)",
+            "quote": "I think that's where AI will really change and frankly improve the jobs of the analysts.",
+            "interpretation": "Directly addresses job impacts, but in a positive way (job improvement), not job displacement."
+        },
+        {
+            "speaker": "(organizer)",
+            "quote": "On the client side... 90% of that can be automated. The first, second draft can be written, meeting prep notes, et cetera",
+            "interpretation": "Signals meaningful task automation and efficiency potential, but without linking it to headcount reduction or layoffs."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

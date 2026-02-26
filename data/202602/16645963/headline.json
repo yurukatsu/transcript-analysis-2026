@@ -1,0 +1,71 @@
+{
+    "EventId": 16645963,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Similarweb Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-18T23:31:01.393000",
+    "Duration": {
+        "StartDateTime": "2026-02-18T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-18T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "SimilarWeb Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SMWB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774070726",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BD1964DC-17C6-43FE-B2BD-1A4C8C5DEB23"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-19T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E9E9B897-FC1F-4807-B616-DF25817B8E82"
+    },
+    "Transcript": {
+        "TranscriptId": "920C8A48-3BB0-4DE1-AC94-D788CA9ED88A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

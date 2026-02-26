@@ -1,0 +1,44 @@
+{
+    "company": "Snowflake Inc",
+    "date": "2026-02-25 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Sridhar Ramaswamy (organizer)",
+            "quote": "As AI agents become central to how work gets done... agents are only as powerful as the data they can access and the governance and security that surround it.",
+            "interpretation": "Frames AI/agents as a major industry shift that Snowflake is positioned to enable (opportunity framing, strategic context)."
+        },
+        {
+            "speaker": "Sridhar Ramaswamy (organizer)",
+            "quote": "Thanks to AI, we are both scaling revenue and becoming operationally more efficient.",
+            "interpretation": "Links AI adoption to operating efficiency; job threat is not explicit, but efficiency language can imply reduced labor intensity."
+        },
+        {
+            "speaker": "Sridhar Ramaswamy (organizer)",
+            "quote": "We have built agency capabilities that help our sellers prioritize accounts, automate research, and generate personalized outreach projected to recoup the equivalent of 90 full-time engineers of productivity this year.",
+            "interpretation": "Explicit workforce-equivalent productivity gain signal (strong implication that AI reduces labor needed for certain work), without calling it a job threat."
+        },
+        {
+            "speaker": "Brian Robins (organizer)",
+            "quote": "We saw a lot of benefit with AI that we had a small reduction in force and about 200 people in the company were impacted.",
+            "interpretation": "Directly connects AI-driven benefits/efficiency with a reduction in force\u2014clear workforce impact signal."
+        },
+        {
+            "speaker": "Brian Robins (organizer)",
+            "quote": "So AI has really changed the framework for investing in growth. It's no longer tied to headcount.",
+            "interpretation": "Suggests structural change in how the company scales (growth less dependent on hiring), indicating AI-driven workforce model shift."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

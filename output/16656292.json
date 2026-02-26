@@ -1,0 +1,49 @@
+{
+    "company": "Huron Consulting Group Inc",
+    "date": "2026-02-24 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "C. Mark Hussey (organizer)",
+            "quote": "\"we placed supplemental materials... as well as information about our AI strategy and the evolving opportunity that AI presents to drive impact for our clients and grow our business.\"",
+            "interpretation": "Frames AI primarily as a growth and client-impact opportunity (not a job threat)."
+        },
+        {
+            "speaker": "C. Mark Hussey (organizer)",
+            "quote": "\"health systems are accelerating the adoption of AI and automation. We're working closely with our consulting and managed services clients in this area.\"",
+            "interpretation": "AI is positioned as a client service demand driver; no explicit threat-to-jobs framing."
+        },
+        {
+            "speaker": "C. Mark Hussey (organizer)",
+            "quote": "\"It's important to highlight that AI does not create value on its own. It requires a focus on process re-engineering. In nearly all cases, we focus on people to effectuate the change needed to sustain the benefits delivered by AI.\"",
+            "interpretation": "Acknowledges workflow/operating model redesign around AI, but emphasizes people/change management rather than workforce displacement."
+        },
+        {
+            "speaker": "C. Mark Hussey (organizer)",
+            "quote": "\"we expect an approximate 50 basis points improvement over 2025... inclusive of AI and automation-driven productivity gains, over time.\"",
+            "interpretation": "Connects AI/automation to productivity and margin expansion\u2014an efficiency signal that could imply labor leverage, but no explicit headcount reduction."
+        },
+        {
+            "speaker": "C. Mark Hussey (organizer)",
+            "quote": "\"like every organization, we're deploying AI, intelligent automation, and advanced analytics to increase productivity across our client-facing and internal teams... to drive efficiency gains.\"",
+            "interpretation": "Direct internal productivity/efficiency language; still not tied to layoffs or restructuring, but indicates potential workforce-structure implications."
+        },
+        {
+            "speaker": "John Kelly (organizer)",
+            "quote": "\"the large majority of our projects have some element of AI embedded in them... This year, that's closer to 50%.\"",
+            "interpretation": "Shows AI is pervasive and increasingly central to delivery; supports high AI-mention and seriousness, but not threat framing."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

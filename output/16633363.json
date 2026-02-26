@@ -1,0 +1,44 @@
+{
+    "company": "News Corp",
+    "date": "2026-02-05 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Robert Thomson (organizer)",
+            "quote": "\"Speaking of the future, it is clear that expectations of AI's impact are evolving... provenance is paramount and that our proprietary content is valuable.\"",
+            "interpretation": "Frames AI as increasing the value of News Corp\u2019s proprietary content (a commercial opportunity), not as a jobs/workforce threat."
+        },
+        {
+            "speaker": "Robert Thomson (organizer)",
+            "quote": "\"We are establishing new AI partnerships, which we expect to generate additional revenues, including an expanded deal with Bloomberg for AI rights...\"",
+            "interpretation": "Positions generative AI primarily as a licensing/partnership revenue opportunity."
+        },
+        {
+            "speaker": "Robert Thomson (organizer)",
+            "quote": "\"The team in Australia is suddenly adopting AI applications that enhance the service for our customers and prove that AI is certainly more friend than foe.\"",
+            "interpretation": "Explicitly downplays AI threat framing and emphasizes customer-facing enhancement."
+        },
+        {
+            "speaker": "Robert Thomson (organizer)",
+            "quote": "\"We have a partnership with OpenAI whose expertise will enhance our editorial business and real estate products...\"",
+            "interpretation": "Shows a concrete, strategic engagement with genAI providers focused on product/editorial enhancement (opportunity framing)."
+        },
+        {
+            "speaker": "Robert Thomson (organizer)",
+            "quote": "\"I disconnect between the reality of the threat of AI and the reality of the needs of AI... [we] face a very limited threat.\"",
+            "interpretation": "Directly minimizes the perceived threat from AI to the business; no linkage to job displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

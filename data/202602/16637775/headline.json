@@ -1,0 +1,64 @@
+{
+    "EventId": 16637775,
+    "EventType": "ConferencePresentations",
+    "Name": "Goldman Sachs Group Inc at UBS Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T02:55:45.210000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E1461525-C6A9-4EAE-A658-15DDA27FD92E",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Goldman Sachs Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8A037424-7E5C-4500-952C-47E5626B02A7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C890341A-DE99-4417-A622-CE8389317FC0"
+    },
+    "Transcript": {
+        "TranscriptId": "C5599CA8-11DE-404D-BCCC-1A5831A7DD4E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

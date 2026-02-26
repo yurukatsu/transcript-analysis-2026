@@ -1,0 +1,44 @@
+{
+    "company": "Ares Capital Corp",
+    "date": "2026-02-04 17:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Kort Schnabel (organizer)",
+            "quote": "\"AI is probably the most disruptive technology risk that we could have imagined. And it absolutely is going to disrupt a lot of software companies, and I don't want to sugarcoat it.\"",
+            "interpretation": "Management explicitly frames generative AI as a disruptive/obsolescence risk for software businesses (business-model risk), though discussed mainly in the context of portfolio exposure rather than ARCC\u2019s own workforce."
+        },
+        {
+            "speaker": "Kort Schnabel (organizer)",
+            "quote": "\"...we really see minimal near-term risk to our software portfolio and I'd say, very manageable, medium- to longer-term risk in the book.\"",
+            "interpretation": "Threat is acknowledged but downplayed as manageable; indicates monitoring rather than a major strategic alarm."
+        },
+        {
+            "speaker": "Kort Schnabel (organizer)",
+            "quote": "\"We have a very small amount of portfolio companies that could be disrupted, and that's where we're spending a lot of our time and focus...\"",
+            "interpretation": "Shows targeted attention to AI-driven disruption risk within parts of the portfolio; implies risk management actions, but not broad restructuring."
+        },
+        {
+            "speaker": "Kort Schnabel (organizer)",
+            "quote": "\"...single-function software apps that sit on the edge of the tech stack... any kind of software that creates or delivers content... Data analysis or visualization type companies...\"",
+            "interpretation": "Management identifies specific software segments viewed as more vulnerable to AI disruption (explicit business-model threat characterization)."
+        },
+        {
+            "speaker": "Kort Schnabel (organizer)",
+            "quote": "\"They are all working on augmenting their products with using AI solutions... And that's actually going to help some of these core infrastructure software businesses create new products...\"",
+            "interpretation": "Balances threat discussion with opportunity framing for portfolio companies adopting AI, supporting an overall mixed/neutral tone rather than purely threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

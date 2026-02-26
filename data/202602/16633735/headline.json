@@ -1,0 +1,60 @@
+{
+    "EventId": 16633735,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Snap Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T01:57:57.823000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Snap Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SNAP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "639C9641-F63D-44D7-AE91-FDA21D030A93"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4EDBCDA7-727E-4E63-8744-B498BD56D1E6"
+    },
+    "Transcript": {
+        "TranscriptId": "13782463-E73F-460C-B7E9-574788D9EE85",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

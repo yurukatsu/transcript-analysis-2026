@@ -1,0 +1,39 @@
+{
+    "company": "UL Solutions Inc",
+    "date": "2026-02-19 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Jennifer Scanlon (organizer)",
+            "quote": "On the software side, we expanded our ultra software platform with new AI powered releases that support compliance and sustainability goals.",
+            "interpretation": "Organizer explicitly positions AI as a product capability enhancement (opportunity framing), not as a threat to jobs or the business model."
+        },
+        {
+            "speaker": "Jennifer Scanlon (organizer)",
+            "quote": "better use of AI in our processes frees up our people to have more capacity",
+            "interpretation": "AI is described as improving internal productivity/capacity; there is no explicit linkage to headcount reduction, layoffs, or job displacement."
+        },
+        {
+            "speaker": "Jennifer Scanlon (organizer)",
+            "quote": "the demand that we're seeing... digitalization that is really pushing AI data centers",
+            "interpretation": "AI is referenced as a demand driver in end markets (data centers), implying growth tailwinds rather than competitive/job threat."
+        },
+        {
+            "speaker": "Jennifer Scanlon (organizer)",
+            "quote": "[AI safety certification] it's still an early day, but it's an important topic what we're hearing is, just how important trust is in AI",
+            "interpretation": "Management highlights early-stage customer demand for AI safety/trust certification services\u2014again opportunity-oriented, with no workforce threat language."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

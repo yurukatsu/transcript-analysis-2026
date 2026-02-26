@@ -1,0 +1,54 @@
+{
+    "company": "Warner Music Group Corp",
+    "date": "2026-02-05 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Robert Kyncl",
+            "quote": "\"I'll explain how we plan to leverage AI to further accelerate progress towards each of these three goals.\"",
+            "interpretation": "Management positions AI as an accelerator across strategy (share, value, efficiency), indicating proactive adoption rather than threat framing."
+        },
+        {
+            "speaker": "Robert Kyncl",
+            "quote": "\"we're quickly deploying AI to accelerate new artist discovery and enhance and automate our marketing.\"",
+            "interpretation": "Clear operational deployment; emphasizes scaling/automation but without explicit job-loss language."
+        },
+        {
+            "speaker": "Robert Kyncl",
+            "quote": "\"This includes departments such as legal, finance and HR to further increase our efficiency and effectiveness.\"",
+            "interpretation": "AI is explicitly applied to back-office functions for efficiency; implies productivity changes but does not explicitly tie to headcount reduction."
+        },
+        {
+            "speaker": "Robert Kyncl",
+            "quote": "\"AI is leading to an explosion in creative and commercial possibilities that will create even greater demand for original talent.\"",
+            "interpretation": "Directly counters a jobs-threat narrative by arguing AI increases demand for human creative talent."
+        },
+        {
+            "speaker": "Armin Zerza",
+            "quote": "\"Robert and I believe that AI is a tremendous opportunity for the music industry when executed ethically and responsibly.\"",
+            "interpretation": "Explicit opportunity framing from senior management."
+        },
+        {
+            "speaker": "Armin Zerza",
+            "quote": "\"Finally, AI will be an advantage for us on the cost side as well, aligning with our initiatives to operate more efficiently to accelerate margin and cash flow growth.\"",
+            "interpretation": "Positions AI as a cost-efficiency lever (productivity). Still no explicit statement about reducing jobs."
+        },
+        {
+            "speaker": "Robert Kyncl",
+            "quote": "\"We are -- we have deployed AI across finance, legal, marketing, HR and more.\"",
+            "interpretation": "Shows broad implementation across functions, consistent with a structured, company-wide program (high seriousness)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

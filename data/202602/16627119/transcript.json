@@ -1,0 +1,2753 @@
+{
+    "event_id": "16627119",
+    "last_edited": "2026-02-05T03:02:34",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140166901484\nEvent Name: Q1 2026 PTC Inc Earnings Call\nEvent Date: 2026-02-04T22:00:00 UTC\n\nP: Operator;;\nC: Matthew Shimao;PTC Inc;Head of Investor Relations\nC: Neil Barua;PTC Inc;President, Chief Executive Officer, Director\nC: Jennifer Dirico;PTC Inc;Chief Financial Officer, Executive Vice President\nC: Robert Dahdah;PTC Inc;Executive Vice President, Chief Revenue Officer\nP: Yun Kim;Loop Capital Markets LLC;Analyst\nP: Joe Vruwink;Robert W. Baird & Co Inc;Analyst\nP: Adam Borg;Stifel Financial Corp.;Analyst\nP: Matthew Hedberg;RBC Capital Markets Inc;Analyst\nP: Joshua Tilton;Wolfe Research LLC;Equity Analyst\nP: Blair Abernethy;Rosenblatt Securities Inc;Senior Analyst\nP: Ken Wong;Oppenheimer & Co Inc;Equity Analyst\nP: Daniel Jester;BMO Capital Markets;Analyst\nP: Jason Celino;KeyBanc Capital Markets Inc;Equity Analyst\nP: Siti Panigrahi;Mizuho Securities USA LLC;Analyst\nP: Nay Soe Naing;Berenberg Capital Markets LLC;Analyst\nP: Tyler Radke;Citigroup Inc;Analyst\nP: Jay Vleeschhouwer;Griffin Securities Inc;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "matthewshimao": {
+                "id": "matthewshimao",
+                "first_name": "Matthew",
+                "last_name": "Shimao",
+                "company_name": "PTC Inc",
+                "position": "Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "neilbarua": {
+                "id": "neilbarua",
+                "first_name": "Neil",
+                "last_name": "Barua",
+                "company_name": "PTC Inc",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "jenniferdirico": {
+                "id": "jenniferdirico",
+                "first_name": "Jennifer",
+                "last_name": "Dirico",
+                "company_name": "PTC Inc",
+                "position": "Chief Financial Officer, Executive Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "robertdahdah": {
+                "id": "robertdahdah",
+                "first_name": "Robert",
+                "last_name": "Dahdah",
+                "company_name": "PTC Inc",
+                "position": "Executive Vice President, Chief Revenue Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "yunkim": {
+                "id": "yunkim",
+                "first_name": "Yun",
+                "last_name": "Kim",
+                "company_name": "Loop Capital Markets LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "joevruwink": {
+                "id": "joevruwink",
+                "first_name": "Joe",
+                "last_name": "Vruwink",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "adamborg": {
+                "id": "adamborg",
+                "first_name": "Adam",
+                "last_name": "Borg",
+                "company_name": "Stifel Financial Corp.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "matthewhedberg": {
+                "id": "matthewhedberg",
+                "first_name": "Matthew",
+                "last_name": "Hedberg",
+                "company_name": "RBC Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "joshuatilton": {
+                "id": "joshuatilton",
+                "first_name": "Joshua",
+                "last_name": "Tilton",
+                "company_name": "Wolfe Research LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "blairabernethy": {
+                "id": "blairabernethy",
+                "first_name": "Blair",
+                "last_name": "Abernethy",
+                "company_name": "Rosenblatt Securities Inc",
+                "position": "Senior Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kenwong": {
+                "id": "kenwong",
+                "first_name": "Ken",
+                "last_name": "Wong",
+                "company_name": "Oppenheimer & Co Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "danieljester": {
+                "id": "danieljester",
+                "first_name": "Daniel",
+                "last_name": "Jester",
+                "company_name": "BMO Capital Markets",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jasoncelino": {
+                "id": "jasoncelino",
+                "first_name": "Jason",
+                "last_name": "Celino",
+                "company_name": "KeyBanc Capital Markets Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "sitipanigrahi": {
+                "id": "sitipanigrahi",
+                "first_name": "Siti",
+                "last_name": "Panigrahi",
+                "company_name": "Mizuho Securities USA LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "naysoenaing": {
+                "id": "naysoenaing",
+                "first_name": "Nay Soe",
+                "last_name": "Naing",
+                "company_name": "Berenberg Capital Markets LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "tylerradke": {
+                "id": "tylerradke",
+                "first_name": "Tyler",
+                "last_name": "Radke",
+                "company_name": "Citigroup Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jayvleeschhouwer": {
+                "id": "jayvleeschhouwer",
+                "first_name": "Jay",
+                "last_name": "Vleeschhouwer",
+                "company_name": "Griffin Securities Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:42",
+                                    "text": "Good evening, ladies and gentlemen."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:44",
+                                    "text": "Thank you for standing by, and welcome to PTC's 2026 first-quarter conference call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:02",
+                                    "text": "(Operator Instructions)."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:02",
+                                    "text": "I would now like to turn the call over to Matt Shimao, PTC, Head of Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:08",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewshimao",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:11",
+                                    "text": "Good afternoon."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:12",
+                                    "text": "Thank you, operator, and welcome to PTC's first-quarter 2026 conference call."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:17",
+                                    "text": "On the call today are Neil Barua, Chief Executive Officer; Jen DiRico, Chief Financial Officer; and Robert Dahdah, Chief Revenue Officer."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:26",
+                                    "text": "Today's conference call is being broadcast live through an audio webcast, and a replay of the call will be available later today at www.ptc.com. During this call, PTC will make forward-looking statements, including guidance as to future operating results."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:43",
+                                    "text": "Because such statements deal with future events, actual results may differ materially from those projected in the forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:50",
+                                    "text": "Additional information concerning factors that could cause actual results to differ materially from those in the forward-looking statements can be found in PTC's annual report on Form 10-K, Form 10-Q and other filings with the US Securities and Exchange Commission as well as in today's press release."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:07",
+                                    "text": "The forward-looking statements, including guidance provided during this call are valid only as of today's date, February 4, 2026, and PTC assumes no obligation to update these forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:22",
+                                    "text": "During the call, PTC will discuss non-GAAP financial measures."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:26",
+                                    "text": "These non-GAAP measures are not prepared in accordance with generally accepted accounting principles."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:30",
+                                    "text": "A reconciliation of the non-GAAP financial measures to the most directly comparable GAAP measures can be found in today's press release made available on our website."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:39",
+                                    "text": "With that, I'd like to turn the call over to PTC's Chief Executive Officer, Neil Barua."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:47",
+                                    "text": "Thank you, Matt, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:49",
+                                    "text": "I'll begin today by welcoming Jen DiRico to her first PTC earnings call as our new CFO."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:56",
+                                    "text": "I'm confident she'll be a great CFO for PTC and a strong partner to our investor community."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:02",
+                                    "text": "Turning to our results, we delivered a solid first-quarter of fiscal '26."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:06",
+                                    "text": "We grew constant currency ARR 9%, excluding Kepware and ThingWorx and 8.4%, including that."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:15",
+                                    "text": "And we grew free cash flow 13% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:19",
+                                    "text": "These results reinforce our confidence in the transformation we are driving and the demand we are capturing."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:26",
+                                    "text": "Our divestiture of Kepware and ThingWorx is progressing, and we are on track to close on or before April 1."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:33",
+                                    "text": "Before discussing execution in the quarter, I want to take a step back and talk about our transformation and my optimism for the road ahead."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:42",
+                                    "text": "Every transformation has an important turning the corner phase where the end goal is still ahead, but you start to see collective forward momentum across the most important elements of the transformation."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:55",
+                                    "text": "This is where PTC sits today."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:58",
+                                    "text": "We see it clearly in the following ways."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:01",
+                                    "text": "Number one, accelerating product road map releases; two, record deferred ARR under contract; three, higher seller productivity; four, customer commitments that are strategic and increasingly span the full life cycle; and five, consistent customer feedback that our intelligent product life cycle vision resonates with what they need."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:27",
+                                    "text": "To that end, how our customers develop products is changing significantly."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:32",
+                                    "text": "Products are becoming more complex, more software driven and more regulated."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:37",
+                                    "text": "At the same time, development cycles are compressing."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:40",
+                                    "text": "Competition is increasing, supply chains are fragmenting, and the workforce is evolving to favor modern digital-first systems and processes."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:49",
+                                    "text": "The traditional product life cycle built on disconnected tools, silo data and data processes simply can't keep up."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:58",
+                                    "text": "That is why the intelligent product life cycle is essential for staying competitive."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:04",
+                                    "text": "It is based on three core elements: connected systems of record across the life cycle, enterprise-wide cloud access to product data and AI embedded directly into enterprise workflows."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:17",
+                                    "text": "Together, these elements turn product data from something that's simply stored and audited into something that actually drives better decisions across engineering, manufacturing, service, and the rest of the enterprise."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:30",
+                                    "text": "The companies that will win are the ones that successfully leverage product data in this way and use it as a foundation of AI-driven intelligence and transformation."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:43",
+                                    "text": "We believe PTC is uniquely positioned to enable this."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:46",
+                                    "text": "Our core products, CAD, PLM, ALM and SLM are the systems of record across the life cycle, defining our product data is created, governed, and used across the enterprise and we support an open ecosystem where this data can be exchanged with other trusted enterprise systems."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:06",
+                                    "text": "Our product and AI road maps are focused on making the intelligent product life cycle real for our customers."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:12",
+                                    "text": "Deeper product integrations are a high priority."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:15",
+                                    "text": "The connection between Creo and Windchill is the gold standard, and we're making good progress with our windshield connections to Codebeamer, ServiceMax and Onshape."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:24",
+                                    "text": "In December, we released Codebeamer 3.2, which deepens the connection between Codebeamer and Windchill and improves how customers manage complex cross-domain development."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:36",
+                                    "text": "In October, we released a new version of Windchill that includes the new Windchill UI for a more modern user experience and new change management capabilities that make it easier for customers to share relevant product data with suppliers."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:50",
+                                    "text": "Our AI road maps are progressing well, and we are encouraged by customer feedback."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:56",
+                                    "text": "Entering 2026, it became clear that customers don't want AI as another stand-alone system or workflow."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:04",
+                                    "text": "They want AI embedded directly into the systems of record."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:08",
+                                    "text": "They already trust for their enterprise workflow."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:11",
+                                    "text": "That's exactly where PTC is focused and customers are increasingly recognizing this as a point of differentiation."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:19",
+                                    "text": "In Q1, we continued embedding AI across our portfolio to address our customers' high-value use cases and workflows."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:27",
+                                    "text": "In December, we introduced Codebeamer AI focused on improving requirements quality, accelerating test date development, and supporting compliance before products move into production."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:38",
+                                    "text": "In January, we released Windchill AI parts rationalization, new AI functionality embedded in Windchill to help customers accelerate development and manage costs by identifying duplicate parts, making part data more consistent and reliable and accelerating part searches."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:57",
+                                    "text": "Next month, we will launch a video series called AI in-focus, where we will share our AI strategy in more depth, review product- specific road maps and show continued acceleration of releases."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:09",
+                                    "text": "We encourage you to tune in."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:12",
+                                    "text": "We are confident in our AI position because our customers tell us universally that structured in textual product data is their top priority."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:21",
+                                    "text": "In addition to embedding AI in our products, we are building a common AI infrastructure across our product portfolio."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:29",
+                                    "text": "This will enable our users and AI agents to understand and use product data from CAD PLM, ALM, SLM and third-party systems in the same way, all backed by data governance and security standards."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:45",
+                                    "text": "Our vision keeps our products and AI closely coupled together thereby encouraging broader adoption of PTC solutions over time."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:55",
+                                    "text": "Turning to go-to-market execution."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:57",
+                                    "text": "Our transformation is progressing well."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:00",
+                                    "text": "In Q1, we increased seller capacity, improved code attainment, and saw ramping reps more than double productivity year-over-year."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:09",
+                                    "text": "This reflects territory balancing, improved enablement and greater vertical focus."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:09:15",
+                                    "text": "Most importantly, we are expanding the scope of our customer and partner engagements from focusing on one stage of the life cycle to discussing the intelligent product life cycle holistically, centered on product data and AI."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:30",
+                                    "text": "As a result, we are achieving stronger and more strategic demand capture."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:35",
+                                    "text": "As previously discussed, we exited 2025 with record deferred ARR under contract."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:43",
+                                    "text": "We continued this momentum with a record-setting Q1 of large deal volumes and strong competitive displacements and deferred ARR."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:53",
+                                    "text": "Some of these deals will begin converting to ARR in Q4 of fiscal '26 and most will ramp in fiscal '27 and fiscal '28."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:02",
+                                    "text": "Jen will talk more about the positive impact of deferred on our outlook for the remainder of fiscal '26."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:10:09",
+                                    "text": "We are confident our transformation is helping us build a more durable, multiyear growth engine."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:10:15",
+                                    "text": "An example of our momentum is the expansion deal we struck with Garrett Motion, a leading automotive supplier."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:10:22",
+                                    "text": "We won this on the strength of our intelligent product life cycle vision and how it resonated with their leadership and across the company."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:29",
+                                    "text": "Garrett is modernizing its product development environment on a cloud-first AI-ready architecture."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:35",
+                                    "text": "They were already using Onshape and selected Windchill+ for PLM displacing a PLM competitor and Codebeamer+ ALM, displacing an ALM competitor."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:47",
+                                    "text": "Garrett's goal is to unify product development with our connected systems, broaden access to product data beyond engineering and establish a foundation for AI."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:58",
+                                    "text": "This is increasingly representative of how large product companies are engaging with PTC."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:11:05",
+                                    "text": "Overall, Q1 demonstrated PTC's momentum with the intelligent product life cycle."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:10",
+                                    "text": "I credit PTC for driving forward with focused execution and purposeful innovation."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:11:17",
+                                    "text": "I'm energized by our progress and optimistic about where we are headed."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:11:22",
+                                    "text": "With that, I'll turn the call over to Jen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jenniferdirico",
+                            "segments": [
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:11:25",
+                                    "text": "Thanks, Neil, and hello, everyone."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:27",
+                                    "text": "I'm excited and honored to join the PTC team at the significant time in the company's transformation."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:33",
+                                    "text": "Before turning to our Q1 results, I thought I'd share my initial observations and key priorities."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:40",
+                                    "text": "I'm impressed by the PTC team and how our intelligent product life cycle vision is taking hold with customers."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:48",
+                                    "text": "As Neil highlighted, product companies want to leverage AI for their high-value use cases and workflows."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:54",
+                                    "text": "The companies that succeed will be the ones that connect product data across the entire life cycle and then leverage that foundation to push AI-driven intelligence."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:05",
+                                    "text": "It's an exciting time because PTC is well positioned to help our customers address this challenge."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:14",
+                                    "text": "In terms of my key priorities, I look forward to partnering with Neil and the leadership team to help PTC capture its growth opportunity, maintain strong financial discipline, and create meaningful value for our stakeholders."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:28",
+                                    "text": "I'm committed to helping the investor community understand and value our business, and I'm looking forward to engaging with you."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:36",
+                                    "text": "Now let's turn to our fiscal Q1 '26 financial results."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:43",
+                                    "text": "At the end of Q1, our constant currency ARR excluding Kepware and ThingWorx was $2.341 billion, up 9% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:55",
+                                    "text": "Including Kepware and ThingWorx, our constant currency ARR was $2.5 billion, up 8.4% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:13:06",
+                                    "text": "Our Q1 operating cash flow and free cash flow both grew 13% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:13:14",
+                                    "text": "Q1 free cash flow of $267 million included $10 million of Kepware and ThingWorx divestiture costs."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:24",
+                                    "text": "Finally, on the divestiture, we are still targeting a close on or before April 1, and there are no material changes to the figures we provided last quarter."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:36",
+                                    "text": "Turning to share repurchases."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:38",
+                                    "text": "As previously guided, we repurchased $200 million of common stock in Q1 under our $2 billion share repurchase authorization."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:48",
+                                    "text": "In Q2 '26, we intend to repurchase approximately $250 million of common stock."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:55",
+                                    "text": "Based on this, we expect to decrease in our fully diluted share count to approximately 119 million shares, compared to 121 million shares one year ago."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:14:08",
+                                    "text": "In Q3 and Q4 this year, we intend to repurchase $150 million to $250 million of common stock per quarter."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:14:17",
+                                    "text": "On top of this, given current valuations, we now intend to return additional capital to shareholders following the close of the Kepware and ThingWorx divestiture."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:14:28",
+                                    "text": "We continue to expect net after-tax proceeds from the transaction of approximately $365 million."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:37",
+                                    "text": "Adding this to our original fiscal '26 plan means that we will buy back approximately $1.1 billion to $1.3 billion of our common stock this year."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:48",
+                                    "text": "With that, I'll take you through our guidance."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:52",
+                                    "text": "In fiscal '26 for constant currency ARR excluding Kepware and ThingWorx, we continue to expect growth of approximately 7.5% to 9.5%."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:15:03",
+                                    "text": "Including Kepware and ThingWorx, we still expect growth of approximately 7% to 9% in fiscal '26."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:15:10",
+                                    "text": "In the appendix to our earnings deck, we provide an illustrative ARR model for fiscal '26."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:15:15",
+                                    "text": "And you can see that our fiscal '26 ARR guidance midpoint is for $195 million of annual net new ARR in both scenarios."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:15:26",
+                                    "text": "In Q2, for constant currency ARR excluding Kepware and ThingWorx, we expect growth of approximately 8% to 8.5%, including Kepware and ThingWorx we expect growth of approximately 7.5% to 8%."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:15:42",
+                                    "text": "In the appendix to our earnings deck, we also provide an illustrative ARR model for Q2 '26."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:48",
+                                    "text": "And you can see that our Q2 '26 ARR guidance is for $35 million to $50 million of sequential net new ARR and boat scenarios."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:16:00",
+                                    "text": "Looking at the second half of the year, our intent is to grow net new ARR in Q3 '26 on a year-over-year basis and then deliver a step-up in Q4."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:16:13",
+                                    "text": "We are comfortable with that because starting in Q4 '26, the demand capture we've been highlighting will have a positive impact on our ARR growth."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:16:23",
+                                    "text": "We have visibility to a large increase in the amount of deferred ARR that will start in Q4 '26 and compared to previous Q4."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:16:33",
+                                    "text": "And for clarity, the higher level of deferred ARR that is contracted to start in Q4 this year is attributable to the solid progress we've made with our go-to-market initiatives, as well as our commercial initiatives."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:16:47",
+                                    "text": "Both drivers are contributing."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:16:51",
+                                    "text": "Moving to cash flow, revenue, and EPS."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:53",
+                                    "text": "Our guidance for these do not take into account the Kepware and ThingWorx divestiture."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:16:58",
+                                    "text": "Except for the divestiture costs already recognized in Q1 '26 and expected in Q2 '26."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:17:08",
+                                    "text": "For Q2 '26, we are guiding free cash flow of $310 million to $315 million, including Kepware and ThingWorx for the full quarter, which absorbed approximately $5 million of divestiture costs."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:17:26",
+                                    "text": "Our business as currently constituted remains on track to deliver approximately $1 billion of free cash flow in fiscal '26."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:17:35",
+                                    "text": "Related to the Kepware and ThingWorx transaction, we still expect approximately $150 million of total cash outflows this year, which are not expected to recur in future years and we'll continue to provide visibility to these outflows in our reporting and guidance."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:17:52",
+                                    "text": "When the transaction closes, we will update our guidance, and I'll host the call to take you through the changes."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:18:00",
+                                    "text": "In recent years, we've developed a high degree of confidence in our guidance for free cash flow based on the predictability of our cash collections and the disciplined budgeting structure we've established, continuing to deliver the strong financial discipline you've come to expect from PTC remains a priority."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:18:19",
+                                    "text": "While our focus is on ARR and free cash flow, we're also providing revenue and EPS guidance to help you with your models."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:18:27",
+                                    "text": "We are raising our fiscal '26 guidance range for revenue to $2.675 billion to $2.940 billion and raising our non-GAAP EPS guidance range to $6.69 to $9.15 in alignment with our Q1 '26 results coming in above the high end of our guidance range."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:18:49",
+                                    "text": "The key driver of our strong Q1 '26 revenue and EPS was similar to last quarter."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:18:55",
+                                    "text": "We did a great job contracting customer commitments."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:18:59",
+                                    "text": "As a result, our revenue growth significantly outpaced our ARR growth for a second consecutive quarter."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:19:06",
+                                    "text": "In Q1 '26, demand capture continued to outpace ARR growth. resulting in additional deferred ARR that will support durable growth in future periods."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:19:18",
+                                    "text": "Importantly, this dynamic reflects the quality, duration and the structure of customer commitments were contracted, not a change in revenue recognition practices."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:19:29",
+                                    "text": "All in all, our results and guidance show that our focus on the intelligent product life cycle is resonating with customers."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:19:37",
+                                    "text": "We are on the right strategic path with a compelling set of product initiatives, go-to-market initiatives, and commercial initiatives."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:19:45",
+                                    "text": "I want to thank the extended PTC team for their continued efforts and energy."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:50",
+                                    "text": "Our people are our driving force and what I've seen thus far gives me confidence that we will deliver on our opportunity."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:58",
+                                    "text": "With that, I'd like to turn the call back to the operator for the Q&A session."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:20:33",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:20:33",
+                                    "text": "Yun Kim, Loop Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "yunkim",
+                            "segments": [
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:20:42",
+                                    "text": "Congrats on a solid quarter, Neil, and welcome onboard, Jen."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:20:47",
+                                    "text": "Since it is your first time, I'll ask a question to Jen first."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:20:50",
+                                    "text": "So Q4 is the first-quarter when we can see ARR contribution from those deferred ARR deals."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:20:58",
+                                    "text": "What level of visibility do you have on that, if you can quantify that if you can?"
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:21:03",
+                                    "text": "What are, for instance, what are some of the variables behind those ramp or defer ARR deals getting recognized in Q4?"
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:21:11",
+                                    "text": "And is the timing of that ramp related to billings and would it affect cash flow?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:21:20",
+                                    "text": "Yun, thanks for the question, and Jen will add to my upfront."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:21:25",
+                                    "text": "But since she's four weeks in, let me take the upfront on the dynamics of the demand capture and then she could talk about some of the technicality, I don't cover it."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:21:34",
+                                    "text": "So again, I think you heard and thank you for the acknowledgment."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:21:39",
+                                    "text": "We feel really good about the progress of our go-to-market transformation, and it's showing up now in two quarters of demand capture that is now relating to the amount of deferred revenue -- deferred ARR that you spoke about that's about triple what we had last Q4 entering and double the deferred ARR that we're building starting in '27 that we had coming into this year."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:22:08",
+                                    "text": "So Rob and the go-to-market team is really doing a lot of great work on the demand capture."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:22:14",
+                                    "text": "And the crux of the deferred ARR is due to the fact that we're winning strategic cross-product and in some cases and in many cases, on some product lines, competitive displacements."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:22:27",
+                                    "text": "And so we're taking the commitment, which is committed dollars from the customer."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:22:33",
+                                    "text": "I'm cognizant that it's not showing up right now in the in-quarter ARR in Q1 and as we guide around Q2, but we're very positive about how it's starting to build into how it will impact Q4 in a more meaningful way than it did last year and also into the following year."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:22:55",
+                                    "text": "And it's all to do with the implementation cycles of our customers, and we feel good about it because the commitments there, it's contracted and it's set to come."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:23:05",
+                                    "text": "Jen, anything to add?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jenniferdirico",
+                            "segments": [
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:23:06",
+                                    "text": "I think you had it, Neil."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:23:16",
+                                    "text": "Joe Vruwink, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joevruwink",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:23:19",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:23:20",
+                                    "text": "Thanks for taking my question."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:23:21",
+                                    "text": "Jen, welcome."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:23:23",
+                                    "text": "At the big event hosted by PTC's user community about this time last year, there was some, I think, foreshadowing by PTC about AI capabilities that would get added to Windchill and the parts management areas."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:23:38",
+                                    "text": "And at the time, customers were really excited about this."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:23:41",
+                                    "text": "I think that idea as a product is what PTC is now starting to come out with, I think it was released last week."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:23:50",
+                                    "text": "I guess my question related to this, there's obviously been a lot of AI releases from PTC across all the core products over the past year and not diminishing any of those, but are we may be starting to see some that could prove more material in nature, and this is going to start to register in a more noticeable way on demand decisions over the next year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:24:14",
+                                    "text": "So thanks for the question, John."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:24:15",
+                                    "text": "Thanks for acknowledging the really good progress that we're making around our AI strategy in concert with what customers really need."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:24:25",
+                                    "text": "And as you noted here, our products are mission-critical, enterprise systems of records across the life cycle."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:24:32",
+                                    "text": "And as you heard last year at the PTC User Group, the preponderance of our customers are now really wanting us to embed these AI releases."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:24:42",
+                                    "text": "As you noted, the Windchill AI parts rationalization, we also did a Codebeamer AI release as well and many others that are accelerating over the course of this year, which is really embedding AI capabilities to advise and assist and over time, automate workflows within these systems of records that we are very well attuned to understand and train the models around it."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:25:07",
+                                    "text": "So we're thrilled about the progress."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:25:10",
+                                    "text": "Our customers are even more thrilled that we have built these, and now there's a rapid iteration of releases to even make these more consumable over time."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:25:19",
+                                    "text": "So we feel good about where we are around our strategy."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:25:23",
+                                    "text": "We feel very excited about the criticality of PTC to deliver AI to our customers given the strength and the complexity of our system of records within our customer environment."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:25:36",
+                                    "text": "In terms of the impact of when Jen could start talking about the P&L impact in terms of when we'll see a lift I'd say right now, it's immaterial in terms of how we think about the economic TIL coming into the company."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:25:52",
+                                    "text": "But as these releases start taking hold and they move from POCs to scale deployments over the course of the next few years, this should be something we'll be talking to you about and others around a real economic driver of the business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:26:12",
+                                    "text": "Adam Borg, Stifel."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamborg",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:26:20",
+                                    "text": "Awesome."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:26:21",
+                                    "text": "Maybe just on Creo and Windchill."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:26:24",
+                                    "text": "And as we think about those growth rates, any way to parse out the mix of growth coming from expansion versus competitive displacement and given the new go-to-market promotions that seem to be having some success, what's the opportunity to drive more on the competitive displacement front?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:26:41",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:26:41",
+                                    "text": "Let me start this, and Rob can add given he's really driving the team in a really disciplined manner the way he said he was going to when he started about 12 months ago, and we're very proud of the progress that team has made."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:26:56",
+                                    "text": "What I'll say is around Windchill, which we don't break out the exact growth rate at Windchill."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:27:01",
+                                    "text": "It's an aggregated PLM number, as you might know, Adam."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:27:06",
+                                    "text": "We're very enthused about the Windchill capabilities and the acceptance and the growth rates around Windchill as a stand-alone product in addition to, by the way, Windchill+, where we're seeing really strong traction."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:27:21",
+                                    "text": "Creo, as you noted, continues to be a strong grower."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:27:24",
+                                    "text": "It's a steady grower, and we feel good about its competitive dynamic in the CAD market in addition to the fact that we have an amazing Onshape capability that is also starting to be a very strong competitive takeaway off of some of the competitors on their estate."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:27:42",
+                                    "text": "So we feel good about CAD."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:27:44",
+                                    "text": "In terms of PLM, in terms of the mix around expansion versus competitive displacement, I'd still say, Adam, that the significance is still around expansion."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:27:55",
+                                    "text": "And even in expansion, there's competitive displacements that's happening where customers are giving us their entire estate now of take all the distri -- PLM systems and put it on Windchill."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:28:08",
+                                    "text": "So you saw some of the appendix slides you're starting to see and we're starting to see that being more of the types of deals we're seeing."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:28:17",
+                                    "text": "Part of it is because the customers are understanding to get the benefit of you need contextual product data that's put in one place in a system of record like Windchill."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:28:28",
+                                    "text": "And so this advantages customers to expand with Windchill and then build in parallel with some of the AI capabilities."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:28:36",
+                                    "text": "But we are also lastly seeing competitive displacements that I mentioned, and we're continuing to see more of that happen over the course of this year as we look at the pipeline."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:28:46",
+                                    "text": "Rob?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertdahdah",
+                            "segments": [
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:28:46",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:28:46",
+                                    "text": "The split is correct that we get the majority from expansion, but there is actual growth and accelerate growth in competitive displacements."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:28:56",
+                                    "text": "And so we feel really good about that as a kind of a next step grower for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:29:38",
+                                    "text": "Ken Wong, Oppenheimer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewshimao",
+                            "segments": [
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:29:48",
+                                    "text": "Operator, let's go to the next."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:29:49",
+                                    "text": "Let's come back to Ken."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:29:55",
+                                    "text": "Matt Hedberg, RBC Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewhedberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:30:00",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:30:03",
+                                    "text": "Congrats on the software environment seems a bit dicey these days, but it's great to see the consistent results out of PTC."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:30:12",
+                                    "text": "I guess, Neil, I wanted to ask, you just talked about Windchill a second ago."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:30:16",
+                                    "text": "I guess I was curious if you could talk a little bit more specifically on Windchill+, Creo+, just kind of the broad SaaS portfolio."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:30:23",
+                                    "text": "Are you starting to see increased customer demand for SaaS."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:30:28",
+                                    "text": "And in those instances, are you seeing customers spend go even higher in those situations?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:30:37",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:30:38",
+                                    "text": "So thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:30:39",
+                                    "text": "And we've been very -- we've been very practical and also transparent with all of you around our journey around building our SaaS momentum."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:30:53",
+                                    "text": "And I'll take first the Board and the cloud solutions that we've got and in particular, Onshape Arena, ServiceMax, and we feel good about to, in some cases, great about the momentum and the adoption of those capabilities."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:31:09",
+                                    "text": "And several competitive placements that are happening across the three of those strong portfolios in addition to the AI capabilities we're building on top of it."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:31:18",
+                                    "text": "In terms of your question on Windchill+ and Creo+, we're having a bang up and we did have a bang up last year in terms of the momentum building for Windchill+."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:31:28",
+                                    "text": "We had another strong demand capture quarter for Windchill+, if not record breaking."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:31:34",
+                                    "text": "We have plenty more to go."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:31:35",
+                                    "text": "And I want to make sure I think Rob and I are measured about that we've been saying for a while that the dam has not broken where the entire market is flipping to our plus platform overnight."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:31:51",
+                                    "text": "But we have been building momentum."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:31:53",
+                                    "text": "We are working towards making sure we meet the customers where they are."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:31:58",
+                                    "text": "The good news story is the following."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:32:00",
+                                    "text": "And I've been saying this for two years consistently."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:32:03",
+                                    "text": "SaaS starts working for Windchill+ and Creo+ when there's scaled implementations with a great experience with a back-end experience that's good and the customers are happy."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:32:14",
+                                    "text": "We're starting to see that."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:32:16",
+                                    "text": "And we're going to leverage that."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:32:17",
+                                    "text": "We're going to continue to build on the momentum."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:32:19",
+                                    "text": "And so we feel really strongly about our position on SaaS."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:32:23",
+                                    "text": "We feel like that will continue to be a growth driver."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:32:25",
+                                    "text": "And to your last question around lift on pricing, yes, we are seeing the similar sort of lift that we've been saying around the 1.5 to 2.5 times kind of lift in terms of on-prem to SaaS lift on ARR."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:32:53",
+                                    "text": "Joshua Tilton, Wolfe Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshuatilton",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:32:59",
+                                    "text": "I appreciate all the commentary on the improvement in sales productivity."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:33:04",
+                                    "text": "But when we kind of like dig a little bit deeper in the numbers, it looks like the channel drove over 80% of net new ARR in the quarter."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:33:10",
+                                    "text": "So I'm just trying to understand, like, are there any one-offs in the direct business that we need to understand?"
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:33:16",
+                                    "text": "Is this tied to the deferred ARR dynamic?"
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:33:19",
+                                    "text": "And maybe when can we start to see the direct business maybe contributed at a similar level to the channel going forward?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:33:28",
+                                    "text": "Jen, do you want to start and then Rob could add?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jenniferdirico",
+                            "segments": [
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:33:30",
+                                    "text": "Yes, I can take it."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:33:32",
+                                    "text": "So I think what we're seeing right now is good momentum in both the channel and the direct what you're seeing actually in the numbers, in particular, in this past quarter, one large deal does have an ability to influence this."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:33:45",
+                                    "text": "And oftentimes with a large deal, you have both the channel and the direct."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:33:49",
+                                    "text": "And ultimately, it's about customer preference and how they want that fulfilled."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:33:52",
+                                    "text": "And ultimately, that's all that's happening in those numbers as right now, you can add, Rob."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertdahdah",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:33:56",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:33:56",
+                                    "text": "I mean as we've mentioned in prior conversations, we're working very hard to more deeply engage with partners on this."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:34:05",
+                                    "text": "So to create an environment where we can allow that flexibility at the customer and not have a battle that it's direct against the channel, what's working together at the customer's request."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:34:18",
+                                    "text": "So we think you might see that from time to time."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:34:21",
+                                    "text": "We did have a larger deal this quarter that picture."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:34:26",
+                                    "text": "But you might see it again in the future, but it's not in any way some kind of visibility into weakness in direct."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:34:33",
+                                    "text": "We work very closely together with that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:34:36",
+                                    "text": "And lastly, I want to make sure we're very clear about this."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:34:41",
+                                    "text": "The energy and enthusiasm that turning the corner is around the actual indication and the contracted commitments that are building predominantly deferred ARR."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:34:54",
+                                    "text": "So we feel really strongly about the go-to-market transformation, actually doing the thing that we need to do, which is capture customer demand. how it's showing up in Q1 and our guidance for Q2 has only got to do with timing and the good news is this is committed capture."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:35:13",
+                                    "text": "By the way, this is going to show up also in another metric that you can look at -- it's not completely indicative of it is RPO and CRPO that you'll see in the Q, but all of these metrics are leading us to make sure we all articulate that demand capture is strong."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:35:29",
+                                    "text": "We got to continue that."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:35:30",
+                                    "text": "And as that happens, ARR over time becomes durable and multiyear in terms of the sustainability."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshuatilton",
+                            "segments": [
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:35:38",
+                                    "text": "Makes sense."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:35:39",
+                                    "text": "Maybe just to clarify one thing around that."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:35:41",
+                                    "text": "Was there more deferred ARR added to the balance in 1Q than when you exited Q4?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jenniferdirico",
+                            "segments": [
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:35:50",
+                                    "text": "Yes, there was."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:35:51",
+                                    "text": "And just to reiterate what Neil said before, as we think about where we are, where we sit today versus one year ago for Q4 '26, there's triple the amount of deferred ARR on the books for Q4 '26."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:36:03",
+                                    "text": "And then in the same view for '27, there is double for '27 versus where there was last year for '26."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:36:22",
+                                    "text": "Blair Abernethy, Rosenblatt Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "blairabernethy",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:36:28",
+                                    "text": "Thanks very much, guys, and welcome, Jen."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:36:31",
+                                    "text": "Just on the go-to-market side again, I just wonder maybe Rob can shed some color on this."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:36:36",
+                                    "text": "But in terms of new customer adds, what are you seeing out there in terms of interest in your portfolio?"
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:36:45",
+                                    "text": "Is it skewed at all more towards the SaaS side, the SaaS product?"
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:36:50",
+                                    "text": "And also, maybe you could provide a little more color on the start-up aerospace and defense program."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:36:56",
+                                    "text": "It looks like you've been winning some business there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:37:00",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:37:00",
+                                    "text": "So two questions."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:37:04",
+                                    "text": "As it relates to the new business and new logos, we definitely as mentioned earlier, have had a nice run and an increased competitive displacement."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:37:13",
+                                    "text": "So we're picking up what we would consider to be new logos in -- the upmarket."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:37:19",
+                                    "text": "As we bring on new customers, we default to cloud."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:37:23",
+                                    "text": "So they're coming in a cloud environment."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:37:27",
+                                    "text": "And typically, that's been working very well for us and for the customer who want to enter that way, they reduce their customizations and the complexity in their own environment and obviously try to capture some of the benefits of being in cloud, some of which are pretty obvious, others which will start to manifest in how AI is deployed."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:37:48",
+                                    "text": "So yes, we're seeing good traction with customers coming in new, and that is our default setting as we bring on new logos into the cloud."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:37:59",
+                                    "text": "In defense, we do -- it's great that you noticed that."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:38:03",
+                                    "text": "You picked up on that."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:38:04",
+                                    "text": "We have an opportunity there."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:38:05",
+                                    "text": "We believe, as we serve some of the largest customers in the world at the top of that stack, we have an opportunity now to incubate at the lower and we've seen great reception there."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:38:17",
+                                    "text": "Certainly, we always learn and get better every month, every quarter, but the initial response has been really positive there."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:38:24",
+                                    "text": "And we have a number of ways to service that market as well."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:38:27",
+                                    "text": "So we feel like we're well positioned at both the top and the bottom."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:38:31",
+                                    "text": "And hopefully, we'll be able to report some great success stories that grew through there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:38:48",
+                                    "text": "Ken Wong, Oppenheimer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kenwong",
+                            "segments": [
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:38:52",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:38:52",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:38:53",
+                                    "text": "I appreciate the context around deferred ARR and when some of that timing could pop up when thinking through the unchanged fiscal year ARR guide and coupled with that commentary, that it sounds like more is coming in Q4."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:39:11",
+                                    "text": "Help us think through the seasonality if you could."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:39:14",
+                                    "text": "I mean is it basically going to be even more back-end loaded than you guys were thinking perhaps three months ago?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jenniferdirico",
+                            "segments": [
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:39:22",
+                                    "text": "So I think right now, the way we think about it, as you heard me say in my prepared remarks, that we'll have a step-up in Q3 and a larger step up in Q4."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:39:31",
+                                    "text": "I would say it's similar to how we've been thinking about the business, Neil, you can correct me if I'm wrong, prior."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:39:36",
+                                    "text": "But overall, the shape of the curve is very similar to what we thought about when we guided for the full year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:39:49",
+                                    "text": "Daniel Jester, BMO Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danieljester",
+                            "segments": [
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:39:59",
+                                    "text": "Maybe in the slide deck, there was a good story about ServiceMax and expansion there."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:40:06",
+                                    "text": "Last year, maybe a little bit of a tougher year for ServiceMax."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:40:09",
+                                    "text": "And so maybe just an update about what we're seeing there and in terms of the cross-sell opportunity for fiscal '26."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:40:18",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:40:19",
+                                    "text": "Let me start, and Rob could add if I missed anything."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:40:21",
+                                    "text": "Look, as we mentioned a few times starting last year, we've been working through very specific churn events in ServiceMax for a number of quarters now."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:40:35",
+                                    "text": "As I mentioned, I think, last call that where we've got some still residual churn that kind of hit us in Q1 and most of it, we're trying to work through the system by the end of this quarter."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:40:50",
+                                    "text": "That being said, a ray of sunshine in terms of some green shoots."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:40:55",
+                                    "text": "We've been talking about like the cross-sell opportunity you saw."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:40:58",
+                                    "text": "You noted the one in the appendix."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:41:00",
+                                    "text": "We've had some good strong demand capture as we're calling it, i.e., contractual commitments of ServiceMax that was very encouraging as we saw the end of Q4 and throughout the entire Q1."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:41:14",
+                                    "text": "We need that replicated over the next number of quarters."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:41:18",
+                                    "text": "We obviously want to ensure that churn is mitigated versus what we've seen in prior quarters."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:41:24",
+                                    "text": "And lastly, the integration of ServiceMax into the intelligent product life cycle, and in particular, how our AI strategy allows for agents to work across our systems of record, where we have a very differentiated offer in ServiceMax, we believe is a competitive differentiation, in particular with some of these competitive displacements when customers are giving us PLM part of it is to do with the fact that we actually do have such a strong system of record at ServiceMax and ultimately in that AI world where it advantage."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:41:58",
+                                    "text": "So not out of the woods, but making progress and we're staying in real focus to make sure we continue on some of the buildup of some of those green shoots that we're seeing."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertdahdah",
+                            "segments": [
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:42:12",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:42:12",
+                                    "text": "And as part of the alignment to go vertical and start to look at how we rebalance just the go-to-market teams, we've made this a very important part of our elevated messaging."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:42:24",
+                                    "text": "And so it's being brought to market more widely."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:42:26",
+                                    "text": "In addition, we attach level of really instituted as part of the comp plans in a way to make sure that everybody's got some incentive to bring this in front of the customers."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:42:36",
+                                    "text": "So in addition to the benefit of the customer, there's internal benefits also."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:42:40",
+                                    "text": "So we're trying to make sure the whole company is aligned to get the message out."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:42:45",
+                                    "text": "Jason Celino, KeyBanc Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasoncelino",
+                            "segments": [
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:42:58",
+                                    "text": "Sorry to belabor another ARR question, but this actually relates to the Q2 ARR guide."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:43:06",
+                                    "text": "I know there's an implied decline in net new dollars added for Q2."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:43:10",
+                                    "text": "Did you see any deals from the Q2 piece earlier in Q1 or are you expecting more of the deals in Q2 to also have this bigger deferred component?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:43:22",
+                                    "text": "It's a great question, Jason."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:43:23",
+                                    "text": "This is all to do with our assumption as we sit here today around how these deals will come into the in-quarter start affecting ARR for that -- this has nothing to do with demand being lesser than the momentum that we're talking about."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:43:40",
+                                    "text": "It has simply to do with the structuring and our assumption of that being the case."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:43:46",
+                                    "text": "Quite frankly, it is another quarter where we believe we will continue to build on the deferred ARR to make this a durable, multiyear sustainable growth engine going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:44:04",
+                                    "text": "Sitikantha Panigrahi, Mizuho."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sitipanigrahi",
+                            "segments": [
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:44:12",
+                                    "text": "Congrats, Jen, and look forward to working with you."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:44:16",
+                                    "text": "So it's good to see some of the initiatives on the AI side you are doing and also buyback."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:44:21",
+                                    "text": "But Neil, I want to ask about the macro that you talked about earlier a little bit you're conservative there."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:44:30",
+                                    "text": "What kind of trend are you seeing in Q1 and what's assumed in your guidance?"
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:44:36",
+                                    "text": "And specifically, if you could give some color in terms of vertical if you're seeing anywhere strength or weakness there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:44:45",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:44:45",
+                                    "text": "Rob could add about the vertical piece, but just broadly, we've been in a very difficult macro CD."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:44:53",
+                                    "text": "We've talked about this for many years now. for a long time."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:44:57",
+                                    "text": "And we are still delivering and capturing the types of results that we're talking about, particularly on the demand capture commentary that we gave."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:45:07",
+                                    "text": "That is across regions, across verticals, we're seeing that strength."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:45:12",
+                                    "text": "And the reason for it, despite the macro having so much uncertainty and volatility, despite policies being uncertain is because, as an example, today, we had one of the larger industrial manufacturers in all of Europe, join us at the CXC."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:45:30",
+                                    "text": "And while they are dealing with so much change they need to modernize, and they need to make sure prioritization of modernizing and creating a strong product data foundation in this case, Windchill and the expansion Windchill, what they're looking at with the addition of Codebeamer to make sure they take advantage of AI as they think about their multiyear journey and competitiveness."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:45:53",
+                                    "text": "So we feel good that even in this environment, our end customers, as you know, Citi has not modernized as fast as almost every other end market of companies they are getting the urgency to move."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:46:09",
+                                    "text": "And now with this intelligent product life cycle, it's a comprehensive holistic story for them to actually be competitive with technology provided by PTC."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertdahdah",
+                            "segments": [
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:46:19",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:46:20",
+                                    "text": "Just in terms of the actual strength within the verticals and geographies, while there may be in a particular vertical, a geography that hasn't performed, some other geography has stepped up to outperform."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:46:33",
+                                    "text": "And so if you look across the verticals, they're all our big five are all performing fairly well."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:46:39",
+                                    "text": "And then if you look at any geography, there's no geography that has just been depressed."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:46:44",
+                                    "text": "If they're down in an industry, they pick up in another."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:46:47",
+                                    "text": "And so across our three or four biggest geographies and across the verticals we have some pretty good numbers."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:46:54",
+                                    "text": "And we feel like every one of those is a place that has some upside."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:46:57",
+                                    "text": "Nate So Nong, Berenberg."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "naysoenaing",
+                            "segments": [
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:47:13",
+                                    "text": "Jen, looking forward to work it with you."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:47:16",
+                                    "text": "My question is on the deferred ARR."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:47:20",
+                                    "text": "I think you attributed to the fact that the booking to ER conversion will begin from Q4 as a result of implementation of customers."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:47:31",
+                                    "text": "I was wondering if you could share with us how much visibility or control you have over that implementation timeline of the customer, is there any potential risk that the implementation process might take longer or on the other -- on the flip side, it could be shorter than Q4 has come up?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertdahdah",
+                            "segments": [
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:47:54",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:47:55",
+                                    "text": "So sorry, it was a little unclear, but I want to make sure your question was clear that audio was a little low."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:48:01",
+                                    "text": "But just in terms of the deferred ARR -- this is Rob."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:48:04",
+                                    "text": "These are -- this is a contractual commitment."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:48:06",
+                                    "text": "So when we engage and sign these contracts, these are contractually committed amounts of ARR."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:48:13",
+                                    "text": "That's what we heard Neil talk about the durability and the predictability of the business."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:48:17",
+                                    "text": "So they have a great incentive to be on time in their implementation."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:48:21",
+                                    "text": "But if they're not, that ARR comes."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:48:25",
+                                    "text": "So we believe that in addition to, obviously, the predictability, the benefit to the customer and the way we've contracted is that it's allowing them time to ensure that they're aligned to the cycle of the contract."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:48:40",
+                                    "text": "And so why we're also excited about how we've had these quarters and what we call demand capture is because in addition to timing them appropriately, we've done them on the proper commercial conditions, not in any way, try to strain the deal by pulling it forward just to hit a current quarter and it doesn't match the implementation cycle or market conditions in those out years."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:49:05",
+                                    "text": "And so these are contractually obligated."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:49:08",
+                                    "text": "They'll hit in these quarters. we are hoping and we're planning to be fully aligned with their implementations."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:49:16",
+                                    "text": "And in addition to that, hopefully, as we get to those out cycles, there's actually upside even in those."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:49:31",
+                                    "text": "Tyler Radke, Citi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tylerradke",
+                            "segments": [
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:49:41",
+                                    "text": "So I know you've been asked almost every question on deferred ARR."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:49:47",
+                                    "text": "But I guess I was just wondering if you could help us understand I guess, the magnitude in which that surprised you in the quarter and then how that changes for the year?"
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:50:00",
+                                    "text": "Because clearly, you're seeing some good things on the rep productivity side, but you came in a little bit below the high end of the guidance."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:50:08",
+                                    "text": "And then is that something you're just contemplating or risk adjusting more in the outlook?"
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:50:14",
+                                    "text": "It looked like there was on the net new ARR for Q2?"
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:50:21",
+                                    "text": "And then sorry, just to clarify, if you think about the stacking of these ramped ARR deals, I think it implies that your overall ARR growth should re-accelerate in Q4?"
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:50:34",
+                                    "text": "And if that's the case, would you expect that to be durable, just given the visibility you have?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:50:42",
+                                    "text": "Yes, Tyler, thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:50:43",
+                                    "text": "I just want to take one step back."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:50:46",
+                                    "text": "The work that we've done and undertaken around go-to-market transformation, the hard work that we did up front and the precision and process that we've undertaken over the last 12 months, and we're continuing on going forward this year and into next."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:51:02",
+                                    "text": "In addition to the product innovation that we're talking about AI is around bringing PTC back to a consistent demand capture environment by which we're winning and engaging in strategic cross-product deals across the core priorities that actually build towards this intelligent product life cycle and so fundamental to our customers."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:51:24",
+                                    "text": "And so that process that Rob and CK and the go-to-market team started off 12 months ago, is showing the fruits of all that process in demand capture that happened in Q4 and in Q1."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:51:38",
+                                    "text": "And as we alluded to, we intend to continue that momentum into Q2."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:51:43",
+                                    "text": "That is not showing up yet in net new ARR."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:51:47",
+                                    "text": "And the way we showed you the guidance for Q1 was clearly not a surprise in which we gave you the range because we know that the whole game is build a durable, accelerating growth company."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:52:01",
+                                    "text": "And the way you do that is by capturing great demand in a quality deal that fills deferred ARR and allows churn to continue to stay low and keep building new ACV into the partner that we're playing in."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:52:16",
+                                    "text": "And we believe in summary that, that inflection that turning the corner and the turn the corner starts becoming more apparent in Q4 of this year and substantially into 2027 and 2028."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:52:31",
+                                    "text": "And that's what we're playing for, Tyler, and that's the results and the work that we're doing at this current time, just so we're being transparent with all of you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:52:46",
+                                    "text": "Jay Vleeschhouwer, Griffin Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jayvleeschhouwer",
+                            "segments": [
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:52:55",
+                                    "text": "Neil, your references this evening to large transactions coming on top of similar comments back in Q4 where you clearly had a large number of large transactions, leaves get asked the following."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:53:09",
+                                    "text": "And there's quite a bit of data boo here for me, which is, if you think about ANSYS, six, seven, eight years ago, they too had gone through a significant go-to-market change, a day to have evolved and broadened their portfolio."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:53:24",
+                                    "text": "So there's some similarities here that lead me to ask, if you are anticipating a fundamental change in your deal profile or propensity that you will start seeing more frequently, the number of eight-figure transactions as you did in Q4 and as they did over a number of years."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:53:47",
+                                    "text": "And then secondly, I can't help asking about your presence at CES last month, which was quite significant."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:53:52",
+                                    "text": "I think almost the entire C-level team seems to be there."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:53:56",
+                                    "text": "There was a significant automotive flavor to your presence there, particularly around ALM and Windchill."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:54:05",
+                                    "text": "The question is, do you think that you can broaden your momentum in auto beyond the tip of the sphere that ALM has been giving you, plus and windchill so that you can, in fact, start seeing a broader, more impactful growth or share contribution in auto, as you've done, for example, Toyota, for BMW, et cetera, et cetera."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:54:33",
+                                    "text": "Yes, Jay, thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:54:34",
+                                    "text": "And let me start with CES."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:54:35",
+                                    "text": "So we were more than proud more than proud."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:54:39",
+                                    "text": "We were very enthused by the reception we got at the first ever CES that PTC has been involved in."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:54:45",
+                                    "text": "And not only from automotive, but Jay, if you were there, you saw all around our booth was industrial manufacturers around the world that actually came to our booth as executives asking us, how can we deploy more of Windchill."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:55:00",
+                                    "text": "Most of them being our customers already, Jay, which you're probably familiar with, but really trying to understand, wait a second, now you have something called Codebeamer, now what are you doing with AI?"
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:55:11",
+                                    "text": "How can we supercharge our Windchill base or our Creo base, ServiceMax in some cases, what can we do?"
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:55:18",
+                                    "text": "And that was just a really great popular chest moment for PTC around."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:55:23",
+                                    "text": "We're in the big stage now we deserve it, and we're at the fundamental level of transforming these really amazing companies around the world, including automotive, but a lot of industrial manufacturers as well."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:55:34",
+                                    "text": "On automotive, I will say, right now, code Beamer is the tip of the spear and that tip of the spear is very substantial for us."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:55:44",
+                                    "text": "And there's plenty more to go in terms of Codebeamer, displacements, not only manual processes, but also competitive solutions."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:55:52",
+                                    "text": "As you see that product is really gaining scale, we're adding Codebeamer AI function, which the market is really energized by."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:56:00",
+                                    "text": "So we're happy to get all of automotive onto Codebeamer and that's we're marching towards that and for what it's worth."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:56:09",
+                                    "text": "Same on Windchill with automotive."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:56:11",
+                                    "text": "We are continuing to see an ability for Windchill, while in some accounts in automotive, it is there, as you know, Jay, we're seeing this theme of like, let's consolidate on Windchill."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:56:23",
+                                    "text": "Let's take all the disparate PLM system and put it all into Windchill, we're going to continue to go down that path."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:56:30",
+                                    "text": "Lastly, ServiceMax."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:56:31",
+                                    "text": "So Lamborghini was a marquee customer at our booth they're deploying service stacks now that's tied back into their Windchill so that they could deploy the right parts and services to their end customers faster."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:56:47",
+                                    "text": "We're going to go down that path as well."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:56:50",
+                                    "text": "Ultimately, one day, we're going to talk about CAD."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:56:53",
+                                    "text": "But right now, we feel really good about in automotive, ALM, PLM and over time as we're seeing Servigistics, our ServiceMax product and SOMC products there."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:57:04",
+                                    "text": "Rob, anything to add?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertdahdah",
+                            "segments": [
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:57:05",
+                                    "text": "The only thing I'd say is, in addition, of course, we'd be happy to continue -- down the rest of the automotive industry when it comes to our ALM, but we are seeing it start to go into other industries."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:57:15",
+                                    "text": "It's not -- we have not made -- has delivered decision to knock off."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:57:20",
+                                    "text": "We actually have customers now exploring it and actually in places that you wouldn't even imagine."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:57:26",
+                                    "text": "So we're pretty excited about the possibilities there, and there's obviously a huge white space outside."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:57:32",
+                                    "text": "And your first question, Jay, around, are you seeing this dynamic of cross-product larger-scale deals."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:57:39",
+                                    "text": "And these large-scale deals, they take a lot of effort, timing is always an art, and we have one of the best artists in the world and Rob kind of with his team landing though."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:57:52",
+                                    "text": "But a big part of what has been the up-level messaging that we've been talking about that going to partners, getting to the GSIs, revealing what you know, Jay, I think, is like the greatness of PTC, the importance of PTC, to be at the same system of record as the big players worldwide in software, that's beginning to happen."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:58:16",
+                                    "text": "And the more we get there, the more we're starting to construct these larger deals."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:58:20",
+                                    "text": "When they come in, is going to be on Rob."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:58:23",
+                                    "text": "But we're enthused about the fact that they're starting to actually build into the pipeline, and we're looking at very optimistic ways in which how we could close that over the next number of years."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:58:38",
+                                    "text": "Joshua Tilton, Wolfe Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshuatilton",
+                            "segments": [
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:58:48",
+                                    "text": "And I need to ask one more on deferred ARR."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:58:54",
+                                    "text": "But if I kind of sum up all the takes of the questions that we're getting that on the call, I think -- some of us have remembering or PTSD or whatever you want to call it, from prior communication around deferred ARR that kind of didn't pan out as we were all hoping for in the year."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:59:10",
+                                    "text": "And I'm just -- I guess what I'm asking, is there anything that you can tell us or give us to instil confidence that this deferred ARR balance will come through in the fourth-quarter?"
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:59:22",
+                                    "text": "And then on top of that, is there a way to think about how much of that balance is currently baked into the guidance?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:59:32",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:59:32",
+                                    "text": "So let me -- just on the confidence level."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:59:36",
+                                    "text": "And again, I can only speak about what we've been doing since we've been transforming the business across all fronts."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:59:44",
+                                    "text": "And I want to make 1 reference back to 12 months ago when we talked about all the levels of what we're doing in go-to-market transition."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:59:53",
+                                    "text": "One of it was far tighter linkage between sales and customer success."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:59:59",
+                                    "text": "And Rob made plenty of organizational decisions, process decisions to align the two."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "01:00:05",
+                                    "text": "And the reason why that's important answering your question is customer success, i.e., in that team has the implementation expertise when a deal is underway, they're the ones that actually advise the customer around here's what we see as the way in which the technology can actually be implemented in addition to a third party."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "01:00:26",
+                                    "text": "That linkage is tighter and because it's tighter, we believe that in the contracting process, it's eyes wide open around when the implementations would occur, when the customers should pay for it and what's the right thing to do for the process of the actual project itself."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "01:00:46",
+                                    "text": "And so we feel confident that we put the right diligence number one, and there's far tighter linkages now than there was 12 months ago."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "01:00:57",
+                                    "text": "Number two is, I think Rob alluded to this, I want to just punctuate it is we're doing deals to build a durable, multiyear growth, sustainable business, not telling the customer."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "01:01:11",
+                                    "text": "If you let us maximize AR for this quarter, you'll get these certain attributes."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "01:01:17",
+                                    "text": "We're doing the deals the way they should be to do the deals."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "01:01:20",
+                                    "text": "And so the risk profile of a customer coming back and saying, the implementation schedule is different than what you said is low, lower than I've seen."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "01:01:29",
+                                    "text": "And at the end of the day, Rob's got a discipline that says, since we were transparent with you, it's in contract you're going to pay for."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "01:01:36",
+                                    "text": "So summary of all that long die drive is that we feel little risk in that deferred ARR for you to have that PTSD of saying that disappeared or moved out."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshuatilton",
+                            "segments": [
+                                {
+                                    "sync_id": "L438",
+                                    "time": "01:01:50",
+                                    "text": "Thanks for the clarity."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "01:01:51",
+                                    "text": "Really appreciate it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L440",
+                                    "time": "01:01:54",
+                                    "text": "That concludes our question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "01:01:57",
+                                    "text": "I will now turn the call back over to Neil Barua for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilbarua",
+                            "segments": [
+                                {
+                                    "sync_id": "L442",
+                                    "time": "01:02:03",
+                                    "text": "Thank you all for joining."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "01:02:04",
+                                    "text": "We really appreciate the questions and the attention."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "01:02:08",
+                                    "text": "We're going to be on the road the next number of weeks, meeting in conferences and investors."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "01:02:15",
+                                    "text": "And so we look forward to seeing you."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "01:02:16",
+                                    "text": "And again, thank you for joining the call."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L447",
+                                    "time": "01:02:21",
+                                    "text": "Ladies and gentlemen, this concludes today's call."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "01:02:24",
+                                    "text": "Thank you all for joining."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "01:02:25",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

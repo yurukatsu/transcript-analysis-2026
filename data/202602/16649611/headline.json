@@ -1,0 +1,64 @@
+{
+    "EventId": 16649611,
+    "EventType": "ConferencePresentations",
+    "Name": "MSCI Inc at UBS Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T18:41:29.640000",
+    "Duration": {
+        "StartDateTime": "2026-02-09T14:40:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-09T14:40:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C54DC9D9-6B50-4572-AEB8-10C52FB8BD2C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "MSCI Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MSCI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T14:40:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-09T16:40:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3B0B2F8E-ED88-4637-9777-EF12A9E592C9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T16:40:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0885F583-772D-47E0-A50A-AE41F204C4F2"
+    },
+    "Transcript": {
+        "TranscriptId": "FCC2E415-612D-4A62-B2B9-A25AD051F666",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

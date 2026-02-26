@@ -1,0 +1,44 @@
+{
+    "company": "CoStar Group Inc",
+    "date": "2026-02-24 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Andrew Florance (organizer)",
+            "quote": "CoStar Group is emerging as a clear winner in the artificial intelligence era... We are using AI to cut significant costs and improve our product offerings and quality.",
+            "interpretation": "Frames AI as a major strategic tailwind and explicitly links AI to cost reduction (efficiency), implying potential labor displacement pressure even if not quantified."
+        },
+        {
+            "speaker": "Andrew Florance (organizer)",
+            "quote": "For sure, there are high volumes of people in some of those commercial real estate service companies, which will who will be disintermediated by AI... The 500 people building models in the background, they may disappear",
+            "interpretation": "Explicitly states AI will disintermediate/replace certain job categories (non-revenue roles) in the broader CRE ecosystem; this is direct job-loss language tied to AI."
+        },
+        {
+            "speaker": "Andrew Florance (organizer)",
+            "quote": "On AI, we're not conceding the future. We're productizing our proprietary information with experiences like you see in Homes AI, while driving efficiency across the company.",
+            "interpretation": "Signals a serious, enterprise-level strategic response: AI is positioned as central to product strategy and operating efficiency."
+        },
+        {
+            "speaker": "Christian Lown (organizer)",
+            "quote": "Importantly, AI will feature prominently as we use it to extract rents, lease terms, and other data from leases to create benchmark solutions",
+            "interpretation": "Shows structured, embedded AI use in core product workflows (data extraction/automation), supporting the view that management is operationalizing AI at scale."
+        },
+        {
+            "speaker": "Andrew Florance (organizer)",
+            "quote": "Abstracting those leases, pre our AI abstraction tools would have taken hundreds and hundreds of people... Now, we can do it in a matter of weeks at a cost of less than $200,000.",
+            "interpretation": "Strong productivity/automation claim with a clear counterfactual of large human labor previously required\u2014one of the clearest workforce-substitution signals in the transcript."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

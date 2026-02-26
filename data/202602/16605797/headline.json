@@ -1,0 +1,60 @@
+{
+    "EventId": 16605797,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Blackboxstocks Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-23T15:06:18.197000",
+    "Duration": {
+        "StartDateTime": "2026-02-02T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-02T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Blackboxstocks Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BLBX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-02T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-02T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "39F13AE4-6E9D-44E2-848B-93AC74362DC1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-02T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-02T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8F88730C-2A23-4791-9CE0-8DB97E7785DF"
+    },
+    "Transcript": {
+        "TranscriptId": "BE6D5214-35D3-483B-B381-6891E5D5D83F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

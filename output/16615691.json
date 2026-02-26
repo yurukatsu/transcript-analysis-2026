@@ -1,0 +1,39 @@
+{
+    "company": "Ares Management Corp",
+    "date": "2026-02-05 16:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Michael Arougheti (organizer)",
+            "quote": "We also made significant investments in new data systems, including over 25 AI projects across the firm focused on enhancing our investment decision process, optimizing sales efforts, and increasing back office productivity, which all should ultimately assist margin growth and productivity in the years to come.",
+            "interpretation": "AI is discussed clearly as an internal productivity/efficiency initiative; no explicit job-loss framing, but it signals automation/productivity gains."
+        },
+        {
+            "speaker": "Michael Arougheti (organizer)",
+            "quote": "Our software portfolio is highly diversified across many subsectors with a very small percentage of the portfolio that we deem to have high risk of AI disruption.",
+            "interpretation": "Management acknowledges AI-driven disruption risk as an investment/industry risk factor (primarily to portfolio companies), but frames exposure as limited."
+        },
+        {
+            "speaker": "Michael Arougheti (organizer)",
+            "quote": "As a result, we see no change to our earnings growth outlook from AI risks in our existing portfolio, and our business can naturally adapt to the risks and opportunities as they're presented.",
+            "interpretation": "AI is treated as a manageable risk with offsetting opportunities; not positioned as a major strategic threat to Ares\u2019s business model."
+        },
+        {
+            "speaker": "Michael Arougheti (organizer)",
+            "quote": "...an acceleration in AI adoption should actually be a meaningful contributor to management fee and earnings growth overall for Ares as our digital infrastructure business would generate meaningful AUM, management fees, and FRE growth.",
+            "interpretation": "AI is also framed as an opportunity via increased demand for digital infrastructure/data centers, reinforcing a neutral-to-opportunity posture rather than a workforce threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

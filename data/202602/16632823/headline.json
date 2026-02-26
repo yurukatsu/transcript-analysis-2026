@@ -1,0 +1,71 @@
+{
+    "EventId": 16632823,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Barings BDC Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T19:19:18.680000",
+    "Duration": {
+        "StartDateTime": "2026-02-20T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-20T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Barings BDC Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BBDC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-20T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-20T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774078831",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-20T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-20T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "94DDE146-D9FD-46A8-A523-93508E5E2BCB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-20T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-21T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B4B3FD85-92EC-449C-B6E9-4040F9D7F96D"
+    },
+    "Transcript": {
+        "TranscriptId": "2927BB53-98D1-408C-AD90-EB50F9B33ADB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

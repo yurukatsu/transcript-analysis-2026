@@ -1,0 +1,39 @@
+{
+    "company": "Match Group Inc",
+    "date": "2026-02-03 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Spencer Rascoff",
+            "quote": "For example, we've been testing new AI-driven recommendation algorithms, which affect the order of profiles shown to women.",
+            "interpretation": "AI is discussed as a product/experience improvement lever (relevance/matching), not as a threat to jobs or the business model."
+        },
+        {
+            "speaker": "Spencer Rascoff",
+            "quote": "On March 12, Tinder will host our first-ever product event in Los Angeles to showcase upcoming feature updates, AI-driven innovations, and a deeper look into our road map.",
+            "interpretation": "Management signals AI is a meaningful part of product roadmap/innovation, suggesting a structured initiative rather than ad-hoc experimentation."
+        },
+        {
+            "speaker": "Spencer Rascoff",
+            "quote": "Hinge will also roll out an AI-driven feature, Convo Starters to more countries following its successful rollout in the US in December.",
+            "interpretation": "Concrete AI feature deployment across markets indicates execution beyond pilots and supports \u201copportunity\u201d framing."
+        },
+        {
+            "speaker": "Spencer Rascoff",
+            "quote": "We believe AI is a core enabler of how we improve relevance and matching, strengthen trust and safety at scale and increase the speed at which we learn and iterate.",
+            "interpretation": "Explicitly frames AI as an enabler for scaling core capabilities; no language about workforce displacement or job cuts tied to AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

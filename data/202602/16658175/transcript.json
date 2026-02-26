@@ -1,0 +1,2544 @@
+{
+    "event_id": "16658175",
+    "last_edited": "2026-02-23T04:52:08",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139385061721\nEvent Name: Planet Labs PBC at Barclays Industrial Select Conference\nEvent Date: 2026-02-18T17:10:00 UTC\n\nC: Robert Cardillo;Planet Labs PBC;Chief Strategist and Chairman of the Board.\nP: Matt Spence;Barclays;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "robertcardillo": {
+                "id": "robertcardillo",
+                "first_name": "Robert",
+                "last_name": "Cardillo",
+                "company_name": "Planet Labs PBC",
+                "position": "Chief Strategist and Chairman of the Board.",
+                "identified": true,
+                "organizer": true
+            },
+            "mattspence": {
+                "id": "mattspence",
+                "first_name": "Matt",
+                "last_name": "Spence",
+                "company_name": "Barclays",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Good afternoon, everybody."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:02",
+                                    "text": "Thank you for joining us for our lunchtime presentation."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:09",
+                                    "text": "I'm incredibly fired up to have an amazing American Patriot, leader in intelligence and a corporate leader at Planet."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:20",
+                                    "text": "My name is Matt Spence."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:21",
+                                    "text": "I'm a managing director here at Barclays."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:24",
+                                    "text": "And I'm here from Silicon Valley."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:28",
+                                    "text": "I work out of that side of the office."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:30",
+                                    "text": "And one of the reasons we wanted to have this conversation today is at the intersection of technology and national security."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:38",
+                                    "text": "This conference has been around 43 years."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:41",
+                                    "text": "And for the last four years, we have introduced the Defense Technology Summit as part of this conference. started with just a few ragtag folks."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:00:51",
+                                    "text": "And now we had seven panels yesterday, which had a packed house, which I think reflects a lot of the interest a number of you in this room have about seeing what can be done to both increase our national security through technology, but also in a market that is really ripping and promising a number of things."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:09",
+                                    "text": "For that, I am really thrilled to welcome my friend, Robert Cardillo."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:15",
+                                    "text": "Robert has a storied and amazing career in both public service and the private sector."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:22",
+                                    "text": "Robert served as the sixth Director of the National Geospatial-Intelligence Agency from 2014 to 2019, led an organization of 14,500 people responsible of analyzing our nation's SIGINT and other types of intelligence."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:38",
+                                    "text": "Prior to that, Robert was the Deputy Director of the Director of National Intelligence after having a three-decade career in the intelligence community."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:47",
+                                    "text": "So if you're wondering why I'm so excited, we have a legit spy here to tell us what the secrets are."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:55",
+                                    "text": "In a previous life, I served as Deputy Assistant Secretary of Defense and as the National Security Council and had the great fortune to spend many hours with Robert in the White House Situation Room with the President and the cabinet, seeing Robert in action, answering some of the toughest questions that the President would ask."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:14",
+                                    "text": "Now Robert leads Planet Federal as the Chief Strategist and Chairman of the Board."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:19",
+                                    "text": "It's the division of Planet, which is focusing on US government and defense customers."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:24",
+                                    "text": "As many of you know here, Planet operates the largest fleet of earth observation satellites in history, over 200 satellites providing daily imagery to the entire planet."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:33",
+                                    "text": "And I think why it's so interesting now, it's a capability that fundamentally did not exist when Robert was running the NGA."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:41",
+                                    "text": "And we're having conversations today about the evolution of intelligence, the role Planet and the commercial sector is playing."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:48",
+                                    "text": "And then as folks finish up their salmon, please let me know, raise your hand, and we also open it to questions as well."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:54",
+                                    "text": "So Robert, thank you so much for joining us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:02:56",
+                                    "text": "Thanks, Matt."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:02:57",
+                                    "text": "It's a great pleasure to be here with you all, and I look forward to our conversation."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:01",
+                                    "text": "And I just noted, given the 43rd year, it was 43 years ago that I joined the community out of college under President Reagan."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:11",
+                                    "text": "So there you go."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:13",
+                                    "text": "There's the rise of Barclays conference in my career."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:16",
+                                    "text": "It's well time."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:17",
+                                    "text": "So maybe we can start with that."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:18",
+                                    "text": "So Robert, in the 43 years when you joined the intelligence community, running to its very highest levels."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:03:25",
+                                    "text": "What prompted the move to the commercial sector?"
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:03:29",
+                                    "text": "And what has surprised you most about that transition?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:03:32",
+                                    "text": "So I think the best way to describe that transition is to give you a little bit more color on what my world, no pun intended was like in the '80s as an imagery analyst, what we now call geospatial intelligence, supporting what was the dominant national security issue at the time, Soviet Union."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:03:56",
+                                    "text": "And so I joined an agency called the Defense Intelligence Agency because in those days, we didn't have an agency dedicated to imagery and mapping and geospatial intelligence, that didn't come until '96."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:08",
+                                    "text": "And so you got welcomed into this community."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:14",
+                                    "text": "Your background was checked to make sure you were trustworthy enough to hold a top-secret clearance."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:20",
+                                    "text": "And then quite literally, you got thrown in the basement."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:04:25",
+                                    "text": "No windows, doors with ciphers on them, very low light in the spaces because you were about to exploit imagery that was taken the following way."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:04:38",
+                                    "text": "And so we would have a top-secret satellite that would fly around the earth 23,000 miles an hour, open an aperture."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:04:52",
+                                    "text": "And by the way, it carried film in those days."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:04:56",
+                                    "text": "Some in the audience will remember what film was, expose that film over areas of interest, right, capture the canister of film once it was exposed and actually eject it out of the back of the satellite, have it drop back through the atmosphere, deploy a parachute."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:19",
+                                    "text": "And I'm not making this up, a plane with a trapeze behind it would try to time the descent to catch the canister of film before it fell into the Pacific Ocean."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:29",
+                                    "text": "And how many times did they miss -- lose the great film?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:34",
+                                    "text": "Once."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:36",
+                                    "text": "And you can imagine because -- look, that was a top-secret satellite with top-secret imagery, taking top-secret photos of top-secret facilities."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:05:48",
+                                    "text": "There was a lot of concern when the canister went into the ocean, right?"
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:05:53",
+                                    "text": "Again, height of the cold war."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:05:54",
+                                    "text": "And so at great expense that was recovered eventually."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:02",
+                                    "text": "But the point I'm making is really how closed that world was, right?"
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:06",
+                                    "text": "Because basically, if you were my customer, you had a top-secret clearance, you'd ask me a top-secret question."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:12",
+                                    "text": "I task that top-secret satellite, get a top-secret image, write a top-secret report and give it back to you, right?"
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:17",
+                                    "text": "So it's a very small -- important but small world."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:23",
+                                    "text": "Notice I've said nothing about commercial."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:26",
+                                    "text": "Now US government didn't build that satellite, right?"
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:06:30",
+                                    "text": "A prime contractor would have built it, right, for us."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:33",
+                                    "text": "And I think they should be paid great tribute for their service and contribution."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:06:41",
+                                    "text": "But the utility of that result, right, was kept to a very small group purposefully so, right?"
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:06:47",
+                                    "text": "We were in a cold war with an adversary that was quite dangerous."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:06:53",
+                                    "text": "And in such a world, you're always looking for an incremental advantage."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:06:58",
+                                    "text": "So such a dangerous adversary, what types of questions would you be asked?"
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:04",
+                                    "text": "And what were the best secrets you found that you could tell us without having to kill us all?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:11",
+                                    "text": "So you'll -- I mean, I'm sure most people will remember that as in what became the space race and the nuclear competition and for global dominance, there was many debates in the early days about Soviet bomber programs and missiles and capacities and capabilities."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:07:37",
+                                    "text": "I mean one of the most famous was the Cuban missile crisis when they actually did move capabilities to quite close to where we are right now in a way to convey a threat that was meaningful to create an outcome that the Soviets wanted."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:07:54",
+                                    "text": "And now the imagery played a role there in those days, but it was from air breathers, okay, the U2's pipeline."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:08:04",
+                                    "text": "And as we move forward, even though the -- well, as the technology was evolving and the intelligence challenges were evolving, to me, it all came back down to the core value proposition because as you and I served in the White House from 2010 to 2014, the way I used to describe my job to others was you basically have about 30 seconds to get some of the most busy people in the world, including your boss, Mr. Donilon, to get their attention, one, because, again, they're juggling 18 issues and 3 crises and the President is waiting for some due out from them."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:08:52",
+                                    "text": "And if you're successful getting their attention, you have about 30 more seconds to prove they didn't make a mistake giving you the first 30, right?"
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:59",
+                                    "text": "So what have you done for me lately?"
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:02",
+                                    "text": "And so I know I skipped over a lot in your question from the way things were and the way things are, and we can unpack this."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:10",
+                                    "text": "But basically, I had to find a way to create an increment of advantage, information advantage, ultimately leading hopefully to decision advantage that would tell Mr. Donilon, the National Security Adviser, or to give him more confidence about an Iranian threat, right?"
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:34",
+                                    "text": "And let's face it, we were still engaged in both Iraq and Afghanistan, a better understanding of the reality of the ground situation and something more strategically, the rise of Chinese nuclear play."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:48",
+                                    "text": "So it could have been any or all of those things and tended to be a mix of everything every day."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:54",
+                                    "text": "One thing we might want to talk about is the other hat I wore during that job was editing the President's Daily Brief and then delivering it on most days to President Obama."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:03",
+                                    "text": "And obviously, that is the centerpiece of our value proposition and"
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:09",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:09",
+                                    "text": "So maybe on that, it's -- so the President's Daily intelligence briefing is the stuff that we see in the movies, at the time, the President would receive a leather-bound book."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:24",
+                                    "text": "It said Barack Hussein Obama on it."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:26",
+                                    "text": "And"
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:27",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:27",
+                                    "text": "That's the Presidential see alone."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:10:28",
+                                    "text": "And basically was -- the way we talked to you was the 20 front page stories that would break at any minute that we never wanted anyone to find out about."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:10:38",
+                                    "text": "Tell us what was in the presidential daily briefing, what type of topics, how you thought about putting that together, what you decided went in and went out?"
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:10:48",
+                                    "text": "And was there any role that any of these commercial technologies played in gathering some of that information that you would serve up to the President?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:10:57",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:10:57",
+                                    "text": "So first, let me give you a little bit of insight into that world of the President's Daily Brief."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:04",
+                                    "text": "So actually, to this day, it still isn't quite daily."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:09",
+                                    "text": "We do take Sundays off, which I was grateful for because it allowed at least one part of the week where you could decompress a little bit, but not much."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:21",
+                                    "text": "So you can imagine there's a team from across the intelligence community that is dedicated to creating those handful of stories that we put in front of the President every morning."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:11:36",
+                                    "text": "And there's two fundamental questions that I, as the final editor, I would -- so basically, if you think about the clock around 6 or 7 at night, Sunday night through Friday night, I would get a set of draft articles for the next day that were proposed from the PDB staff."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:11:57",
+                                    "text": "And my first challenge was, do we put it in the book or not, right?"
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:03",
+                                    "text": "And the way we made those decisions, at least I did was I had to answer two fundamental questions."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:08",
+                                    "text": "And the first one was, why does the President need to know this information?"
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:13",
+                                    "text": "What's differential about it that needs to be in front of him."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:18",
+                                    "text": "Now that one, a lot of things got through that one because as the President of the United States, you can imagine his expanse and interest area is quite large."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:12:26",
+                                    "text": "But it was the second question that was more critical."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:12:28",
+                                    "text": "And the second question was why does the President need to know it now, like tomorrow morning."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:12:34",
+                                    "text": "And obviously, it could be because of an upcoming trip or a decision or a negotiation or a deployment that he's got to consider."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:12:43",
+                                    "text": "And so that would winnow it down."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:12:46",
+                                    "text": "And at least -- and by the way, the most important letter in PDB is the P. So every President -- and I served mostly under President Obama, I see three years under President Trump's first term."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:12:59",
+                                    "text": "But again, I was at the NGA Director."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:01",
+                                    "text": "I was not in the White House for that service."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:13:05",
+                                    "text": "But President Obama was quite particular about the way he wanted to consume the President's Daily Brief."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:13:11",
+                                    "text": "He was a reader, and he wanted to digest it himself in his residence before we came in to do the morning brief."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:13:20",
+                                    "text": "It's quite different than the former President, quite different than it is today, but that, again, that's the President's choice."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:13:27",
+                                    "text": "So the book would get to him around 6 in the morning."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:13:30",
+                                    "text": "Again, I would have done my editing and decision-making and approving probably by 10 or 11 the night before the production would go into play. and then be delivered to him."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:13:39",
+                                    "text": "And then once we saw him generally at 9:30 in the morning for our half hour session, he's read the book."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:13:46",
+                                    "text": "He'd have it with him."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:13:47",
+                                    "text": "Sometimes he would hand it back, sometimes he wouldn't."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:13:49",
+                                    "text": "It's his book."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:13:51",
+                                    "text": "And then if he had questions about the book, that was the time to answer them."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:13:57",
+                                    "text": "If not, we then built what we call a walk-on brief, which was, again, kind of like live theater."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:14:05",
+                                    "text": "You just had to look across the expanse of the news, and this is where commercial had a big play because let's face it."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:14:12",
+                                    "text": "While we were quite proud of our contribution of giving him the most exquisite secrets, right, that we could help inform his understanding, ultimately, his decisions, President is awashed in information, right?"
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:14:26",
+                                    "text": "He's got his own sources."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:14:29",
+                                    "text": "And by the way, this is 2010 to 2014, and it's only scaled up since then with the amount of information and questions about the credibility of said information, right?"
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:14:42",
+                                    "text": "If I could take a quick segue, and I'll get to the commercial question here."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:14:52",
+                                    "text": "I built a walk on brief."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:14:53",
+                                    "text": "I think it was about 2012."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:14:57",
+                                    "text": "And generally, if -- look, our job was to bring as much honest, well-developed crafted intelligence as we could about the world as it is."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:15:12",
+                                    "text": "That's the intelligence community's job."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:15:14",
+                                    "text": "Now you're supporting somebody who's a policymaker who's seeing the world as they wish it would be or would want it to be."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:15:21",
+                                    "text": "And so there's always going to be a tension between that provision of intelligence and their job."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:15:29",
+                                    "text": "Truth to power, I guess, is the shortest -- sometimes we get some criticism, including from your old boss that we would only (technical difficulty), right?"
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:15:41",
+                                    "text": "And it's always where the world is breaking, where the biggest risks are."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:15:46",
+                                    "text": "But we said, well, I'm sorry, that comes with the territory."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:15:49",
+                                    "text": "You have other ways to find the good news stories."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:15:53",
+                                    "text": "But I was building this walk-on brief and quite frankly -- and again, I'm an imagery guy, that was my background."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:16:00",
+                                    "text": "And one of the government classified satellites had taken just an exquisite amazing image that I just thought was going to knock the President socks off because he's going to say, wow, I had no idea."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:16:12",
+                                    "text": "You had such powerful satellites and whatnot."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:16:15",
+                                    "text": "Well, it happened to be of a North Korean mobile missile."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:16:19",
+                                    "text": "It happened to be on a launch pad."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:16:23",
+                                    "text": "So North Korea builds pre-mensurated positions by which if and when they choose to employ their mobile missiles, they'll come out from their underground bunker, often in a mountain, right?"
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:16:39",
+                                    "text": "They'll get fueled and they'll go to these predesignated spots, so they know where they are and they can get more accurately."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:16:45",
+                                    "text": "So I made a mistake, though, because I thought I was showing off a capability, right?"
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:16:52",
+                                    "text": "And so I handed it to the President, and I said, oh, look at this, you can see the wing nuts there on the side."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:16:59",
+                                    "text": "It was just the most -- I thought as an imagery person, most beautiful photo."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:17:04",
+                                    "text": "And he looked at me and he said, well, that's travel mode, right?"
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:17:08",
+                                    "text": "And I said, yes, sir, meaning the missile was in its bed because it's on an 8-axle vehicle."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:17:15",
+                                    "text": "And he said, well, how long does it take to go from that mode to launch mode?"
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:17:22",
+                                    "text": "And I said, oh, sir, about six or seven minutes because it's got to have some final fueling and whatnot, and it's got to move to its direct position."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:17:30",
+                                    "text": "And he said, then how long before it launch?"
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:17:31",
+                                    "text": "And I said, it's up to them at that point."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:17:34",
+                                    "text": "He said, so you're telling me that in that photo, there is -- and by the way, these were the days North Korea has kind of always been North Korea, but they were threatening the US with intercontinental ballistic capabilities, right, that they could put a missile on our homeland."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:17:54",
+                                    "text": "And there was a lot of debate within the intelligence community about whether that was verified or not."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:17:58",
+                                    "text": "And he said, so what you're telling me there is that you're showing me something that in 17 minutes, right, could threaten Seattle, okay, like the blood drained out of my head, right?"
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:18:09",
+                                    "text": "I said, oh, this is going very badly."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:18:10",
+                                    "text": "I just wanted him to say what a nice lovely picture you brought to me, right?"
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:18:15",
+                                    "text": "But I bring up that story to tell you two things."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:18:17",
+                                    "text": "One, you've got to be very discriminate about what you decide to put in front of the President, especially that President."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:18:26",
+                                    "text": "But two, because of the sensitivity of the image, there was no way that we could use it -- well, it'd be very difficult to use it diplomatically, right, and to try to create an alliance or agreement about North Korean sanctions, for example."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:18:46",
+                                    "text": "But if I had tasked a commercial image, right, of that site at that time from a commercial imaging company, then I could have -- now if you don't know, the US licenses commercial imagery satellites in ways that restrict their abilities for just this reason."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:19:09",
+                                    "text": "Current limit is a resolution no greater than 25 centimeters."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:19:13",
+                                    "text": "And what does that mean?"
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:19:14",
+                                    "text": "Put that into context, like so if the resolution is less than 25 centimeters, what can I see and what can I not see with those restrictions?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:19:22",
+                                    "text": "So what it means, technically -- and I'll get to you what does it mean to you as just a consumer, is that the pixel that you collect from your sensor can't be any smaller than 25 centimeters, right?"
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:19:38",
+                                    "text": "So it's about 9 or 10 inches, which means that you can resolve something on the ground of that size."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:19:45",
+                                    "text": "Now it doesn't mean you can identify everything that's 9 inches square on the ground, but it does tell you that you can, when you put those pixels together, understand the difference between a pickup truck and a car, right, or certainly an armored personnel carrier and a tank or a variant of a tank."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:20:05",
+                                    "text": "And so it allows you to interpret and to understand details at a lower level."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:20:15",
+                                    "text": "And again, those restrictions are still in place."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:20:19",
+                                    "text": "Actually, the US has recently liberalized the policy to include the reality that the US isn't the only player in space."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:20:31",
+                                    "text": "So it didn't make a lot of sense for us to restrict American companies from imaging a certain resolution when France and China, et cetera, would be out there imaging at a different resolution."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:20:43",
+                                    "text": "So now there's a recognition that there is a foreign space capability, and it's in our US national interest that the US commercial imagery industry is as competitive as possible."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:20:57",
+                                    "text": "And so they've loosened some of those to allow US companies to be more competitive."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:21:01",
+                                    "text": "So moving into -- so I want to focus before we get more into sort of what Planet is doing and how."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:21:08",
+                                    "text": "I want to talk about one of the most difficult intelligence issues we had been on together, which is the operation against Osama bin Laden."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:21:18",
+                                    "text": "When I think about this, the outcome is like the United States is able to find the smallest needle in the largest haystack on the planet, small capability in a compound in Abbottabad."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:21:34",
+                                    "text": "To the extent you can talk about it, I remember when we're in the room with the President, and he's presented with the model of the compound, the person who you can -- who we believe was Osama bin Laden, but the intelligence was very unclear."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:21:55",
+                                    "text": "There's a moment which our colleague who is the Acting Director of the CIA after, Michael Morell said, on the final decision, Mr. President, I believe Osama bin Laden is the person in this compound."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:22:09",
+                                    "text": "But I was more confident that Iraq had weapons of mass destruction than I am -- that this is Osama bin Laden."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:22:18",
+                                    "text": "That said, my recommendation is we should do this."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:22:22",
+                                    "text": "As a Deputy Director of DNI, how did you think about delivering that intelligence to the President on what was arguably one of the most consequential decisions of his presidency at that time?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:22:37",
+                                    "text": "So first, a little context."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:22:39",
+                                    "text": "So I joined -- or began that position in August of 2010."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:22:45",
+                                    "text": "Late that month, early the next month, so on August, September 2010, Leon Panetta, who is the Director of CIA, we were finishing up a meeting in the Situation Room."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:22:55",
+                                    "text": "I was in the meeting with -- for my boss."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:22:58",
+                                    "text": "So it was a principles meeting."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:23:01",
+                                    "text": "And he taps me on the shoulder, Mr. Panetta and he said, oh, hey, come on upstairs, we need to brief the President."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:23:09",
+                                    "text": "Now it's 5 or 6 at night."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:23:11",
+                                    "text": "And I go, no, no, I don't brief the President at night."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:23:13",
+                                    "text": "I'm the morning guy."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:23:15",
+                                    "text": "I didn't say that, but I mean I'm thinking I'm not supposed to be upstairs at 5:30."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:23:19",
+                                    "text": "It doesn't sound like the right answer, like"
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:23:21",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:23:21",
+                                    "text": "No, no, he said, come with me, so I came with him."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:23:23",
+                                    "text": "So -- and by the way, I'm still two weeks into the job."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:23:27",
+                                    "text": "I don't know the West Wing."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:23:29",
+                                    "text": "I don't really know where things are."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:23:31",
+                                    "text": "I'm kind of getting lost."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:23:32",
+                                    "text": "So I just follow Mr. Panetta upstairs."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:23:34",
+                                    "text": "We go into the Oval Office."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:23:37",
+                                    "text": "By the way, the Oval looks quite different at dusk than it does in the morning."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:23:41",
+                                    "text": "In the morning it's pretty bright, airy, it's kind of more somber at night."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:23:46",
+                                    "text": "Anyway, I see a number of briefers from CIA sitting on the couch."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:23:55",
+                                    "text": "John Brennan was there, of course, as the National Security Adviser for Homeland Security and Counterterrorism."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:24:03",
+                                    "text": "And I just go stand behind the couch because I'm not supposed to be here other than Leon told me to come upstairs."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:24:08",
+                                    "text": "And they rolled out on the coffee table that you see in the middle of the Oval Office, a commercial image in color."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:24:17",
+                                    "text": "It was the first time I'd ever seen Abbottabad."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:24:19",
+                                    "text": "The first time I had ever heard of the town Abbottabad."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:24:22",
+                                    "text": "And I'm hearing them update the President on the case."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:24:26",
+                                    "text": "Now this is September."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:24:27",
+                                    "text": "The raid wasn't until May."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:24:28",
+                                    "text": "So we're nine months away really from decision."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:24:32",
+                                    "text": "Well, I'm processing all this quickly, and I said, oh, goodness."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:24:36",
+                                    "text": "And you can imagine how closely held even the assessment was, right?"
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:24:41",
+                                    "text": "There was just very few people."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:24:42",
+                                    "text": "The number of people in the White House."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:24:44",
+                                    "text": "Plenty of time it was probably four people"
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:24:49",
+                                    "text": "(multiple speakers)"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:24:49",
+                                    "text": "And to this day, I credit Leon Panetta for at least really trusting my boss, Jim Clapper, at the time to invite me upstairs because he didn't have to."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:24:58",
+                                    "text": "But back to your question, what we then did was the case was really run out of Langley, out of CIA."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:25:05",
+                                    "text": "Now whether you've seen the movies in the documentaries or not, National Security Agency played a large role as well."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:25:14",
+                                    "text": "NGA, my home agency of the model fame contributed."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:25:20",
+                                    "text": "So it was completely a team sport, but it was run out of Langley, right, the case, whether or not this was it."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:25:27",
+                                    "text": "And over the next 10 months, I felt like my job was to be somewhat of a red team because I wasn't doing the job daily."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:25:37",
+                                    "text": "I was on the receiving end of the analysis and the update."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:25:41",
+                                    "text": "But to your point about weapons of mass destruction, I thought we owed the President and obviously, the country to make sure we were asking every question that could be asked to try to poke holes in the case so that we could at least give him the clearest picture of what do we know, what do we assess, what don't we know and keep those things all very clear."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:26:02",
+                                    "text": "And I appreciate Michael's recollection of it."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:26:08",
+                                    "text": "I remember when the President was going around the room, this is like April now."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:26:12",
+                                    "text": "So we're moving up on the point of decision whether or not to authorize the raid."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:26:17",
+                                    "text": "And this has been documented in a few books and he was -- somehow we got into a numbers game."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:26:24",
+                                    "text": "And people were asked, well, what odds do you say, right?"
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:26:28",
+                                    "text": "And somebody would say 20% and somebody would say 50%."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:26:31",
+                                    "text": "And of course, the analysts were up at 80% or 90%, but that's kind of analyst life, right, because you start to get your belief system built into your case."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:26:41",
+                                    "text": "And Mike Leiter, who was the Director of our National Counterterrorism Center, said I thought was a very important thing."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:26:47",
+                                    "text": "And it was quite different than Michael Morell's point."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:26:50",
+                                    "text": "Mike sat at that table, said, Mr. President, I don't know if it's 40, 50 or 60."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:26:55",
+                                    "text": "And actually, I think it's a little silly for us to be giving you a number like that."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:26:59",
+                                    "text": "But I will tell you, I think this case is 10 times better than any other case we've had for bin Laden's location."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:27:07",
+                                    "text": "So he just put it in a comparative mode, and I thought that was very helpful."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:27:11",
+                                    "text": "But as has been noted, it was an assessment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:27:15",
+                                    "text": "And the stakes are high."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:27:17",
+                                    "text": "The reason why I'm pressing on this question is we've all sat in board rooms and briefing your investment committees or your CEOs and important decisions are made under uncertainty."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:27:27",
+                                    "text": "If it's an easy case, it doesn't go to the President."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:27:31",
+                                    "text": "And in retrospect, much like the amazing raid with Maduro in Venezuela, it's due to the heroes of our special forces operators and that."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:27:40",
+                                    "text": "But there's so much uncertainty that remains."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:27:43",
+                                    "text": "And I remember the risk is at that very end, there was divided counsel around that table and that last meeting on Thursday evening when the President was there and asked his nation security cabinets, what should I do?"
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:27:57",
+                                    "text": "Half the room, including some cabinet securities said, I don't think we should do it."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:28:04",
+                                    "text": "Others said, we should."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:28:06",
+                                    "text": "It was the President's decision to make on his own as he made that lonely walk from the Situation Room through the Rose Garden back to the residents."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:28:14",
+                                    "text": "But the key question is part of it is Robert Gates, who was a Republican appointed Secretary of Defense under George W. Bush, sat there as probably one of the more experienced people in the room, had been Deputy Director of the CIA, Deputy National Security Adviser."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:28:29",
+                                    "text": "He said, Mr. President, I know this sounds like a very compelling case, but I was here in the Iran hostage operation, and he pointed to me because he had the job I had then."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:28:41",
+                                    "text": "And we were so confident everything would work, and we know how that ended."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:28:47",
+                                    "text": "So raised the stakes dramatically to know we're violating the sovereignty of a foreign country, going after one of the most notorious terrorists who took so many American lives."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:28:57",
+                                    "text": "And the question that he's asking the intelligence is sort of an impossible question and you're given circumstantial evidence, you have a photograph of bin Laden."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:29:07",
+                                    "text": "Robert, having been in the room for that, having been in the room about the nuclear program in Iran, the nuclear program in North Korea, with the new intelligent satellite capabilities we have now, now in 2026, how would that have expanded the decision set available to the President?"
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:29:26",
+                                    "text": "Like if you know what you know now and we have the technology, either for the bin Laden operation or the other things, how would that have changed the decision process at all?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:29:37",
+                                    "text": "I think the first thing that just is different from today's world is it's a more transparent planet for good and for bad, right?"
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:29:48",
+                                    "text": "And some of that is owed to the company I work for called Planet Labs and 200 satellites and providing an unclassified daily scan of the earth, right?"
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:30:01",
+                                    "text": "But there's multiple companies that are doing that."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:30:03",
+                                    "text": "And some part of it is coming from our mobile devices and our posting and our sharing and whatnot."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:30:08",
+                                    "text": "So the world is, in many ways, more open."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:30:13",
+                                    "text": "I think we could have provided more context for the strategic environment, and you mentioned Pakistan and for the implications of a rift with a major ally who was supporting our operations in Afghanistan."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:30:28",
+                                    "text": "I think we could have had a better understanding about the risk to the -- because people think about the raid itself, which obviously was the most important part."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:30:41",
+                                    "text": "But the raid doesn't happen until you have a logistics flow and you have base camps and you have rehearsals and you have courses of action depending on what's found and what occurs."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:30:57",
+                                    "text": "And I think today, we could have provided the President with more confidence about that environment in which he was making the particular decision."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:31:07",
+                                    "text": "To me, I think it's the beauty of the confluence of the highly classified information that I've talked about and this open and transparent and recurring -- I noticed on the escalator, the term global insights."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:31:23",
+                                    "text": "I said, yes, exactly that, right?"
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:31:24",
+                                    "text": "It's these global insights that just give you -- I think, just raises your level of understanding and confidence."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:31:31",
+                                    "text": "And so it doesn't make maybe the decision any less hard, but maybe you can just be more confident about it at the point of decision."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:31:39",
+                                    "text": "And as we finish up, how should we think about, like if we're having this conversation in China right now, and there's the Robert Cardillo, who had brief President Xi, how do their capabilities compare to America, both when you add in the government top secret side of things as well as commercial capabilities?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:31:59",
+                                    "text": "Broadly speaking, analogous, similar."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:32:07",
+                                    "text": "I think we still have an advantage."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:32:11",
+                                    "text": "That advantage is shrinking."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:32:14",
+                                    "text": "When I'm explaining the value proposition of Planet Labs to people, we'll show them the 200 satellites and how they do the line scanning."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:32:23",
+                                    "text": "And we'll proudly say that while we've been doing this for eight years now, there is no other company that does that daily scan, the daily scan of the earth and has now eight years of archived with AI applications to unlock the value."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:32:39",
+                                    "text": "But then I have to add, but there is a company called Jilin in China that is pursuing not exactly the same, but close to 200 satellites themselves to provide a similar type of awareness."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:32:54",
+                                    "text": "So sometimes when I'm in meetings with national security officials today, and I'm trying to explain to them the value that commercial imagery could add to their decision process, I often remind them, by the way, whether or not you use this commercial aspect of that, do know the adversary has this capability to monitor your movements."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:33:22",
+                                    "text": "And that's that red team analysis that I talk about."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:33:25",
+                                    "text": "So this is why I say transparency is broadly good."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:33:29",
+                                    "text": "I think transparency is good for liberal democratic societies where open information is generally a good thing."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:33:39",
+                                    "text": "China has a different social compact with its citizens and so less so there."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:33:45",
+                                    "text": "But my top-level answer to your question, Matt, is still better, but close in."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:33:54",
+                                    "text": "Getting close in."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:33:55",
+                                    "text": "Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:33:55",
+                                    "text": "This raised a point about Planet as a disruptor in this space."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:34:02",
+                                    "text": "So I want to talk about how as a venture-backed public company, Planet thought about operating in a market that has historically been dominated by cost plus."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:34:14",
+                                    "text": "Like when you mentioned the satellites that you viewed in this kind of scary windowless basement when you started your career, the US government didn't make those."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:34:24",
+                                    "text": "How do you navigate working in a market that has historically been dominated by cost-plus contractors?"
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:34:33",
+                                    "text": "It's -- you're bringing a different technology, a different system, have a different DNA to where they've grown now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:34:40",
+                                    "text": "Look, we're quite proud of Planet of the growth we have experienced, especially in the past few years."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:34:46",
+                                    "text": "We went public five years ago now."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:34:51",
+                                    "text": "So quite frankly, we're getting better at answering your question each quarter, and we're proud of that."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:34:56",
+                                    "text": "But Planet basically introduced a different value proposition to the government and to commercial partners."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:35:07",
+                                    "text": "And it was more -- it was less about I'm interested in selling you an image, right, or a data set that's filled with pixels."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:35:16",
+                                    "text": "And it's more about are you interested in subscribing to alerts and to answers and to tip-offs, et cetera."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:35:26",
+                                    "text": "And this is where the confluence of artificial intelligence has made all the difference because I mentioned the eight years of archive."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:35:32",
+                                    "text": "And a matter of fact, when I was at NGA, the Planet first started to fly these, they call them Dove satellites, imaging at 3 meters resolution."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:35:41",
+                                    "text": "Remember, I said 25 centimeters, so think 3 meters pixel size."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:35:47",
+                                    "text": "And frankly, my experiment at NGA didn't go over well because I was turning that imagery over to humans, people that were succeeding me in those jobs."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:35:57",
+                                    "text": "Now they weren't in basements anymore, but they were still basically exploiting imagery the old-fashioned way by squinting at it, right, and writing down what they saw."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:36:06",
+                                    "text": "Well, Planet's daily scan is much more of a machine-first proposition."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:36:14",
+                                    "text": "And the idea is let the machine answer three questions that machines are quite good at and getting better at all the time and answering -- and the three questions are what, where and when."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:36:22",
+                                    "text": "What's the object, where is it and at what time?"
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:36:27",
+                                    "text": "And because algorithms are helping the machine -- or they extract that automatically out of imagery in a very efficient and effective way, you can save your human analysts like I had at NGA for two much more difficult questions, which are why and what's next."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:36:45",
+                                    "text": "And especially as an intelligence analyst, that's really what you're there to do, is to make your best call about why, why is this Chinese development happening?"
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:36:55",
+                                    "text": "Why is this Russian movement occurring?"
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:36:57",
+                                    "text": "What's the meaning of this exercise or this deployment?"
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:37:00",
+                                    "text": "And then more importantly, what do we think is going to happen tomorrow and the next week."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:37:04",
+                                    "text": "And on that question of what's going to happen tomorrow and the relationship between the questions you ask machines and the human, I want to ask about AI's role in changing that."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:37:16",
+                                    "text": "As you guys know, investment banks are not allowed to have a conference by the SEC without talking about AI these days."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:37:23",
+                                    "text": "So this is a required question."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:37:26",
+                                    "text": "But how has AI changed that analysis of what you guys can do?"
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:37:31",
+                                    "text": "Obviously, you're a tech-first company, you developed this."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:37:33",
+                                    "text": "What is the role of that human analyst now compared to where you think it's going to be, call it, just five years from now?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:37:42",
+                                    "text": "AI is accelerating everything I just described, right, about the power of the algorithms and the ability of the machine to do those three basic questions."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:37:53",
+                                    "text": "To me, it's now elevating the human because, again, to do why and what's next, you've got to have experience and expertise and context and understanding."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:38:04",
+                                    "text": "Now again, that too can be machine aided, but ultimately, you're going to make a call, you're going to make an assessment."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:38:11",
+                                    "text": "And at least today, that's still in the realm of human capacity."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:38:19",
+                                    "text": "But let me add that for those that don't know, Planet spun out of NASA."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:38:26",
+                                    "text": "The founders worked at NASA."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:38:27",
+                                    "text": "They actually had a project when they were in government called PhoneSat."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:38:33",
+                                    "text": "And this was the early evolution of the iPhone."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:38:37",
+                                    "text": "And the real question was, hey, can these things work in space?"
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:38:41",
+                                    "text": "Now I'm sure it was a little bit more complicated than that."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:38:44",
+                                    "text": "But basically, NASA wanted to find out."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:38:48",
+                                    "text": "And guess what, they work pretty well."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:38:51",
+                                    "text": "Now they don't work perfectly, and there are some things."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:38:54",
+                                    "text": "But basically, the technology that you need to resolve an image from space had moved quite quickly and powerfully to smaller and smaller unit economics."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:39:07",
+                                    "text": "So that experience helped motivate the founders to leave NASA and say, hey, let's try this, and so -- by the way, the satellites they first built and built today are -- they're called 3U satellites."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:39:20",
+                                    "text": "They're literally this big, think a loaf of bread and they have a little bit more than an iPhone on one end now, but they have a sensor that scans down."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:39:29",
+                                    "text": "So what's exciting about AI today is that most of us experienced the advancement through large language models and asking questions about what can you do with my refrigerators ingredients to help me make dinner tonight or how can you help me think about risks -- balance risks and opportunities with respect to some financial decision or legal decision I need to make."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:39:55",
+                                    "text": "They are now doing the same thing with what they call multimodal models, right?"
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:39:59",
+                                    "text": "Where certainly, they're consuming text, but they are now consuming pixels as well and video."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:40:05",
+                                    "text": "And so I'm very excited about the interaction of those multimodal capabilities in that eight-year history of the earth."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:40:19",
+                                    "text": "Now because of my background, I'm interested in patterns over time to what they could indicate about future events."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:40:27",
+                                    "text": "But you could do the same thing with respect to land management and supply chain and transportation, et cetera, to get a history that could inform decisions in those as well."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:40:40",
+                                    "text": "So I think it's easy to say if we have the same conversation about a year from now, there will be applications that don't exist today, that will literally change the value proposition of that data set."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:40:59",
+                                    "text": "I want to -- if folks have questions, please raise your hand and we can send folks around."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:41:04",
+                                    "text": "Before we get into those, one quick question and then I want to talk a little more about the business model."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:41:10",
+                                    "text": "To the extent you can say, as we've moved from the 3 meters to 25 centimeters, what is the best that a satellite can pick up now?"
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:41:20",
+                                    "text": "Like could they identify you and I by face?"
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:41:24",
+                                    "text": "Is it something else?"
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:41:25",
+                                    "text": "Like how good is the technology right now in picking something up from the sky?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:41:30",
+                                    "text": "So no to facial recognition."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:41:33",
+                                    "text": "You get much greater threat from a drone, frankly, obviously."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:41:40",
+                                    "text": "But look, could it discriminate a crowd or a gathering?"
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:41:47",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:41:48",
+                                    "text": "There's a number of humans in this area."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:41:51",
+                                    "text": "And if you were to combine that image with, for example, cell phone tracking, right, you could combine the two things to say, oh, I had that signal at that time, and I'm going to correlate those two events."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:42:05",
+                                    "text": "So you're not exactly identifying a human, but I guess you could contribute to that question through today's technology."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:42:14",
+                                    "text": "As I said earlier, I mean, it's -- you could -- pretty easy to resolve the difference at the highest resolution, like I said, between a sedan, a mini van, a pickup truck, those kinds of classifications versus, oh, yes, there's Matt, back at the beach and not working."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:42:38",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:42:39",
+                                    "text": "As we move again to the business model, so can you tell us a little about what Planet's business model is?"
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:42:47",
+                                    "text": "You're obviously building satellites with private capacity, you sell capacity."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:42:52",
+                                    "text": "You're using this with private capital."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:42:54",
+                                    "text": "That's a very different model from the traditional defense contractors."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:42:59",
+                                    "text": "Tell us about Planet's business model?"
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:43:01",
+                                    "text": "And how do you sort of deal with your different business model working with these government customers who are used to working traditionally with the prime?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:43:09",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:43:09",
+                                    "text": "So I'll talk about it in layer."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:43:11",
+                                    "text": "So Planet has and it does and will obviously sell its imagery, core raw imagery to anyone who's interested, who wants to do their own processing and their own analysis and their own manipulation of the image."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:43:27",
+                                    "text": "And there's still that group of people by the US government is still a consumer of, if you will, kind of that raw data."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:43:33",
+                                    "text": "The two areas that are growing most relative to that baseline capability are those that want the analytics."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:43:42",
+                                    "text": "I talked earlier about those subscriptions."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:43:44",
+                                    "text": "And so Planet has two broad applications that we market."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:43:50",
+                                    "text": "One is called maritime domain awareness, which is what it sounds like."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:43:53",
+                                    "text": "If you're interested in ship traffic over time and the movement thereof, there's a service that provides that, and Planet is proud of winning market share there with the US Navy in very challenging areas like the South China Sea."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:44:11",
+                                    "text": "And then there's also what we call global monitoring service, which is think of that kind of monitoring but over land masses."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:44:19",
+                                    "text": "And so tracking, again, supply chain movement and land management and if for a nation state military activity across the land."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:44:33",
+                                    "text": "But the third category that is quite new for Planet, it's literally in the past two years is what we broadly call Satellites as a Service."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:44:42",
+                                    "text": "And I just came back, by the way, from the Munich Security Conference last weekend, and this was front and center again because as most people know, that US security blanket is less assured these days, especially in Europe."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:44:59",
+                                    "text": "And there's much more interest in our allies obtaining their own capacity for overhead sensing."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:45:09",
+                                    "text": "Planet's announced three deals in the past 15 months in that regard, one with Japan, one with Germany and the most recent with Sweden."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:45:18",
+                                    "text": "And it essentially works as a -- if you think of the constellation of satellites that orbit the earth, how can you fractionalize, I'll say, the ownership of those constellations in a way that's meaningful."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:45:30",
+                                    "text": "So our arrangement with Japan is that contract comes with two ground stations, which can both task and receive imagery to the satellites."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:45:41",
+                                    "text": "And as our satellites come over those ground stations, they're essentially Japanese."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:45:46",
+                                    "text": "They buy all that access over their ground station."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:45:52",
+                                    "text": "But once the satellite traverses outside of theirs, then it goes back to global and Planet then markets and monetizes the rest."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:45:59",
+                                    "text": "So think of it as a piece of the overall capacity."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:46:03",
+                                    "text": "Similar -- well, similar, not exactly the same deal with Germany that we announced and most recently with Sweden."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:46:11",
+                                    "text": "And what it does for companies because Planet's ability to both build and innovate and fly satellites in a very timely way, if you want increased confidence in the near term, and I mean near term as in months, not years, we can move capacity to you."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:46:30",
+                                    "text": "And so as countries get a little bit more nervous about what they know and what they don't know, this gives them increased confidence."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:46:38",
+                                    "text": "So I can buy of capacity when I need it, scale it down when I don't, sort of almost like the AWS of satellite collection."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:46:46",
+                                    "text": "The model that we have is you're really buying the capacity, okay?"
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:46:53",
+                                    "text": "What you do with it, it's completely up to you."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:46:55",
+                                    "text": "And so you could, quote, maximize the throttle, but you own the throttle then."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:47:01",
+                                    "text": "But the contract arrangement basically is that capacity."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:47:07",
+                                    "text": "You mentioned, Robert, you came back from the Munich Security Conference."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:47:11",
+                                    "text": "One of the headline European defense forums last year, JD Vance made a lot of headlines talking about this new relationship, huge amount of attention."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:47:22",
+                                    "text": "When I used to attend, they were mostly government officials, not as many private sector officials."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:47:26",
+                                    "text": "Now it seems like there are a lot of companies participating in the Security Conference."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:47:30",
+                                    "text": "What is your role there?"
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:47:32",
+                                    "text": "And what does this say about the new role of the private sector in playing a critical part in defense and some of these national security questions?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:47:40",
+                                    "text": "Well, I think it goes back to the core issue we've been discussing, Matt, which is in the old days, if you wanted, quote, your own intelligence sources and capabilities, you would have to either build them yourselves or contract with a bespoke provider to build them for you."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:48:00",
+                                    "text": "And because the world has become a more transparent place, you now have more options."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:48:06",
+                                    "text": "And so as I mentioned earlier, broadly speaking, Europe had been the recipient, quite frankly, of cheap security for a long time."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:48:19",
+                                    "text": "It was us."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:48:20",
+                                    "text": "So we were providing the security blanket for Europe, and you can have a reasonable debate whether that was a good thing or bad thing, but it's not a thing anymore."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:48:29",
+                                    "text": "We've made it quite clear to them that it's time for you to increase your investment."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:48:35",
+                                    "text": "And look, I used to -- when I was the Director of NGA, I would have dozens of international partners."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:48:41",
+                                    "text": "And of course, I never met with a partner who had the same capabilities I had."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:48:44",
+                                    "text": "I was always dealing with somebody who had something left."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:48:47",
+                                    "text": "But in many ways, I envied them because even though we had the largest enterprise, we also had the most baggage, meaning cultural baggage and technology baggage, and it was tough to reinvent yourself that way."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:48:59",
+                                    "text": "And I used to envy some of my like very, if you will, nascent partners."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:49:04",
+                                    "text": "I said, oh, you have a clean sheet of paper."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:49:06",
+                                    "text": "What I would create quite a different intelligence architecture today if I had a clean sheet of paper."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:49:11",
+                                    "text": "And so in many ways, and again, Planet is proud to be competitive in this space, you can create a baseline of understanding that's completely unclassified, right?"
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:49:22",
+                                    "text": "And then on top of that, then just build the bespoke pieces that you need, which tend to be more expensive anyway."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:49:28",
+                                    "text": "And so as these countries in Europe and in Asia now build up their systems, I think the reason why commercial companies are so compelling is because, one, we compete."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:49:40",
+                                    "text": "So we would have a meeting with a senior leader and another commercial imagery company would come in behind."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:49:45",
+                                    "text": "So you know what it means?"
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:49:46",
+                                    "text": "So the market is essentially trying to work competitively to satisfy your need."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:49:52",
+                                    "text": "So that's good for you."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:49:55",
+                                    "text": "And then you can be more efficient in how you scale it."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:49:59",
+                                    "text": "And so you're right."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:50:02",
+                                    "text": "I mean, Munich is a mad house just because of the chaos of bringing 60 international leaders into one small space with 60 security details and all of the challenges of logistics."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:50:16",
+                                    "text": "But it is the crossroads of the world in the sense of it's bringing that world together and those industries together, both government and commercial in a way that just hasn't before."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:50:25",
+                                    "text": "Robert, as we wrap up, you've had this amazing career in some of these intelligence questions we've had."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:50:33",
+                                    "text": "You have a broader lens now seeing this from Planet, what we can collect."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:50:38",
+                                    "text": "What keeps you up at night?"
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:50:40",
+                                    "text": "Like what are the biggest threats in today's world we should be worrying about right now?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:50:45",
+                                    "text": "And I don't mean my answer to be political because I would have given you the same answer under a Biden administration or even Obama administration."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:50:56",
+                                    "text": "I mentioned that I was -- joined the community during the height of the cold war, right, Soviet Union."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:51:03",
+                                    "text": "Well, Robert McNamara in the 1960s, God bless him, built a machine to beat the Soviet machine, right?"
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:51:11",
+                                    "text": "Soviet had their kind of infamous five-year plans, right, in which they would set these goals, national goals and they would rally the nation to achieve them."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:51:19",
+                                    "text": "They weren't all that efficient, but they were very ambitious."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:51:24",
+                                    "text": "And so we built something called the Future Years Defense Program, which was another five-year plan."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:51:29",
+                                    "text": "And by the way, our five-year plans ended up being better than their five-year plans."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:51:33",
+                                    "text": "And so we, quote, won the cold war, right?"
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:51:35",
+                                    "text": "And the wall came down and Soviet Union became the Russian Republic."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:51:40",
+                                    "text": "Even in the past 30 years, we've made a lot of changes."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:51:45",
+                                    "text": "We still keep that system, broadly speaking."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:51:49",
+                                    "text": "And so what -- and by the way, I sleep well."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:51:52",
+                                    "text": "I don't really lose sleep over this."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:51:54",
+                                    "text": "But what frustrates me is, broadly speaking, even though our government often talks about being more agile, being more innovative, being more business like, the requirements process that the government implements and adheres to is still that old process."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:52:11",
+                                    "text": "And so it's very deliberate because you do want our taxpayer dollars to be cared for, but it's so methodically slow."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:52:21",
+                                    "text": "Very frustrating for a company like Planet because we tend to innovate on quarters, not years."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:52:30",
+                                    "text": "And even when you find the right government customer with the right need and the right budget, it tends to be, oh, yes, I can put that on contract in six or nine months, maybe if it's fast."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:52:42",
+                                    "text": "And then maybe I can program it in a year or two, you know what I mean."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:52:44",
+                                    "text": "So because I know China doesn't have the same system, I guess that's what I worry about, Matt, is that we now have a peer adversary, near peer adversary called China."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:52:54",
+                                    "text": "They don't have -- I mean, they probably do have and they do have five-year plans, but they don't operate that way."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:53:00",
+                                    "text": "They operate in their own market."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:53:02",
+                                    "text": "They're operating and innovating faster than us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:53:05",
+                                    "text": "Very close to our speed."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:53:06",
+                                    "text": "And by the way, I want to complement this conference and Barclays, my -- what I used to always say is I have no interest in out China in China."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:53:16",
+                                    "text": "I want to out America China, which means get the new idea, deploy the risk capital and interact with the market, let our competition happen and our capabilities will broadly grow."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:53:31",
+                                    "text": "I still think that's the secret sauce here."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:53:35",
+                                    "text": "And obviously, this conference is kind of part of that core heartbeat."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:53:40",
+                                    "text": "Well, I think that's a wonderful place to end as we think about how do we out-innovate and think about that piece."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:53:48",
+                                    "text": "It's not a question of keeping the others down, it's racing faster."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:53:51",
+                                    "text": "That's right."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:53:52",
+                                    "text": "I've had a fascinating time learning from Robert."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:53:54",
+                                    "text": "I think three things that I take away is, first is, yeah, it was pretty freaking cool."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:54:01",
+                                    "text": "Second of all, the role of commercial in expanding the decision-making is really essential."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:54:08",
+                                    "text": "And then third, to really break through what I'm hearing, we continue to need to change how the government buys things, how the government uses technology and ultimately, that's the key to this out-innovating for national security."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:54:20",
+                                    "text": "Please join me in thanking Robert Cardillo for spending his brunch with us."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:54:23",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertcardillo",
+                            "segments": [
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:54:24",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:54:25",
+                                    "text": "It was fun."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattspence",
+                            "segments": [
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:54:25",
+                                    "text": "That was awesome."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "company": "Applovin Corp",
+    "date": "2026-02-11 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Arash Foroughi (organizer)",
+            "quote": "\"For the past few weeks, there's been a lot of discussion about how AI and competition will challenge our business. ... What's fueling that growth is our own AI models.\"",
+            "interpretation": "Management acknowledges external market concern about AI as a business challenge, but immediately reframes AI as a driver of AppLovin\u2019s performance rather than a threat."
+        },
+        {
+            "speaker": "Arash Foroughi (organizer)",
+            "quote": "\"AI will dramatically lower the cost of creation, which means content will explode. And when content becomes abundant, discovery becomes a scarce resource.\"",
+            "interpretation": "AI is positioned as expanding content supply, increasing the importance of AppLovin\u2019s discovery/ads capabilities\u2014an opportunity framing, not a job/workforce threat."
+        },
+        {
+            "speaker": "Arash Foroughi (organizer)",
+            "quote": "\"More importantly, though, generative AI tools to build creatives in a really low-cost way in an automated way is on the way.\"",
+            "interpretation": "Explicit generative AI discussion framed around automating creative production for advertisers (product capability and efficiency), without linking to headcount reductions."
+        },
+        {
+            "speaker": "Arash Foroughi (organizer)",
+            "quote": "\"We already have in a pilot with over 100 customers, generative AI-based tools... We'll roll that out soon... And shortly, we're going to have the video model go live as well.\"",
+            "interpretation": "Shows structured, scaled rollout (pilot \u2192 broader launch) of genAI tooling, indicating a high level of operational seriousness."
+        },
+        {
+            "speaker": "Arash Foroughi (organizer)",
+            "quote": "\"If LLMs increase productivity, people likely have more time to go to outlets like games.\"",
+            "interpretation": "LLMs are discussed as increasing overall productivity/time, but not as a threat to AppLovin\u2019s workforce; overall demand tailwind framing."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,44 @@
+{
+    "company": "Rimini Street Inc",
+    "date": "2026-02-19 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Seth Ravin",
+            "quote": "We grew our core form support subscription billings and launched our next generation Agentic AI ERP solutions.",
+            "interpretation": "Clear, prominent management discussion of an AI-driven product/solution launch (AI as a growth/innovation driver)."
+        },
+        {
+            "speaker": "Seth Ravin",
+            "quote": "ERP software is dead. The rise of agentic AI ERP.",
+            "interpretation": "Frames AI as a major platform shift/opportunity in the company\u2019s market positioning (not framed as a threat to Rimini Street\u2019s business model)."
+        },
+        {
+            "speaker": "Seth Ravin",
+            "quote": "Strategic partnerships and alliances, collaborations with AI platform companies such as ServiceNow allow Ramini Street to offer advanced AI-powered agentic solutions that automate business processes...",
+            "interpretation": "Shows an active commercialization strategy and ecosystem approach\u2014indicative of a structured, strategic response to AI."
+        },
+        {
+            "speaker": "Seth Ravin",
+            "quote": "We will build on our 2025 investments, success and momentum and help clients navigate... in the age of AI, reduce costs, reduce labor requirements, and improve operational performance...",
+            "interpretation": "Explicitly links AI-enabled offerings to reducing clients\u2019 labor requirements\u2014strong workforce-impact signal (job/effort reduction), though described as a client benefit rather than a direct threat to Rimini\u2019s own jobs."
+        },
+        {
+            "speaker": "Seth Ravin",
+            "quote": "...get the cost of operations for an ERP system... down by reducing the amount of labor required, increasing the speed to market...",
+            "interpretation": "Reinforces that AI/agentic layer is positioned to reduce labor needed for ERP operations (workforce impact), again framed as customer value and competitive advantage."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

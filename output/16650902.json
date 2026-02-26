@@ -1,0 +1,34 @@
+{
+    "company": "Science Applications International Corp",
+    "date": "2026-02-11 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Prabu Natarajan",
+            "quote": "\"...we need their help to be able to set up contract terms that allow us to bring real automation, real AI...\"",
+            "interpretation": "Management frames AI/automation as a differentiator to improve delivery/competitiveness in enterprise IT contracts, not as a job-loss threat."
+        },
+        {
+            "speaker": "Prabu Natarajan",
+            "quote": "\"...we're deadly focused on bringing AI, I'm going to say little AI, to real automation inside the company and inside customer environments, where we can execute missions with AI.\"",
+            "interpretation": "AI is discussed as an internal and customer-facing capability investment (automation/mission execution), indicating opportunity-oriented adoption."
+        },
+        {
+            "speaker": "Prabu Natarajan",
+            "quote": "\"It is nowhere at the scale that it needs to be at, and AI just isn't there yet...\"",
+            "interpretation": "Downplays near-term disruptive impact; implies limited immediacy of AI-driven structural/job threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

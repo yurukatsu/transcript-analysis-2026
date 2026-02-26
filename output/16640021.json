@@ -1,0 +1,44 @@
+{
+    "company": "Clarivate PLC",
+    "date": "2026-02-24 14:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Matti Shem Tov (organizer)",
+            "quote": "While we understand the market's concern around AI disruption for software and information services companies in general, we believe our business is highly proprietary with significant moats.",
+            "interpretation": "Acknowledges external disruption concerns but frames Clarivate as protected; does not describe AI as a direct threat to its own business model or jobs."
+        },
+        {
+            "speaker": "Matti Shem Tov (organizer)",
+            "quote": "For us, AI is not a disruption to our business model. It is an amplifier of what already sets us apart.",
+            "interpretation": "Explicitly positions AI as an opportunity rather than a strategic threat."
+        },
+        {
+            "speaker": "Matti Shem Tov (organizer)",
+            "quote": "Imagine a patent analyst who has an AI engine can monitor thousands of patent identified relevant prior as and flag potential conflict automatically. That is the power we deliver.",
+            "interpretation": "Signals AI-driven automation/productivity in knowledge work, but framed as product capability (no headcount reduction or job-loss language)."
+        },
+        {
+            "speaker": "Matti Shem Tov (organizer)",
+            "quote": "This is how we extend the value of our proprietary assets beyond our own platforms, turning AI adoption into a distribution opportunity rather than a displacement risk.",
+            "interpretation": "Directly contrasts displacement risk with their strategy; reinforces opportunity framing."
+        },
+        {
+            "speaker": "Matti Shem Tov (organizer)",
+            "quote": "Let me explain our AI strategy. We are leveraging AI to capitalize on our strengths.",
+            "interpretation": "Describes an explicit, company-wide AI strategy, indicating high management seriousness."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

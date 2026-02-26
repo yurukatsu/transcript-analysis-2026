@@ -1,0 +1,44 @@
+{
+    "company": "Barrett Business Services Inc",
+    "date": "2026-02-25 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Gary Kramer",
+            "quote": "\"So internally we've been adopters, we've bought models, we bought agents, we're using it within most of the disciplines of the organization to make us more efficient.\"",
+            "interpretation": "Management confirms active internal use of AI for efficiency (clear discussion), but not framed as a direct job-loss threat."
+        },
+        {
+            "speaker": "Gary Kramer",
+            "quote": "\"Really what that allows us to do is to moderate our SG&A growth, right? So, we're using it to be more efficient internally.\"",
+            "interpretation": "Signals cost-structure/operating leverage intent; implies potential workforce/expense implications indirectly (efficiency moderating expense growth) without explicit headcount reduction."
+        },
+        {
+            "speaker": "Gary Kramer",
+            "quote": "\"The overarching question for the macro, which is will this create joblessness or better efficiency. Yeah, I think that this is going to be very industry specific and will vary.\"",
+            "interpretation": "Acknowledges potential joblessness as a macro risk, but frames it as uncertain/industry-dependent rather than an acute company-specific threat."
+        },
+        {
+            "speaker": "Gary Kramer",
+            "quote": "\"We talked to a lot of clients and I've not heard from any of our clients that any of their reductions in the last six months are AI related.\"",
+            "interpretation": "Explicitly downplays near-term AI-driven job cuts among customers; reduces perceived threat intensity."
+        },
+        {
+            "speaker": "Gary Kramer",
+            "quote": "\"The investments into our tech stack are all with the most modern technology that we have the plans to bring AI into it at a later time to make our clients more efficient and independent. I don't think this replaces our service model. I think it will help augment it.\"",
+            "interpretation": "Positions AI as an augmentation to the business model and product roadmap, not a displacement threat to the service model."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

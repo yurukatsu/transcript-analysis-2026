@@ -1,0 +1,44 @@
+{
+    "company": "GEE Group Inc",
+    "date": "2026-02-13 16:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Derek Dewan (organizer)",
+            "quote": "\u201cArtificial intelligence, or AI, is gaining ground at an accelerated pace and is further complicating the HR and project planning opportunities and risks facing virtually all companies, including consumers of our services.\u201d",
+            "interpretation": "Management explicitly flags AI as introducing both \u201copportunities and risks\u201d and complicating HR/project planning\u2014an externally driven business environment risk, but not described as an existential threat."
+        },
+        {
+            "speaker": "Derek Dewan (organizer)",
+            "quote": "\u201cWe believe these conditions are contributing to decreases in job orders for both contract and direct hire placements, also negatively impacting our financial results.\u201d",
+            "interpretation": "Links AI-related conditions to reduced staffing demand (fewer job orders), implying business-model pressure, though not framed primarily as job displacement within GEE Group\u2019s own workforce."
+        },
+        {
+            "speaker": "Derek Dewan (organizer)",
+            "quote": "\u201cConversely, we are implementing and incorporating AI into our own business and strategic plans in order to digitize, streamline, enhance, and accelerate our recruiting and sales processes.\u201d",
+            "interpretation": "Positions AI as an internal productivity/automation initiative; suggests operational change but does not explicitly tie to headcount reductions."
+        },
+        {
+            "speaker": "Kim Thorpe (organizer)",
+            "quote": "\u201c...making modernization improvements and enhancements... and the integration of AI across all of our businesses.\u201d",
+            "interpretation": "Signals a structured, company-wide AI integration effort (seriousness), but without explicit threat-to-jobs language."
+        },
+        {
+            "speaker": "Derek Dewan (organizer)",
+            "quote": "\u201cAnother closely aligned AI goal of ours is to provide our clients with the necessary human resources to implement and support their use of AI...\u201d",
+            "interpretation": "Frames AI as a services opportunity (supplying talent for AI adoption), offsetting threat framing and supporting an overall neutral/mixed posture."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

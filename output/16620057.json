@@ -1,0 +1,44 @@
+{
+    "company": "Gen Digital Inc",
+    "date": "2026-02-05 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Vincent Pilette (organizer)",
+            "quote": "We continue to make steady progress toward our long-term vision building a trusted AI-powered platform...",
+            "interpretation": "Frames AI as core to the product/platform strategy (opportunity), not as a threat to jobs."
+        },
+        {
+            "speaker": "Vincent Pilette (organizer)",
+            "quote": "AI has compressed the life cycle of attacks from months to days... lowered the cost and effort required to launch personalized scams at scale.",
+            "interpretation": "AI is discussed as increasing external cyber threat intensity (scams), not as a threat to Gen\u2019s workforce or business model."
+        },
+        {
+            "speaker": "Vincent Pilette (organizer)",
+            "quote": "Looking ahead, AI agents represent the next major shift and the next major consumer risk... Protection is no longer just about protecting users. It's about protecting the autonomous systems people rely on.",
+            "interpretation": "Positions AI agents as a new market risk vector that increases demand for Gen\u2019s offerings (opportunity framing)."
+        },
+        {
+            "speaker": "Vincent Pilette (organizer)",
+            "quote": "we have two big buckets of AI initiatives... The second one is changing our functions to be AI first... in our support area... marketing... and... R&D.",
+            "interpretation": "Shows structured internal adoption of AI across functions (serious management response) with implied efficiency/operating model change, but without explicit headcount reduction language."
+        },
+        {
+            "speaker": "Vincent Pilette (organizer)",
+            "quote": "super exciting by how the capacity... to test, learn and put to market new products... That will continue to lower your cost of overall R&D.",
+            "interpretation": "Explicit cost-reduction expectation from AI-enabled R&D processes, signaling potential efficiency implications (but no direct job-loss/layoff claim)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,34 @@
+{
+    "company": "PennantPark Floating Rate Capital Ltd",
+    "date": "2026-02-10 14:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 0
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Art Penn (organizer)",
+            "quote": "\"The bigger picture question is, how does AI impact every company in every portfolio, right?\"",
+            "interpretation": "Explicitly acknowledges AI as a broad factor affecting portfolio companies, but without describing it as a concrete threat to the firm\u2019s business model or jobs."
+        },
+        {
+            "speaker": "Art Penn (organizer)",
+            "quote": "\"Almost all of our companies use software in some way, shape or form AI can be a help or it could be a hindrance...\"",
+            "interpretation": "Frames AI as ambiguous (could help or hurt) rather than a clear threat."
+        },
+        {
+            "speaker": "Art Penn (organizer)",
+            "quote": "\"...where we feel very good that AI is not going to impact the human nature of the job anytime soon.\"",
+            "interpretation": "Directly addresses job impact, downplaying near-term displacement risk (workforce impact framed as limited)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

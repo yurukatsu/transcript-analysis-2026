@@ -1,0 +1,44 @@
+{
+    "company": "Epam Systems Inc",
+    "date": "2026-02-19 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Balazs Fejes",
+            "quote": "[We are] further positioning ourselves to win in the AI-native area.",
+            "interpretation": "Management frames AI (including generative AI/agents) as a growth vector and competitive positioning focus, not a threat."
+        },
+        {
+            "speaker": "Balazs Fejes",
+            "quote": "While we are seeing measurable productivity gains at scale, we are also seeing complexity dramatically increase... As a result, AI presents a favorable opportunity for EPAM within the build versus buy volume proposition.",
+            "interpretation": "Acknowledges productivity gains (which could imply labor efficiency) but explicitly frames AI as increasing complexity and creating services demand\u2014net opportunity rather than job threat."
+        },
+        {
+            "speaker": "Balazs Fejes",
+            "quote": "With our internal AI-native engineering transformation nearly complete, we are now shifting to develop more verticalized AI-native business offerings and consultancies.",
+            "interpretation": "Shows a structured, company-wide transformation program and strategic pivot to AI-native offerings (serious management response)."
+        },
+        {
+            "speaker": "Balazs Fejes",
+            "quote": "Yes, the coding part of the activity will be automated, but it opens up the potential for all the high-end work what EPAM is famous and known for... AI will enable building more software",
+            "interpretation": "The closest statement to job displacement risk: automation of coding. However, management argues it expands higher-end work and overall software build demand, downplaying workforce threat."
+        },
+        {
+            "speaker": "Jason Peterson",
+            "quote": "we're not seeing a pressure on our pricing due to AI... we aren't seeing bill rate compression associated with that.",
+            "interpretation": "Explicitly rejects AI-driven pricing pressure/erosion of the core services model, implying limited business-model threat perception."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

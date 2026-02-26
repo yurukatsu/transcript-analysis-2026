@@ -1,0 +1,60 @@
+{
+    "EventId": 16640727,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 StoneX Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T13:20:06.497000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Stonex Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SNEX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4B17C9F0-B17D-4582-9F48-5E617E66CB9B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0C3594A9-93B7-41E7-A7B7-2B3CCCA1883A"
+    },
+    "Transcript": {
+        "TranscriptId": "8FE74F45-1D5E-4758-83A0-A224FE005175",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

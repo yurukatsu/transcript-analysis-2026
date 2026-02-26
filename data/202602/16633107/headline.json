@@ -1,0 +1,60 @@
+{
+    "EventId": 16633107,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Patria Investments Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-03T23:19:52.263000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Patria Investments Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PAX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "11BC09F7-5B8C-4DE0-B9AC-9A1B2700BB11"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C4B3BB2D-BA44-4656-AE74-B59BC5A81C92"
+    },
+    "Transcript": {
+        "TranscriptId": "41FEFB71-C9CF-40A0-BE92-CA973AB3F46F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

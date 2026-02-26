@@ -1,0 +1,71 @@
+{
+    "EventId": 16628582,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Exponent Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T00:26:53.300000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Exponent Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EXPO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8444812781",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "ED14A18B-A205-4143-8D4E-DBE0384CB468"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3EDBBED0-FE9D-44F5-90F4-6E56ACDA3A59"
+    },
+    "Transcript": {
+        "TranscriptId": "285617AF-1C34-4BD9-B431-7D4925555C7B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

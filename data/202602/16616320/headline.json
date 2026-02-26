@@ -1,0 +1,71 @@
+{
+    "EventId": 16616320,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 SLR Investment Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T18:09:51.263000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "SLR Investment Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SLRC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002453047",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E9B8F1BD-41DB-4B38-87D1-91F871C942BB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7249772F-A148-429A-BBB7-FCBE352514BC"
+    },
+    "Transcript": {
+        "TranscriptId": "9BEBBD0F-DA6D-4475-8773-A862A291B5FD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

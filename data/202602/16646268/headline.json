@@ -1,0 +1,71 @@
+{
+    "EventId": 16646268,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Mediaalpha Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-24T03:44:02.207000",
+    "Duration": {
+        "StartDateTime": "2026-02-23T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-23T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "MediaAlpha Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MAX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-23T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-23T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "9621964",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-23T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-24T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A8C36E5D-6B07-463B-8291-F40C5CCA7D02"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9683DD27-434E-4020-A443-0A8434F1C3F5"
+    },
+    "Transcript": {
+        "TranscriptId": "17D82CEB-66CB-445B-B1B6-D1C670A5C238",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,44 @@
+{
+    "company": "CACI International Inc",
+    "date": "2026-02-12 15:45:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 3,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "John Mengucci (organizer)",
+            "quote": "we transformed this company... to be an outcome-based company, not a company that sells inputs... the days of us selling people to drive the majority of our revenue were going to be done.",
+            "interpretation": "Frames a deliberate shift away from labor-hours/people-based revenue\u2014directly relevant to AI-driven deflation of labor inputs."
+        },
+        {
+            "speaker": "John Mengucci (organizer)",
+            "quote": "We've been able to bring AI in... In the enterprise IT space... you use AI to remove the transactional steps... AI is a positive to us in that we're able to take individuals out of the equation",
+            "interpretation": "Explicitly links AI to removing human labor from transactional IT work; management presents this as beneficial rather than threatening."
+        },
+        {
+            "speaker": "John Mengucci (organizer)",
+            "quote": "All of our financial plans put together, assuming we're going to get more efficient, we're going to deliver less people.",
+            "interpretation": "Signals expectation of ongoing efficiency and fewer people needed to deliver work (workforce-structure impact), though not framed as layoffs."
+        },
+        {
+            "speaker": "John Mengucci (organizer)",
+            "quote": "I think AI is a huge positive to us, helps us support our customers, much more efficient manner.",
+            "interpretation": "Dominant framing is opportunity/productivity and competitiveness, not job-loss risk."
+        },
+        {
+            "speaker": "John Mengucci (organizer)",
+            "quote": "they were able to bring Agentic AI into the ground side... the ability for us to take their agentic AI models and move those into another part of our business across all seven of our markets is massive for us.",
+            "interpretation": "Shows strategic use of advanced GenAI (agentic AI) as a scalable capability across the business, indicating a structured, material initiative."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

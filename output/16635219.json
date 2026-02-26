@@ -1,0 +1,64 @@
+{
+    "company": "Amplitude Inc",
+    "date": "2026-02-18 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Spenser Skates (organizer)",
+            "quote": "how AI is driving demand for analytics, and our strategy to deliver.",
+            "interpretation": "Frames generative AI primarily as a demand driver/tailwind for Amplitude\u2019s analytics business, not as a threat."
+        },
+        {
+            "speaker": "Spenser Skates (organizer)",
+            "quote": "AI agents change that model. Instead of asking questions one at a time, teams can now delegate work to agents that continuously analyze behavior, surface insights and guide action.",
+            "interpretation": "Describes AI agents automating substantial analytics work; implies workflow redesign and task displacement, but without stating job loss."
+        },
+        {
+            "speaker": "Spenser Skates (organizer)",
+            "quote": "Historically, analytics has required humans to do most of the heavy lifting... writing queries, building dashboards, monitoring changes, interpreting results... That process does not scale... AI agents change that model.",
+            "interpretation": "Explicit contrast of human labor vs agent automation signals structural workflow impact; still framed as scaling/productivity rather than a job threat."
+        },
+        {
+            "speaker": "Spenser Skates (organizer)",
+            "quote": "specialized agents work continuously on specific jobs that would usually take dozens, if not hundreds of hours... legwork now done automatically.",
+            "interpretation": "Strong productivity/automation language that could reduce labor hours needed; no explicit headcount reduction mentioned."
+        },
+        {
+            "speaker": "Spenser Skates (organizer)",
+            "quote": "the vast majority of the data munging... figuring out what query means what thing... that's all going to be automated by agents.",
+            "interpretation": "Directly indicates many analyst tasks will be automated, a moderate workforce-structure impact signal, but not framed as layoffs."
+        },
+        {
+            "speaker": "Spenser Skates (organizer)",
+            "quote": "AI is a structural tailwind for Amplitude.",
+            "interpretation": "Clear management view that AI benefits the business model overall."
+        },
+        {
+            "speaker": "Spenser Skates (organizer)",
+            "quote": "they see tons of automation ahead and they're like, hey, teach me how I can be relevant.",
+            "interpretation": "Acknowledges customers\u2019 job/relevance anxiety due to AI-driven automation, but Amplitude positions itself as helping them adapt rather than warning of direct job losses."
+        },
+        {
+            "speaker": "Andrew Casey (organizer)",
+            "quote": "we have also formulated our product and our go-to-market team to embrace our AI platform strategy.",
+            "interpretation": "Shows an organized, strategic response (platform + GTM) rather than ad-hoc experimentation."
+        },
+        {
+            "speaker": "Andrew Casey (organizer)",
+            "quote": "we're introducing agentic capabilities into our own workflows within the company, and that's certainly contributing to it.",
+            "interpretation": "Internal adoption for efficiency is stated; does not tie to headcount reductions, but indicates operational integration."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

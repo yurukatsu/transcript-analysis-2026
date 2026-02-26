@@ -1,0 +1,44 @@
+{
+    "company": "SEI Investments Co",
+    "date": "2026-02-10 18:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Sean Denham (organizer)",
+            "quote": "\"we actually see this as an opportunity for us.\"",
+            "interpretation": "Management frames AI primarily as beneficial (cost/expense leverage and vendor economics), not as a core business-model threat."
+        },
+        {
+            "speaker": "Sean Denham (organizer)",
+            "quote": "\"bringing in a well-known global third party to partner with us... use automation and specifically AI on top of that automation... help with margin improvement and really just get our workforce leaner\"",
+            "interpretation": "Explicit linkage of AI-enabled automation to making the workforce \"leaner\" and improving margins\u2014an efficiency signal with potential workforce-structure implications, though not framed as layoffs."
+        },
+        {
+            "speaker": "Sean Denham (organizer)",
+            "quote": "\"The barrier to creating the software is that barrier is becoming less and less of a barrier.\"",
+            "interpretation": "Acknowledges AI/GenAI lowers software creation barriers (a competitive dynamic), but he downplays near-term disruption risk for SEI given services/regulatory moats."
+        },
+        {
+            "speaker": "Sean Denham (organizer)",
+            "quote": "\"we believe the moat is there, but we're not also ignorant to the point that it can't happen... So we're keeping a close eye on it.\"",
+            "interpretation": "Signals some awareness of potential disruption, but the tone is monitoring rather than describing AI as an acute strategic threat."
+        },
+        {
+            "speaker": "Sean Denham (organizer)",
+            "quote": "\"we signed an SOW... around automation for the organization.\"",
+            "interpretation": "Indicates a concrete, structured initiative (third-party SOW) rather than a purely exploratory posture."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16608217,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Amentum Holdings Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T15:20:38.723000",
+    "Duration": {
+        "StartDateTime": "2026-02-06T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-06T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "8993B154-9E62-4931-AFD4-0B185F7C8B25",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Amentum Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMTM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AA754F18-F697-4BFA-841F-27237663FC70"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "25E1550F-F06F-454C-A3AC-E0062866D7F0"
+    },
+    "Transcript": {
+        "TranscriptId": "4DF74159-6C47-477C-9D3F-174675DF2B93",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

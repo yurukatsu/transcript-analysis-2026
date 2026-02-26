@@ -1,0 +1,39 @@
+{
+    "company": "Varonis Systems Inc",
+    "date": "2026-02-03 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Yakov Faitelson (organizer)",
+            "quote": "Today, the emergence of AI is accelerating both the volume and complexity of data... The scale of data growth is matched only by the AI ability to increase the sophistication of modern cyber threat.",
+            "interpretation": "Frames AI primarily as an external tailwind/risk driver in cybersecurity (more data + more sophisticated attackers), not as a threat to Varonis\u2019 jobs or workforce structure."
+        },
+        {
+            "speaker": "Yakov Faitelson (organizer)",
+            "quote": "To accelerate our ability to help companies safely adopt AI, Varonis announced today that it has acquired AllTrue, an AI security company...",
+            "interpretation": "Shows a major, strategic management response (M&A + platform expansion) to address AI-related security needs\u2014indicative of seriousness, but focused on product/market opportunity rather than job displacement."
+        },
+        {
+            "speaker": "Yakov Faitelson (organizer)",
+            "quote": "we believe that the whole AI revolution is a big tailwind to everything we on dose.",
+            "interpretation": "Explicitly characterizes AI as a positive demand driver for the business."
+        },
+        {
+            "speaker": "Yakov Faitelson (organizer)",
+            "quote": "the MDDR is really the AI-based offer... most of the alerts are being reviewed and closed by the AI agent developers, and this is the beauty of it.",
+            "interpretation": "Signals internal/product automation via AI (handling alerts), but does not explicitly connect it to headcount reductions, restructuring, or job loss."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

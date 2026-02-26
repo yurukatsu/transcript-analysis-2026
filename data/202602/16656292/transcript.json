@@ -1,0 +1,2295 @@
+{
+    "event_id": "16656292",
+    "last_edited": "2026-02-25T01:44:48",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137828364433\nEvent Name: Q4 2025 Huron Consulting Group Inc Earnings Call\nEvent Date: 2026-02-24T22:00:00 UTC\n\nP: Operator;;\nC: C. Mark Hussey;Huron Consulting Group Inc;President, Chief Executive Officer, Director\nC: John Kelly;Huron Consulting Group Inc;Chief Financial Officer, Executive Vice President, Treasurer\nP: Andrew Nicholas;William Blair Capital Partners;Analyst\nP: Tobey Sommer;Truist Securities Inc;Analyst\nP: Kevin Steinke, CFA;Barrington Research Associates Inc;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "c.markhussey": {
+                "id": "c.markhussey",
+                "first_name": "C. Mark",
+                "last_name": "Hussey",
+                "company_name": "Huron Consulting Group Inc",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "johnkelly": {
+                "id": "johnkelly",
+                "first_name": "John",
+                "last_name": "Kelly",
+                "company_name": "Huron Consulting Group Inc",
+                "position": "Chief Financial Officer, Executive Vice President, Treasurer",
+                "identified": true,
+                "organizer": true
+            },
+            "andrewnicholas": {
+                "id": "andrewnicholas",
+                "first_name": "Andrew",
+                "last_name": "Nicholas",
+                "company_name": "William Blair Capital Partners",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "tobeysommer": {
+                "id": "tobeysommer",
+                "first_name": "Tobey",
+                "last_name": "Sommer",
+                "company_name": "Truist Securities Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kevinsteinke,cfa": {
+                "id": "kevinsteinke,cfa",
+                "first_name": "Kevin",
+                "last_name": "Steinke, CFA",
+                "company_name": "Barrington Research Associates Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:53",
+                                    "text": "Good afternoon and welcome to Huron Consulting Group's webcast to discuss the financial results for the fourth quarter and full year of 2025."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:00",
+                                    "text": "(Operator Instructions) As a reminder, this conference call is being recorded."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:03",
+                                    "text": "Before we begin, I'd like to put all of you to the disclosure at the end of the company's news release for information about any forward-looking statements that may be made or discussed on this call."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:21",
+                                    "text": "The news release is posted on Huron's website."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:24",
+                                    "text": "Please review that information, along with the filings with the SEC, for a disclosure of factors that may impact subjects discussed in this afternoon's webcast."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:32",
+                                    "text": "The company will be discussing one or more non-GAAP financial measures."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:37",
+                                    "text": "Please look at the earnings release on Huron's website for all of the disclosures required by the SEC, including reconciliation to the most comparable GAAP numbers."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:46",
+                                    "text": "Now, I'd like to turn the call over to Mark Hussey, Chief Executive Officer and President of Huron Consulting Group."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:51",
+                                    "text": "Mr. Hussey, please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "c.markhussey",
+                            "segments": [
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:54",
+                                    "text": "Good afternoon and welcome to Huron Consulting Group's fourth-quarter and full-year 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:00",
+                                    "text": "With me today are John Kelly, our Chief Financial Officer; and Ronnie Dail, our Chief Operating Officer."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:07",
+                                    "text": "We finished 2025 with strong fourth-quarter results."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:11",
+                                    "text": "That means, before reimbursable expenses or RBR, we grew 11% in the fourth quarter of 2025, driven by record RBR in the Healthcare and Commercial segments."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:22",
+                                    "text": "We also continued our trajectory of margin expansion, achieving 15.7% adjusted EBITDA margins in the quarter."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:30",
+                                    "text": "Full-year RBR grew 12% over 2024, resulting in record RBR and a fifth consecutive year of growth."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:39",
+                                    "text": "We're also pleased with our progress, increasing our margins to 2025, which marked our fifth consecutive year of adjusted EBITDA margin expansion."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:47",
+                                    "text": "In addition, we achieved a record-adjusted diluted earnings per share in 2025, which grew 21% over 2024."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:56",
+                                    "text": "The momentum we achieved in 2025 is carried forward into 2026, as we start the year with strong backlog and a pipeline at near-record levels, even after strong sales conversions."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:09",
+                                    "text": "Our market-tested strategy, balanced portfolio of offerings, and strong execution by our highly talented team has delivered strong, multi-year financial performance for Huron and its shareholders, consistent with the financial goals outlined at our Investor Day."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:25",
+                                    "text": "I'll now share some additional insight into the progress we've made since last year's Investor Day, while providing color into our fourth-quarter and full-year 2025 performance, along with our expectations for 2026."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:38",
+                                    "text": "Please note we've placed supplemental materials on the Investor Relations page of our website, additional detail around our 2026 outlook, as well as information about our AI strategy and the evolving opportunity that AI presents to drive impact for our clients and grow our business."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:57",
+                                    "text": "We've demonstrated that our growth strategy continues to deliver financial performance that has met or exceeded our publicly shared growth goals since 2022."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:07",
+                                    "text": "We remain committed to our five strategic pillars of that strategy:"
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:10",
+                                    "text": "The first pillar of our strategy is to sustain strong growth in our largest industries, Healthcare and Education, in which we have leading market positions."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:21",
+                                    "text": "In the fourth quarter of 2025, Healthcare segment RBR grew 10% over the prior year quarter, reflecting strong demand for performance improvement; strategy and innovation; financial advisory; and revenue cycle managed services offerings; as well as incremental RBR growth from our acquisitions."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:41",
+                                    "text": "Excluding the impact of the acquisitions and the [disposition] of the Studer Education business, which was divested on December 31, 2024, organic growth for the Healthcare segment was 8%, on top of 18% growth in Q4 2024 over 2023."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:05:01",
+                                    "text": "On a full-year basis, the Healthcare segment achieved record RBR of $838 million, growing 11% over 2024."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:05:11",
+                                    "text": "The increase in RBR in 2025 was driven by continued strong demand for performance improvement; financial advisory; revenue cycle services; and strategy and innovation offerings."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:23",
+                                    "text": "Momentum we built in 2025 has extended into 2026, as market tailwinds continue for financial health transformation offerings."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:05:34",
+                                    "text": "The increase in bookings in the second half of 2025 exceeded the same period in 2024 by more than 20%."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:43",
+                                    "text": "We've also seen strong sales conversions continuing into January, extending the momentum of our recent sales activity."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:51",
+                                    "text": "Across the healthcare industry, financial performance among health systems remains uneven, as reimbursements remain under increased pressure, operating costs increase, and workforce constraints continue to pressure provider economics."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:06:07",
+                                    "text": "Even organizations that return with modest profitability are increasingly focused on scenario planning and balance sheet resilience, recognizing that shifts in payor mix, Medicaid and Medicare funding levels, or further cost increases could quickly erode gains."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:06:24",
+                                    "text": "As a result, health systems are prioritizing initiatives that deliver near-term financial impact, while positioning their organizations for longer-term sustainability."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:06:34",
+                                    "text": "These dynamics continue to drive demand for our Healthcare offerings."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:39",
+                                    "text": "Provider clients are seeking partners that can help them move beyond incremental cost actions for integrated solutions that drive growth; improve margin performance and liquidity; support strategic repositioning; and enable care delivery and operational transformation."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:56",
+                                    "text": "In parallel, health systems are accelerating the adoption of AI and automation."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:01",
+                                    "text": "We're working closely with our consulting and managed services clients in this area."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:07:06",
+                                    "text": "For example, to date, (inaudible) deployed over 100 AI and automation solutions to help health systems drive speed-to-value, revenue growth, and cost savings."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:07:18",
+                                    "text": "In addition, we ventured into strategic collaborations with select healthcare-focused AI companies to help improve the value that our joint clients derive from deploying the new technologies."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:31",
+                                    "text": "We have our deep industry expertise, breadth of offerings, and proven track record at delivering tangible results. (inaudible) position us well to maintain our strong competitive leadership position and serve our clients across our core provider business."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:46",
+                                    "text": "As we shared at our Investor Day last year, we're also focused on growing our addressable market by expanding into adjacent markets and innovating new offerings."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:56",
+                                    "text": "In support of our payor strategy, during the fourth quarter, we acquired the Consulting Services Division of AXIOM Systems, a leading IT services firm (inaudible) specializes in core administration systems and digital transformation for payors and payor-provider organizations."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:08:14",
+                                    "text": "This acquisition broadens payor-focused digital offerings and enables us to better serve our clients seeking to modernize their claims platforms, while leveraging connected data to improve operational performance and member outcomes."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:08:30",
+                                    "text": "Going back to the Education segment, in the fourth quarter of 2025, Education segment RBR was flat compared to the fourth quarter of 2024, which I will note was a tough comparison, in light of the 15% RBR growth in Q4 of 2024 over the fourth quarter of 2023."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:50",
+                                    "text": "Annual RBR in the segment grew 5% compared to 2024."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:55",
+                                    "text": "For the full year, the increase in RBR was primarily driven by strong demand for strategy and operations; research; and digital offerings; as well as incremental RBR [mark] acquisitions."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:09:08",
+                                    "text": "Despite the more challenging operating environment for our higher education clients in 2025, we saw a 10%-plus increase in bookings in the second half of 2025 (inaudible) the second half of 2024."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:09:22",
+                                    "text": "The sales momentum has accelerated into January of 2026."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:09:27",
+                                    "text": "(inaudible) higher education institutions continue to face significant pressures on revenues and costs."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:09:34",
+                                    "text": "Many university Presidents and their Boards are having strategic discussions about the sustainability of their business models, in light of the dynamic regulatory environment, increasing financial pressures, and declining perception of the value of a four-year degree."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:09:50",
+                                    "text": "We believe the breadth of our client relationships, industry expertise, and broad portfolio offerings position us as one of the leading trusted Advisors to Senior Leaders, as we navigate these pressing issues."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:10:04",
+                                    "text": "[We] continue to leverage our unified go-to-market approach, serving the top 200 public and private universities and systems, building upon our strong credentials, breadth of offerings to win and deliver on some of the most complex engagements in the industry."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:10:20",
+                                    "text": "For example, we're working with a leading research university to deliver a meaningful, people-enabled business transformation, the modernization of their core processes and associated technologies, including leveraging AI (inaudible) position them for a more resilient future."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:10:37",
+                                    "text": "For another client, we were selected to explore performance improvement initiatives to drive near-term financial benefit, while redesigning system and campus-level operating models and operations, including implementing new core administrative systems and enabling change (inaudible) management, efficient (inaudible) institution, longer-term sustainability, and reinvestment in their mission."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:11:00",
+                                    "text": "[We are] confident [that] our outlook for sustained growth in both Healthcare and Education (inaudible) anchored in our deep-(inaudible) relationships and our leading competitive positions in end markets that are facing ongoing financial pressure amidst disruption that has been exacerbated by the current regulatory environment."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:11:17",
+                                    "text": "These are large, favorable end markets facing structural challenges that we believe will continue to drive strong demand for our offerings and serve as the foundation of Huron's long-term growth strategy."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:11:30",
+                                    "text": "Our second strategic pillar is focused on growing our business in the Commercial industries. (inaudible) the fourth quarter of 2025, Commercial segment RBR grew 37% over the prior year quarter, driven by incremental revenue from our acquisitions and strong demand for financial advisory offerings."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:11:50",
+                                    "text": "Excluding the impact of acquisitions, RBR in Q4 of 2025 grew 9%, more organically, over the fourth quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:11:59",
+                                    "text": "Full-year 2025 Commercial segment RBR grew 27% to a record $325 million, resulting in the scaling of our Commercial business to approximately 20% of total company RBR."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:12:15",
+                                    "text": "The increase in full-year RBR was primarily driven by incremental RBR promo acquisitions, as well as strong demand for digital offerings, partially offset by declines in our strategy and innovation; and financial advisory offerings."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:12:28",
+                                    "text": "In that Commercial segment, we saw a 20%-plus increase in bookings in the second half of 2025 over the second half of 2024."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:12:39",
+                                    "text": "Similar to Healthcare and Education, we've also seen continuing strong sales conversions in January in our Commercial business, which, again, highlights our momentum and the strength of our offerings in the market."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:12:52",
+                                    "text": "Commercial industries are navigating heightened complexity, driven by regulatory change, cost pressure, and accelerating adoption of AI-enabled operating models, driving the need for more integrated strategy and operations; financial advisory; digital and people-focused solutions; continued organic investment; and targeted tuck-in acquisitions."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:13:15",
+                                    "text": "We've strengthened our industry expertise and broadened our capabilities for the more integrated, differentiated offerings to our clients, which has increased our win rates in this segment, year over year."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:13:29",
+                                    "text": "While we remain in the early stages of executing our fully integrated commercial strategy, we believe our expanding set of offerings; combined increasing ability to deliver measurable ROI for our clients; (inaudible) our performance and improvement capabilities added by our Wilson Perumal acquisition; and the ongoing integration of AI, data, and automation capabilities into our offerings will prove to be a meaningful competitive advantage and position us for continued growth."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:13:59",
+                                    "text": "We've demonstrated that Commercial industries represent a significant new avenue of growth for Huron."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:14:05",
+                                    "text": "Through our integrated and focused approach to investing in areas in which we have a demonstrated right to win, we believe the Commercial segment will continue to help us achieve our growth goals."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:14:17",
+                                    "text": "Now, let me turn to our third strategic pillar, advancing our integrated digital platform."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:14:23",
+                                    "text": "Digital capability RBR grew 4% in the fourth quarter and 10% in the full year of 2025."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:14:31",
+                                    "text": "The increase in RBR in the fourth quarter and the full year is driven by growth in the Commercial and Education industries."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:14:39",
+                                    "text": "Our digital capability, which represented 41% of total company RBR in 2025, remains a differentiated partner to our clients in a large, growing market."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:14:50",
+                                    "text": "With the rapid evolution of advanced technologies, our clients' challenges remain (inaudible) buying opportunities for revenue growth, driving operational efficiencies, and making better, faster decisions that propel their businesses forward in increasingly competitive landscapes."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:15:07",
+                                    "text": "Our deep industry and functional knowledge; coupled with the breadth of our technology, data, and analytics; and change-management capabilities sits at the heart of our differentiation."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:15:17",
+                                    "text": "As technology continues to rapidly advance, we strive to shape the best solutions for the clients, whether that requires modernizing their data foundation, (inaudible) designing and deploying a strategy that embeds AI in their core platforms; native AI applications; or custom development."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:15:35",
+                                    "text": "It's important to highlight that AI does not create value on its own."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:15:40",
+                                    "text": "It requires a focus on process re-engineering."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:15:43",
+                                    "text": "In nearly all cases, we focus on people to effectuate the change needed to sustain the benefits delivered by AI."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:15:51",
+                                    "text": "We believe our ability to bring together our strategy, operations, technology, and people-related offerings to re-imagine offering models and redesign core business functions and processes, while integrating advanced technologies will continue to position us for long-term growth."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:16:08",
+                                    "text": "The success of our 2024 acquisition of AXIA is a terrific example of this."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:16:13",
+                                    "text": "With the combination of our manufacturing and supply chain expertise, coupled with a broader solution set of technology and people-related capabilities to draw upon, we grew the RBR of the AXIA business 20% in 2025 compared to 2024."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:16:29",
+                                    "text": "Expanding digital capabilities will continue to be an important driver of growth across our business in future years, as our clients continue their focus on driving growth and productivity in their own highly competitive markets."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:16:43",
+                                    "text": "We are innovating new offerings, expanding our technology partner ecosystems, as the market and technology landscape evolves."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:16:50",
+                                    "text": "For example, our data management, analytics, and AI business within digital grew RBR to over 40% in 2025 over 2024."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:17:01",
+                                    "text": "We were recognized by one of our technology partners as an AI Agents Partner Challenge winner for Innovative Supplier AI Agent use cases."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:17:12",
+                                    "text": "Looking ahead, we'll further invest organically and inorganically to strengthen and broaden our portfolio of offerings to continue digital growth trajectory."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:17:22",
+                                    "text": "Our two final strategic pillars reinforce our focus on growing our margins and maintaining a strong balance sheet and cash flows, which continue to be a key contributor to our growth algorithm to drive shareholder value."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:17:37",
+                                    "text": "Now, let me highlight the foundation of our success: our people."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:17:40",
+                                    "text": "We want to recognize the significant contributions of our highly talented global team."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:17:47",
+                                    "text": "Throughout the year, our team delivered exceptional outcomes for our clients by bringing deep industry, functional, and technical expertise and innovation at a time of significant disruption and regulatory change."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:18:00",
+                                    "text": "As importantly, our team advanced our business with discipline, supported one another, and further fostered our strong collaborative culture."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:18:10",
+                                    "text": "This combination of client impact, business performance, and teamwork is what continues to differentiate Huron and has fostered one of the strongest and the most attractive cultures among professional services firms, which reinforces our ability to attract and retain top talent."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:18:27",
+                                    "text": "I'm deeply grateful for the dedication to our clients, our company, and to one another."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:18:33",
+                                    "text": "Now, let me turn to our expectations and guidance for 2026."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:18:36",
+                                    "text": "As noted earlier, we placed supplemental materials on the Investor Relations page of our website that includes additional detail around the 2026 outlook, as well as information about our AI opportunities."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:18:51",
+                                    "text": "Our RBR guidance for the year is $1.78 billion to $1.86 billion."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:18:58",
+                                    "text": "We also expect adjusted EBITDA margin in a range of 14.5% to 15% of RBR and adjusted diluted earnings per share of $8.35 to $9.15. Looking wide, we're projecting a 9.5% RBR growth at the midpoint in 2026."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:19:20",
+                                    "text": "Looking at our recent momentum, we're starting 2026 with the strongest hard backlog coverage of our initial annual RBR guidance in the last five years, reflective of strong sales growth in the second half of 2025 and early 2026."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:19:36",
+                                    "text": "Perhaps most encouraging, our pipeline remains at near record levels, even after the strong sales conversion."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:19:44",
+                                    "text": "In terms of margins, (inaudible) the midpoint for 2026 guidance, we expect an approximate 50 basis points improvement over 2025, building upon the cumulative 400 basis points improvement achieved since 2020."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:19:58",
+                                    "text": "We remain committed to achieving 15% to 17% adjusted EBITDA margins by 2029, consistent with our long-term financial objectives."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:20:08",
+                                    "text": "We believe we will continue to drive improved profitability in our business, further building on the margin enhancement levers outlined at our Investor Day, inclusive of AI and automation-driven productivity gains, over time."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:20:21",
+                                    "text": "We will also continue to invest in areas of our business with the greatest growth potential."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:20:27",
+                                    "text": "Midpoint of our guidance for adjusted earnings per share is $8.75, a 12% increase over 2025, which would be on top of a 21% increase achieved in 2025 over 2024."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:20:41",
+                                    "text": "The expected increase continues our multi-year, double-digit percentage EPS growth trajectory, which reflects the compounding impact of our revenue growth, margin expansion, and return of capital to shareholders via share repurchases."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:20:56",
+                                    "text": "Our focus has and continues to be on serving blue-chip clients in mission-critical, highly regulated industries for those facing significant disruption."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:21:06",
+                                    "text": "Being their trusted advisor requires a distinct understanding of our clients' industries and business models; deep functional and operational knowledge; and a people-first, client-centric approach to deliver sustainable transformation."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:21:19",
+                                    "text": "In light of the market's increased focus on AI, let me touch upon the evolving opportunities that we see for AI in our business."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:21:29",
+                                    "text": "We believe AI provides us with transformational solutions that strengthen our ability to address the complex issues facing our clients."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:21:38",
+                                    "text": "Cost of failure in the execution of AI for our clients in our core industries is high, especially when those processes or use cases sit at the heart of our clients' businesses, such as patient care, student experience, or the supply chain."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:21:53",
+                                    "text": "We believe AI will strengthen our competitive advantage and expand our wallet share by integrating advanced technologies into our offerings and building accelerators, leveraging our distinct domain knowledge and IP."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:22:07",
+                                    "text": "In addition, we'll continue to leverage AI to help drive even faster speed-to-value and realization of greater financial benefit for consulting, digital, and managed services clients, further strengthening the ROI for clients' investments."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:22:23",
+                                    "text": "We also see AI as an opportunity to grow our addressable market."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:22:28",
+                                    "text": "We continue to invest in and sell our AI-focused services and solutions, which range from AI strategy and data modernization to implementation, orchestration, and change-management."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:22:40",
+                                    "text": "The human element of implementing change is paramount to the success of organizations in AI-enabled transformation, especially as they redesign the way work is completed and operating models that must evolve to enable execution."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:22:55",
+                                    "text": "We also expect to expand our technology partner ecosystem to meet our clients where they are, combining AI within core systems, native AI applications, and custom development to achieve their strategic, operational, and technical objectives, while maximizing the return on investment."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:23:13",
+                                    "text": "The newly formed collaboration with Hippocratic AI is a good example of how we are expanding our partner ecosystem, broadening our go-to-market reach, and expanding our portfolio of offerings to serve our clients."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:23:28",
+                                    "text": "Fin ally, like every organization, we're deploying AI, intelligent automation, and advanced analytics to increase productivity across our client-facing and internal teams."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:23:38",
+                                    "text": "We have and will continue to develop and scale use cases across the organization to drive efficiency gains."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:23:46",
+                                    "text": "Let me highlight one additional point: In 2025, 67% of total company RBR was derived from outcomes-based, fixed-fee, and recurring revenue models."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:23:59",
+                                    "text": "That's an increase of [50% to 70%] in 2022, which was when, at our Investor Day, we shared our focus on expanding our margins, including the new pricing initiatives that we put in place at that time."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:24:14",
+                                    "text": "We have a longstanding history of leveraging outcomes-based, fixed-fee, and recurring revenue pricing models to deliver our work to clients, which we believe positions us well to capitalize on the value that AI can bring for our clients and for Huron."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:24:30",
+                                    "text": "We believe we're well-positioned to take advantage of AI and the transformation it enables."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:24:35",
+                                    "text": "But AI capabilities alone are not enough for success."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:24:40",
+                                    "text": "AI's impact and value are optimized, when combined with our deep industry, functional, and technical expertise; broad digital portfolio; demonstrable workforce transformation experience; and proven track record of agility."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:24:55",
+                                    "text": "We continue to act as a client's trusted advisor in an AI-driven world, as they evolve their business models and organizations to succeed in this rapidly changing environment."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:25:06",
+                                    "text": "Let me close by reiterating that we're off to a strong start in 2026."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:25:12",
+                                    "text": "We're building on the momentum that led to strong financial performance in 2025."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:25:17",
+                                    "text": "We're excited about our prospects for achieving our revenue and profitability goals for the year."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:25:23",
+                                    "text": "We continue to execute towards the market tailwinds for our business, further strengthen our competitive position, and capitalize on the market and performance-enhancing opportunities that AI offers."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:25:35",
+                                    "text": "With that, let me now turn it over to John for a more detailed discussion of our financial results."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:25:40",
+                                    "text": "John?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:25:41",
+                                    "text": "Thank you, Mark."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:25:42",
+                                    "text": "Good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:25:43",
+                                    "text": "Before we begin, please note that I will be discussing non-GAAP financial measures, such as EBITDA, adjusted EBITDA, adjusted net income, adjusted EPS, and free cash flow."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:25:56",
+                                    "text": "Our press release, 10-K, and Investor Relations page on the Huron website have reconciliations of these non-GAAP measures to the most comparable GAAP measures, along with the discussion of why management uses these non-GAAP measures and why management believes they provide useful information to investors regarding our financial condition and operating results."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:26:17",
+                                    "text": "Before discussing our financial results, I'd like to discuss several housekeeping items:"
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:26:22",
+                                    "text": "First, our fourth-quarter 2025 results in the Healthcare segment exclude the operating results from the Studer Education business, which was divested on December 31, 2024."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:26:34",
+                                    "text": "Second, our Commercial segment results do include a full quarter of operating results from our acquisition of Wilson Perumal, which closed in September of 2025."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:26:46",
+                                    "text": "Finally, our Healthcare segment results do include a partial quarter of operating results from our acquisition of the Consulting Services Division of AXIOM Systems, which closed on November 1."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:27:01",
+                                    "text": "Now, I'll share some of the key financial results for the fourth quarter and full year 2025:"
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:27:07",
+                                    "text": "Fourth quarter of 2025 produced RBR of $432.3 million, up 11.3% from $388.4 million in the same quarter of 2024, driven by record RBR in Healthcare and Commercial segments."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:27:25",
+                                    "text": "For the full-year 2025, RBR was $1.66 billion, up 11.9% from $1.49 billion in 2024."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:27:37",
+                                    "text": "Excluding the impact of acquisitions and the Studer Education divestiture, full year 2025 RBR was 7.1% over 2024."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:27:49",
+                                    "text": "Driven by growth across all three operating segments, we achieved record RBR in 2025, which also marked our fifth consecutive year of achieving high-single-digit percentage or better RBR growth."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:28:04",
+                                    "text": "Net income for the fourth quarter of 2025 was $30.7 million or $1.72 per diluted share compared to net income of $34 million from $1.84 per diluted share in the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:28:21",
+                                    "text": "As a percentage of total revenues, net income declined to 6.9% in the fourth quarter of 2025 compared to 8.5% in the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:28:35",
+                                    "text": "Results for the fourth quarter of 2025 include $2.2 million of acquisition-related contingent consideration charges, net of tax, as our projections for certain acquisitions as our projections for certain acquisitions have outperformed our original expectations."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:28:51",
+                                    "text": "Results for the fourth quarter of 2024 include a $2.4 million gain, net of tax, recognized upon the divestiture of our Studer Education business."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:29:02",
+                                    "text": "For full-year 2025, net income was $105 million or $5.84 per diluted share."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:29:10",
+                                    "text": "This compares to net income of $116.6 million or $6.27 per diluted share in 2024."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:29:19",
+                                    "text": "As a percentage of total revenues, net income declined to 6.2% for full-year 2025 compared to 7.7% in 2024."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:29:30",
+                                    "text": "Net income for 2025 includes $7.7 million of non-cash impairment charges, net of tax, related to the company's convertible debt investment in a third party."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:29:42",
+                                    "text": "Net income for full-year 2024 includes an $11.1 million litigation settlement gain, net of tax, related to a legal matter in which Huron was a plaintiff."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:29:54",
+                                    "text": "Our effective income tax rate in the fourth quarter of 2025 was 29.2%, which is less favorable than the statutory rate, inclusive of state income taxes, primarily due to certain non-deductible expense items."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:30:08",
+                                    "text": "On a full year basis, our effective tax rate for 2025 was 22.2%, which is more favorable than the statutory rate, inclusive of state income taxes, primarily due to a discrete tax benefit for share-based compensation awards divested during the year."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:30:26",
+                                    "text": "This favorable item was partially offset by certain non-deductible expense items."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:30:31",
+                                    "text": "Adjusted EBITDA was $68 million in Q4 2025 or 15.7% of RBR compared to $56.8 million in Q4 2024 or 14.6% of RBR."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:30:46",
+                                    "text": "For full-year 2025, adjusted EBITDA was $237.5 million or 14.3% of RBR compared to $201.2 million or 13.5% of RBR in 2024."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:31:02",
+                                    "text": "The increase in full-year adjusted EBITDA was primarily attributable to the increase in segment operating income in all three operating segments, excluding the impact of segment depreciation and amortization; and segment restructuring charges, partially offset by increased unallocated corporate expenses to support the growth of our business."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:31:23",
+                                    "text": "2025 was the fifth consecutive year of expanded adjusted EBITDA margin percentage, growing our adjusted EBITDA margins 400 basis points since 2020."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:31:35",
+                                    "text": "This multi-year margin expansion demonstrates our continued progress towards the goals shared at our 2025 Investor Day."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:31:44",
+                                    "text": "Adjusted net income was $38.7 million (inaudible) $2.17 per diluted share in the fourth quarter of 2025 compared to $35.2 million, or $1.90 per diluted share in the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:32:01",
+                                    "text": "For the full year, 2025 adjusted net income was $140.8 million or a record $7.83 per share compared with $120.4 million or $6.47 per share in 2024, representing a 21% increase in adjusted diluted earnings per share, year over year."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:32:25",
+                                    "text": "Now, I'll discuss the performance of each of our operating segments:"
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:32:29",
+                                    "text": "The Healthcare segment generated 51% of total company RBR during the fourth quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:32:37",
+                                    "text": "This segment posted a record RBR of $221.7 million, up $19.4 million or 9.6% from the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:32:49",
+                                    "text": "The increase in RBR in the quarter was driven by strong demand for our performance improvement; strategy and innovation; financial advisory; and revenue cycle managed services offerings, as well as $7.3 million of incremental RBR from our acquisitions of Eclipse Insights, AXIA, and the Consulting Services Division of AXIOM Systems."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:33:11",
+                                    "text": "Excluding the impact of acquisitions and the disposition of the Studer Education business, organic growth for the Healthcare segment was 7.8% against a difficult 2024 comparison."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:33:24",
+                                    "text": "On a full-year basis, Healthcare RBR increased to 10.7% to a record $837.5 million compared to $756.3 million in 2024, which was on top of a strong growth of 12.2% in 2024 over 2023."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:33:45",
+                                    "text": "RBR in 2025 included $14.5 million from our acquisitions of Eclipse Insights, AXIA, and the Consulting Services Division of AXIOM Systems."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:33:57",
+                                    "text": "These increases were partially offset by a decrease in RBR from the divestiture of our Studer Education business, which generated $13.7 million of RBR in 2024."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:34:09",
+                                    "text": "Excluding the impact of acquisitions and the Studer Education divestiture, Healthcare segment RBR in 2025 grew 10.8% compared to 2024."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:34:20",
+                                    "text": "The increase in RBR in 2025 was driven by continued strong demand for our performance improvement; financial advisory; revenue cycle managed services; and strategy and innovation offerings."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:34:34",
+                                    "text": "Operating income margin for Healthcare was 32.4% in Q4 of 2025 compared to 30.3% in Q4 of 2024."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:34:45",
+                                    "text": "The increase in operating income margin was largely driven by decreases in performance bonus, salaries, and related expenses for our support personnel and contractor expenses, partially offset by an increase in salaries and related expenses for our revenue-generating professionals as a percentage of RBR."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:35:03",
+                                    "text": "On a full-year basis, operating income margin was 30.5% in 2025 compared to 27.6% in 2024."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:35:14",
+                                    "text": "The increase in operating income margin year over year was primarily due to decreases in salaries and related expenses for our support personnel; bad debt expense; practice administration and meetings expenses; as well as revenue growth that outpaced the increase in salaries and related expenses for our revenue-generating professionals."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:35:37",
+                                    "text": "The Education segment generated 28% of total company RBR during the fourth quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:35:45",
+                                    "text": "Education segment RBR in the fourth quarter of 2025 was flat compared to the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:35:52",
+                                    "text": "RBR in the fourth quarter of 2025 included $1.5 million from our acquisitions of Advancement Resources, AXIA, and Halpin."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:36:01",
+                                    "text": "On a full-year basis, Education segment RBR grew 5.5% year over year to a record $500.2 million compared to $474.2 million in 2024."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:36:18",
+                                    "text": "The increase in full-year RBR was primarily driven by strong demand for our strategy and operations; research; and digital offerings; as well as $9.9 million of incremental RBR from our acquisitions of Advancement Resources, GG+A, AXIA, and Halpin."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:36:38",
+                                    "text": "The operating income margin for Education was 20.7% for Q4 2025 compared to 22.4% for the same quarter in 2024."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:36:52",
+                                    "text": "The decline in operating income margin in the quarter was primarily driven by increases in salaries and related expenses for our revenue-generating professionals, third-party professional fees, restructuring charges, and capitalized software expense amortization related to the development of our next-generation research suite software, all as percentage of RBR."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:37:16",
+                                    "text": "These increases were partially offset by a decrease in performance bonus expense."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:37:22",
+                                    "text": "On a full-year basis, operating income margin was relatively flat at 22.6% compared to 22.9% in 2024."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:37:34",
+                                    "text": "The Commercial segment generated 21% of total company RBR during the fourth quarter of 2025 and grew 36.6% over the prior year period, posting RBR of $91.9 million compared to $67.3 million in the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:37:55",
+                                    "text": "The increase in RBR in the fourth quarter of 2025 included $18.5 million of incremental revenue from our acquisitions of AXIA, Treliant, and Wilson Perumal, and strong demand for our financial advisory offerings."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:38:11",
+                                    "text": "Excluding the impact of acquisitions, RBR in Q4 2025 was 9.1%, organically, over Q4 2024."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:38:23",
+                                    "text": "On a full-year basis, Commercial RBR increased 27.2% to $325.1 million compared to $255.6 million in 2024."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:38:36",
+                                    "text": "The increase in full-year RBR was primarily driven by $61.6 million of incremental RBR from our acquisitions of AXIA, Treliant, and Wilson Perumal; as well as strong demand for our digital offerings, partially offset by declines in our strategy and innovation and financial advisory offerings."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:38:58",
+                                    "text": "Operating income margin for the Commercial segment was 20% for Q4 2025 compared to 17.8% for the same quarter in 2024."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:39:08",
+                                    "text": "The increase in operating income margin in the quarter (inaudible) primarily driven by RBR that outpaced increases in performance bonus expense and contractor expenses, partially offset by increases in salaries and related expenses for our revenue-generating professionals and restructuring charges, as percentages of RBR."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:39:30",
+                                    "text": "On a full-year basis, Commercial segment operating income margin decreased to 17.2% compared to 20% in 2024, reflecting increases in salaries and related expenses for our revenue-generating professionals and contractor expenses, as percentages of RBR; partially offset by revenue growth that outpaced the increase in performance bonus expense for our revenue-generating professionals."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:39:56",
+                                    "text": "Our 2025 Commercial segment operating income margin reflected increased revenue mix shift to our digital offerings, as compared to 2024; as well as certain integration expenses related to our acquisition activity during the year."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:40:14",
+                                    "text": "Corporate expenses not allocated at the segment level and excluding restructuring charges were $54.4 million in Q4 2025 compared to $47.8 million in Q4 2024."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:40:28",
+                                    "text": "Unallocated corporate expenses in the fourth quarter of 2025 and 2024 included a loss of $800,000 and a gain of $200,000, respectively, related to changes in the liability of our deferred compensation plan, which is offset by the change in fair value of the investment assets used to fund that plan, reflected in other expense."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:40:52",
+                                    "text": "Excluding the impact of the deferred compensation plan in both periods, unallocated corporate expenses increased $5.6 million, primarily due to increases in salaries and related expenses for our support personnel, software and data hosting expenses."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:41:10",
+                                    "text": "On a full-year basis, corporate expenses not allocated at the segment level increased to $217.6 million, which included $6.2 million of expense related to the deferred compensation plan, compared to $191.2 million in 2024, which included $5.2 million of expense related to the deferred compensation plan."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:41:34",
+                                    "text": "Excluding the impact of the deferred compensation plan in both periods, unallocated corporate expenses increased to $25.4 million, primarily driven by an increase in salaries and related expenses for our support personnel; software and data hosting expenses; and third-party professional fees, primarily related to our M&A activity during the year, partially offset by a decrease in legal expenses."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:42:01",
+                                    "text": "Now, turning to the balance sheet and cash flows:"
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:42:04",
+                                    "text": "Cash flow generated from operations for 2025 was $193.4 million."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:42:11",
+                                    "text": "We used $31.1 million to invest in capital expenditures, inclusive of internally developed software costs, resulting in free cash flow of $162.3 million."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:42:24",
+                                    "text": "DSO came in at 73 days for the fourth quarter of 2025 compared to 76 days for both the third quarter of 2025 and the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:42:36",
+                                    "text": "The decrease in DSO during the fourth quarter, when compared to both periods, reflects the impact of collections on certain larger Healthcare and Education projects, in alignment with their contractual payment schedules."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:42:49",
+                                    "text": "Total debt, as of December 31, 2025, was $511 million, consisting entirely of our senior bank debt."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:42:58",
+                                    "text": "We finished the year with cash of $24.5 million for net debt of $486.5 million."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:43:06",
+                                    "text": "This was a $100.6 million decrease in net debt compared to Q3 2025."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:43:13",
+                                    "text": "During 2025, we used $166 million to repurchase approximately 1.2 million shares, representing 6.6% of our outstanding shares, as of the beginning of the year."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:43:26",
+                                    "text": "We used $112 million for strategic tuck-in acquisitions."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:43:31",
+                                    "text": "Inclusive of this deployment of capital and consistent with the capital allocation objectives we discussed at our 2025 Investor Day, our leverage ratio, as defined in our senior bank agreement, was 1.9 times adjusted EBITDA, as of December 31, 2025."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:43:50",
+                                    "text": "In addition, during the first quarter of 2026, on February 20, we have used $70 million to repurchase approximately 500,000 shares."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:44:01",
+                                    "text": "Also, during the first quarter, Huron's Board of Directors authorized an additional $200 million under our current share repurchase program."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:44:10",
+                                    "text": "Inclusive of this additional authorization, we have $229 million remaining under our share repurchase program."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:44:19",
+                                    "text": "Let me remind everyone that we have placed supplemental materials on the Investor Relations page of our website, with additional detail around our 2026 outlook, as well as information about our AI strategy and the evolving opportunity that AI presents for Huron."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:44:35",
+                                    "text": "Now, let me turn to our expectations and guidance for 2026:"
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:44:40",
+                                    "text": "For the full year of 2026, we anticipate RBR in a range of $1.78 billion to $1.86 billion, reflecting 9.5% year-over-year growth at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:44:53",
+                                    "text": "Adjusted EBITDA, in a range of 14.5% to 15% of RBR, reflecting an approximate 50 basis points improvement over 2025 at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:45:05",
+                                    "text": "Adjusted non-GAAP EPS, in a range of $8.35 to $9.15, reflecting a 12% increase over 2025 at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:45:17",
+                                    "text": "We expect cash flows from operations to be in a range of $220 million to $260 million."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:45:24",
+                                    "text": "Capital expenditures are expected to be approximately $30 million to $40 million, inclusive of costs to develop our market-facing products and analytical tools."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:45:33",
+                                    "text": "Free cash flows are expected to be in a range of $180 million to $220 million, net of cash taxes and interest, and excluding non-cash stock compensation."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:45:45",
+                                    "text": "Weighted average diluted share count for 2026 is expected to be in a range of 17.2 million to 17.8 million shares."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:45:54",
+                                    "text": "Finallly, With respect to taxes, for the full year of 2026, we expect an effective tax rate in the range of 28% to 30%, which comprises a federal tax rate of 21%, a blended state tax rate of 5% to 6%, and incremental tax expense related to certain non-deductible expense items, partially offset by certain deductions and tax credits."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:46:19",
+                                    "text": "Let me add some color to our guidance, starting with RBR:"
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:46:23",
+                                    "text": "The midpoint of the RBR range reflects nearly 10% growth over 2025."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:46:29",
+                                    "text": "As Mark mentioned, because of the market demand for our offerings across all three operating segments, we have the strongest backlog coverage of our initial annual RBR guidance in the last five years."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:46:41",
+                                    "text": "Our pipeline remains at record levels despite the recent strong sales activity."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:46:47",
+                                    "text": "We believe we are well-positioned to achieve growth in 2026, consistent with our financial objectives."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:46:53",
+                                    "text": "With regard to our Healthcare segment, we expect low double-digit percentage of RBR growth for the full-year 2026, driven by high single-digit percentage of organic RBR growth."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:47:06",
+                                    "text": "We expect operating margins will be in a range of approximately 29% to 33%."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:47:11",
+                                    "text": "In the Education segment, we expect mid-single-digit percentage of RBR growth for the full-year 2026, nearly all organic."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:47:22",
+                                    "text": "We expect operating margins will be in a range of approximately 22% to 26%."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:47:28",
+                                    "text": "In the Commercial segment, we expect to see RBR growth in the low-teen-percentage range for 2026, driven by high single-digit percentage of organic RBR growth."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:47:40",
+                                    "text": "We expect our operating margins in this segment to be in a range of approximately 18% to 22%, which reflects an anticipated modest mix shift back towards our consulting offerings, as well as lower M&A integration expenses."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:47:56",
+                                    "text": "We expect unallocated corporate SG&A, excluding the impact of the deferred compensation plan, to increase in the mid- to upper-single-digit percenatge range, year over year."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:48:08",
+                                    "text": "Also, in the first quarter, consistent with prior years, we note the following items, as it relates to expenses:"
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:48:15",
+                                    "text": "The reset of wage bases for FICA and our 401(k) match."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:48:19",
+                                    "text": "Our annual merit and promotion wage increases go into effect on January first."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:48:25",
+                                    "text": "An increase in stock compensation expense for restricted stock awards that will be granted in March to retirement-eligible employees."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:48:33",
+                                    "text": "An increase in practice administration and meeting expenses, driven by several larger team meetings that take place in the quarter."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:48:41",
+                                    "text": "In addition, we expect an effective tax rate during the first quarter of 2026 in the 15% - to 20% range."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:48:50",
+                                    "text": "This increase in effective tax rate, when compared to the first quarter of 2025, reflects an anticipated lower tax deduction for shares vesting in March of 2026."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:49:02",
+                                    "text": "Based on these factors, we anticipate approximately 15% to 20% of our full-year adjusted EBITDA and full-year adjusted EPS to be generated during the first quarter."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:49:14",
+                                    "text": "As a closing reminder, with respect to 2025 adjusted EBITDA, adjusted net income, and adjusted EPS, there are several items that you will need to consider, when reconciling these non-GAAP measures to comparable GAAP measures."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:49:29",
+                                    "text": "Reconciliation [schedules] that we included in our press release will help walk you through these reconciliations."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:49:35",
+                                    "text": "Thanks, everyone."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:49:36",
+                                    "text": "I would now like to open the call to questions."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:49:38",
+                                    "text": "Operator?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:49:41",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:49:41",
+                                    "text": "Andrew Nicholas, William Blair."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewnicholas",
+                            "segments": [
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:49:41",
+                                    "text": "Hi."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:49:41",
+                                    "text": "Good afternoon."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:49:42",
+                                    "text": "Appreciate you taking my questions."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:49:43",
+                                    "text": "First one I wanted to ask was on Commercial."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:49:47",
+                                    "text": "Strong quarter, total revenue growth and organic revenue growth."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:49:50",
+                                    "text": "It looks to me like [CNMS] revenue was especially strong."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:49:51",
+                                    "text": "I was hoping you could flesh that out a little bit."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:50:23",
+                                    "text": "Was there anything one-time in the quarter or lumpy?"
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:50:27",
+                                    "text": "What, at the industry level, is particularly strong in that segment?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:50:33",
+                                    "text": "Yeah, Andrew."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:50:34",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:50:34",
+                                    "text": "You're right."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:50:34",
+                                    "text": "It was a good quarter for our Commercial team."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:50:36",
+                                    "text": "As we noted, it was a strong quarter for our [distressed] financial advisory team, as you suggested."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:50:45",
+                                    "text": "Nothing that I would call out is lumpy there during the quarter."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:50:47",
+                                    "text": "There were some low- to mid-single-digit million success fees during the quarter."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:50:52",
+                                    "text": "But that's reflective of the size of such fees that we could get in any given quarter so I wouldn't necessarily call it out."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:51:01",
+                                    "text": "I think, overall, we saw good momentum in that part of the business."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:51:06",
+                                    "text": "A lot of strength from our AXIA business, which really speaks to some of the supply chain challenges that our clients are seeing in the digital area."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:51:15",
+                                    "text": "Momentum (inaudible) from a strategy and innovation perspective, too, both in terms of the actual results during the quarter; but then, when we look at the sale, the bookings, conversions during the quarter and the backlog heading into next year -- it was a strong quarter, from a commercial perspective."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewnicholas",
+                            "segments": [
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:51:35",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:51:35",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:51:36",
+                                    "text": "And then, on guidance, I want to ask a question about the conservatism of guidance."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:51:44",
+                                    "text": "It sounds like -- from looking at the slide deck and your prepared remarks here that it's the strongest hard backlog coverage in the last five years."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:51:54",
+                                    "text": "Does that mean you just have a little bit more wiggle room to either side?"
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:51:57",
+                                    "text": "Are you expecting maybe -- or giving yourself some room in the back half of the year?"
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:52:04",
+                                    "text": "Just help me piece that comment together a little bit more, if you could."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:52:12",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:52:12",
+                                    "text": "Sure, Andrew."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:52:13",
+                                    "text": "I can start there."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:52:16",
+                                    "text": "I wouldn't say that there's really any change in our guidance approach than we have in any given year."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:52:21",
+                                    "text": "I think -- when we're at this call in February, at the beginning of the year, we're always a little bit cautious because we still have a full year to project out."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:52:31",
+                                    "text": "We don't like to get ahead of ourselves."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:52:34",
+                                    "text": "I think there was the normal amount of caution from us, in terms of the range, just reflecting the fact that we have to execute through the rest of the year."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:52:41",
+                                    "text": "Certainly based on the backlog coverage that you cited, the bookings conversions that we saw during the back half of last year, as well as the start that we've had this year, plus just the overall size of the pipeline -- those are all things that give us confidence in -- be able to achieve that guidance."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:53:01",
+                                    "text": "To the extent that we're able to execute as we expect, it's the type of stuff that could have the potential to push us towards the upper end of the guidance, as the year goes on."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewnicholas",
+                            "segments": [
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:53:11",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:53:12",
+                                    "text": "If I could just squeeze one more in -- just on the AI topic?"
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:53:17",
+                                    "text": "Is there any way to quantify the number of projects or the revenue that is currently tied to or incorporates AI in some fashion?"
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:53:26",
+                                    "text": "And then, relatedly, anything from an economics perspective or a pricing perspective or even like a duration perspective that you've seen AI projects be different from your traditional work, to the extent that more work is tied to AI or implementing AI or helping your clients with AI, just wondering how that evolves the model, if at all."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:53:51",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:53:54",
+                                    "text": "Sure, Andrew."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:53:54",
+                                    "text": "Happy to provide some color there."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:53:57",
+                                    "text": "It's difficult to quantify across the entire business because we are deploying AI, really, across the business and in different areas."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:54:07",
+                                    "text": "There's -- at this point, the large majority of our projects have some element of AI embedded in them."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:54:14",
+                                    "text": "This is not just speaking of digital projects."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:54:16",
+                                    "text": "This is consulting projects, as well as digital projects."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:54:19",
+                                    "text": "As we look at sales conversions, thinking about it, comparatively, this year versus last year, there's been a noticeable shift, in terms of projects that do have -- either how we would characterize a high component or a moderate component of AI related delivery."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:54:40",
+                                    "text": "It may be that a way to think about that is if you go back towards the first part of last year, maybe that was 25% of projects or something in that neighborhood that was around that size."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:54:51",
+                                    "text": "This year, that's closer to 50%."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:54:53",
+                                    "text": "If you look within our Digital business, at our Data Analysis business -- and our AI offerings, specifically -- that's up about 40% at this point year over year, which is one of the drivers of our confidence in digital growth, as we head into 2026."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:55:23",
+                                    "text": "Tobey Sommer."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:55:25",
+                                    "text": "Truist."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobeysommer",
+                            "segments": [
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:55:28",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:55:29",
+                                    "text": "I was interested by your comment about having the highest backlog coverage of initial RBR guidance in five years."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:55:36",
+                                    "text": "Could you frame that?"
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:55:38",
+                                    "text": "I understand it's a high watermark."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:55:40",
+                                    "text": "But I don't know what would be typical or an average; and how this recent snapshot would compare to what those -- what would be typical."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:55:54",
+                                    "text": "Hey, Toby."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:55:55",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:55:55",
+                                    "text": "I can start there from a quantification perspective."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:56:00",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:56:01",
+                                    "text": "You're familiar."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:56:02",
+                                    "text": "Typically, at the beginning of the year, during the first quarter, you've got really high visibility."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:56:08",
+                                    "text": "By the time you get out a quarter into the second quarter, you got significant visibility."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:56:13",
+                                    "text": "But you still have work to do to close out the year."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:56:16",
+                                    "text": "Then, when you get to the back half of the year, it's typically when you're more in that, call it, 40% visibility range of the guidance."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:56:23",
+                                    "text": "I would say, this year, it's several percentage points higher than that, really, across the board."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:56:31",
+                                    "text": "One characteristic of some of the work that we've sold over the back half of last year are larger projects that span over multiple quarters."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:56:41",
+                                    "text": "It's not only giving us better visibility for the immediate quarters -- that's the first half of this year; but it also meaningfully improves our visibility, as we get towards the back half of the year."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:56:52",
+                                    "text": "That's how I would quantify it, Tobey."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "c.markhussey",
+                            "segments": [
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:56:57",
+                                    "text": "The only point I would add to what John said is just the breadth of the businesses; the coverage that it applies to."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:57:06",
+                                    "text": "It's not that we have it equally across the board every single year."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:57:10",
+                                    "text": "But. in this particular year, it is actually quite solid across all three segments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobeysommer",
+                            "segments": [
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:57:15",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:57:19",
+                                    "text": "What are the areas in your portfolio where you're anticipating adding headcount the fastest here in 2026?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:57:34",
+                                    "text": "Well, Tobey, I think the first thing I'd comment on is, from a Healthcare perspective, we actually made a lot of that investment in headcount in the back half of last year."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:57:43",
+                                    "text": "You'll see that come through in the metrics."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:57:46",
+                                    "text": "I think we really set the stage for growth in Healthcare for next year."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:57:50",
+                                    "text": "The guidance that we talked about with -- primarily the headcount that we added in the back half of last year -- which doesn't mean that we would not have some additional adds but I think a lot of that was already accomplished by the end of the year."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:58:02",
+                                    "text": "I'd say, outside of that area, two of the areas I'd look at would be our Strategy and Innovation business, (inaudible) both in the Healthcare segment, as well as the Commercial segment."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:58:13",
+                                    "text": "Right now, we're seeing a significant amount of pipeline, as well as recent bookings, in both of those areas, where we're actively hiring to bring people in to help support our growth there; as well as within our digital capability."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:58:30",
+                                    "text": "Within digital, probably no surprise to hear but I think employees with skills in advanced technologies and AI continue to be an area that we're investing in to help both grow our Digital business but also to support the Consulting business."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:58:47",
+                                    "text": "Another one that you'd see in the metrics is our Managed Services business, where we've added significant managed services heads towards the back half of last year."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:58:56",
+                                    "text": "I think you're going to see that trend continue into 2026, based on some of our recent sales in that area."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobeysommer",
+                            "segments": [
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:59:05",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:59:06",
+                                    "text": "When you're talking to hospital customers, particularly those in the pipeline for [PI] projects, what are they most focused on over the next 6, 12, 18 months that influences their decision to go down that path with you or hold off?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "c.markhussey",
+                            "segments": [
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:59:35",
+                                    "text": "I think, probably, the best way to summarize it would be the descriptor of financial health transformation, which is a pretty broad, encompassing description of a full range of things that we do."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:59:46",
+                                    "text": "We outline them in some of the areas of the script."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:59:49",
+                                    "text": "It ranges from performance improvement across all the various sub-elements -- performance improvement, as well as the balance sheet in financial advisory bringing better liquidity, visibility to decisions around those things."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "01:00:04",
+                                    "text": "It can lead into managed services, as well as -- the strategy is for growth aspects, as well."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "01:00:11",
+                                    "text": "It's pretty all-encompassing."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "01:00:13",
+                                    "text": "I think we made the comment pretty clear that the time of incremental change to solve the bigger challenges they have, we're well past those days."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "01:00:23",
+                                    "text": "We're now seeing a lot more transformational-type thinking that expands across the full enterprise; the full institution."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobeysommer",
+                            "segments": [
+                                {
+                                    "sync_id": "L346",
+                                    "time": "01:00:38",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "01:00:38",
+                                    "text": "If I could get a sneak in one housekeeping question: What do you expect performance fees to look like this year compared to last?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L348",
+                                    "time": "01:00:50",
+                                    "text": "I expect a little bit of an uptick there, Tobey."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "01:00:53",
+                                    "text": "And so by way of providing some historical context, if you look over the past two years, 2024; if you look at our Healthcare segment revenues, the components of those revenues that was contingent-based was in the mid-20% range, a little bit north of 25%."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "01:01:14",
+                                    "text": "This past year, in 2025, it skewed a little bit lower, within the low 20% range."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "01:01:21",
+                                    "text": "I think our expectation, at this point, which is still subject to the types of projects that we sell as the year goes on is that that's going to probably return to more of the levels that we saw in 2024; more in that mid-20% range."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobeysommer",
+                            "segments": [
+                                {
+                                    "sync_id": "L352",
+                                    "time": "01:01:39",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L353",
+                                    "time": "01:01:47",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "01:01:47",
+                                    "text": "Kevin Steinke, Barrington Research Associates."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinsteinke,cfa",
+                            "segments": [
+                                {
+                                    "sync_id": "L355",
+                                    "time": "01:01:53",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "01:01:53",
+                                    "text": "Thank you very much."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "01:01:55",
+                                    "text": "I wanted to follow up about your comment of selling larger projects; and ask about -- specifically within Healthcare."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "01:02:08",
+                                    "text": "I know you noted greater demand for integrated solutions."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "01:02:14",
+                                    "text": "When we're talking about larger projects in Healthcare, is it just that the performance improvement piece is larger up front or are you selling more integrated work up front?"
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "01:02:26",
+                                    "text": "If it's just performance improvement up front, is the demand for integrated solutions then creating a longer tail at clients, as you maybe do follow on projects in other areas with them?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "c.markhussey",
+                            "segments": [
+                                {
+                                    "sync_id": "L361",
+                                    "time": "01:02:43",
+                                    "text": "It's a good question, Kevin."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "01:02:46",
+                                    "text": "The typical way we start is we're just presented with a challenge or a business problem that they're looking for our thoughts on how we can solve it."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "01:02:55",
+                                    "text": "When we start off -- sometimes, they start with single areas of solution because that's what the client is bringing into focus."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "01:03:02",
+                                    "text": "They can lead to other opportunities that are adjacent all the time."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "01:03:06",
+                                    "text": "That's very typical of what we see: we expand, as we gain relationships and understanding of their business; and bring our expertise and suggestions to other areas of focus that can be impactful to them."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "01:03:20",
+                                    "text": "Occasionally, it started on a more integrated, full-scale basis."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "01:03:24",
+                                    "text": "But it is really, as I said, that combination of full range of things that we do."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "01:03:31",
+                                    "text": "Pretty much, we cover every element of their operation today."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "01:03:35",
+                                    "text": "That, I think, is one of the things that just makes us distinct in the market versus the competitors; that we have just so many levers in multiple dimensions that we can help them, which, in effect, is what leads to larger engagement sizes and, candidly, probably extend a little bit, over time, for longer stays at those clients."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinsteinke,cfa",
+                            "segments": [
+                                {
+                                    "sync_id": "L370",
+                                    "time": "01:04:00",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "01:04:01",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "01:04:01",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "01:04:04",
+                                    "text": "John, you mentioned just the acquisition -- contingent consideration adjustment -- in the quarter."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "01:04:13",
+                                    "text": "I believe you mentioned (inaudible) due to outperformance of certain acquisitions."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "01:04:19",
+                                    "text": "Are there any particulars that you would highlight there that have been outperforming expectations?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L376",
+                                    "time": "01:04:29",
+                                    "text": "What we've talked about -- I probably would not get into the specifics, Tobey, of the earnout considerations for those acquisitions."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "01:04:39",
+                                    "text": "Certainly, we've talked a lot about AXIA, which was in the fourth quarter of 2024; which has been one of the business units that -- or one of the areas of the business that's been really hot."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "01:04:50",
+                                    "text": "Eclipse Insights, which we closed in June of 2025, that's been a really strong performer for us."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "01:05:01",
+                                    "text": "I think, as we talked about at the time, the capabilities of that team in the middle revenue cycle area was just a perfect fit with what we do, from a performance improvement consulting perspective."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "01:05:15",
+                                    "text": "We've worked with them previously so we knew it would be a good cultural fit."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "01:05:18",
+                                    "text": "That one's off to a great start."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "01:05:21",
+                                    "text": "Wilson Perumal would be one more that I would highlight."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "01:05:24",
+                                    "text": "That was in September of last year."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "01:05:28",
+                                    "text": "They really bring some great strategy and performance improvement capabilities to our Commercial team that, together, with Innosight, their capabilities and IP has really been resonating with clients, together; along with our digital capabilities that we have in the Commercial segment."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "01:05:48",
+                                    "text": "I think that if you think about that vertically, from strategy to performance improvement to digital, we're seeing a lot of demand for those integrated capabilities, right now, in the Commercial segment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinsteinke,cfa",
+                            "segments": [
+                                {
+                                    "sync_id": "L386",
+                                    "time": "01:06:03",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "01:06:04",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "01:06:04",
+                                    "text": "Sounds good."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "01:06:05",
+                                    "text": "That's helpful."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "01:06:06",
+                                    "text": "Appreciate that."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "01:06:07",
+                                    "text": "Just, lastly, given that the recent dislocation you've seen in your stock price -- I know it's your target to return about 50% of annual free cash flow to shareholders."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "01:06:23",
+                                    "text": "That's being accomplished through share repurchases."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "01:06:26",
+                                    "text": "Are there any thoughts to maybe even accelerating the pace of repurchase, based on recent movements in the stock?"
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "01:06:37",
+                                    "text": "Do you just stick to that formula you've laid out?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L395",
+                                    "time": "01:06:44",
+                                    "text": "Kevin, it is dynamic."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "01:06:45",
+                                    "text": "We do look at valuation considerations; quite frankly, both on the share repurchase and the M&A side."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "01:06:52",
+                                    "text": "Certainly, when you do see the dislocation in the stock price from our expectations, that does make it an attractive entry point for us, from our perspective to buy shares."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "01:07:04",
+                                    "text": "I think I would expect to see more aggressive buyback shares at this price."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "01:07:10",
+                                    "text": "That's consistent with both what we've already done in the first quarter, as well as the Board authorization that we discussed in my remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinsteinke,cfa",
+                            "segments": [
+                                {
+                                    "sync_id": "L400",
+                                    "time": "01:07:21",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "01:07:22",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "01:07:22",
+                                    "text": "Thank you very much."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "01:07:23",
+                                    "text": "I'll turn it back over."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L404",
+                                    "time": "01:07:27",
+                                    "text": "Seeing no further questions in the queue, I'd like to turn the call back over to Mr. Hussy."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "c.markhussey",
+                            "segments": [
+                                {
+                                    "sync_id": "L405",
+                                    "time": "01:07:32",
+                                    "text": "Thanks for spending time with us this afternoon."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "01:07:34",
+                                    "text": "We look forward to speaking with you again in May when we announce our firs- quarter results."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "01:07:38",
+                                    "text": "Good evening."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L408",
+                                    "time": "01:07:40",
+                                    "text": "This concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "01:07:41",
+                                    "text": "Thank you, everyone, for participation."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "01:07:43",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

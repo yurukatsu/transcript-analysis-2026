@@ -1,0 +1,39 @@
+{
+    "company": "CleanSpark Inc",
+    "date": "2026-02-05 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Matthew Schultz (organizer)",
+            "quote": "Bitcoin mining funds the platform. AI monetizes it and digital asset management optimizes it across all cycles.",
+            "interpretation": "Management frames AI as a monetization/growth vector for its infrastructure platform, not as a risk to jobs or the business model."
+        },
+        {
+            "speaker": "Matthew Schultz (organizer)",
+            "quote": "To frame how we think about AI development, we see three phases. First, securing scarce power and land; second, tenant-driven technical and commercial alignment; and third, structured long-term monetization.",
+            "interpretation": "Shows a structured, multi-phase plan\u2014AI is treated as a core strategic initiative (seriousness high), but not discussed as a workforce threat."
+        },
+        {
+            "speaker": "Gary Vecchiarelli (organizer)",
+            "quote": "we do expect that our professional fees payroll and G&A line items will increase as we execute on our AI strategy.",
+            "interpretation": "Only explicit people/costs signal tied to AI is increased payroll/fees (hiring/contracting), which is the opposite of job displacement; no job-threat language."
+        },
+        {
+            "speaker": "Gary Vecchiarelli (organizer)",
+            "quote": "While we are early in the innings of our AI data center journey, the market is moving quickly and CleanSpark is responding decisively.",
+            "interpretation": "Indicates strong commitment and urgency in execution (seriousness), without describing AI as a threat to workforce structure."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

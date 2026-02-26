@@ -1,0 +1,49 @@
+{
+    "company": "Alight Inc",
+    "date": "2026-02-19 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Rohit Verma (organizer)",
+            "quote": "Our vast data lake creates a proprietary advantage that enables predictive and to an orchestration when implementing AI, which will allow us to transform employee experiences...",
+            "interpretation": "Frames AI as a product/experience enabler and competitive advantage (opportunity framing, not job threat)."
+        },
+        {
+            "speaker": "Rohit Verma (organizer)",
+            "quote": "during the fourth quarter, we piloted conversational AI with two of our largest clients... we saw a significant reduction in channel jumping... from digital enrollments to calling the call center.",
+            "interpretation": "AI is presented as improving customer experience and operational efficiency (potential cost-to-serve impact), without explicitly tying to job cuts."
+        },
+        {
+            "speaker": "Rohit Verma (organizer)",
+            "quote": "we plan to more broadly deploy AI internally to assist with routine tasks so that our professionals can focus on providing the thoughtful expertise our clients... expect.",
+            "interpretation": "Signals internal productivity/role-shift intent (reallocation of work), but explicitly preserves need for professionals\u2014mild workforce-structure implication rather than threat."
+        },
+        {
+            "speaker": "Rohit Verma (organizer)",
+            "quote": "we have not seen a meaningful or any kind of disruption right now from an AI perspective, neither in terms of the employee base that we have... We have not seen any major change in the number of employees.",
+            "interpretation": "Explicitly downplays AI-driven disruption to their participant/employee base; reduces threat assessment."
+        },
+        {
+            "speaker": "Rohit Verma (organizer)",
+            "quote": "one of the most proven use cases of generative AI has been in call centers. We have a pretty large call center, and that's also something that offers an opportunity for us.",
+            "interpretation": "Acknowledges genAI applicability to a labor-intensive function (call centers), implying potential efficiency-driven workforce impact, but still framed as an 'opportunity' and not linked to headcount reduction."
+        },
+        {
+            "speaker": "Rohit Verma (organizer)",
+            "quote": "I don't see any near-term impact on productivity improvement purely from AI... I expect those to be more 2027 opportunities than 2026.",
+            "interpretation": "Shows management expects benefits later and is not signaling urgent disruption or near-term labor displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

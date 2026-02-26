@@ -1,0 +1,24 @@
+{
+    "company": "Virtus Investment Partners Inc",
+    "date": "2026-02-06 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Michael Angerthal",
+            "quote": "I would just say at Crescent, they don't have specific holdings that are at risk of being dis-intermediated by AI.",
+            "interpretation": "AI is referenced only in the context of portfolio/company exposure risk (disintermediation), not as an internal job/workforce threat or business-model disruption for Virtus itself."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

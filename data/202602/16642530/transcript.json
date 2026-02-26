@@ -1,0 +1,2561 @@
+{
+    "event_id": "16642530",
+    "last_edited": "2026-02-19T19:18:00",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139464811388\nEvent Name: Q4 2025 Appian Corp Earnings Call\nEvent Date: 2026-02-19T13:30:00 UTC\n\nP: Operator;;\nC: Brian Denyeau;ICR;Investor Relations\nC: Matthew Calkins;Appian Corp;Chairman of the Board, President, Chief Executive Officer, Founder\nC: Serge Tanjga;Appian Corp;Chief Financial Officer\nP: Oscar Saavedra;Morgan Stanley & Co Ltd;Analyst\nP: Raimo Lenschow;Barclays Services Corp;Analyst\nP: Steven Enders;Citi Infrastructure Investments LLC;Analyst\nP: Derrick Wood;Cowen and Company LLC;Analyst\nP: Devin Au;KeyBanc Capital Markets Inc;Equity Analyst\nP: Lucky Schreiner;DA Davidson & Co;Associate Vice President\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "briandenyeau": {
+                "id": "briandenyeau",
+                "first_name": "Brian",
+                "last_name": "Denyeau",
+                "company_name": "ICR",
+                "position": "Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "matthewcalkins": {
+                "id": "matthewcalkins",
+                "first_name": "Matthew",
+                "last_name": "Calkins",
+                "company_name": "Appian Corp",
+                "position": "Chairman of the Board, President, Chief Executive Officer, Founder",
+                "identified": true,
+                "organizer": true
+            },
+            "sergetanjga": {
+                "id": "sergetanjga",
+                "first_name": "Serge",
+                "last_name": "Tanjga",
+                "company_name": "Appian Corp",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "oscarsaavedra": {
+                "id": "oscarsaavedra",
+                "first_name": "Oscar",
+                "last_name": "Saavedra",
+                "company_name": "Morgan Stanley & Co Ltd",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "raimolenschow": {
+                "id": "raimolenschow",
+                "first_name": "Raimo",
+                "last_name": "Lenschow",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "stevenenders": {
+                "id": "stevenenders",
+                "first_name": "Steven",
+                "last_name": "Enders",
+                "company_name": "Citi Infrastructure Investments LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "derrickwood": {
+                "id": "derrickwood",
+                "first_name": "Derrick",
+                "last_name": "Wood",
+                "company_name": "Cowen and Company LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "devinau": {
+                "id": "devinau",
+                "first_name": "Devin",
+                "last_name": "Au",
+                "company_name": "KeyBanc Capital Markets Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "luckyschreiner": {
+                "id": "luckyschreiner",
+                "first_name": "Lucky",
+                "last_name": "Schreiner",
+                "company_name": "DA Davidson & Co",
+                "position": "Associate Vice President",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:01:40",
+                                    "text": "Good day, and thank you for standing by."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:42",
+                                    "text": "Welcome to the Appian fourth-quarter 2025 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:02:03",
+                                    "text": "(Operator Instructions) Please be advised that today's conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:02:05",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:02:05",
+                                    "text": "I would now like to hand the conference over to your first speaker today, Brian Denyeau from ICR."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:10",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "briandenyeau",
+                            "segments": [
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:13",
+                                    "text": "Good morning, and thank you for joining us."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:02:15",
+                                    "text": "Today, we'll review Appian's fourth-quarter 2025 financial results."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:02:20",
+                                    "text": "With me are Matt Calkins, Chairman and Chief Executive Officer; and Serge Tanjga, Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:26",
+                                    "text": "After prepared remarks, we'll open the call for questions."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:29",
+                                    "text": "During this call, we may make statements related to our business that are considered forward-looking."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:33",
+                                    "text": "These include comments related to our financial results, trends and guidance for the first quarter and full year 2026, the benefits of our platform, industry, and market trends, our go-to-market and growth strategy, our market opportunity and ability to expand our leadership position, our ability to maintain and upsell existing customers, and our ability to acquire new customers."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:54",
+                                    "text": "These statements reflect our views only as of today and don't represent our views as of any subsequent date."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:59",
+                                    "text": "We won't update these statements as a result of new information unless required by law."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:03:03",
+                                    "text": "Actual results may differ materially from expectations due to the risks and uncertainties described in our SEC filings."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:03:10",
+                                    "text": "Additionally, non-GAAP financial measures will be discussed on this conference call."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:13",
+                                    "text": "Reconciliations of GAAP to non-GAAP financial measures are provided in our earnings release."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:18",
+                                    "text": "With that, I'd like to turn the call over to our CEO, Matt Calkins."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:21",
+                                    "text": "Matt?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewcalkins",
+                            "segments": [
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:22",
+                                    "text": "Thanks, Brian."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:23",
+                                    "text": "Thanks, everyone, for joining us today."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:26",
+                                    "text": "In the fourth quarter of 2025, Appian's cloud subscription revenue grew 18% to $117.0 million."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:35",
+                                    "text": "Subscriptions revenue grew 19% to $162.3 million."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:40",
+                                    "text": "Total revenue grew 22% to $202.9 million."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:44",
+                                    "text": "Adjusted EBITDA was $19.7 million."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:47",
+                                    "text": "For the full year, Appian's cloud subscription revenue grew 19% to $437.4 million."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:54",
+                                    "text": "Subscriptions revenue grew 18% to $576.5 million."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:59",
+                                    "text": "Total revenue grew 18% to $726.9 million."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:03",
+                                    "text": "Adjusted EBITDA was $76.8 million."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:08",
+                                    "text": "2025 was a successful year for Appian for several reasons."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:12",
+                                    "text": "First, we executed our strategy to sell big deals to leading organizations."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:18",
+                                    "text": "The number of customers that purchased over $1 million of software this year grew 50%, nearly doubling the value of our seven-figure transactions."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:28",
+                                    "text": "I'll share two quick examples."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:30",
+                                    "text": "A European pharmaceutical research organization purchased a seven-figure software deal to digitize its clinical trial site selection."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:37",
+                                    "text": "Appian will accelerate its selection process with AI, improving patient selection efficiency and reducing trial costs."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:45",
+                                    "text": "Separately, a North American aerospace manufacturer purchased a seven-figure software deal to automate a core manufacturing system and save the company nearly $60 million over the next three years."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:56",
+                                    "text": "The second reason, Appian had a successful 2025 is that our position within the US public sector strengthened partly due to structural changes."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:08",
+                                    "text": "We closed big deals as the new administration have emphasized efficiency and changed how it purchases and implements technology."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:16",
+                                    "text": "For example, a US military branch named Appian its cornerstone platform to modernize operations and increase efficiency."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:24",
+                                    "text": "In Q4, it signed a seven-figure software deal to unify systems and deploy them to over 100,000 users."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:32",
+                                    "text": "The federal government has shifted to partner more directly with software vendors and reduce its reliance on intermediaries."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:39",
+                                    "text": "Appian stands to benefit as indicated by the enterprise agreement that the US Army awarded us this quarter."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:46",
+                                    "text": "The Army is already an eight-figure ARR customer."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:50",
+                                    "text": "This new framework allows it to purchase $500 million in Appian software and services over the next 10 years."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:57",
+                                    "text": "This agreement shows the Army's ambition and commitment to use Appian to modernize systems and transform operations with process and AI."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:07",
+                                    "text": "The third reason, Appian had a successful year is that we continue to increase our operational efficiency."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:15",
+                                    "text": "We've now increased our go-to-market efficiency in 10 sequential quarters."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:19",
+                                    "text": "You know this metric means a lot to me."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:20",
+                                    "text": "I always mention it."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:22",
+                                    "text": "Appian generated 11% adjusted EBITDA margin for the full year 2025."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:28",
+                                    "text": "And compared to just to negative 8% just two years before."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:32",
+                                    "text": "We created $63 million in operating cash flow compared to a loss of $110 million two years ago."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:42",
+                                    "text": "Credit these efficiency improvements to tighter resource allocation and sales, global diversification, and back-office AI enhancements."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:52",
+                                    "text": "We're creating an operating model that's built to drive further margin expansion going forward."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:58",
+                                    "text": "Appian's strong financial performance puts us in a position to start consistently returning capital to shareholders."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:05",
+                                    "text": "Today, we're announcing a $50 million stock buyback."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:09",
+                                    "text": "Finally, I'll tell you the best thing about 2025."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:14",
+                                    "text": "The best thing is that it's become common knowledge over the past six months that AI needs process, also known as workflow."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:07:24",
+                                    "text": "Without a process framework, AI cannot add value to complex work streams or collaborations."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:07:32",
+                                    "text": "Market analysts and researchers like Gartner and MIT published papers on the topic."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:07:37",
+                                    "text": "Customers, prospects, and partners have all confirmed the trend."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:07:41",
+                                    "text": "Our competitors shifted their messaging, began talking about workflow and added rudimentary process technology."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:48",
+                                    "text": "This trend validates Appian's long-standing position on the issue and recognizes the synergy between AI and process that we built our strategy around."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:01",
+                                    "text": "I'll take a moment to explain why AI needs process."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:06",
+                                    "text": "AI is probabilistic, which is to say it's slightly unpredictable."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:12",
+                                    "text": "Most important work at the large organizations Appian targets requires total reliability."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:08:19",
+                                    "text": "So AI needs a deterministic framework like our process layer."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:08:24",
+                                    "text": "That deterministic layer provides direction and guardrails and certain functionality you wouldn't ask AI to write on its own."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:34",
+                                    "text": "Code is becoming cheap but mistakes aren't."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:08:39",
+                                    "text": "So the more important to the work, the more essential is the deterministic layer."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:08:45",
+                                    "text": "In the coming years, AI will do a lot of work and write a lot of software, but it's not going to do it alone."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:08:53",
+                                    "text": "Where AI goes process must also go."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:08:56",
+                                    "text": "Our technology is an essential enabler of AI."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:01",
+                                    "text": "Appian has been a process leader for more than 20 years."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:09:03",
+                                    "text": "We were a pioneer in this market back when they called it business process management."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:09:08",
+                                    "text": "We led providing BPM in the cloud."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:09:11",
+                                    "text": "We led in building a process-centric suite."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:09:14",
+                                    "text": "Our unitary platform provides workflows, data fabric, process mining, and built-in security."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:09:19",
+                                    "text": "We led again embedding AI in our processes."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:09:23",
+                                    "text": "We've earned trust at the largest firms and are executing mission-critical processes to the highest standards."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:09:29",
+                                    "text": "Two-thirds of the world's top 10 life science firms, asset managers, and non-Chinese banks are Appian customers as well as all 15 cabinet-level agencies and military branches in the US government."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:09:43",
+                                    "text": "These groups use our platform for complex mission-critical processes like customer onboarding, claims management, patient intake, regulatory compliance, and procurement."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:09:54",
+                                    "text": "Exponential growth in our AI traffic shows that our platform is becoming an AI vehicle for large organizations."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:10:02",
+                                    "text": "AI use on our platform grew 14 times year-over-year."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:10:08",
+                                    "text": "AI use on our platform grew 14 times year-over-year, and we are monetizing that growth."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:10:13",
+                                    "text": "Customers must upgrade to Appian's AI license tier, which comes with an average price increase of 25%."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:10:19",
+                                    "text": "A meaningful number of customers make this upgrade every quarter, including this quarter."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:10:23",
+                                    "text": "Much of our revenue profit and pipeline growth in 2025 is a result of our synergy with AI."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:10:31",
+                                    "text": "Most of the seven-figure software deals we booked this year were driven by a desire to access our advanced features like AI."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:10:37",
+                                    "text": "Here are three examples."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:10:39",
+                                    "text": "First, a leading pharmaceutical company deployed Appian AI into an existing application this quarter."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:10:45",
+                                    "text": "The application tracks interactions between the company's sales team and healthcare practitioners to ensure compliance with international regulations."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:10:53",
+                                    "text": "We're deploying an Appian product called Doc Center that uses AI to parse incoming e-mails, documents, and other communications."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:11:01",
+                                    "text": "Doc Center uploads data, prepopulated forms, triggers workflows, and accelerates response times in this case, by 88%."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:11:09",
+                                    "text": "Next, a top advocacy organization representing over 100 million Americans and seven-figure ARR customer, named Appian an enterprise standard this year."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:11:19",
+                                    "text": "It recognized the importance of deploying AI within an Appian process after evaluating various AI vendors."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:11:27",
+                                    "text": "In Q4, it purchased a large upgrade to access our latest AI features."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:11:32",
+                                    "text": "The group will deploy Appian AI agents to reconcile tens of thousands of invoice payments annually."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:11:38",
+                                    "text": "Reconciliations used to take over an hour per invoice, now the organization expects to complete tie outs in just minutes."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:11:45",
+                                    "text": "Finally, a network of European banks signed a seven-figure software deal this quarter to access our latest AI features."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:11:51",
+                                    "text": "The group already runs know your customer and loan overdraft processes on Appian."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:11:58",
+                                    "text": "In Q4, they named our platform as an enterprise standard for modernizing core processes."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:12:05",
+                                    "text": "The conglomerate will use Appian Doc Center to classify and extract data from dozens of documents to open cases for processing."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:12:11",
+                                    "text": "The banks expect to save more than EUR20 million over three years as they scale operations."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:12:20",
+                                    "text": "Recent market moves show investors are concerned that AI poses an existential threat to software firms, including Appian."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:12:30",
+                                    "text": "There are two main worries."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:12:31",
+                                    "text": "First, the AI will do all the work that software used to do; and second, that AI will write all the applications."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:12:40",
+                                    "text": "I'll address each point."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:12:43",
+                                    "text": "First, Appian leads in the technology that AI cannot thrive without."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:12:50",
+                                    "text": "It's becoming understood now just how much AI needs process."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:12:55",
+                                    "text": "AI is probabilistic technology, not reliable enough for the highest value use cases."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:13:02",
+                                    "text": "Unpredictability is an indelible part of AI's identity."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:13:07",
+                                    "text": "Years of improvement will not make it otherwise, nor will enterprises ever decide to accept AI-level unreliability."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:13:16",
+                                    "text": "A deterministic layer is essential."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:13:19",
+                                    "text": "Something to direct the work, something to detect and remediate the errors, something that can produce perfect outputs from imperfect efforts."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:13:29",
+                                    "text": "Process and workflow is that technology."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:13:33",
+                                    "text": "Long before AI, process orchestration was developed to best utilize that other unpredictable worker, the human being."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:13:42",
+                                    "text": "As repeated studies attest, AI is not yet transformative in the enterprise."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:13:48",
+                                    "text": "In PwC Research last month, most CEOs report AI having no impact on revenue or cost."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:13:56",
+                                    "text": "But the impact is coming when AI is connected to valuable work streams, and Appian is leading the way."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:14:01",
+                                    "text": "With the help of a process layer, AI will be a very productive worker indeed and very widely deployed, providing a framework so that AI can address the world's most important work."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:14:12",
+                                    "text": "It's like selling pickaxes in a gold rush."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:14:16",
+                                    "text": "Second, about AI writing code."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:14:21",
+                                    "text": "We sell to our customers value and safety, not code."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:14:26",
+                                    "text": "Approximately 80% of our revenue comes from highly-regulated industries and the government sector."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:14:33",
+                                    "text": "Customers buy Appian for performance, precision, and peace of mind."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:14:38",
+                                    "text": "We sell compliance to regulations, reliable customer service, and accurate decisions."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:14:45",
+                                    "text": "We sell the reassurance of a community of practitioners and 24-hour expert support."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:14:52",
+                                    "text": "AI-generated code cannot provide these things."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:14:55",
+                                    "text": "Only with Appian's deterministic framework, can AI create applications and perform work to meet the most exacting requirements."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:15:03",
+                                    "text": "This is the reason why no Appian buyer has ever suggested to me that they would vibe code a critical system."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:15:10",
+                                    "text": "They know better."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:15:13",
+                                    "text": "This current concern about AI-generated code reminds me of the open source scare years ago."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:15:20",
+                                    "text": "Open source seemed to threaten the pricing power of the entire sector."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:15:26",
+                                    "text": "But in the end, it proved that code isn't the center of value in enterprise software."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:15:30",
+                                    "text": "The value comes from the community and the support and the corporate commitment to reliability."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:15:37",
+                                    "text": "Since open source became a popular term in the late '90s, the global software industry has grown by a factor of over 5x."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:15:46",
+                                    "text": "Appian has faced open-source competitors in our market. they appealed best to low-end buyers and had no impact on our growth."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:15:55",
+                                    "text": "I expect AI-generated code to be adopted in mistake tolerant and low-value use cases."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:16:02",
+                                    "text": "To write enterprise code, AI needs a platform like ours that facilitates careful specification, developer collaboration, revision, and the strategic reuse of preexisting assets."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:16:15",
+                                    "text": "In conclusion, the more organizations use AI, the more they need process orchestration."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:16:22",
+                                    "text": "Process mitigates AI's shortcomings."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:16:25",
+                                    "text": "Together, AI and process can address the world's most critical jobs, but AI cannot do it alone."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:16:34",
+                                    "text": "Before I end my segment, I'd like to welcome Dave Link to Appian's Board of Directors."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:16:39",
+                                    "text": "Dave is an expert in scaling enterprise software companies and applying AI to complex globally distributed systems."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:16:45",
+                                    "text": "He is the CEO of ScienceLogic, an AI-driven observability and IT operations platform."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:16:51",
+                                    "text": "I'm excited to welcome him to our team."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:16:54",
+                                    "text": "I also want to thank Jack Biddle for his exceptional contributions over the course of many years on the Appian Board."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:17:01",
+                                    "text": "And with that, I'll hand the call to Serge."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sergetanjga",
+                            "segments": [
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:17:04",
+                                    "text": "Thanks, Matt."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:17:05",
+                                    "text": "Before turning to our fourth quarter results, I want to cover some changes that we are making in our reporting in order to give investors better insights into our financial performance."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:17:15",
+                                    "text": "First, we have reclassified certain IT, cybersecurity, and facility expenses from our G&A expense line item into other line items in our P&L."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:17:24",
+                                    "text": "There is no change to our total expenses, just which line item they are shown in."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:17:28",
+                                    "text": "We believe this new presentation of our financial is more comparable to those of other software companies."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:17:34",
+                                    "text": "Second, we are introducing a new metric, cloud net ARR expansion."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:17:38",
+                                    "text": "This metric is calculated by taking the ARR of our cloud customers at the end of the prior year period and measures the ARR of those same customers at the end of the current quarter."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:17:49",
+                                    "text": "We report cloud net ARR expansion in constant currency."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:17:53",
+                                    "text": "We believe this metric gives investors a more timely insight into our business and is more comparable to how other software companies report expansion from existing customers."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:18:03",
+                                    "text": "Going forward, we will no longer report cloud gross renewal rate and net revenue retention."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:18:09",
+                                    "text": "Finally, we refine our definition of a customer."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:18:12",
+                                    "text": "We now aggregate entities based on their ultimate parent company or an equivalent government entity, whereas previously we counted at a more granular level."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:18:20",
+                                    "text": "As with our other changes, we believe this new methodology is more common practice."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:18:24",
+                                    "text": "Please refer to the earnings call supplemental deck for further information on these changes."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:18:30",
+                                    "text": "Now, let me turn to our Q4 results."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:18:32",
+                                    "text": "We had a strong quarter of new business driven by continued AI traction and ongoing momentum in our focus on the high end of the market."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:18:39",
+                                    "text": "The standout performer was our commercial North America theater with the fastest new business growth in over three years."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:18:45",
+                                    "text": "Cloud net new ACV bookings were approximately 76% of total net new software bookings in Q4 compared to 65% in the prior year."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:18:54",
+                                    "text": "Q4 cloud net new ACV growth was the strongest we've seen in almost three years."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:19:00",
+                                    "text": "Appian met or exceeded the guidance ranges we provided on our key metrics of cloud revenue, total revenue, and adjusted EBITDA."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:19:06",
+                                    "text": "Cloud subscription revenue was $117 million, an increase of 18% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:19:12",
+                                    "text": "We achieved the high end of our guidance even as FX contributed approximately $1 million less than what was assumed in our guidance."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:19:20",
+                                    "text": "On a constant currency basis, cloud subscription revenue increased 16% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:19:26",
+                                    "text": "This quarter was more back-end loaded than normal in terms of new business, resulting in relatively little revenue contribution from new business in the quarter."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:19:35",
+                                    "text": "Our constant currency cloud ARR growth, which represents the exit run rate was stable versus Q3."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:19:42",
+                                    "text": "Total subscription revenue was $162.3 million, an increase of 19% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:19:48",
+                                    "text": "On a constant currency basis, total subscription revenue grew 16% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:19:53",
+                                    "text": "Professional services revenue was $40.6 million, up 36% compared to the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:20:01",
+                                    "text": "Total revenue was $202.9 million, an increase of 22% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:20:06",
+                                    "text": "On a constant currency basis, total revenue grew 19% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:20:10",
+                                    "text": "Our cloud net ARR expansion was 114% in Q4 compared to 113% a year ago and 112% in the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:20:21",
+                                    "text": "The uptick was driven by a particularly strong quarter of upsells to existing customers in Q4."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:20:26",
+                                    "text": "We ended the year with 140 customers with $1 million plus of ARR compared to 115 a year ago."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:20:33",
+                                    "text": "Now, let's turn to profitability."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:20:35",
+                                    "text": "Non-GAAP gross margin was 73% compared to 77% from the year-ago period and 74% in the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:20:43",
+                                    "text": "Our subscription non-GAAP gross profit margin was 86% compared to 88% in the year ago period and 86% in the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:20:52",
+                                    "text": "Professional services non-GAAP gross margin was 23% compared to 27% in the year ago period and 31% in the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:21:01",
+                                    "text": "Total non-GAAP operating expenses were $131.5 million, up from $109.8 million in the year ago period."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:21:09",
+                                    "text": "Adjusted EBITDA was $19.7 million, ahead of our guidance of $10 million to $13 million and compared to adjusted EBITDA of $21.2 million in the year ago period."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:21:19",
+                                    "text": "This outperformance relative to our guide was largely driven by greater-than-expected revenue."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:21:24",
+                                    "text": "Non-GAAP net income was $11.1 million or $0.15 per diluted share compared to a non-GAAP net income of $13.2 million or $0.18 per diluted share for the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:21:36",
+                                    "text": "This is based on 74.9 million diluted shares outstanding for the fourth quarter of 2025 and 74.6 million diluted shares outstanding for the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:21:47",
+                                    "text": "Turning to our balance sheet."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:21:48",
+                                    "text": "As of December 31, 2025, cash and cash equivalents and investments were $187.2 million compared to $159.9 million at the end of last year."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:22:00",
+                                    "text": "For the fourth quarter, cash provided by operations was $1.1 million compared to $13.9 million for the same period last year."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:22:07",
+                                    "text": "For the full year 2025, cash provided by operations was $62.9 million compared to $6.9 million in 2024."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:22:16",
+                                    "text": "Turning to guidance."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:22:17",
+                                    "text": "We are expecting to deliver another year of solid cloud subscription revenue growth and our third consecutive year of adjusted EBITDA margin expansion."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:22:25",
+                                    "text": "Our focus is on consistent execution and capitalizing on the opportunity in front of us."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:22:31",
+                                    "text": "Starting with the first quarter of 2026."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:22:33",
+                                    "text": "Cloud subscription revenue is expected to be between $119 million and $121 million, representing year-over-year growth of 20% at the midpoint of the range."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:22:43",
+                                    "text": "Total revenue is expected to be between $189 million and $193 million, representing year-over-year growth of 15% at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:22:52",
+                                    "text": "Adjusted EBITDA for the first quarter of 2026 is expected to be between $19 million and $22 million."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:22:58",
+                                    "text": "Non-GAAP earnings per share is expected to be between $0.16 and $0.20. This assumes 75.1 million fully diluted weighted average shares outstanding."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:23:07",
+                                    "text": "For the full year 2026, our cloud subscription revenue is expected to be between $502 million and $510 million, representing year-over-year growth of 16% at the midpoint of the range."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:23:18",
+                                    "text": "Total revenue is expected to be between $801 million and $817 million, representing year-over-year growth of 11% at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:23:27",
+                                    "text": "Adjusted EBITDA is expected to range between $89 million and $99 million for an approximately 12% margin at the midpoint of the range."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:23:34",
+                                    "text": "Non-GAAP earnings per share is expected to be between $0.82 and $0.96 or approximately 46% growth at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:23:43",
+                                    "text": "This assumes 74.8 million fully diluted weighted average shares outstanding."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:23:49",
+                                    "text": "Our guidance assumes the following."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:23:51",
+                                    "text": "First, we anticipate our noncloud subscription revenue to be roughly flat on a year-over-year basis in Q1 and in 2026 as our customers are increasingly opting for the cloud."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:24:02",
+                                    "text": "Second, we expect professional services to grow in the teens in Q1 and high single digits for the full year."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:24:08",
+                                    "text": "Third, total other income and interest expense will be approximately $3 million in Q1 and $12 million for the full year 2026."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:24:16",
+                                    "text": "Fourth, our guidance assumes FX rates as of mid-February."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:24:19",
+                                    "text": "Please note that we expect FX benefit to our reported revenue growth rates in Q1, but we expect FX to be roughly neutral to year-over-year growth for the rest of the year as we annualize the US dollar depreciation from April of last year."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:24:34",
+                                    "text": "Finally, as discussed previously, after two years of relatively flat OpEx, we are returning to a moderate pace of investment in 2026."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:24:42",
+                                    "text": "We are investing in the growth of our sales org as well as the expansion of our engineering capacity in India."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:24:48",
+                                    "text": "Despite these investments, we are forecasting 1 percentage point of adjusted EBITDA margin expansion in 2026."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:24:55",
+                                    "text": "Before wrapping, let me also touch on our share repurchase announcement."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:24:59",
+                                    "text": "As most of you know, we are very careful about dilution as evidenced by our stock-based compensation expense as a percent of revenue, which is less than half that of other software companies our size."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:25:09",
+                                    "text": "As Matt mentioned, thanks to significant improvement in profitability over the last two years and becoming a meaningful cash flow generator, we are in a position to announce a $50 million share buyback."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:25:20",
+                                    "text": "We expect this program will essentially offset the dilution from stock grants issued this year."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:25:25",
+                                    "text": "We see this buyback authorization at the beginning of a consistent capital return policy for our shareholders."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:25:31",
+                                    "text": "Our intention is to scale the size of our share repurchase program in line with the growth in our cash flow in the coming years."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:25:37",
+                                    "text": "We will look to execute on this buyback during 2026."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:25:40",
+                                    "text": "In closing, we are pleased with our Q4 results. in particular, our traction with AI and believe we are well positioned to deliver a successful 2026."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:25:50",
+                                    "text": "We are excited about the opportunity ahead, and we'll continue to invest responsibly to maximize our long-term value."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:25:56",
+                                    "text": "Before we move to Q&A, I'd like to invite you to our Investor Day in New York on May 14."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:26:02",
+                                    "text": "We'll be sharing updates on our product and strategy, and you'll have the opportunity to hear directly from our customers."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:26:07",
+                                    "text": "If you'd like to attend, please reach out to investors@appian.com."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:26:11",
+                                    "text": "Now, I will turn the call over for questions."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:26:13",
+                                    "text": "Operator?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:26:16",
+                                    "text": "(Operator Instructions) Sanjit Singh, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "oscarsaavedra",
+                            "segments": [
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:26:20",
+                                    "text": "This is Oscar Saavedra on for Sanjit."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:26:23",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:26:23",
+                                    "text": "Congrats on the great quarter, guys."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:26:49",
+                                    "text": "Nice to see the cloud net expansion uptick quarter-over-quarter."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:26:55",
+                                    "text": "I was thinking maybe on the guide, it looks like Q1 guide is a bit of an acceleration from Q4."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:27:03",
+                                    "text": "I imagine part of that is that expansion ticking up."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:27:07",
+                                    "text": "But maybe can you help us understand a bit more the visibility and the confidence that you have given that acceleration?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sergetanjga",
+                            "segments": [
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:27:18",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:27:18",
+                                    "text": "So we're happy with how we wrapped up 2025, and we'll set up well for 2026 as evidenced by the full year growth rate of 16% for the year."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:27:30",
+                                    "text": "Q1, I guess, two things I would say about it."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:27:32",
+                                    "text": "Number one, it will benefit from strong new business that we had in Q4, which is why on a sequential basis is a robust guide."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:27:41",
+                                    "text": "And then the other thing that I would call out is just that it is a quarter in which we'll still benefit from a meaningful FX tailwind."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:27:48",
+                                    "text": "And that's clearly the primary difference between the full year guide and the Q1 guide."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:28:06",
+                                    "text": "Raimo Lenschow, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raimolenschow",
+                            "segments": [
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:28:11",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:28:12",
+                                    "text": "Congrats that was a great, quick Q4."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:28:15",
+                                    "text": "Two questions, one for Matt, one for Serge."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:28:17",
+                                    "text": "Matt, if you think about -- I'm totally aligned with you with your vision around AI and agentic [needing] like control layer."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:28:27",
+                                    "text": "Like how do you think what gives you the right to be that?"
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:28:31",
+                                    "text": "Because like, obviously, a lot of other people are kind of trying to eye for that because that kind of position will be very strategic as well."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:28:39",
+                                    "text": "So talk a little bit about what Appian brings to the table that you can go to customers and say, like, I should be that layer."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:28:47",
+                                    "text": "And then I have one follow-up for Serge."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewcalkins",
+                            "segments": [
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:28:50",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:28:50",
+                                    "text": "Well, I want to say that we've been that layer for a long time."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:28:53",
+                                    "text": "We've been that layer before a large language models exploded onto the scene."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:28:56",
+                                    "text": "We've been embedding AI actors, you call them agents, in our software, in our processes for about a decade doing jobs as digital workers because we've been a platform that enables and governs digital workers."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:29:09",
+                                    "text": "So we're not a Johnny-come-lately to the idea of governing a digital worker or an AI agent."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:29:16",
+                                    "text": "In fact, it's been our business, and we've been leading for a decade."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:29:19",
+                                    "text": "So I think it's a natural for us to inherit this position as well."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:29:24",
+                                    "text": "But I also want to say that because we have because we have such a strong governance layer such a unique ability to detect and remediate errors such a monitoring layer and a self-improvement and an optimization layer, I think we're really uniquely equipped for this moment."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:29:47",
+                                    "text": "I think there's some other vendors that went all in on agents and then realized they needed a governing layer, whereas we come into this market with a governing layer and are, therefore, really well equipped to give agents the structure they need in order to succeed."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raimolenschow",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:30:04",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:30:04",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:30:05",
+                                    "text": "And then, Serge, if you think about the slight increase in OpEx, you talked about on the sales org, et cetera, how do you think about the evolution of sales capacity from here onwards?"
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:30:19",
+                                    "text": "And I'm asking because it does feel like a whole new world is opening and there's quite a few players in the software space that are now thinking about like we probably should think about sales capacity increases."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:30:31",
+                                    "text": "Is this just one-off things?"
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:30:32",
+                                    "text": "Or how do you think about that evolution here?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sergetanjga",
+                            "segments": [
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:30:36",
+                                    "text": "Thanks, Raimo."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:30:36",
+                                    "text": "So I guess I'll start with a little bit of history."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:30:39",
+                                    "text": "We've done a great job significantly improving our sales productivity and paybacks on our sales and marketing investment, really particularly last year."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:30:50",
+                                    "text": "And that, frankly, gives us the right to grow our sales org because we want to do it in a financially responsible way."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:30:56",
+                                    "text": "So that's point number one."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:30:56",
+                                    "text": "Point number two is kind of like your point, which is the market is large and growing, and we are very underpenetrated versus the opportunity."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:31:05",
+                                    "text": "So to us, this return to growth of the sales org is the beginning of a long-term trend."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:31:11",
+                                    "text": "But it's important to do it consistently over time."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:31:14",
+                                    "text": "What you don't want to do is overextend because it's a difficult operational task."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:31:19",
+                                    "text": "What you want to do is bring in people, make sure they're successful make sure that they reach their productivity and then do it again year after year."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:31:29",
+                                    "text": "And that's fundamentally how you kind of put yourself in a position for multiyear growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:31:44",
+                                    "text": "Steve Enders, Citi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenenders",
+                            "segments": [
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:31:46",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:31:49",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:31:50",
+                                    "text": "I guess I just want to start on maybe the opportunity around AI."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:31:58",
+                                    "text": "And I guess, given the purview that you have in some of these larger customers, just what have you seen so far from how their budgets or their purchase decisions are changing as they're looking to incorporate AI and I guess maybe what does that mean?"
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:32:14",
+                                    "text": "Or I guess, how do you kind of view the opportunity pipeline and given what that means for '26?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewcalkins",
+                            "segments": [
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:32:22",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:32:22",
+                                    "text": "AI has been an unalloyed positive for us in our relations with our customers, maybe causing some consternation in the investing market."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:32:31",
+                                    "text": "But for -- in our sales situation, it's an entire positive."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:32:35",
+                                    "text": "It gets us into higher-level conversations."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:32:37",
+                                    "text": "It allows us to speak strategically to the top topic that's on executives' minds."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:32:42",
+                                    "text": "We are more likely to win according to internal analyses when AI is a factor in the decision."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:32:48",
+                                    "text": "So it's helped our TAM."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:32:50",
+                                    "text": "It's helped our access."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:32:51",
+                                    "text": "It's helped our win rate."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:32:53",
+                                    "text": "We're benefiting in all dimensions from AI."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sergetanjga",
+                            "segments": [
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:32:56",
+                                    "text": "And Steve, if I can just add, just to give you a sense of how that's sort of playing out over time."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:33:01",
+                                    "text": "Customers begin with proof of concepts."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:33:05",
+                                    "text": "Then when they are ready for production use case, they need to upgrade to our advanced tier to have access to AI and production."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:33:12",
+                                    "text": "And we talked about in the past about how the percentage of our customers that is on that tier is growing."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:33:18",
+                                    "text": "And -- but plenty more that we can upgrade to advanced tier."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:33:22",
+                                    "text": "Then what we're starting to see is some of those customers have already upgraded coming for the second or the third workload because they're happy with the performance of the first one."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:33:30",
+                                    "text": "And that gives us incremental opportunities to grow revenue there."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:33:34",
+                                    "text": "And then over time, we will have incremental tiers as more functionality comes online."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:33:38",
+                                    "text": "So that's kind of the process of upselling AI and how it fits into a company's budget."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewcalkins",
+                            "segments": [
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:33:44",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:33:44",
+                                    "text": "Let me follow on that."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:33:45",
+                                    "text": "We've got this thesis, and you've heard it because I just talked about it, that AI belongs in a process and that within the deterministic framework of process orchestration, AI can really attach itself to valuable work and create new value."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:33:59",
+                                    "text": "So we've detected that some of our solutions are ideal vehicles for demonstrating that thesis."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:34:08",
+                                    "text": "And I mentioned in my prepared remarks, this solution called Doc Center, which is a pretty straightforward usage of our technology."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:34:15",
+                                    "text": "Just ingest documents, launches workflows, uploads data, rapid turnaround, high accuracy, but it's just such a good demonstration that we are focused on driving this into dozens or scores of accounts as quickly as possible this year as we can because everybody who sees this knows our thesis is correct."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:34:34",
+                                    "text": "And this is what I think we need to do in the market."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:34:36",
+                                    "text": "We need to establish that our philosophy of making value out of AI is accurate."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:34:43",
+                                    "text": "Every organization in the world right now is wondering how they can make use of AI."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:34:46",
+                                    "text": "We're wondering whether AI can have a value proportional to its CapEx, and we have on our hands a demonstration of how to make that value."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:34:55",
+                                    "text": "Just embed it within a process and it goes."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:34:58",
+                                    "text": "And the results are tremendous and it's predictable and we can install it quickly."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:35:02",
+                                    "text": "So where we see that we've got some of these winning demonstrations that establish how you could make value with AI, we're going to put the pedal down."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenenders",
+                            "segments": [
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:35:13",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:35:14",
+                                    "text": "That's great to hear and appreciate the context there."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:35:19",
+                                    "text": "Maybe on the Army enterprise agreement."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:35:23",
+                                    "text": "I appreciate the color on the eight-figure customer there."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:35:28",
+                                    "text": "But I guess kind of where do you see that spend potentially going?"
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:35:32",
+                                    "text": "Or how do you kind of view, I guess, what incremental use cases or how you just kind of view that relationship developing moving forward with the enterprise agreement?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewcalkins",
+                            "segments": [
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:35:45",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:35:45",
+                                    "text": "This is a threshold for us."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:35:47",
+                                    "text": "This is an important moment in the growth of this organization."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:35:51",
+                                    "text": "It represents a degree of confidence that an agency has not in the past shown in us."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:35:59",
+                                    "text": "We've done a lot of great work, and we've done some big projects and delivered some wins, but we've never had a $500 million ELA like we do now with the Army."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:36:09",
+                                    "text": "And that speaks volumes inside the Army."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:36:12",
+                                    "text": "It allows us to speak to any part of the organization with great credibility, but it also allows us to go to other departments in the government and say, here's the department that knows us best."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:36:23",
+                                    "text": "There's evidence that -- of what they see in us."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:36:26",
+                                    "text": "It also allows us to approach our partners and say like this is the kind of -- this is what we could succeed on together, and now we want you to help us somewhere else."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:36:35",
+                                    "text": "So this is just a wonderful badge of seriousness and we're going to wear it all around Washington."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:36:41",
+                                    "text": "Really pleased with what that says."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:36:44",
+                                    "text": "As for how we got it, I'd say a lot of the conversation is around modernizing legacy applications."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:36:49",
+                                    "text": "And this is something I've spoken about on previous earnings calls, but I didn't get into it much this time."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:36:55",
+                                    "text": "But I do want to mention that this topic is causing a lot of excitement amongst our customers and prospects."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:37:03",
+                                    "text": "If I mentioned or demonstrate even better the technology that we have today to convert a legacy application into a modern Appian application."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:37:13",
+                                    "text": "It typically stops the conversation cold."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:37:16",
+                                    "text": "No matter what it is we were talking about, if there's a customer or prospect executive in the room, they want to stop everything and talk about legacy modernization."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:37:25",
+                                    "text": "And we had conversations on that at the Army, who obviously has a number of legacy applications of their own, and that provided a lot of the momentum behind this award."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:37:49",
+                                    "text": "Derrick Wood, TD Cowen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "derrickwood",
+                            "segments": [
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:37:56",
+                                    "text": "Matt, I appreciate the thoughts on the landscape of AI versus software, given all the concerns out there."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:38:04",
+                                    "text": "My question is when it comes to building software applications and processes for your customers, how are you guys using AI internally to accelerate that value delivery."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:38:16",
+                                    "text": "And then when it comes to the LLM vendors, like what do you think the challenges they might have in trying to build their own software orchestration and governance layer up the stack?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewcalkins",
+                            "segments": [
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:38:29",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:38:30",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:38:30",
+                                    "text": "So they are going to have some challenges, and it makes a world of sense for them to partner with us in order to complement the power of their model."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:38:42",
+                                    "text": "Look, the whole industry is under pressure right now."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:38:45",
+                                    "text": "In 2026, it's a time of testing, where AI has to demonstrate that it can create commensurate value to justify the CapEx."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:38:54",
+                                    "text": "And I think it's the question on everybody's lips and every organization is wondering about it and the 56% of CEOs who reported no value in the PwC survey last month are wondering about it."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:39:06",
+                                    "text": "Everyone is wondering where we will find the value."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:39:09",
+                                    "text": "And of course, the answer is actually very simple."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:39:12",
+                                    "text": "You just have to connect AI to the processes where the greatest value takes place, and that's a slightly complicated connection in order to pull off because AI needs role and responsibility and a constrained aperture functioning and checkups and revisions and learning and so on."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:39:32",
+                                    "text": "It's just -- it needs what a process layer could have given it."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:39:36",
+                                    "text": "And so I feel like this top question that looms over the economy in 2026 is a question that I won't say we have the answer to it, but I say we have a lot to say."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:39:46",
+                                    "text": "We have a lot to say about this question."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:39:48",
+                                    "text": "I'm excited about the ability to prove that answer in concert with the large language models."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:39:56",
+                                    "text": "Of course, we're agnostic."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:39:57",
+                                    "text": "We work with all and many of them."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:40:00",
+                                    "text": "And for that matter, with the clients who are all desperate to find an answer to this question, they're all eager for value, but not wanting to take a risk and to move first and to run afoul of the many pitfalls in AI, the unreliability and the dangers that come with that."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:40:22",
+                                    "text": "What was the first part of your question again?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "derrickwood",
+                            "segments": [
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:40:25",
+                                    "text": "Just how you're using AI internally to maybe help accelerate the value you deliver to customers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewcalkins",
+                            "segments": [
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:40:31",
+                                    "text": "Yes, that's right."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:40:32",
+                                    "text": "Well, we're using it thoroughly, right?"
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:40:34",
+                                    "text": "We're expecting major increases in all of our development capabilities this year because we're making a prolific use of AI."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:40:43",
+                                    "text": "So I expect that to be excellent for our productivity and engineering."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:40:48",
+                                    "text": "Also, we're using it in every deployment."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:40:51",
+                                    "text": "So when our services teams are on site, creating new applications for our customers."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:40:58",
+                                    "text": "They are invariably using AI which is terrific for acceleration for optimization, for recommendations on improvements, just a marvelous way to get to the endpoint."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:41:08",
+                                    "text": "And I want to clarify here that the endpoint is not a stack of AI written code."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:41:13",
+                                    "text": "The endpoint is an Appian application, which provides the structure, the guardrails, the safety, the monitoring that AI alone wouldn't have provided."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:41:21",
+                                    "text": "And also, that Appian application, once you've used AI as the bridge to an Appian application, that application now has the flexibility, ability to evolve over time to match new strategic needs or to cultivate greater efficiency or to leverage new technologies."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:41:40",
+                                    "text": "It is a living vehicle instead of what you could call new legacy, right?"
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:41:47",
+                                    "text": "You don't want to go from old legacy to new legacy."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:41:49",
+                                    "text": "You want to move to a living vehicle that can adapt as your business evolves."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "derrickwood",
+                            "segments": [
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:41:55",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:41:56",
+                                    "text": "And then for Serge, I mean, you guys had 36% growth in professional services, I think that was the highest in eight years."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:42:03",
+                                    "text": "Your on-prem business was quite strong as well."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:42:07",
+                                    "text": "It doesn't sound like you expect that to continue in the upcoming year."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:42:12",
+                                    "text": "Could you just give a little more color on what drove that outsized strength that seems to be a little more onetime?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sergetanjga",
+                            "segments": [
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:42:19",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:42:20",
+                                    "text": "Let me take them in order because they're a different answer."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:42:23",
+                                    "text": "So we've been very pleased with the demand we're seeing in our professional services business for -- especially in the back half of 2025."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:42:32",
+                                    "text": "And it comes down to a couple of things."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:42:33",
+                                    "text": "One is the world of AI because as Matt was just talking about, customers want to get the value but they're sensitive to get it at the levels of accuracy and performance that they are accustomed to."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:42:45",
+                                    "text": "So when they choose our software, they usually also partner with us on implementation."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:42:51",
+                                    "text": "Because we've done it before, we bring that implementation know-how, which is scarce in the market right now."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:42:56",
+                                    "text": "And that helps us kind of sell both software and services when it comes to AI."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:43:00",
+                                    "text": "And then the second piece is federal."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:43:03",
+                                    "text": "Our success there and the change in how the government likes to deal with vendors has helped our professional services business on the federal side as well."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:43:12",
+                                    "text": "And that really drove our business next year."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:43:14",
+                                    "text": "And frankly, we're expecting it to continue driving that business next year with 9% growth rate."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:43:19",
+                                    "text": "We did see an uplift in demand, and we're going to continue seeing growth there, but it's not going to be a step function as we have experienced here in the back half."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:43:30",
+                                    "text": "And then on the on-prem side, we had a very strong Q4."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:43:35",
+                                    "text": "Frankly, that was all federal."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:43:36",
+                                    "text": "We credit to our teams when the shutdown ended, we were ready to go and we got the deals that we were going to get, frankly, even better than we would have expected had the shutdown not been there."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:43:48",
+                                    "text": "So that's the story of the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:43:51",
+                                    "text": "But then as you look forward, I can tell you what we see quantitatively and qualitatively."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:43:56",
+                                    "text": "On the quantitative side, we just see a bigger mix of cloud in the pipeline than has been the case historically."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:44:03",
+                                    "text": "And then secondly, when we talk to our customers, even our on-prem customers, they are looking for incremental deployments in the cloud."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:44:11",
+                                    "text": "So for example, one of the largest deals that we have in the pipeline in Q1, we'll see if we get it or not, is for a customer who did one of our largest on-prem deals last year."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:44:22",
+                                    "text": "And that's not them moving their Appian workloads from on-prem to the cloud."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:44:27",
+                                    "text": "That's incremental deployment in line with their own IT strategy and moving to the cloud, which is why the description or the forecast for the on-prem business is what it is."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "derrickwood",
+                            "segments": [
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:44:38",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:44:39",
+                                    "text": "Congrats."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:44:40",
+                                    "text": "Devin Au, KeyBanc Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "devinau",
+                            "segments": [
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:44:57",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:44:57",
+                                    "text": "First one I have, maybe for Serge."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:45:00",
+                                    "text": "Could you maybe speak to the framework of kind of the '26 revenue guidance, I believe last year, given some leaders of transition, some of the certainty around [pub stack] and changes around go-to-market."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:45:13",
+                                    "text": "There could be some more conservatism being embedded in the initial guidance '25."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:45:19",
+                                    "text": "Are you applying kind of similar framework here in '26?"
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:45:22",
+                                    "text": "Or can you just speak to that a little bit more?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sergetanjga",
+                            "segments": [
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:45:25",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:45:25",
+                                    "text": "So how we forecast the business hasn't really changed internally, and there's no incremental conservatism or caution."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:45:35",
+                                    "text": "From a macro environment, I think I can speak for the company even though I wasn't here a year ago."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:45:42",
+                                    "text": "It feels a lot less uncertain than it did a year ago back when [those] were starting, and there was a lot of macro sort of headwinds or potential headwinds related to the international relations."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:45:56",
+                                    "text": "So from that perspective, we feel like we have perhaps a better handle on the world out there than we did a year ago."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:46:02",
+                                    "text": "The thing that I would say specifically, though, is I divide the guide into cloud and the rest of the business."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:46:10",
+                                    "text": "As you can see, the cloud, it's just ratable, it's frankly a little bit easier to forecast, which is why the range there is narrower for the full year as a percent of total business. whereas then we have a broader range as a percent of the business for the rest of it just because as you've even seen last year, both for different reasons, both on-prem and professional services can be lumpier."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:46:35",
+                                    "text": "And that's why the range on the full year guidance as wide as it is."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "devinau",
+                            "segments": [
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:46:41",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:46:41",
+                                    "text": "I appreciate the context there."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:46:43",
+                                    "text": "And then just a quick follow-up on the strength that we're seeing from pub stack."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:46:48",
+                                    "text": "You continue to see momentum there, which is encouraging and it seems like Appian is really well positioned there."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:46:54",
+                                    "text": "As you guys kind of return to sales capacity growth, could you just speak to like how are you thinking about the deployment of resources towards that vertical specifically and kind of how you guys are going to sustain and amplify the success there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sergetanjga",
+                            "segments": [
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:47:10",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:47:11",
+                                    "text": "We are growing our capacity in the federal vertical, but we're growing it in other verticals as well."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:47:17",
+                                    "text": "At the end of the day, I will just reiterate what I said the size of our distribution is a limiting factor versus the size of the opportunity."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:47:25",
+                                    "text": "And we don't want to try to address that in a big bang because then you run the risk of deteriorating execution."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:47:34",
+                                    "text": "So we're going to hurry up slowly, and we're going to build sales capacity year in and year out."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:47:39",
+                                    "text": "But certainly, that's the case in the federal space as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "devinau",
+                            "segments": [
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:47:48",
+                                    "text": "Congrats on the strong results."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:47:55",
+                                    "text": "Lucky Schreiner, D.A. Davidson."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "luckyschreiner",
+                            "segments": [
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:47:59",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:48:00",
+                                    "text": "I'll echo my congrats as well."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:48:03",
+                                    "text": "I have a follow-up question on the guidance."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:48:06",
+                                    "text": "Coming off a strong quarter, the cloud growth guide, there's a lot of deceleration baked into that throughout the year."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:48:12",
+                                    "text": "So just I'm wondering, is that all FX related?"
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:48:15",
+                                    "text": "The pipeline sounds strong."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:48:17",
+                                    "text": "So is there maybe conservatism around deal timing or renting a sales capacity?"
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:48:21",
+                                    "text": "Just curious what's driving your outlook on specifically the cloud growth guide."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sergetanjga",
+                            "segments": [
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:48:26",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:48:26",
+                                    "text": "So cloud growth is 20% at the midpoint for Q1 and 16% for the year."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:48:33",
+                                    "text": "And the majority of that really isn't anything about the underlying constant currency business."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:48:38",
+                                    "text": "It's really about the fact that we still get one more FX bump in Q1 before it normalizes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:48:49",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:48:50",
+                                    "text": "I'm showing no further questions at this time."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:48:52",
+                                    "text": "Thank you for your participation in today's conference."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:48:54",
+                                    "text": "This does conclude the program."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:48:56",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

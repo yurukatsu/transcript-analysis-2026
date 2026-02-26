@@ -1,0 +1,75 @@
+{
+    "EventId": 16643947,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Madison Square Garden Sports Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T17:05:44.060000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "D898FD5A-1912-421F-93BD-A2C381B31E1B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Madison Square Garden Sports Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MSGS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8886606386",
+        "Password": "6996895",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C135236B-F5B2-46C7-82A0-53A773DE15A0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-13T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C6980062-4E00-45DC-BEB9-15A9225852F9"
+    },
+    "Transcript": {
+        "TranscriptId": "634E7D01-C806-446A-9E63-3EDC340E2999",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

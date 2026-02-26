@@ -1,0 +1,60 @@
+{
+    "EventId": 16640728,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Q2 Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T03:47:42.390000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Q2 Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "QTWO.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E440A78A-9E65-4F6C-A29D-26AA3595696C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "05E8FFFC-D339-4CD2-AA47-C85693FECF3F"
+    },
+    "Transcript": {
+        "TranscriptId": "08E26AB2-2F0F-42E9-8259-5D8FED33564C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

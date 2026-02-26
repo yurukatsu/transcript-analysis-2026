@@ -1,0 +1,44 @@
+{
+    "company": "TransUnion",
+    "date": "2026-02-12 14:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Christopher Cartwright",
+            "quote": "So to summarize, I think AI is going to be a revenue and profit growth enabler for TransUnion.",
+            "interpretation": "Management frames AI primarily as a positive driver of growth/profit, not a disruptive threat."
+        },
+        {
+            "speaker": "Christopher Cartwright",
+            "quote": "AI raises concerns about commoditization... However, I believe that TransUnion's data assets are protected from this risk... proprietary, they're highly regulated... And this creates a significant entry barrier.",
+            "interpretation": "Acknowledges an AI-driven industry risk (commoditization) but argues TransUnion is insulated\u2014suggesting only mild threat perception for the company."
+        },
+        {
+            "speaker": "Christopher Cartwright",
+            "quote": "we're also actively leveraging AI internally... allowing us to do a lot more with less.",
+            "interpretation": "Signals internal productivity gains; implies efficiency improvements but does not explicitly tie AI to headcount reductions or layoffs."
+        },
+        {
+            "speaker": "Christopher Cartwright",
+            "quote": "You're going to see a dramatic productivity increase in our software developers. That's not really going to translate into fewer developers because we have so many innovation opportunities",
+            "interpretation": "Explicitly downplays AI-driven job loss in at least one function, suggesting limited workforce-threat framing."
+        },
+        {
+            "speaker": "Christopher Cartwright",
+            "quote": "But in our analytics organization, there's going to be a massive productivity improvement.",
+            "interpretation": "Reinforces productivity impact; still not linked to workforce reductions\u2014more to redeployment and speed/capability improvements."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16634200,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Evercore Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T20:40:21.973000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "28677A3B-3838-4816-978F-02E8E1A528BF",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Evercore Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EVR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002453047 ",
+        "Password": "EVRQ425",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "47646C69-3D25-469F-B74D-9950F58FE3C4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5D1A4A65-1691-4C52-B25F-4186ED086764"
+    },
+    "Transcript": {
+        "TranscriptId": "9CE7861D-552B-40AC-9484-33B398D06B3A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,2438 @@
+{
+    "event_id": "16626708",
+    "last_edited": "2026-02-11T17:40:21",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140890210919\nEvent Name: Q4 2025 Unity Software Inc Earnings Call\nEvent Date: 2026-02-11T13:30:00 UTC\n\nP: Operator;;\nC: Alex Giaimo;Unity Software Inc;Head of Investor Relations\nC: Matthew Bromberg;Unity Software Inc;President, Chief Executive Officer, Director\nC: Jarrod Yahes;Unity Software Inc;Chief Financial Officer, Senior Vice President\nP: Matthew Cost;Morgan Stanley;Analyst\nP: Alec Brondolo;Wells Fargo Securities LLC;Analyst\nP: Brent Thill;Jefferies LLC;Analyst\nP: Vasily Karasyov;Cannonball Research LLC;Analyst\nP: Eric Sheridan;Goldman Sachs Group Inc;Analyst\nP: Clark Lampen;BTIG LLC;Analyst\nP: Andrew Boone;Citizens JMP Securities LLC;Analyst\nP: Dylan Becker;William Blair Capital Partners;Analyst\nP: Martin Yang;Oppenheimer & Co Inc;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "alexgiaimo": {
+                "id": "alexgiaimo",
+                "first_name": "Alex",
+                "last_name": "Giaimo",
+                "company_name": "Unity Software Inc",
+                "position": "Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "matthewbromberg": {
+                "id": "matthewbromberg",
+                "first_name": "Matthew",
+                "last_name": "Bromberg",
+                "company_name": "Unity Software Inc",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "jarrodyahes": {
+                "id": "jarrodyahes",
+                "first_name": "Jarrod",
+                "last_name": "Yahes",
+                "company_name": "Unity Software Inc",
+                "position": "Chief Financial Officer, Senior Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "matthewcost": {
+                "id": "matthewcost",
+                "first_name": "Matthew",
+                "last_name": "Cost",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "alecbrondolo": {
+                "id": "alecbrondolo",
+                "first_name": "Alec",
+                "last_name": "Brondolo",
+                "company_name": "Wells Fargo Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brentthill": {
+                "id": "brentthill",
+                "first_name": "Brent",
+                "last_name": "Thill",
+                "company_name": "Jefferies LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "vasilykarasyov": {
+                "id": "vasilykarasyov",
+                "first_name": "Vasily",
+                "last_name": "Karasyov",
+                "company_name": "Cannonball Research LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "ericsheridan": {
+                "id": "ericsheridan",
+                "first_name": "Eric",
+                "last_name": "Sheridan",
+                "company_name": "Goldman Sachs Group Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "clarklampen": {
+                "id": "clarklampen",
+                "first_name": "Clark",
+                "last_name": "Lampen",
+                "company_name": "BTIG LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "andrewboone": {
+                "id": "andrewboone",
+                "first_name": "Andrew",
+                "last_name": "Boone",
+                "company_name": "Citizens JMP Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "dylanbecker": {
+                "id": "dylanbecker",
+                "first_name": "Dylan",
+                "last_name": "Becker",
+                "company_name": "William Blair Capital Partners",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "martinyang": {
+                "id": "martinyang",
+                "first_name": "Martin",
+                "last_name": "Yang",
+                "company_name": "Oppenheimer & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:07:11",
+                                    "text": "Ladies and gentlemen, thank you for joining us, and welcome to the Unity Technologies Q4 earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:07:32",
+                                    "text": "(Operator Instructions) I will now hand the conference over to Alex Giamo, Head of Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:07:36",
+                                    "text": "Alex, please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexgiaimo",
+                            "segments": [
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:07:39",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:07:39",
+                                    "text": "Good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:07:40",
+                                    "text": "Welcome to Unity's fourth quarter 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:07:44",
+                                    "text": "Today, I'm joined by our CEO, Matt Bromberg; and our CFO, Jarrod Yahes."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:07:48",
+                                    "text": "Before we begin, I want to note that today's discussion contains forward-looking statements, including statements about goals, business outlook, industry trends and expectations for future financial performance."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:07:59",
+                                    "text": "all of which are subject to risks, uncertainties and assumptions."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:08:03",
+                                    "text": "You can find more information about these risks and uncertainties in the Risk Factors section of our filings at sec.gov. Actual results may differ, and we take no obligation to revise or update any forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:08:16",
+                                    "text": "Finally, during today's meeting, we will discuss non-GAAP financial measures."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:08:21",
+                                    "text": "These non-GAAP financial measures are in addition to and not a substitute for or superior to measures of financial performance prepared in accordance with GAAP."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:08:31",
+                                    "text": "A full reconciliation of GAAP to non-GAAP is available in our press release and on the sec.gov website."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:08:38",
+                                    "text": "And with that, I'll turn it over to Matt."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewbromberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:08:41",
+                                    "text": "Thank you, Alex."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:08:41",
+                                    "text": "Good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:08:43",
+                                    "text": "On behalf of all of us at Unity from across the globe, I'd like to thank each of you for joining us today."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:08:50",
+                                    "text": "When the environment gets noisy, it's always clarifying to tune back into performance. and the underlying product and market dynamics that produce it."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:09:01",
+                                    "text": "It's in that spirit that I'll begin this morning by offering some broader context for why we've never been more excited about Unity's future."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:09:11",
+                                    "text": "Our fourth quarter results once again comfortably exceeded the high end of our guidance, led by exceptional performance from Vector, which experienced its third consecutive quarter of mid-teens sequential revenue growth."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:09:25",
+                                    "text": "Vector revenue has grown 53% in the first three quarters since its launch, and we believe we are still very much at the beginning of its trajectory."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:09:35",
+                                    "text": "This January was Vector's best revenue month ever, larger even than the holiday record set in December and 72% larger than January of last year."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:09:49",
+                                    "text": "By the end of 2026, we expect the quarterly revenue run rate for Vector to be comfortably more than $1 billion a year."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:09:56",
+                                    "text": "We could not be more optimistic about how this business is scaling and the value it is delivering to our customers."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:10:04",
+                                    "text": "Throughout 2025 and into the first quarter of '26, the sharp decline in the ironSource ad network has at times masked this incredible growth in Vector."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:10:15",
+                                    "text": "That dynamic, however, is swiftly drawing to a close, which will materially enhance growth rates and profitability in our advertising business as a whole in the years ahead."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:10:26",
+                                    "text": "The ironSource ad network will represent less than 6% of total Unity revenue in the first quarter and will become an even smaller component of our financial profile over time."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:10:36",
+                                    "text": "And this isn't just a shift in revenue."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:10:38",
+                                    "text": "It's a shift in quality."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:10:40",
+                                    "text": "We are displacing commoditized lower-margin ad network revenue for deeply differentiated AI platform revenue."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:10:49",
+                                    "text": "The success we're seeing in our advertising business has been mirrored by the return to growth of our software business, where the fourth quarter of 2025 showcased the fastest year-over-year growth in Create in more than two years."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:11:04",
+                                    "text": "And this growth is truly global in nature."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:11:07",
+                                    "text": "Over the course of the year, our Create business is up nearly 50% in China, the world's largest video game market, driven by our unique interoperability with local operating platforms like Open Harmony and compatibility with popular consumer channels like WeChat."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:11:24",
+                                    "text": "Unity is the global abstraction layer that allows a developer to write once and deploy everywhere so that no one has to choose, for example, between building a WeChat mini game and a high-end iPhone release, they can have both at the push of a button."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:11:41",
+                                    "text": "Unity 6 is being adopted more quickly than any version in our history."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:11:45",
+                                    "text": "And as a reminder, it's for around 90% of our active creators completely free to use."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:11:52",
+                                    "text": "Our customers typically only pay us once they build successful games, which, by definition, includes wiring a full suite of infrastructure, monetization and content optimization tools to the Unity platform, tools which might be developed by us, but because we are an open and extensible platform might just as likely be offered by third parties or even self-built."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:12:14",
+                                    "text": "This is what we mean when we say we're the assembly point for interactive content creation."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:12:20",
+                                    "text": "And when that creation is ready to meet its audience, the Unity runtime is the universal bridge that connects imagination to execution, ensuring that regardless of the hardware platform, the experience remains seamless and performing."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:12:34",
+                                    "text": "Our runtime doesn't just display pixels."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:12:37",
+                                    "text": "It serves as the persistent foundation that manages the complex interplay of physics, input and networking across devices, making U not just a tool for building, but the standard for deploying interactive content globally."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:12:54",
+                                    "text": "New creative tools like emerging world models that make it possible to generate high-quality interactive assets from simple no-code prompts are a massive opportunity for Unity and should greatly increase the market for interactive creation."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:13:08",
+                                    "text": "The Unity engine is not an asset generator, and it never has been."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:13:13",
+                                    "text": "Assets have always been created largely outside of our software."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:13:17",
+                                    "text": "We'll transform these new assets, enabling them to be brought directly into Unity's platform and adding the physics, game logic, infrastructure and distribution systems to turn them into full-fledged games, making it possible for our customers to run multibillion-dollar live service businesses."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:13:35",
+                                    "text": "As we increasingly integrate native AI into the creation process, Unity will become easier to use, which will draw more customers into the world of interactive content creation than ever before."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:13:48",
+                                    "text": "This explosion of new asset types, new creators and new games will also drive our advertising business."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:13:55",
+                                    "text": "As the amount of content multiplies, the primary challenge then becomes discovery."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:14:01",
+                                    "text": "How will consumers find the next thing they really want to play."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:14:04",
+                                    "text": "And that's where Vector comes in."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:14:06",
+                                    "text": "As it grows and becomes ever more efficient at understanding consumer preferences, it will become more effective at making high-quality recommendations."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:14:15",
+                                    "text": "We expect this dynamic will be a tailwind for Unity for many years to come."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:14:20",
+                                    "text": "With all that as context, now let's look ahead to what we're building and delivering to the market in 2026."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:14:28",
+                                    "text": "We'll begin our advertising business with Vector."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:14:31",
+                                    "text": "Last year was about laying the foundation, modernizing our tech stack, improving our capabilities to customers by delivering both improved install volumes and ROAS across geos, genres and platforms. 2026, however, will be about taking the next leap forward."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:14:52",
+                                    "text": "Over the course of Q1, we'll scale our testing of runtime engine data with the expectation that it will be live in Vector during Q2."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:15:02",
+                                    "text": "This milestone has been made possible through a great deal of hard work over the last two years, and we're really proud of the team for getting us to the launch threshold."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:15:11",
+                                    "text": "As we've mentioned previously, we don't anticipate that the inclusion of runtime data will produce a lightning strike moment, but rather, it's our conviction that the addition of highly differentiated behavioral data will result in significant compounding model improvements over time."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:15:29",
+                                    "text": "What makes Vector different isn't just the quality of our AI model."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:15:32",
+                                    "text": "It will also be the quality of the signal."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:15:36",
+                                    "text": "We're moving beyond capturing clicks towards fully understanding how users interact with the game world, what engages them, how they progress and where they find value."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:15:47",
+                                    "text": "Our runtime will enable us to interpret this unique deep behavioral signal and provide more value to our advertising customers for years to come."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:15:56",
+                                    "text": "As a signal improves, modeling becomes even more valuable."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:16:02",
+                                    "text": "So we're optimistic about marrying these runtime data advances with the long list of planned product improvements to be delivered in Vector over the course of 2026."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:16:12",
+                                    "text": "One of those product improvements already in beta and having a positive impact is our day 28 ROAS feature, which enables customers to manage their campaigns based on longer time horizons."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:16:24",
+                                    "text": "There will be many such improvements over the course of the year, and we expect runtime data will boost the impact of everything we do."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:16:32",
+                                    "text": "In our Create business, we expect 2026 will also be a year of fundamental transformation."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:16:39",
+                                    "text": "While continuing to deliver a road map to customer that provides enhancements to the product they depend on every day, we'll make fundamental advances in two areas: collaboration and AI offering, both of which we expect will meaningfully grow our addressable market."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:16:57",
+                                    "text": "Let's take collaboration first."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:17:00",
+                                    "text": "In 2026, Unity authoring workflows will become largely accessible by web browser, no download required with project and gameplay views shareable with a one-click URL."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:17:14",
+                                    "text": "This shift will, for the first time, enable software developers who are currently our only customers to collaborate seamlessly with the artists, designers, product managers, back-end developers and executives that comprise the full creative team, massively expanding Unity's utility and the size of our addressable market."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:17:33",
+                                    "text": "Our first steps in enabling this vision of the future can be glimpsed today in Unity Studio, our recently announced no-code 3D editor that's already in beta for industry customers today."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:17:46",
+                                    "text": "By moving the Unity environment to the browser, we are moving 3D creation out of a siloed local install into a live collaborative workspace, bringing the business and creative stakeholders directly into the heart of the project."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:18:01",
+                                    "text": "For every current Unity developer, there are a multitude of others working collaboratively on each project will benefit from access."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:18:10",
+                                    "text": "We're excited to drive this expansion of the Unity platform in 2026."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:18:16",
+                                    "text": "AI-driven authoring."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:18:18",
+                                    "text": "That's our second major area of focus for 2026."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:18:22",
+                                    "text": "At the Game Developer Conference in March, we'll be unveiling a beta of the new upgraded Unity AI which will enable developers to prompt full casual games into existence with natural language only, native to our platform, so it's simple to move from prototype to finished product."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:18:42",
+                                    "text": "This assistant will be powered by our unique understanding of the project context and our runtime while leveraging the best frontier models that exist."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:18:52",
+                                    "text": "We believe together, this combination will provide more efficient, more effective results to game developers than general purpose models alone."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:19:02",
+                                    "text": "AI inside Unity will lower the barrier to entry, raise productivity for existing users and democratize game development for noncoders."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:19:12",
+                                    "text": "When combined with our new web accessible offering environment, our goal is to remove as much friction from the creative process as possible, becoming the universal bridge between that first spark of creativity and a successful, scalable and enduring digital experience."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:19:29",
+                                    "text": "And to better enable these new creators to build their businesses, Unity's tool set will include our newly enhanced in-app purchase commerce offerings."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:19:38",
+                                    "text": "These also move into early access next week with general availability in Q2."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:19:44",
+                                    "text": "By integrating monetization and commerce directly into the AI offering flow, we won't just make it easier to make games, we'll make it easier to succeed them."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:19:55",
+                                    "text": "When you look at all these pieces together, the compounding intelligence and performance of vector the accessibility of Unity in the browser and the massive potential tailwind presented by AI authoring, the picture becomes clear."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:20:11",
+                                    "text": "We're moving from a world where game development was the province of the few to one where it will be accessible to the many."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:20:18",
+                                    "text": "This is what we've always called the democrization of game development, and it is in our DNA."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:20:24",
+                                    "text": "Unity is the common denominator in this transition."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:20:28",
+                                    "text": "We'll provide the platform to create interactive content, the engine that renders it, the runtime that connects it to players and the advertising stack that helps consumers discover it."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:20:40",
+                                    "text": "With that, I will pass it over to Jared for an overview of our financial performance."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:20:45",
+                                    "text": "Jared?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jarrodyahes",
+                            "segments": [
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:20:47",
+                                    "text": "Thanks, Matt, and good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:20:50",
+                                    "text": "Unity had exceptional momentum in the fourth quarter, which translated into the fastest growth and the highest margin we've experienced in the past two years."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:21:00",
+                                    "text": "Our execution and ability to hit our targets is improving and becoming more consistent."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:21:05",
+                                    "text": "And as expected, that accelerating organic growth, paired with high contribution margins is enabling operating leverage and driving free cash flows."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:21:15",
+                                    "text": "In the fourth quarter, we had strong performance across both Grow and Create."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:21:20",
+                                    "text": "Grow revenue in the fourth quarter was $338 million, up 6% sequentially and up 11% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:21:29",
+                                    "text": "Revenue upside compared to our guidance was driven by the exceptional performance of Vector."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:21:35",
+                                    "text": "Vector experienced yet another quarter of mid-teens sequential growth, its third in a row, driven in part by a robust holiday season."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:21:43",
+                                    "text": "As a point of context, Vector added more incremental dollars in the fourth quarter than in any prior quarter."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:21:52",
+                                    "text": "January was Vector's best month ever, and we remain extremely confident that our ad business remains in the early innings of a multiyear growth story."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:22:02",
+                                    "text": "In the fourth quarter, Vector represented 56% of Grow revenue, up from 49% just two quarters ago."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:22:12",
+                                    "text": "Grow results in the fourth quarter were impacted by a $7 million sequential revenue decline in the ironSource ad network, which represented 11% of Grow revenue for the quarter."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:22:23",
+                                    "text": "Our internal analysis shows that Vector's ongoing strength is almost entirely coming from incremental advertiser demand and improved conversion performance rather than a shift over from customers who have been reducing spend with ironSource."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:22:39",
+                                    "text": "In Create, revenue was $165 million, up 8% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:22:44",
+                                    "text": "As a reminder, we lapped $10 million in nonstrategic Create revenue from the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:22:53",
+                                    "text": "Excluding the impact of nonstrategic revenue, our Create business grew an extremely healthy 16% year-over-year, powered by strength in our subscription business."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:23:04",
+                                    "text": "Revenue growth accelerated during 2025 as customer contract renewals and related price increases took effect."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:23:12",
+                                    "text": "We also exhibited extremely strong growth momentum in our Create business in China this year."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:23:18",
+                                    "text": "Our commitment to product stability and performance, coupled with the successful rollout of annual price increases and an improved go-to-market approach has now translated into consistent, steadier growth for our Create business."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:23:34",
+                                    "text": "Turning from revenue to non-GAAP profitability."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:23:37",
+                                    "text": "Adjusted EBITDA for the quarter was solidly above our expectations at $125 million, representing 25% margins, an improvement of 200 basis points, both year-over-year and sequentially."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:23:52",
+                                    "text": "We were able to achieve this despite significant sales and marketing spend in the quarter for our UNITE conference in Barcelona and additional accruals associated with sales commissions and annual performance bonuses."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:24:06",
+                                    "text": "We also experienced elevated R&D spend due to significant increases in cloud spend and additional AI hiring."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:24:15",
+                                    "text": "I would like to touch on some key financial highlights from 2025 that underscore how our strategy is beginning to result in faster organic revenue growth and improved profitability and cash flow."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:24:28",
+                                    "text": "Firstly, organic year-over-year revenue growth has been accelerating in each of Create and Grow as well as Unity in the aggregate."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:24:36",
+                                    "text": "Year-over-year growth has accelerated every quarter throughout 2025."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:24:42",
+                                    "text": "Secondly, our focus on cost discipline and prudent capital allocation has demonstrably benefited profitability and cash flow."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:24:52",
+                                    "text": "In 2025, we increased adjusted EBITDA margins to 22% while converting an impressive 99% of our adjusted EBITDA to free cash flow."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:25:04",
+                                    "text": "As a result, Unity's free cash flow grew 41% in 2025 to just over $400 million."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:25:13",
+                                    "text": "Free cash flow margins expanded more than adjusted EBITDA margins by 600 basis points, highlighting Unity's ability to meaningfully scale cash flow as revenue grows."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:25:24",
+                                    "text": "Cash flow benefited from positive working capital contributions, combined with a significant reduction in restructuring charges."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:25:32",
+                                    "text": "In 2025, we also made impressive progress in our path towards GAAP profitability, including reducing our stock comp expense by 19%."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:25:41",
+                                    "text": "As a result, stock comp expense as a percentage of revenues declined from 33% in 2024 to 21% in 2025."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:25:53",
+                                    "text": "And lastly, before turning to guidance, we exited the year with a strong balance sheet."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:25:59",
+                                    "text": "We successfully refinanced $690 million of our 2026 convertible notes, extending those maturities into 2030."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:26:07",
+                                    "text": "With over $2 billion in cash on hand and a highly cash flow generative business, we are confident in our ability to pay off future obligations using cash on the balance sheet and cash generated from our business."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:26:21",
+                                    "text": "And with that, I'd now like to turn to guidance for the first quarter."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:26:25",
+                                    "text": "We're expecting total first quarter revenues of $480 million to $490 million and adjusted EBITDA of $105 million to $110 million."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:26:36",
+                                    "text": "In Grow, we are forecasting revenue to be flat on a sequential basis due primarily to seasonality as we come off the holiday-rich fourth quarter and with two fewer calendar days in Q1."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:26:49",
+                                    "text": "Despite these dynamics, we expect Vector to grow 10% sequentially in the first quarter, and we expect Grow to return to sequential growth in the second quarter, powered by continued strength from Vector."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:27:03",
+                                    "text": "In Create, we are forecasting double-digit year-over-year revenue growth in the first quarter, excluding the impact of nonstrategic revenue."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:27:12",
+                                    "text": "This growth is driven by continued strength across our subscription business."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:27:17",
+                                    "text": "We anticipate a similar cadence of growth throughout 2026, excluding roughly $40 million of nonstrategic revenue and onetime items."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:27:28",
+                                    "text": "We expect adjusted EBITDA margins to expand 300 basis points year-over-year in the first quarter."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:27:36",
+                                    "text": "Similar to our 2025 trajectory, adjusted EBITDA margins should improve throughout the year and drive solid overall margin expansion for Unity in 2026."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:27:48",
+                                    "text": "I would note that we expect healthy margin expansion despite a heavy investment in our product road map across Vector and a range of strategic AI initiatives."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:27:59",
+                                    "text": "With that, I'd like to thank you for joining us on Unity's fourth quarter 2025 conference call, and let me turn the call over to Alex so that we can take your questions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexgiaimo",
+                            "segments": [
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:28:09",
+                                    "text": "Thanks, Jarrod."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:28:10",
+                                    "text": "Nicole, we are ready for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:28:13",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:28:13",
+                                    "text": "Matthew Cost, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewcost",
+                            "segments": [
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:28:42",
+                                    "text": "Hi everybody, thanks for taking the questions."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:28:44",
+                                    "text": "So I guess Grow grew double digits organically for the first time in four years."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:28:50",
+                                    "text": "And you mentioned kind of the consistent mid-teens sequential growth in Vector over the course of the past couple of quarters."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:28:56",
+                                    "text": "So a really meaningful improvement in the trajectory of this business."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:29:00",
+                                    "text": "I think what the market is wondering this morning is where are we in the process of kind of harvesting the low-hanging fruit for Vector?"
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:29:08",
+                                    "text": "And how many significant ongoing breakthroughs are there still ahead for Unity ads?"
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:29:13",
+                                    "text": "And then how much of a drag is ironSource going to be as we move through the rest of 2026?"
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:29:18",
+                                    "text": "And then I'll follow up on commerce after we touch on that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewbromberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:29:23",
+                                    "text": "Good morning, Matt, thanks very much for the question."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:29:28",
+                                    "text": "As we laid out during our prepared remarks, we are just thrilled with the continued strong growth of Vector."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:29:38",
+                                    "text": "It continues to meet and exceed our expectations."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:29:42",
+                                    "text": "As I mentioned, January is a business up more than 70%."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:29:48",
+                                    "text": "So it's extraordinarily exciting for us."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:29:51",
+                                    "text": "And as we've indicated before, all of this growth predates any of the impact, which we believe will be substantial over the long term of including our runtime data in our models."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:30:10",
+                                    "text": "I know that there appears to be some consternation in the market about the long-term ability for us to grow this business."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:30:19",
+                                    "text": "I honestly have a difficult time understanding why."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:30:24",
+                                    "text": "As you can see, quarter after quarter, this business is growing and delivering not just in the quality of the model and the quality of the signal, and the amount of return we are offering to customers, both in the volume of new installs, but also on the ROAS of their spend."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:30:47",
+                                    "text": "And we feel like there is no natural ceiling to what this business can do in the future, and we're incredibly excited about it."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:30:59",
+                                    "text": "I called out at the top of my remarks, the trajectory of the ironSource business only because my sense is that investors are overly focused on the performance of that business, which is a legacy business for us."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:31:19",
+                                    "text": "And as I indicated, is that will get smaller and smaller over time and won't be material to our overall picture, which was really the reason why I highlighted it."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:31:29",
+                                    "text": "So I would just say that going forward, it's not going to be an important component of our revenue."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:31:38",
+                                    "text": "And that is really strongly and completely been driven by the growth of vector."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:31:43",
+                                    "text": "And so that's not -- it's just a statement of the obvious."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewcost",
+                            "segments": [
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:31:50",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:31:51",
+                                    "text": "And then just on commerce, as you kind of head towards a GA launch, it sounds like in 2Q."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:31:57",
+                                    "text": "What are you seeing so far in terms of demand and uptake of that business?"
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:32:02",
+                                    "text": "Is it in certain segments of your client base that are interested in potentially testing it?"
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:32:08",
+                                    "text": "And how broadly do you think you might see your commerce tools adopted as you go into GA?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewbromberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:32:14",
+                                    "text": "We've been extremely pleased by customer reaction to our product."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:32:20",
+                                    "text": "As I think I mentioned, we're moving into early access next week, and the product will be generally available by Q2."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:32:28",
+                                    "text": "We've been talking to a very wide range of customers and the interest is extremely strong."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:32:35",
+                                    "text": "And the three primary benefits that we're hearing from customers that they're taking from this product."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:32:40",
+                                    "text": "The first one is it dramatically accelerates the pace in which they are able to take advantage of sort of the changes of the regulatory environment related to storefronts and that enable them to control their own payment layer in their own storefronts."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:32:56",
+                                    "text": "We're also really excited about the potential -- continue to be excited about the potential for the purchase behavior to enhance vector models over time, which is going to be great for customers."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:33:07",
+                                    "text": "And because this product is organically integrated into our platform, it's extremely easy for our current and future customers to use in a way which is really streamlined."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:33:21",
+                                    "text": "So we're super happy by the initial response we're getting, and we're really looking forward to the launch."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewcost",
+                            "segments": [
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:33:30",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:33:30",
+                                    "text": "Thank you so much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:33:34",
+                                    "text": "Alec Brondolo, Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alecbrondolo",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:33:38",
+                                    "text": "Yeah, hey, thanks so much for the question."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:33:42",
+                                    "text": "Maybe two for me."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:33:43",
+                                    "text": "First, could you help us understand what you've seen in the market for Meta so far in the first quarter?"
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:33:48",
+                                    "text": "Has it become meaningfully more competitive on iOS inventory?"
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:33:51",
+                                    "text": "And has that impacted the growth of Vector at all?"
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:33:54",
+                                    "text": "That's the first question."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:33:54",
+                                    "text": "The second question, can you maybe talk about Cloud X's entrance to the mediation market?"
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:33:58",
+                                    "text": "How do you think about the trade-off between Global play potentially losing share relative to the ability to partner with Cloud X and have an independent platform to bid through over time?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewbromberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:34:09",
+                                    "text": "Thanks so much, Alec, for the question."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:34:11",
+                                    "text": "Let me take them in reverse order and start with Cloud X. As I think everyone is aware, we are partnering with that team as one of their demand partners."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:34:21",
+                                    "text": "As I think you also know, the family of that business working with us."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:34:24",
+                                    "text": "So we have a close relationship and are wishing him and his team all the best."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:34:29",
+                                    "text": "As you've heard me say many, many times before in this call, we are supporters of any platform that desires to open up mediation and making it more transparent and effective for customers."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:34:43",
+                                    "text": "We think this is going to be good for the industry and the mobile ecosystem, and that's the direction we want to see this go."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:34:49",
+                                    "text": "You've also heard me say many times on this call that mediation is not a central piece of our strategy going forward because we feel comfortable that the first-party connections we have to our customers through our engine and the runtime is all that we need in that regard."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:35:03",
+                                    "text": "As an ad network bidder, we are completely agnostic in terms of what mediation platforms exist and which ones we're bidding into so long as they're fair and transparent."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:35:13",
+                                    "text": "So that's the short answer there."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:35:16",
+                                    "text": "Our mediation business is not in any way material to the overall results of Unity, not in any way."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:35:27",
+                                    "text": "Second, Meta."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:35:28",
+                                    "text": "I know there was a lot of consternation over the course of the quarter, which as far as I can tell, was kicked off by LinkedIn post."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:35:40",
+                                    "text": "Let me just say this."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:35:42",
+                                    "text": "Unity has and always will compete with some of the largest, most sophisticated companies in the world that's our advertising business."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:35:50",
+                                    "text": "We do that every day."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:35:51",
+                                    "text": "We always have."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:35:52",
+                                    "text": "Meta, Google, AppLovin and many others."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:35:56",
+                                    "text": "We have nothing but respect and admiration for all our competitors."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:36:01",
+                                    "text": "Meta has been competitive on iOS traffic for quite some time."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:36:04",
+                                    "text": "This wasn't a new dynamic."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:36:06",
+                                    "text": "It did not have a meaningful impact on us in any way."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:36:10",
+                                    "text": "We are laser-focused on the games industry in our business, not e-commerce."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:36:18",
+                                    "text": "Given our strength through Vector and the engine, the understanding we have in that segment, we feel very, very good about our ability to compete with anyone."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:36:27",
+                                    "text": "And as I say, we've seen no -- essentially no impact."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:36:31",
+                                    "text": "And I would, in general, caution investors from overreacting to LinkedIn posts."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:36:41",
+                                    "text": "Brent Thill, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brentthill",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:36:47",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:36:48",
+                                    "text": "Matt, I think everyone would love to hear your thoughts on Google Genie and what that means going forward."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:36:55",
+                                    "text": "And that was my question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewbromberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:36:57",
+                                    "text": "Thank you so much for the question."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:37:05",
+                                    "text": "Let me start at a macro level."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:37:07",
+                                    "text": "At a macro level, it's our belief that AI is going to be a massive tailwind for the video game industry."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:37:13",
+                                    "text": "The first reason that's true is that leisure time is going to increase massively over time, and that's going to lead to an explosion of time spent in video games."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:37:23",
+                                    "text": "The second thing is that AI is going to make the creation of video games much more efficient and less expensive."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:37:30",
+                                    "text": "And as you've -- I think you guys have heard me say before, our bet is that the impact is going to be much more about what I would call the time to innovation than the time to market."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:37:42",
+                                    "text": "And what I mean by that is the vast majority of time spent building games is building out the really complicated, sophisticated systems that power these games as live services and as features, but many of which are at the base layer, very common game to game."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:38:02",
+                                    "text": "And so to the extent that AI helps to build those underlying systems more quickly and to kind of remove some of the drudgery from the work, it will allow creators, which we believe will be -- continue to be human in the loop creators, more time to focus on differentiation and innovation and building new things."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:38:24",
+                                    "text": "And we believe that it's going to have an extraordinarily positive impact on our industry over time."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:38:32",
+                                    "text": "As I said about 10 days ago and made a public post about this, I think it's just important for folks to understand what world models are and what they are."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:38:43",
+                                    "text": "We believe world models are going to be a source of inspiration and assets for creators, but they are not in any way going to replace game engines."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:38:51",
+                                    "text": "They are complementary, not duplicative."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:38:55",
+                                    "text": "The kind of video-based generation that world models are good at is exactly the type of input our AI workflows are designed to leverage."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:39:06",
+                                    "text": "We're going to translate some of that rich visual input, which right now is less than a 1-minute video, but will probably improve over time."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:39:17",
+                                    "text": "Those type of 3D assets are going to be integrated into our engine where they can then be refined with the deterministic systems that Unity developers are using today."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:39:29",
+                                    "text": "Interactive paramount controllable video from world models are just going to enhance that pipeline, and we think it's going to be a really meaningful step forward."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:39:37",
+                                    "text": "So basically, we view our role to operationalize these advancements."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:39:42",
+                                    "text": "Outputs are converted into our real-time engine, where they're converted then into structured deterministic, fully controllable simulations, where creators are defining physics, gameplay logic, networking, monetization, live operation systems, all the things that's needed to provide consistent behavior across devices and sessions."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:40:06",
+                                    "text": "In other words, the things that make something a game."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:40:13",
+                                    "text": "So we see these developments as really complementary."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:40:19",
+                                    "text": "We have a relationship, a long-term relationship with Google as well as developing relationships across the space."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:40:25",
+                                    "text": "And I would just again say one thing, I think I said in my prepared remarks, we are completely agnostic as to the nature of how 3D assets get created and where they come from."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:40:37",
+                                    "text": "We're an assembly point for building interactive experiences."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:40:42",
+                                    "text": "We compile the pieces together after those assets are created, and we help creators turn those into real games. where Unity is not an interactive video generator."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:40:54",
+                                    "text": "It's a 3D execution platform designed to build once and then run everywhere efficiently and seamlessly."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:41:05",
+                                    "text": "So that's my feeling about G."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:41:14",
+                                    "text": "Vasily Karasyov, Cannonball."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vasilykarasyov",
+                            "segments": [
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:41:15",
+                                    "text": "Hi, good morning."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:41:18",
+                                    "text": "I wanted to follow up on what you said earlier on cross-platform commerce management solution."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:41:28",
+                                    "text": "Would you mind giving us more details on a couple of points here."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:41:32",
+                                    "text": "Number one, how does the economics in general terms works for you with this solution?"
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:41:39",
+                                    "text": "And for example, your partnership with Stripe."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:41:43",
+                                    "text": "And number two, how should we think about potential tangible and intangible benefits to other business lines within Unity from this solution?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewbromberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:41:55",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:41:57",
+                                    "text": "We participate in the economics of the e-commerce transactions at an extremely high margin, but very modest."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:42:03",
+                                    "text": "And so our goal here is not to make massive dollars on these transactions."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:42:11",
+                                    "text": "It's really to deliver value to customers and to ensure that their commerce experiences can be built natively in a tightly integrated way with all the rest of the systems that they're building on Unity."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:42:22",
+                                    "text": "But to your point, we believe that over time, processing and helping customers, most importantly, optimize and improve their commerce capabilities and optimize and improve the engagement in their games, which leads downstream to more revenue is going to both fundamentally enhance the operation of Unity itself."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:42:48",
+                                    "text": "We make it more valuable for our customers and also fundamentally enhance the value of vector because optimization around engagement and the experiences which lead downstream ultimately to transactions and revenue growth are a really important part of building a game and a really important part of forming a complete picture of the video game consumer."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:43:16",
+                                    "text": "And as you guys know, our primary strategy here is to be -- is to have the deepest and clearest and most accurate sense of every one of the billions of gamers globally that move through our product. last count, more than about 3.5 billion every month are in a made with Unity game."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:43:40",
+                                    "text": "And the clearer we can understand those consumers and their behavior, both with respect to commerce, but also more generally, the more value we're going to be able to deliver to our customers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:43:57",
+                                    "text": "Eric Sheridan, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ericsheridan",
+                            "segments": [
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:44:03",
+                                    "text": "Thanks so much for taking the questions."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:44:06",
+                                    "text": "Maybe one follow-up and then one more bigger picture."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:44:09",
+                                    "text": "But on the follow-up, I think you gave a number for January growth relative to Q4 growth."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:44:15",
+                                    "text": "And then you also talked about the quarterly growth of the Grow business that you would expect."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:44:20",
+                                    "text": "Could you talk a little bit about what you're seeing in January relative to what you saw in Q4 and how it sort of informs your broader view for the Grow business in the whole of Q1 relative to January?"
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:44:31",
+                                    "text": "Just want to make sure we sort of got the right messaging on that."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:44:35",
+                                    "text": "And then I had a quick follow-up, if that's okay."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jarrodyahes",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:44:38",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:44:38",
+                                    "text": "So Eric, at the highest level, Vector as a business grew mid-teens in the fourth quarter, which is the third sequential quarter of that kind of growth."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:44:49",
+                                    "text": "So we're extremely pleased about that."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:44:52",
+                                    "text": "January was a record for Vector."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:44:55",
+                                    "text": "That is to say that our January revenues were higher than December, which was also a record revenues for Vector."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:45:03",
+                                    "text": "And we expect the first quarter of 2026 to be an incremental 10% growth sequentially for Unity Vector on top of the three quarters of mid-teens growth that we've experienced, such that January on a year-over-year basis is growing in excess of 70%."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:45:20",
+                                    "text": "Suffice it to say, we're elated that our largest business is growing at those extraordinarily rapid growth rates."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:45:27",
+                                    "text": "We knew Unity was going to transform."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:45:29",
+                                    "text": "We knew the underlying growth profile of the business was going to accelerate."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:45:34",
+                                    "text": "I think we just are continually impressed by the success that we're seeing in the market, and we're thrilled with the investment that we're making."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ericsheridan",
+                            "segments": [
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:45:41",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:45:42",
+                                    "text": "And then just on the Create business, really building on Brett's question and sort of the way you framed Genie going forward."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:45:50",
+                                    "text": "I think there's a lot of investor concern about the long-term strategic positioning of Create."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:45:55",
+                                    "text": "Maybe you just want to address a little bit what you're seeing across the base of customers in Create today relative to the broader narrative that maybe has sort of made its way into the investor conversations, just to sort of tee up your view broadly over the longer term, maybe not just about Genie, but just about what you're seeing across the customer base."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewbromberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:46:15",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:46:16",
+                                    "text": "Thanks, Eric, for the question."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:46:18",
+                                    "text": "We are seeing incredible strength in our Create business."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:46:22",
+                                    "text": "As Jarrod mentioned, it's really important to remember that just a few quarters ago, both Create and Grow segments were shrinking."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:46:33",
+                                    "text": "And a year down the line, a little bit more a year down the line, our largest ad business is growing 70% and the Crate business is up 16%."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:46:46",
+                                    "text": "So the strength in the business is obvious to us."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:46:51",
+                                    "text": "The quality -- the improvements in quality and stability and the clarification we are making around our investments and our road map for our customers has been extremely well received."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:47:07",
+                                    "text": "We are delivering more value more consistently."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:47:09",
+                                    "text": "We still have work to do, but our interactions with our customers and the time and the time we spend with them is just radically more positive than it was when I arrived."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:47:20",
+                                    "text": "It has really been a pleasure."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:47:24",
+                                    "text": "And we're seeing strength across that business."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:47:28",
+                                    "text": "And as I called out, not just in the West, but also in China."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:47:36",
+                                    "text": "The time we spent -- I spent answering the Genie question, it's really nothing to do with Genie, right?"
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:47:48",
+                                    "text": "The reason I spent the time was to try to explain the depth that -- of value that our software provides to makers of interactive entertainment."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:48:02",
+                                    "text": "These are -- and the distinctions are meaningful and important."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:48:06",
+                                    "text": "So we are -- and I also -- as I called out, Unity 6, which is our most recent release, is being downloaded and adopted faster than any release ever."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:48:21",
+                                    "text": "So it's -- we're seeing -- we're seeing really positive results, and we're getting really positive feedback on that. on that business in general."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:48:32",
+                                    "text": "I also called out in my prepared remarks that we're incredibly excited about the opportunity that our collaboration-centric enhancements to you are going to have."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:48:45",
+                                    "text": "And for those maybe slightly less familiar with how the product works, let me take a minute to explain why we're so excited about it."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:48:52",
+                                    "text": "So if you imagine that at the present time, our only customers are software developers."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:48:59",
+                                    "text": "The rest of the team that makes a game, everybody else generally does not have access to Unity."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:49:11",
+                                    "text": "And making Unity accessible through the browser and moving it away from a kind of closed download-centric environment where everybody can share bills and share progress and work on projects together is going to be a massive unlock for our business."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:49:33",
+                                    "text": "It takes us again from being able to appeal to just one part of the creative enterprise and opening up to everything else."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:49:46",
+                                    "text": "Secondarily, incredibly excited about the progress we're making in AI in our product."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:49:55",
+                                    "text": "And maybe it might have gone by a little bit quickly in my opening remarks, but we're really enthusiastic about, for example, in GDC, we're going to show a Unity AI product that is where you're able to -- with natural language just prompt a full casual game into existence, but in a way that's inside Unity such that you're then able seamlessly to have the close control and to build the systems around that early prototype to turn that piece of the beginning of a project and turn it into a real game, which is what's critical."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:50:39",
+                                    "text": "And then once you finish building that game, you're able to distribute it anywhere on any platform."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:50:47",
+                                    "text": "So these are -- it's really funny."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:50:50",
+                                    "text": "My sense of this market is really different from the kind of overall Internet vibe."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:51:00",
+                                    "text": "There are going to be tens of millions of more people creating interactive entertainment driven by AI making these tools more accessible."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:51:11",
+                                    "text": "-- tens of millions more people."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:51:13",
+                                    "text": "We are the leading engine of creating interactive entertainment in the world. especially on mobile, we are increasing our market share on PC. We're the leading engine in China, and we feel great about the product enhancements and the way we're moving forward."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:51:34",
+                                    "text": "So as we look at '26, '27 in general, and we look at the acceleration of our advertising business, which we don't see any natural ceiling for, beginning to experience runtime in the vector models in the middle of this year and the likely extraordinary tailwind that both AI and opening up our products to many more potential users is going to have, we feel like the year and the year after, especially are set up extraordinarily well for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:52:15",
+                                    "text": "Clark Lampen, BTIG."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clarklampen",
+                            "segments": [
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:52:22",
+                                    "text": "Thanks a lot."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:52:22",
+                                    "text": "I have two as well."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:52:24",
+                                    "text": "Maybe the first one, I guess, to sort of draw this Genie point out a little bit more."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:52:29",
+                                    "text": "Matt, I think one of the things that the market is sort of wrestling with right now is what the end state of a lot of this ends up being kind of as Eric alluded to, one of those things, I think, is also what happens from a pricing standpoint."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:52:42",
+                                    "text": "And I'm curious if there is potentially an outcome where tens of millions more individuals are essentially creators here is there potential in a world where you have a much larger potential customer base that we either need to have more tiers of the product to appeal to a lower end of that potential new community?"
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:53:07",
+                                    "text": "Or does this -- if we also see the commerce business start to take shape and take flight, does that enable you potentially over time to be more competitive from a pricing standpoint?"
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:53:18",
+                                    "text": "I have a quick follow-up after this, too."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewbromberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:53:20",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:53:20",
+                                    "text": "That's -- thank you for your question very much."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:53:23",
+                                    "text": "Yes, let me try to answer that in two ways."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:53:25",
+                                    "text": "We do believe that the greater accessibility of our product that is being driven by AI is going to open up opportunities for us to monetize much more effectively the 90-ish percent of users that we have that don't pay us because we'll be able to deliver some value-added services to them, whether that be consumption-based or otherwise."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:53:50",
+                                    "text": "And as I said, we also expect the addressable market to grow much larger, which makes that opportunity even greater."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:54:01",
+                                    "text": "The other thing in your question, I think, is a really important point is that we are extraordinarily flexible and open-minded about business model here."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:54:11",
+                                    "text": "We are not dug in around a seat-based SaaS model."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:54:17",
+                                    "text": "There's no reason for us to be dug in around it because, as I said, first of all, we have a very large freemium motion."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:54:23",
+                                    "text": "Second of all, to your point, we have in commerce an AI enhancement in our advertising business in Vector."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:54:36",
+                                    "text": "Lots of really interesting ways to offer really high value-add products to customers that we can then generate meaningful business around."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:54:50",
+                                    "text": "One of the things that's really interesting, if you step back for a minute and think about -- just think about the tension that exists in our model as it exists right now."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:55:01",
+                                    "text": "We charge for the engine."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:55:03",
+                                    "text": "But the truth is, especially with respect to our commerce products and our ad products, mostly, we just want more people to use the engine."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:55:11",
+                                    "text": "The more people that use the engine, the bigger our ad business is."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:55:15",
+                                    "text": "The bigger our commerce products are, the more value we can deliver around a lot of the individual products we're building."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:55:24",
+                                    "text": "So this is not a transition we're afraid of in any way."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:55:28",
+                                    "text": "And by the way, our advertising business is also significantly larger than our Create business."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:55:34",
+                                    "text": "So when we start to see moves and opportunities to evolve business model, we will take them."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:55:44",
+                                    "text": "And I think you've seen with us, we're not afraid of making fundamental shifts, which is one of the reasons why we see this landscape is so incredibly interesting for us going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clarklampen",
+                            "segments": [
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:55:57",
+                                    "text": "That is very helpful."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:55:58",
+                                    "text": "And maybe if I could just sort of follow up quickly on ironSource."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:56:03",
+                                    "text": "As part of some of the headwinds sort of drawing to a close, I'm curious if you could help us understand maybe what the derivative consequences might be to direct cost of operations for the ad networks that you're managing right now or sort of other segments of the enterprise right now?"
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:56:25",
+                                    "text": "Is that an opportunity?"
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:56:26",
+                                    "text": "Or how should we, I guess, in general, think about that and maybe what's baked into guidance?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jarrodyahes",
+                            "segments": [
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:56:32",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:56:32",
+                                    "text": "Sure, Clark."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:56:33",
+                                    "text": "I think Matt partially addressed this in his prepared remarks where he spoke about displacing commoditized lower-margin ad network revenue for deeply differentiated AI platform revenue."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:56:44",
+                                    "text": "We strongly believe that this is ultimately an opportunity over time for simplification of our business, streamlining of our business."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:56:52",
+                                    "text": "And ultimately, this is going to result in a higher-margin business with greater scalability and leverageability."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:56:59",
+                                    "text": "Today, we are spreading resources across multiple networks."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:57:04",
+                                    "text": "As our business evolves and changes, we'll be able to ultimately concentrate those resources, leading to greater operating leverage and ultimately greater gross margins in our business."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:57:17",
+                                    "text": "So I think we feel really good about that."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:57:19",
+                                    "text": "The commentary on EBITDA margins for 2026 should reflect that."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:57:25",
+                                    "text": "We spoke about operating margins improving over the course of the year."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:57:28",
+                                    "text": "We spoke about 300 basis points of margin expansion year-over-year in the first quarter, and that's up to and including some of the changes that we expect in the mix of our business over time as Vector becomes a much larger piece of the overall portfolio."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:57:43",
+                                    "text": "And really, we're getting to the core growth engines of our business by the end of this year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:57:54",
+                                    "text": "Andrew Boone, Citizens."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewboone",
+                            "segments": [
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:57:59",
+                                    "text": "Thanks for taking my questions."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:58:02",
+                                    "text": "Matt, you talked about the developer data framework and kind of layering that into the model in 2026."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:58:08",
+                                    "text": "Is there any additional help you can provide us in terms of the contribution from that or maybe a little bit more on the timing as we think about what that could mean for the ad model?"
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:58:16",
+                                    "text": "And then you talked a little bit about increasing the collaboration tools across the platform and including more types of developers that come and utilize Unity."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:58:25",
+                                    "text": "Can you talk about the opportunity there and the potential monetization as you bring on different types of developers and creators onto the platform?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewbromberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:58:35",
+                                    "text": "Absolutely."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:58:35",
+                                    "text": "Thank you so much for the question."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:58:37",
+                                    "text": "So on runtime, just as a reminder for everybody, we rolled out the developer data framework first in August."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:58:44",
+                                    "text": "So that we began collecting data on new games that were built with our 6.2 release."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:58:52",
+                                    "text": "We've been really thrilled with the uptake."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:58:54",
+                                    "text": "We've had opt-in rates in excess of 90%."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:58:58",
+                                    "text": "And there are a lot of applications being created there."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:59:02",
+                                    "text": "We also more recently rolled out a streamlined self-service feature that allows customers that are operating games using older versions of Unity to also take advantage of the developer data framework, which is critical."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:59:16",
+                                    "text": "So in terms of testing, we are feeling now that we're reaching critical mass, and we feel comfortable that this robust testing that we're seeing is ultimately going to yield meaningful results for us, which is part of why we've -- we are kind of moving into Q2 release of the runtime data into our models."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:59:43",
+                                    "text": "So again, we plan to do that integration in the second quarter and the precise time will depend on on the testing and ramping, but we're feeling really good about that."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:59:57",
+                                    "text": "As it relates to your question on collaboration and model, our current -- there's a couple of things going on."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "01:00:07",
+                                    "text": "So we believe we'll have the opportunity to sell in a more traditional seat model of the -- we call sort of collaborator licenses to folks who are not our core software developer customer, but sit around that customer."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "01:00:28",
+                                    "text": "So in the initial instance, that is most likely the way we will monetize that additional consumer base."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "01:00:40",
+                                    "text": "And around our AI products, we'll expect to -- especially for our enterprise customers who are paying us already, they will likely get an allocation of tokens and consumption as part of their offering and then be able to buy additional tokens on top of that to use our product."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "01:01:03",
+                                    "text": "So we're really excited about dimensionalizing kind of the connects we have with our customers and providing more opportunities for monetization and diversification of those revenue streams."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "01:01:18",
+                                    "text": "And then we'll see ultimately over the years what model takes root."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "01:01:26",
+                                    "text": "But in the near term, we see real opportunity in those two areas."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L381",
+                                    "time": "01:01:36",
+                                    "text": "Dylan Becker, William Blair."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dylanbecker",
+                            "segments": [
+                                {
+                                    "sync_id": "L382",
+                                    "time": "01:01:40",
+                                    "text": "Hey Gentlemen, really appreciate all the detail here."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "01:01:44",
+                                    "text": "Maybe, Matt, just kind of touching on the aggregate Grow business."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "01:01:50",
+                                    "text": "I think you made some important comments here."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "01:01:52",
+                                    "text": "I think you said that you're going to exit fiscal '26 at $1 billion-plus run rate within vector."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "01:01:57",
+                                    "text": "You gave us the 11% moving to 6% on ironSource."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "01:02:01",
+                                    "text": "So maybe that natural attrition will allow Grow to properly reflect the recent vector momentum."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "01:02:07",
+                                    "text": "I guess, is that a fair characterization?"
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "01:02:10",
+                                    "text": "Just making sure I heard that correctly first?"
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "01:02:12",
+                                    "text": "And then second, as we think about kind of the third piece of the pie, the other non-vector components outside of ironSource and the ability to layer in AI and see improvements in some of those assets, I guess, where we sit kind of on that adoption curve as well, too."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewbromberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L391",
+                                    "time": "01:02:27",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "01:02:27",
+                                    "text": "So thanks, Bill."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "01:02:29",
+                                    "text": "The answer to your first question is yes, you understood precisely what we were talking about."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "01:02:36",
+                                    "text": "And the description you had of the growth of Vector and the sort of concomitant smaller piece that ironSource will comprise of the total is exactly right."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "01:02:48",
+                                    "text": "And as Jarrod mentioned a little bit earlier, not only will that lift growth rates, it will increase profitability because taken as a whole, Vector is a more profitable product and business for us."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "01:03:01",
+                                    "text": "We will also drive additional efficiencies."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "01:03:04",
+                                    "text": "To take your second point, outside of the ironSource ad network, all other growth businesses actually showcased sequential growth in the fourth quarter and remain meaningful drivers of revenue and profit."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "01:03:19",
+                                    "text": "So in fact, excluding ironSource, the growth segment was up double digits sequentially in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "01:03:27",
+                                    "text": "So we feel really well poised for sustained growth as this business develops."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L400",
+                                    "time": "01:03:34",
+                                    "text": "Martin Yang, Oppenheimer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "martinyang",
+                            "segments": [
+                                {
+                                    "sync_id": "L401",
+                                    "time": "01:03:34",
+                                    "text": "Hi, thanks for taking my question."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "01:03:40",
+                                    "text": "I want to touch on your observation on the Mini Apps growth in China."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "01:03:47",
+                                    "text": "Can you articulate how Unity can benefit from the growth, both on the Create and the Grow side of it?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewbromberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L404",
+                                    "time": "01:04:04",
+                                    "text": "Yes, thank you so much for your call."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "01:04:08",
+                                    "text": "I'm sorry, for your question."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "01:04:10",
+                                    "text": "As I said upfront, we're really excited about the position we have in China, which is the fastest -- which is the largest and probably fastest-growing game market in the world."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "01:04:22",
+                                    "text": "Unity is fully compatible with all the local platforms in that region, and we have really deep and long-standing relationships with that developer community."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "01:04:35",
+                                    "text": "So we're seeing a lot of growth and expansion of customer revenue there on the Create side."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "01:04:44",
+                                    "text": "And by the way, that is not just games related."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "01:04:50",
+                                    "text": "Our industry business is particularly strong in Asia."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "01:04:54",
+                                    "text": "We are particularly well penetrated, for example, in the auto industry in Asia, where the vast majority of companies use Unity for their in-dash display and other things as well as more deeply across that region."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "01:05:09",
+                                    "text": "So we're feeling very optimistic about that business."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "01:05:16",
+                                    "text": "The growth of Chinese-built games that are then released in the West just like with any other game that gets created on Unity, that is also an opportunity to have additional customers for our Vector product and additional opportunities for us to integrate other tools, technologies and products into those games."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L414",
+                                    "time": "01:05:44",
+                                    "text": "This concludes the question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "01:05:53",
+                                    "text": "I will now turn the call back to Alex for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexgiaimo",
+                            "segments": [
+                                {
+                                    "sync_id": "L416",
+                                    "time": "01:05:57",
+                                    "text": "Thanks, everyone, for joining this morning, and we look forward to connecting throughout the quarter."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "01:06:01",
+                                    "text": "Have a great day."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

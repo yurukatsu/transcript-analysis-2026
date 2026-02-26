@@ -1,0 +1,64 @@
+{
+    "EventId": 16633307,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 H & R Block Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T00:11:53.450000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "98940082-0228-4770-925B-93DDA74CB41C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "H & R Block Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HRB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D048F5C8-A7F3-4201-B847-4C44A3855894"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-04T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "78FB712E-FD39-4619-9B11-900307D12630"
+    },
+    "Transcript": {
+        "TranscriptId": "1DDDECA0-A996-43E0-8E02-F287E3553669",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

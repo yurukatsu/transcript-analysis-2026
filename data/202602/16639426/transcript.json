@@ -1,0 +1,1590 @@
+{
+    "event_id": "16639426",
+    "last_edited": "2026-02-18T04:07:38",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140104275380\nEvent Name: Q4 2025 Hackett Group Inc Earnings Call\nEvent Date: 2026-02-17T22:00:00 UTC\n\nP: Operator;;\nC: Robert Ramirez;Hackett Group Inc;Chief Financial Officer, Executive Vice President - Finance\nC: Ted Fernandez;Hackett Group Inc;Chairman of the Board, Chief Executive Officer\nP: George Sutton;Craig-Hallum Holdings LLC;Analyst\nP: Jeff Martin, CFA;Roth Capital Partners LLC;Analyst\nP: Vincent Colicchio;Barrington Research Associates Inc;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "robertramirez": {
+                "id": "robertramirez",
+                "first_name": "Robert",
+                "last_name": "Ramirez",
+                "company_name": "Hackett Group Inc",
+                "position": "Chief Financial Officer, Executive Vice President - Finance",
+                "identified": true,
+                "organizer": true
+            },
+            "tedfernandez": {
+                "id": "tedfernandez",
+                "first_name": "Ted",
+                "last_name": "Fernandez",
+                "company_name": "Hackett Group Inc",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "georgesutton": {
+                "id": "georgesutton",
+                "first_name": "George",
+                "last_name": "Sutton",
+                "company_name": "Craig-Hallum Holdings LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jeffmartin,cfa": {
+                "id": "jeffmartin,cfa",
+                "first_name": "Jeff",
+                "last_name": "Martin, CFA",
+                "company_name": "Roth Capital Partners LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "vincentcolicchio": {
+                "id": "vincentcolicchio",
+                "first_name": "Vincent",
+                "last_name": "Colicchio",
+                "company_name": "Barrington Research Associates Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:02",
+                                    "text": "Welcome to The Hackett Group fourth quarter earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:10",
+                                    "text": "(Operator Instructions) Please be advised the conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:12",
+                                    "text": "Hosting tonight's call are Mr. Ted Fernandez, Chairman and CEO; and Mr. Rob Ramirez, Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:20",
+                                    "text": "Mr. Ramirez, you may begin, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertramirez",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:24",
+                                    "text": "Good afternoon, everyone, and thank you for joining us to discuss The Hackett Group's fourth quarter results."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:29",
+                                    "text": "Speaking on the call today and here to answer your questions are Ted Fernandez, Chairman and CEO of The Hackett Group; and myself, Rob Ramirez, Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:39",
+                                    "text": "A press announcement was released over the wires at 4:08 PM Eastern Time."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:44",
+                                    "text": "For a copy of the release, please visit our website at www.thehackettgroup.com. We will also place any additional financial or statistical data that's discussed on this call that is not contained in the release on the Investor Relations page of our website."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:02",
+                                    "text": "Before we begin, I would like to remind you that in the following comments and in the question-and-answer session, we will be making statements about expected future results, which may be forward-looking statements for the purposes of the federal securities laws."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:18",
+                                    "text": "These statements relate to our current expectations, estimates and projections and are not a guarantee of future performance."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:25",
+                                    "text": "They involve risks, uncertainties and are considered difficult to predict and which may not be accurate."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:32",
+                                    "text": "Actual results may vary."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:34",
+                                    "text": "These forward-looking statements should be considered only in conjunction with the detailed information, particularly the risk factors that are contained in our SEC filings."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:45",
+                                    "text": "At this point, I would like to turn it over to Ted."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:48",
+                                    "text": "Thank you, Rob, and welcome, everyone, to our fourth quarter earnings call."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:52",
+                                    "text": "As we normally do, I will open up the call by providing overview comments on the quarter."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:57",
+                                    "text": "I will then turn it back over to Rob to comment on detailed operating results, cash flow and guidance."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:03",
+                                    "text": "We will then review our market and strategy-related comments, after which we will open it up to Q&A."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:10",
+                                    "text": "This afternoon, we reported revenues before reimbursements of $74.8 million and adjusted earnings per share of $0.40, which were above and at the high of our quarterly guidance, respectively."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:24",
+                                    "text": "While we cannot control the short-term market sentiment or demand volatility, we can control the value -- the intrinsic value we create."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:33",
+                                    "text": "Over the past two years, we have been systematically expanding our suite of GenAI-enabled platforms to lead in the rapidly emerging agentic enterprise era."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:43",
+                                    "text": "By embedding our IP into our new platforms and models, we believe we will be able to generate new revenue with higher margins in entirely new ways that allow us to deliver breakthrough value to clients."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:58",
+                                    "text": "Our quarterly results continue to reflect the market and our own disruptive effects given our aggressive AI transition."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:05",
+                                    "text": "Our strategy has been to develop highly differentiated GenAI-enabled capability that leverages our unique expertise as well as our proprietary IP."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:16",
+                                    "text": "The goal was to be able to accelerate and more importantly, enhance the value of solutions we deliver to clients."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:23",
+                                    "text": "Our AI leadership and relevance is being defined by our distinct capabilities to help clients identify, evaluate, design and deploy high-impact AI solutions utilizing our AI Explorer or XPLR platform."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:41",
+                                    "text": "We are not surprised by the changes required by the AI transition."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:46",
+                                    "text": "We were early adopters and anticipated the required changes."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:50",
+                                    "text": "We started in January of 2024 when we first introduced AI XPLR's version 1 and in September of 2024, when we acquired the globally recognized GenAI engineering capabilities of LeewayHertz to expand our agentic design and build capabilities and also enhance our platform innovation as well as licensing efforts."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:15",
+                                    "text": "Our AI XPLR version 5 release is now licensable."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:20",
+                                    "text": "AI XPLR is distinct due to its enterprise-wide solution simulation, ideation and detailed process and agentic design capabilities, which are supported by solution-specific ROI."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:35",
+                                    "text": "AI XPLR is uniquely ours because it is powered by our proprietary Hackett solution language model and informed by our globally recognized Hackett process benchmarks and best practices process intelligence IP."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:50",
+                                    "text": "Although we started with AI XPLR, we have now introduced new platforms, which include XT to support our business transformation engagements and AIX to support our enterprise application implementation engagements and as Hackett, which we rolled out last summer to support the delivery of our executive applied intelligence programs."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:12",
+                                    "text": "As we recently announced, we now have a complete suite of GenAI-enabled platforms to support nearly all of our services."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:21",
+                                    "text": "We believe we have been innovative leaders in our industry."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:25",
+                                    "text": "As I mentioned, these platforms significantly accelerate and enhance the value of our services and should allow us to grow our revenues and realize meaningful margin increases as we move from labor-based delivery to labor-led services supported by our powerful GenAI delivery platforms and globally recognized IP."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:47",
+                                    "text": "Our job is to make sure our clients understand the importance of their business process context and the critical role it plays in the successful adoption of AI."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:58",
+                                    "text": "There is little to no value realization without a detailed understanding of a client's specific business process and reimagining those specific client requirements by assessing the AI enablement opportunity of each work step."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:15",
+                                    "text": "That is the critical foundational element of AI XPLR."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:20",
+                                    "text": "We believe that our platform-enabled delivery strategy will provide significant new revenue growth opportunities with higher margins while helping clients capture this unprecedented transformative opportunity."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:32",
+                                    "text": "We also believe that channel partners can help us accelerate our efforts by increasing client access, which should also result in revenue growth."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:41",
+                                    "text": "We have spent nearly six months with a global technology and consulting company demonstrating and testing AI XPLR's powerful capabilities on global, highly complex client solutions that have resulted in our platform being described as game changing."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:57",
+                                    "text": "We expect to execute and launch a go-to-market -- a global go-to-market collaboration agreement that will allow us to jointly serve new and existing clients."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:10",
+                                    "text": "We expect to finalize our agreement and launch our first client shortly."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:15",
+                                    "text": "We also continue to believe that we can bring significant value to all organizations that utilize Celonis' software and other process mining software."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:26",
+                                    "text": "Our ability to ingest their valuable volume and process execution detail into AI XPLR allows us to accelerate and better inform our ideation and solutioning recommendations, which allows customers to accelerate their transformation initiatives."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:44",
+                                    "text": "We also plan to launch a go-to-market pilot initiative with ServiceNow this month."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:48",
+                                    "text": "We have been pursuing this opportunity for several months and are eager to see the outcome from our joint pursuits."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:56",
+                                    "text": "On the balance sheet side, we continue to generate strong cash flow from operations, which has allowed us to maintain our dividend and continue our strong buyback program."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:06",
+                                    "text": "With that said, let me ask Rob to provide details on our operating results, cash flow and also comment on outlook."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:13",
+                                    "text": "I will make additional comments on strategy and market conditions following Rob's comments."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:18",
+                                    "text": "Rob?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertramirez",
+                            "segments": [
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:19",
+                                    "text": "Thank you, Ted."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:20",
+                                    "text": "As I typically do, I'll cover the following topics during this portion of the call."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:25",
+                                    "text": "I'll cover an overview of the fourth quarter results for 2025, along with an overview of related key operating statistics, an overview of our cash flow activities during the quarter, and I'll then conclude with a discussion on our financial outlook for the first quarter of 2026."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:41",
+                                    "text": "For the purposes of this call, I will comment separately regarding the revenues of our global S&BT segment, our Oracle Solutions segment, our SAP Solutions segment and the total company."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:54",
+                                    "text": "Our global S&BT segment includes the results of our North America and International GenAI consulting and implementation licensing revenues, benchmarking and business transformation offerings, executive Applied Intelligence Advisory programs and our OneStream and eProcurement implementation offerings."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:14",
+                                    "text": "Our Oracle Solutions and our SAP Solutions segments include results of our Oracle and SAP offerings, respectively."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:22",
+                                    "text": "Please note that we will be referencing both total revenues and revenue before reimbursements in our discussion."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:29",
+                                    "text": "Reimbursable expenses are primarily project travel-related expenses passed through to our clients that have no associated impact on our profitability."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:39",
+                                    "text": "During our call today, we will also reference certain non-GAAP financial measures, which we believe provide useful information to investors."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:47",
+                                    "text": "Specifically, all references to adjusted financial measures will exclude reimbursable expenses, noncash stock-based compensation expense, all acquisition-related cash and noncash expenses, amortization of intangible assets and other nonrecurring items and AI transition charges related to headcount reductions."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:10:10",
+                                    "text": "We have included reconciliations of GAAP to non-GAAP financial measures in our press release filed earlier today and will post any additional information based on the discussions from this call on the Investor Relations page of our company's website."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:26",
+                                    "text": "For the fourth quarter of 2025, our total revenues before reimbursements were $74.8 million, which exceeded the high end of our guidance."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:35",
+                                    "text": "The fourth quarter reimbursable expense ratio on revenues before reimbursements was 1.2% as compared to 1.3% in the prior quarter and 2.3% when compared to the same period in the prior year."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:50",
+                                    "text": "Total revenues before reimbursements from our Global S&BT segment were $38.6 million for the fourth quarter of 2025, a decrease of 11% when compared to the same period in the prior year."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:11:04",
+                                    "text": "As Ted mentioned, the market is moving to AI-enabled services."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:11:08",
+                                    "text": "AI is becoming an increasing percentage of all of our client engagements as the convergence of traditional and new AI-oriented services is occurring at an accelerated rate."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:11:20",
+                                    "text": "Given our expanded platform delivery capabilities, we can accelerate value realization and realize productivity improvements utilizing our XT and AI XPLR platforms."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:11:33",
+                                    "text": "We expect Q1 revenue to be up sequentially and gross margin to be up on a year-over-year basis and both to continue to increase throughout the year."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:42",
+                                    "text": "Total revenues before reimbursements from our Oracle Solutions segment were $14 million for the fourth quarter of 2025, a decrease of 20% when compared to the same period in the prior year."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:54",
+                                    "text": "With the recent introduction of our AIX platform, which supports the delivery of our Oracle implementation engagements, we have started to realize delivery productivity improvements."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:12:05",
+                                    "text": "Correspondingly, we expect both revenue and gross margin improvement in Q1 on a sequential basis, and we expect those improvements to continue to increase throughout the year."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:12:17",
+                                    "text": "Total revenues before reimbursements from our SAP Solutions segment were $22.2 million for the fourth quarter of 2025, an increase of 32% when compared to the same period in the prior year."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:12:29",
+                                    "text": "This was primarily driven by strong software-related sales in the quarter, resulting from the increased sales investments we have made and the SAP success driving S/4HANA cloud migrations."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:12:42",
+                                    "text": "The strong software sales were coupled with significant implementation fees, and therefore, we expect demand for our SAP services to be strong throughout the year."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:12:52",
+                                    "text": "Approximately 22% of our total company revenues before reimbursements consist of recurring multiyear and subscription-based revenues, which include our executive advisory, application managed services and GenAI license contracts."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:13:09",
+                                    "text": "We are seeing the natural migration of iPass requests to transition to the Hackett Intelligence IP capabilities embedded in Ask Hackett, AI XPLR and ZBrain related recurring revenue opportunities."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:13:24",
+                                    "text": "Total company adjusted cost of sales totaled $40 million or 53.4% of revenues before reimbursements in the fourth quarter of 2025 as compared to $40.5 million or 52.3% of revenues before reimbursements in the prior year."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:13:43",
+                                    "text": "Total company consultant headcount was 1,301 at the end of the fourth quarter as compared to total company consultant headcount of 1,317 in the previous quarter and 1,284 at the end of the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:13:59",
+                                    "text": "Total company adjusted gross margin on revenues before reimbursements was 46.6% in the fourth quarter of 2025 as compared to 47.7% in the prior year."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:14:11",
+                                    "text": "Adjusted SG&A was $20 million or 26.7% of revenues before reimbursements in the fourth quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:14:22",
+                                    "text": "This is compared to $18.4 million or 23.7% of revenues before reimbursements in the prior year."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:14:30",
+                                    "text": "The year-over-year increase is primarily due to incremental commissions from increased license sales in the SAP segment."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:14:39",
+                                    "text": "Adjusted EBITDA was $15.9 million or 21.3% of revenues before reimbursements in the fourth quarter of 2025 as compared to $19.5 million or 25.2% of revenues before reimbursements in the prior year."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:14:55",
+                                    "text": "GAAP net income for the fourth quarter of 2025 totaled $5.6 million or diluted earnings per share of $0.21 as compared to GAAP net income of $3.6 million or diluted earnings per share of $0.12 in the fourth quarter of the previous year."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:15:11",
+                                    "text": "Fourth quarter 2025 GAAP net income includes non-cash stock compensation expense from our stock price award program of $1.8 million or $0.08 per diluted share and acquisition-related cash and noncash compensation expense of $1.1 million or $0.04 per diluted share."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:15:33",
+                                    "text": "2024 GAAP net income includes noncash stock compensation expense from our stock price award program of $5.1 million and acquisition-related cash and noncash compensation and related expenses of $2.3 million, which in total impacted our Q4 2024 GAAP results by $0.23."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:15:56",
+                                    "text": "Acquisition-related cash and noncash stock compensation items related to purchase consideration for the LeewayHertz acquisition."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:16:05",
+                                    "text": "This consideration paid to the sellers contain service vesting requirements, and as such, is reflected as compensation expense under GAAP rather than purchase consideration."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:16:17",
+                                    "text": "Adjusted net income and diluted earnings per share for the fourth quarter of 2025 totaled $10.9 million or adjusted diluted net income per common share of $0.40, which is at the high end of our earnings guidance range and compares to prior year adjusted diluted net income per share of $0.47."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:16:37",
+                                    "text": "The company's cash balances were $18.2 million at the end of the fourth quarter of 2025 as compared to $13.9 million at the end of the previous quarter."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:16:48",
+                                    "text": "Net cash provided from operating activities in the quarter was $19.1 million, primarily driven by net income adjusted for noncash activity and increases in accounts payable and accrued expenses, partially offset by an increase in accounts receivable."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:17:04",
+                                    "text": "Our DSO or days sales outstanding was 71 days at the end of the fourth quarter as well as in the previous quarter and 66 days in the prior year."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:17:15",
+                                    "text": "As Ted mentioned, we were pleased that during the fourth quarter of 2025, we were able to utilize our strong balance sheet and cash flow to return capital to our shareholders."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:17:25",
+                                    "text": "By leveraging our credit facility, we completed our stock tender offer, which resulted in the repurchase of 2 million shares of the company's stock at a price of $20.29 per share, including transaction-related fees."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:17:40",
+                                    "text": "In total, including purchases from employees to satisfy income tax withholding triggered by the vesting of restricted shares, the company acquired 2.1 million of the company's stock at an average of $20.30 per share for a total cost of approximately $42 million."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:17:59",
+                                    "text": "Our remaining stock repurchase authorization at the end of the quarter was $11.4 million."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:18:06",
+                                    "text": "At its most recent meeting, subsequent to quarter end, the company's Board of Directors authorized a $13.6 million increase in the company's share repurchase authorization, bringing it to a total of $25 million."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:18:21",
+                                    "text": "Additionally, the Board declared the first quarter dividend of $0.12 per share for its shareholders of record on March 20, 2026, to be paid on April 3, 2026."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:18:34",
+                                    "text": "During the quarter, the company borrowed a net of $32 million from its credit facility to fund the tender offer."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:18:42",
+                                    "text": "The balance of the company's outstanding debt at the end of the fourth quarter was $76 million."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:18:48",
+                                    "text": "Before I move to guidance for the first quarter of 2026, I would like to remind everyone of the seasonality of our business relative to costs as we move sequentially from Q4 to Q1."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:19:00",
+                                    "text": "Specifically, consistent with first quarter guidance provided in previous years, our first quarter guidance for 2026 will reflect the sequential increase in US payroll-related taxes and the sequential buildup of our vacation accruals."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:19:14",
+                                    "text": "The company estimates total revenues before reimbursements for the first quarter of 2026 to be in the range of $70.5 million to $72 million."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:19:28",
+                                    "text": "We expect both global S&BT and Oracle Solutions segments to be down when compared to the prior year, but sequentially up from Q4."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:19:39",
+                                    "text": "We expect SAP Solutions segment revenue before reimbursements to continue to be up on a year-over-year basis."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:19:46",
+                                    "text": "As a result of the continuing pivot of our business to generative AI, the company will incur AI transition charges in the first quarter of approximately $1 million to $1.5, these charges primarily relate to severance costs due to headcount reductions and the leverage of our JI delivery platforms."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:20:07",
+                                    "text": "The company may continue to incur additional charges during 2026."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:20:11",
+                                    "text": "These charges will be excluded from adjusted results."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:20:15",
+                                    "text": "We estimate adjusted diluted net income per common share in the first quarter of 2026 to be in the range of $0.34 to $0.36, which assumes a GAAP effective tax rate on adjusted earnings of 26.3% as compared to GAAP effective tax rate of 20.1% in the first quarter of the prior year, an unfavorable increase in taxes of approximately $0.04 per diluted share."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:20:44",
+                                    "text": "We expect the adjusted gross margin as a percentage of revenues before reimbursements to be approximately 44% to 45%."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:20:54",
+                                    "text": "We expect adjusted SG&A and interest expense for the first quarter to be approximately $20 million."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:21:00",
+                                    "text": "We expect first quarter adjusted EBITDA as a percentage of revenues before reimbursements to be in the range of approximately 19.5% to 20.5%."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:21:12",
+                                    "text": "Lastly, we expect cash balances, excluding the impact of share buyback activity, to be tempered due to the payment of 2025 performance-related bonuses and the payment of employee income tax withholding triggered by the net vesting of restricted shares."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:21:29",
+                                    "text": "At this point, I would like to turn it back over to Ted to review our market outlook and strategic priorities for the coming months."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:21:36",
+                                    "text": "Thank you, Rob."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:21:37",
+                                    "text": "As we look forward, let me share our thoughts on the near- and long-term demand environment and the growth opportunity it offers our organization."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:21:45",
+                                    "text": "Although demand for digital transformation remains solid in traditional areas, it continues to be impacted by thoughtful decision-making as organizations assess competing priorities partly due to economic concerns and also partly due to the consideration and also confusion of emerging GenAI technologies and what they offer."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:22:08",
+                                    "text": "We have not been surprised by the powerful potential to the compute and inference power of the large language models to drive transformative change."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:22:18",
+                                    "text": "But rather, the confusion created by the frequent introductions of new technology, primarily build capabilities is where we believe the confusion lies."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:22:28",
+                                    "text": "What requires greater understanding is what is necessary to realize high returns from the deployment of the available emerging capabilities."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:22:38",
+                                    "text": "To assess and design high ROI solutions requires client-specific process knowledge in order to reimagine and enhance the new workflows to determine Agentic workflows, which should be designed and deployed, which can provide targeted returns."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:22:58",
+                                    "text": "That is where our process knowledge expertise, benchmarks and the powerful capability of our Hackett solution language model, which powers all our platforms are distinct."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:23:10",
+                                    "text": "The rapidly emerging build capabilities which are being introduced by the client providers like Anthropic and OpenAI are only accelerating and reducing the cost to build agents and Agentic workflows."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:23:26",
+                                    "text": "However, they do not eliminate the need to fully understand the exact client-specific business process requirements it's the client's existing automation footprint and the need to assess existing and potential data sources necessary to fully optimize the value of AI in the design, build and deployment of solution."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:23:49",
+                                    "text": "This is without even considering what it takes to fully then execute a highly -- a high-impact, high productivity solution, which impacts both the number of people that support that activity as well as the new cognitive capabilities that are going to be utilized and how."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:24:12",
+                                    "text": "We believe we are entering the greatest automation expansion area of our lifetime, which will dramatically increase the enterprise automation footprint of every organization, the opportunity of all technology players to provide the underlying application and infrastructure solutions is obviously massive, and therefore, their marketing is understandable."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:24:37",
+                                    "text": "But no one should underestimate the incumbent enterprise application providers' ability to thrive in this hyper-growth automation environment."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:24:48",
+                                    "text": "Based on our estimates, the automation and expansion opportunity is somewhere between 3 to 5 times the existing automation footprint, which exists today."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:25:00",
+                                    "text": "Imagine all of the change that was to happen if you really were transitioning an organization from what is primarily static and rule-based automation to fully cognitive automation, which allows for the deployment of digital labor, again, do not underestimate the opportunity for software and services companies to be able to grow in this environment given the significant amount of automation, which will and can be deployed and the help they will need to affect those changes."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:25:35",
+                                    "text": "One of the critical questions that AI XPLR answers is what automation is required by a proposed AI solution, which already exists in the client's enterprise application footprint."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:25:47",
+                                    "text": "Clients have no desire to duplicate any automation they have worked so hard to deploy."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:25:54",
+                                    "text": "So is the transition as disruptive as software and services companies and as the current stock market volatility of that sector suggests?"
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:26:05",
+                                    "text": "The answer is yes, yes."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:26:07",
+                                    "text": "But again, at the same time, what has not been equally or properly reported is the total addressable market increase for enterprise automation, which -- that will be delivered when and as existing automation footprints extend into the cognitive and agentic workflows and therefore, who will provide it."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:26:30",
+                                    "text": "Increasing automation opportunity should more than offset any disruption that software and services provider experience if they expand their current application footprint and related services capability to capture the significant growth."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:26:46",
+                                    "text": "All organizations will need to understand the potential productivity and intelligence force multiplier that will emerge when existing static rule-based automation starts to transition to cognitive automation."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:27:01",
+                                    "text": "We expect IT budgets to increase with increasing attention and allocations to the rapidly emerging GenAI solutions and the related opportunities and threats that it brings."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:27:14",
+                                    "text": "Eliminating confusion, as I say, will only -- will be key to accelerating the adoption."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:27:21",
+                                    "text": "The unlimited potential of GenAI will define an entirely new level of AI world-class performance standards, driving all software and services providers to extend the value of their existing offerings with the introduction of agentic AI capability."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:27:36",
+                                    "text": "We believe this will result in unprecedented innovations, which all organizations will have to consider."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:27:43",
+                                    "text": "This shift is consistent with our aggressive pivot to GenAI-enabled transformation, which we believe creates a unique value creation opportunity for our organizations."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:27:56",
+                                    "text": "We believe that the platforms that we have deployed and the unique capabilities of AI XPLR have already significantly expanded our opportunity to help clients address areas and opportunities that we were not previously pursuing."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:28:13",
+                                    "text": "Another critical investment that we have made is to also build our own GenAI-assisted knowledge-based solution, which I previously shared is called Ask Hackett AI."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:28:25",
+                                    "text": "Ask Hackett leverages our proprietary Hackett benchmarking executive advisory business transformation intelligence, which allows us to define and enable digital world-class performance for clients."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:28:36",
+                                    "text": "Our IP will also be increasingly leveraged across all of our market-facing service delivery platforms."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:28:43",
+                                    "text": "We are continually ingesting and indexing all IP in order to make sure that it is available to support our clients as well as our associates."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:28:53",
+                                    "text": "On the talent side, competition for experienced executives with high technology agility continues."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:28:58",
+                                    "text": "Overall turnover continued at acceptable levels during the quarter, and we expect that trend to continue."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:29:05",
+                                    "text": "Lastly, even though we believe that we have the client base and offerings to grow our business, we continue to look for acquisitions and alliances that strategically leverage our IP, platforms and transformation expertise and can add scope, scale or capability, which can accelerate our growth."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:29:23",
+                                    "text": "As always, let me close by congratulating our associates on our innovation and performance and by thanking them for their tireless efforts and always urgent to stay highly focused on our clients and our people no matter what challenges we may encounter."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:29:40",
+                                    "text": "Those conclude my comments."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:29:41",
+                                    "text": "Let me turn it over to our operator, and let us move on to the Q&A section of our call."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:29:47",
+                                    "text": "Operator?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:29:47",
+                                    "text": "(Operator Instructions) George Sutton, Craig-Hallum."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "georgesutton",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:29:50",
+                                    "text": "Ted, you threw out a couple of big nuggets there, so I wanted to bite."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:30:11",
+                                    "text": "First, on the six-month demonstration and testing work that you've been doing with what sounds like an international potential reseller and partner."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:30:25",
+                                    "text": "Can you just talk a little bit more about what the ultimate outcome you're looking for from that specific relationship would be?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:30:35",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:30:35",
+                                    "text": "Look, it goes without saying that I would have loved to have been able to announce the agreement on the call, but we expect to do so shortly."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:30:46",
+                                    "text": "But with that said, look, the capabilities of AI XPLR are really distinct."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:30:54",
+                                    "text": "I know it sounds repetitive, but I want you to know where we believe we are just -- we have extreme capability, which continues to be very distinct."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:31:06",
+                                    "text": "Our ability to first to simulate an entire industry's AI opportunities across 26 industries and our ability to do so with AI XPLR are distinct."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:31:18",
+                                    "text": "Our ability to capture a client's automation footprint inside of the client so that we understand any automation considerations the client wants to consider or make, we believe, are distinct."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:31:31",
+                                    "text": "Our ability to evaluate the return on investment on any AI solution, which a client asks us to review, we believe it may not be distinct."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:31:45",
+                                    "text": "But in that performance intelligence side, gosh, our IP is as strong or stronger than anyone."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:31:52",
+                                    "text": "And as you know, George, we've had -- that acquisition from LeewayHertz allowed us to expand the solution design module of AI XPLR to just incredible capabilities."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:32:07",
+                                    "text": "We call this our ability to develop an 80% solution with specific client input that we require."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:32:14",
+                                    "text": "But our ability to do that to develop a detailed functional design and soon to extend that same capability within ZBrain to a technical design, we think are also going to be highly distinct."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:32:28",
+                                    "text": "It is those capabilities that will allow a partner to provide us the required information we normally request or they provide us when they're trying to pursue a specific area of their business, or evaluate the performance of specific area of the business."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:32:50",
+                                    "text": "Our ability to use our AI XPLR capability to provide our partners with -- and their clients with significant productivity ideas supported by detailed agentic workflows with a Hackett prepared return on investment is very valuable."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:33:12",
+                                    "text": "And I believe that those organizations that are considering strategic alliances with us is because of the hack, the credibility of the brand and then the unique capability of AI XPLR."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:33:28",
+                                    "text": "So that -- I would describe that relationship and leveraging that for existing or actually prospecting new clients would be where we intend to initially start."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "georgesutton",
+                            "segments": [
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:33:41",
+                                    "text": "Just to be clear on this relationship, if you do get this signed, that would be something you would announce intra-quarter hypothetically?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:33:52",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:33:53",
+                                    "text": "If we get it signed, they would like to announce it as -- I don't know as much as we do."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:34:01",
+                                    "text": "But they obviously would like to announce that relationship as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "georgesutton",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:34:06",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:34:07",
+                                    "text": "And then separately, you actually mentioned ServiceNow and going forward with that partnership."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:34:14",
+                                    "text": "Can you just give us a sense of how you'd be going to market with them?"
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:34:18",
+                                    "text": "And any more details on that plan?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:34:23",
+                                    "text": "We were trying to do something with them for months, and they were looking for specific go-to-market areas to use, again, this unique capability we have and to see what the impact is in introducing their existing platform capabilities."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:34:43",
+                                    "text": "So it's a pilot to target."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:34:47",
+                                    "text": "We've recommended and we've discussed a specific industry that, again, the hope is to be able to launch that before the end of the month."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "georgesutton",
+                            "segments": [
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:35:00",
+                                    "text": "Got you."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:35:00",
+                                    "text": "And just one final question."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:35:02",
+                                    "text": "You mentioned transition costs from GenAI, meaning your headcount can actually now be reduced in certain areas due to GenAI."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:35:11",
+                                    "text": "So that's interesting because, obviously, the other parts we're talking about our go-to-market strategies with AI."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:35:18",
+                                    "text": "This would be your costs are actually starting to come down because of GenAI."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:35:23",
+                                    "text": "Can you just give us a better sense there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:35:26",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:35:28",
+                                    "text": "If you will recall, we launched two new platforms at the end of the year, which include XT for our transformation professionals."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:35:38",
+                                    "text": "This is where we do operational modeling and transformation road maps for clients as well as AIX, originally known as Accelerator, which we use to help deliver our technology implementation solutions."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:35:56",
+                                    "text": "We've rolled out that on the transformation side."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:36:00",
+                                    "text": "I believe that there's now 10 clients where we have -- we are leveraging this new capability to deliver the targeted outcome for the client."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:36:13",
+                                    "text": "And we think we're seeing productivity improvements that will that could result in some numbers that will be in excess of 25%."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:36:26",
+                                    "text": "Let me just leave it there."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:36:28",
+                                    "text": "And as you and I have mentioned, we don't quote rates anymore."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:36:36",
+                                    "text": "We quote outcomes, and we put a value on that outcome and the client can determine whether that outcome can be delivered by anyone else as powerfully and as efficiently as we can."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:36:47",
+                                    "text": "And if they can't, then we will realize margin expansion as we believe we've already started to experience in Q1."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:36:57",
+                                    "text": "The Accelerator platform launched initially through our OneStream group, and it's now rolling out into Oracle."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:37:08",
+                                    "text": "And that platform -- the best story for that platform is that we were asked to jump in late in the game to a very significant OneStream opportunity in an industry we -- I'll just say, we have limited capabilities in."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:37:30",
+                                    "text": "The power of our platform to demonstrate how we are able to execute, configure, build, test that OneStream opportunity was powerful enough for us to come in late in the game and win this over a list of who's who -- we expect similar results."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:37:50",
+                                    "text": "So we've now got it in front of two or three other opportunities."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:37:54",
+                                    "text": "So we're just seeing some success, but we are -- we clearly know that we have built the initial capability looks at how to really eliminate what I'll call production or data gathering or execution costs that would have been generally done by some of our junior consultants, not that we have many of them because that's not the way our enterprise model works."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:38:31",
+                                    "text": "But there is no doubt that our ability to take that and deliver a much powerful outcome on a similar opportunity that we would have had without the new AIX capability is distinct, and it's significant."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:38:49",
+                                    "text": "And if we're able to demonstrate that enhanced capability with a tremendous -- with a high level of confidence, leveraging the IP that and the brand -- the Hackett brand that people come to rely on and trust, we're going to capture a meaningful amount of those gains."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:39:13",
+                                    "text": "The client will get a higher and better result and accelerated speed, and we will be able to provide that with a -- I'll call it, people leading the -- obviously, leading the implementations, but being, gosh, powerfully supported by these new platforms."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:39:36",
+                                    "text": "Since we just rolled out the platforms and we started and launched these -- all these new engagements, we saw that there was both an opportunity that we were going to have additional people that we may not need under this new service delivery environment."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:39:56",
+                                    "text": "So we decided that we should make sure that the marketplace knew that we were realizing those productivity gains and how they were impacting our operating results."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:40:23",
+                                    "text": "(Operator Instructions) Jeff Martin, ROTH Capital Partners."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffmartin,cfa",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:40:31",
+                                    "text": "Ted, I wanted to dive in."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:40:32",
+                                    "text": "You mentioned at the start of the call that your products are all licensable now."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:40:37",
+                                    "text": "Just curious how things are progressing on the licensing front."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:40:43",
+                                    "text": "We just -- like we said, we announced that, I believe it was the first week of January."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:40:49",
+                                    "text": "So we will -- we expect to start licensing the product here as we progress throughout the year."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:40:57",
+                                    "text": "The product has been utilized in the version four capabilities to assist the delivery of a consulting engagement."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:41:03",
+                                    "text": "But after a consulting engagement, once the client is exposed to the platform, now if they would like to continue to either ideate discover opportunities on their own because the module now resulted in two modules, an ideation Explorer module and a solutioning module."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:41:22",
+                                    "text": "The client has the option to license either one or both depending on how they want to avail themselves to that capability."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:41:32",
+                                    "text": "So we expect the clients to expose clients to version five as we are on any and all of the engagements that we're launching."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:41:43",
+                                    "text": "And then we expect clients to decide how they would like to avail themselves to those platforms."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:41:51",
+                                    "text": "So they'll make that determination."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffmartin,cfa",
+                            "segments": [
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:41:55",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:41:55",
+                                    "text": "And then you mentioned that you're not quoting on rate anymore, you're quoting on outcome."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:42:00",
+                                    "text": "I was curious if you could elaborate on that so we can understand that from a financial model point of view."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:42:10",
+                                    "text": "Well, we evaluate each job and respond to the client requirements."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:42:18",
+                                    "text": "And we quote the completion of the pass that the client has either in an RFP or whatever the detailed request is, and we quote that fee."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:42:27",
+                                    "text": "If the client wants to have a rate discussion, which some may, then we talk about the licensing aspect of the platform during the engagement."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:42:38",
+                                    "text": "If the client wants to -- most of the clients want to focus on specific deliverables and the outcome from those deliverables, then we quote a fee."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:42:50",
+                                    "text": "So we know we're in a transition period, but we are not making our platform available to clients for free."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:43:00",
+                                    "text": "Let's make sure that's clear."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:43:02",
+                                    "text": "We believe that it results in an accelerated deployment, which the client values and value realization and greater value to any of these engagements that we have, whether we are doing AI discovery and solutioning with Explore, business transformation with XT or an Oracle or OneStream implementation for now using AIX."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffmartin,cfa",
+                            "segments": [
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:43:30",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:43:31",
+                                    "text": "And then I was curious on this large international channel partner, would that be a relationship where you could leverage some of their implementation?"
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:43:42",
+                                    "text": "Or would you need to continue to staff up additional implementation resources as you go along?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:43:49",
+                                    "text": "Entirely up to them."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:43:54",
+                                    "text": "They obviously have been exposed and understand the capability of our engineering capabilities."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:44:01",
+                                    "text": "So it will be determined on an engagement basis."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:44:14",
+                                    "text": "Vincent Colicchio, Barrington Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentcolicchio",
+                            "segments": [
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:44:17",
+                                    "text": "Yeah, Ted, can you give us an update on the pieces within the SBT business, how they're trending?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:44:30",
+                                    "text": "Specifically, which ones are you thinking about, Vince?"
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:44:35",
+                                    "text": "Is there something specific you have in mind or..."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentcolicchio",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:44:38",
+                                    "text": "No, nothing specific, just to get a sense for how things are trending."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:44:42",
+                                    "text": "You talked about AI, the AI piece."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:44:48",
+                                    "text": "Clearly, the number of clients that have an AI element is going to be increasing meaningfully throughout the year."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:44:59",
+                                    "text": "The other big pieces that are in there, the advisory business actually did pretty well given the current environment."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:45:11",
+                                    "text": "So the integration of our GenAI -- the introduction of our GenAI program and now the fact that we're also providing our members with access to ideation capabilities of AI XPLR so that they can get, I mean, exposed to actual actionable AI opportunity identification through their program, we believe, is also helping."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:45:39",
+                                    "text": "So that performed, I'm going to say, in the environment and seeing what others have presented, we performed pretty well."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:45:50",
+                                    "text": "And OneStream, well, I mean, that group is up sequentially SPT, as Rob said, is expected to be up sequentially from Q4 to Q1, same with Oracle, same with SAP."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:46:07",
+                                    "text": "Well, maybe not to go to SAP because of the bar, but year-on-year, SAP is in a very strong position."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:46:14",
+                                    "text": "So again, we -- look, in '25, we saw the -- if you want to call it, demand disruption and the confusion I referred to at the beginning."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:46:28",
+                                    "text": "We believe that new capabilities, better understanding of adoption."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:46:33",
+                                    "text": "And if the technology providers actually describe their capabilities a little bit more precisely, I think it will help all of us as well."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:46:42",
+                                    "text": "But I don't know if that's the background that you wanted or you had some more specific."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincentcolicchio",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:46:47",
+                                    "text": "That's helpful."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:46:49",
+                                    "text": "And then with SAP and Oracle improving and expected to improve throughout the year, I assume we'll still see a mix shift towards AI for the next 12 months."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:47:00",
+                                    "text": "Is that accurate?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:47:04",
+                                    "text": "Yes, absolutely."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:47:08",
+                                    "text": "I mean the SAP performance, as we mentioned, has been coming on for a few quarters because SAP has done a terrific job with convincing clients to migrate to S/4HANA."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:47:25",
+                                    "text": "So that's reflective in our business."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:47:29",
+                                    "text": "And the Oracle sequential decline is important for us."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:47:34",
+                                    "text": "So we continue to be very hopeful that with that increase and with the AI accelerator capability rolling out inside of that practice that it gives our Oracle group an opportunity to start growing in 2026 -- resume growth in 2026."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:47:59",
+                                    "text": "And at this time, I show no further questions."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:48:02",
+                                    "text": "I would now turn the call back over to Mr. Fernandez."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tedfernandez",
+                            "segments": [
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:48:07",
+                                    "text": "I'd like to thank everyone for participating on our fourth quarter earnings call."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:48:10",
+                                    "text": "Look forward to updating everyone again when we report the first quarter."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:48:14",
+                                    "text": "Thank you, everyone."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:48:17",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:48:17",
+                                    "text": "This concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:48:19",
+                                    "text": "You may go ahead and disconnect at this time."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16657776,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 LiveOne Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T23:29:04.720000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "LiveOne Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LVO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "1597508",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DAB01268-4C98-4B96-B15A-BB5963096EEA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B1D7908E-8DA4-459D-85B5-43312929A009"
+    },
+    "Transcript": {
+        "TranscriptId": "29EC79D5-EADB-4857-A232-3159C7DD6C25",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

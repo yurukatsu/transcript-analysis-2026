@@ -1,0 +1,54 @@
+{
+    "company": "Cadence Design Systems Inc",
+    "date": "2026-02-17 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Anirudh Devgan (organizer)",
+            "quote": "We are deploying agentic AI workflows powered by intelligent agents that autonomously call our underlying tools.",
+            "interpretation": "Frames generative/agentic AI as a product/workflow enhancement that increases usage of Cadence\u2019s core tools, not as a business-model threat."
+        },
+        {
+            "speaker": "Anirudh Devgan (organizer)",
+            "quote": "So overall, to answer your question, we have seen absolutely no discussion with customers of reducing the usage. On the contrary, all these AI tools are increasing the usage of our tools",
+            "interpretation": "Explicitly rejects the idea that customer AI displaces Cadence; positions AI as demand-amplifying."
+        },
+        {
+            "speaker": "Anirudh Devgan (organizer)",
+            "quote": "I think they will also hire more engineers. But as a percentage of spend, the more spend will go to automation and compute",
+            "interpretation": "Addresses workforce implications: expects continued hiring (not job loss), while mix shifts toward automation/compute."
+        },
+        {
+            "speaker": "John Wall (organizer)",
+            "quote": "our view of the AI area is that it increases workload faster than headcount growth",
+            "interpretation": "Signals productivity leverage from AI, but not framed as headcount reduction\u2014rather that workload growth outpaces hiring."
+        },
+        {
+            "speaker": "John Wall (organizer)",
+            "quote": "we don't see AI forcing a wholesale change from subscriptions to consumption. Our customers still want predictable access to trusted sign-off engines and certified flows.",
+            "interpretation": "Downplays business-model disruption risk from AI; management frames commercialization as additive (usage-based add-ons) with subscriptions remaining core."
+        },
+        {
+            "speaker": "John Wall (organizer)",
+            "quote": "we'll attach more usage-based pricing for incremental capacity and AI-driven optimization... And then in a few areas... offer outcome-oriented packages",
+            "interpretation": "Shows a structured, deliberate monetization and go-to-market response to AI (high strategic seriousness)."
+        },
+        {
+            "speaker": "John Wall (organizer)",
+            "quote": "we'll probably do more R&D, and it will be more people, more AI, not less people.",
+            "interpretation": "Most direct workforce statement: AI adoption is not positioned as a driver of job cuts; implies continued/expanded staffing alongside AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

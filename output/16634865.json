@@ -1,0 +1,39 @@
+{
+    "company": "Equifax Inc",
+    "date": "2026-02-04 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Mark Begor (organizer)",
+            "quote": "AI is also extending into Equifax's operations or back office... Our AI call center transformation demonstrates our ability to fundamentally reimagine our labor-intensive workflows... Over the next three years, we expect to drive towards $75 million of annual cost savings from our E3 AI operations initiative.",
+            "interpretation": "Explicit use of AI to redesign labor-intensive workflows and deliver quantified cost savings implies meaningful workforce/process impact (though not explicit layoffs)."
+        },
+        {
+            "speaker": "Mark Begor (organizer)",
+            "quote": "We're driving AI deep into the organization with almost 90% of our team leveraging Google Gemini AI in their day-to-day roles.",
+            "interpretation": "Shows pervasive internal deployment of generative AI tools, indicating company-wide operational change rather than isolated experimentation."
+        },
+        {
+            "speaker": "Mark Begor (organizer)",
+            "quote": "we have a lot of confidence around the moat that's around our data broadly that really protects us from someone else using AI to try to disintermediate us.",
+            "interpretation": "Acknowledges potential business-model disruption/disintermediation risk from AI, but frames it as mitigated by proprietary data advantages."
+        },
+        {
+            "speaker": "Mark Begor (organizer)",
+            "quote": "We're seeing big opportunities for productivity, speed and accuracy in our operations and using AI, call centers, paper processing... to really drive efficiencies and productivity, really quite substantially.",
+            "interpretation": "Strong productivity/efficiency framing signals potential workforce structure impact, even without stating headcount reduction."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

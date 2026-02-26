@@ -1,0 +1,39 @@
+{
+    "company": "Snap Inc",
+    "date": "2026-02-04 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Evan Spiegel (organizer)",
+            "quote": "We're enhancing our camera with AI-powered capabilities... Recent breakthroughs in our proprietary models allow us to deliver high-quality generative AI camera experiences efficiently at scale by running our models on device.",
+            "interpretation": "Frames generative AI as a product capability and engagement driver (opportunity), not as a job threat."
+        },
+        {
+            "speaker": "Evan Spiegel (organizer)",
+            "quote": "We continue to leverage AI to make it easier for advertisers to connect with Snapchatters... reducing friction for advertisers and improving ROAS at scale",
+            "interpretation": "AI positioned as an operational/productivity lever in the ad platform to improve performance (opportunity framing)."
+        },
+        {
+            "speaker": "Evan Spiegel (organizer)",
+            "quote": "something like 40% of new code at Snap is AI generated. We made a ton of headway with trust and safety and customer service in terms of automating those workflows.",
+            "interpretation": "Clear internal automation and productivity impact; implies workflow redesign and efficiency potential, but does not explicitly describe job losses."
+        },
+        {
+            "speaker": "Evan Spiegel (organizer)",
+            "quote": "especially for a small team, like the one we've got at Snap, this is just a massive force multiplier.",
+            "interpretation": "Indicates AI is strategically used to amplify output with a lean team\u2014an implicit workforce-structure signal (efficiency), without explicit layoffs."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

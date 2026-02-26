@@ -1,0 +1,39 @@
+{
+    "company": "Raymond James Financial Inc",
+    "date": "2026-02-19 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Paul Shoukry (organizer)",
+            "quote": "Highlighting this is our newly launched proprietary digital AI operations agent named Rai, which builds on our service-focused long-term AI strategy.",
+            "interpretation": "Clear organizer-led discussion of an AI initiative; positions AI as part of technology strategy."
+        },
+        {
+            "speaker": "Paul Shoukry (organizer)",
+            "quote": "The firm's suite of AI-based tools and technologies is focused on empowering financial advisors and professionals across the firm... to enhance the service models in secure, scalable applications.",
+            "interpretation": "Frames AI primarily as internal enablement/productivity and service enhancement for employees, not as a replacement for them."
+        },
+        {
+            "speaker": "Paul Shoukry (organizer)",
+            "quote": "We are excited about the opportunities AI will present for our advisors, bankers, and clients.",
+            "interpretation": "Explicitly positive framing (opportunity) rather than threat."
+        },
+        {
+            "speaker": "Paul Shoukry (organizer)",
+            "quote": "Technology accelerates, processes automate... Yet at Raymond James, we believe progress should strengthen relationships, not replace them.",
+            "interpretation": "Acknowledges automation trend but emphasizes a non-replacement philosophy, implying low perceived job-displacement threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

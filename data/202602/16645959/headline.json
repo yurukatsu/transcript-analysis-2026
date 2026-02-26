@@ -1,0 +1,71 @@
+{
+    "EventId": 16645959,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 SPS Commerce Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T02:47:37.817000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "SPS Commerce Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SPSC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8338161382",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C59D8B27-1594-4AB8-A735-D3F731478955"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F6256FDC-5F7D-4D93-A006-1E01E2F65D4B"
+    },
+    "Transcript": {
+        "TranscriptId": "44B4D4B7-5CE0-4BA0-B9A4-C3BCB0F2B28A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

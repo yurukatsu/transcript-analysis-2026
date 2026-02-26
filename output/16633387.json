@@ -1,0 +1,44 @@
+{
+    "company": "Datadog Inc",
+    "date": "2026-02-10 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Olivier Pomel (organizer)",
+            "quote": "We are executing relentlessly on our very ambitious AI road map, and I will split our efforts into two buckets, AI for Datadog and Datadog for AI.",
+            "interpretation": "Management frames AI as a core product/strategy focus (platform enhancement + AI-specific offerings), not as a job threat."
+        },
+        {
+            "speaker": "Olivier Pomel (organizer)",
+            "quote": "we think that the -- this is nothing, but an acceleration of the increase of productivity for developers in general, so you can build a lot faster.",
+            "interpretation": "AI is discussed in terms of productivity gains; no explicit linkage to headcount reduction or job displacement."
+        },
+        {
+            "speaker": "Olivier Pomel (organizer)",
+            "quote": "There's going to be a lot more automation.",
+            "interpretation": "Acknowledges automation in an agentic era, but without stating it will reduce staffing; treated as workflow evolution."
+        },
+        {
+            "speaker": "David Obstler (organizer)",
+            "quote": "in terms of AI, to date, we are using it in our internal operations. So far, it's -- the first signs of what we're seeing is productivity and adoption.",
+            "interpretation": "Internal AI use is described as productivity-focused; no explicit workforce reduction, restructuring, or job-loss language."
+        },
+        {
+            "speaker": "Olivier Pomel (organizer)",
+            "quote": "we keep investing heavily in R&D. We're getting a lot -- we see great productivity gains with AI there, but at this point it does, it helps us be more faster and get to sell more problems for our customers.",
+            "interpretation": "AI-driven efficiency is framed as enabling more output/growth (do more), not as reducing workforce needs."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16625799,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Warner Music Group Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T04:16:56.470000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Warner Music Group Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WMG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CC9E07B5-DC73-4277-B920-D52E1F0BEF12"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EC834536-4504-4D50-8049-1A1E436DEBC9"
+    },
+    "Transcript": {
+        "TranscriptId": "E42C2439-915F-42EA-8902-2E6C57777465",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

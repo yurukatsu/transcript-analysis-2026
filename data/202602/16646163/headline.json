@@ -1,0 +1,71 @@
+{
+    "EventId": 16646163,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Ziff Davis Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-24T17:31:16.780000",
+    "Duration": {
+        "StartDateTime": "2026-02-24T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-24T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Ziff Davis Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ZD.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-24T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8449852014",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-24T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "52AF4A01-2887-4B99-834F-F6D905D002C6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6B3CB13B-DC3B-48EA-A050-A881C613BFC9"
+    },
+    "Transcript": {
+        "TranscriptId": "F01A023E-DD71-44A3-AC26-D29A9BB7169B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

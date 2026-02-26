@@ -1,0 +1,60 @@
+{
+    "EventId": 16651253,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Kelly Services Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T18:59:29.303000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Kelly Services Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KELYA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6CCE731C-1412-48AF-BB92-C935FD1CB1A9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "74E8ABC9-C8B0-41E1-BB9C-57966303E32A"
+    },
+    "Transcript": {
+        "TranscriptId": "9CA419C0-9792-4294-9797-FFB91673BC04",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

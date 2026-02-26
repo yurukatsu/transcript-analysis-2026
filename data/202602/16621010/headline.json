@@ -1,0 +1,71 @@
+{
+    "EventId": 16621010,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Trinity Capital Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T20:49:17.843000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Trinity Capital Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TRIN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T17:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002676316",
+        "Password": "TRINQ425",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F5A9CBBA-68A7-4150-B7A1-85DBDA274E11"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5E8F6EE8-878A-49A5-9DA7-D140FFBC97F3"
+    },
+    "Transcript": {
+        "TranscriptId": "26197DC9-4DD9-44EA-A8BA-65741BBCA5DF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

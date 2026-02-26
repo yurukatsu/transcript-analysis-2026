@@ -1,0 +1,1803 @@
+{
+    "event_id": "16633307",
+    "last_edited": "2026-02-04T00:10:49",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139028941729\nEvent Name: Q2 2026 H & R Block Inc Earnings Call\nEvent Date: 2026-02-03T21:30:00 UTC\n\nP: Operator;;\nC: Jessica Hazel;H & R Block Inc;Vice President, Investor Relations\nC: Curtis Campbell;H & R Block Inc;President, Chief Executive Officer, Director\nC: Tiffany Mason;H & R Block Inc;Chief Financial Officer\nP: Alexander Paris;Barrington Research Associates Inc;Analyst\nP: Kartik Mehta;Northcoast Research;Equity Analyst\nP: Sami Nasir;Goldman Sachs Group Inc;Analyst\nP: Scott Schneeberger;Oppenheimer & Co Inc;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "jessicahazel": {
+                "id": "jessicahazel",
+                "first_name": "Jessica",
+                "last_name": "Hazel",
+                "company_name": "H & R Block Inc",
+                "position": "Vice President, Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "curtiscampbell": {
+                "id": "curtiscampbell",
+                "first_name": "Curtis",
+                "last_name": "Campbell",
+                "company_name": "H & R Block Inc",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "tiffanymason": {
+                "id": "tiffanymason",
+                "first_name": "Tiffany",
+                "last_name": "Mason",
+                "company_name": "H & R Block Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "alexanderparis": {
+                "id": "alexanderparis",
+                "first_name": "Alexander",
+                "last_name": "Paris",
+                "company_name": "Barrington Research Associates Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kartikmehta": {
+                "id": "kartikmehta",
+                "first_name": "Kartik",
+                "last_name": "Mehta",
+                "company_name": "Northcoast Research",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "saminasir": {
+                "id": "saminasir",
+                "first_name": "Sami",
+                "last_name": "Nasir",
+                "company_name": "Goldman Sachs Group Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "scottschneeberger": {
+                "id": "scottschneeberger",
+                "first_name": "Scott",
+                "last_name": "Schneeberger",
+                "company_name": "Oppenheimer & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:02:37",
+                                    "text": "Good day, and thank you for standing by."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:02:39",
+                                    "text": "Welcome to the H&R Block second-quarter fiscal 2026 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:02:45",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:02:45",
+                                    "text": "Please be advised that today's conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:03:10",
+                                    "text": "I would now like to hand the conference over to your speaker today, Jessica Hazel, Vice President, Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:03:15",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jessicahazel",
+                            "segments": [
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:03:18",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:03:19",
+                                    "text": "Good afternoon, and welcome to H&R Block's fiscal 2026 second-quarter financial results conference call."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:03:27",
+                                    "text": "Joining me today are Curtis Campbell, our President and Chief Executive Officer; and Tiffany Mason, our Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:03:35",
+                                    "text": "Earlier today, we issued a press release and presentation, which can be downloaded or viewed live on our website at investors.hrblock.com. Our call is being broadcast and webcast live, and a replay of the webcast will be available for 90 days."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:03:54",
+                                    "text": "Before we begin, I'd like to remind listeners that comments made by management may include forward-looking statements within the meaning of federal securities laws."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:04:05",
+                                    "text": "These statements involve material risks and uncertainties and actual results could differ from those projected in any forward-looking statement due to numerous factors."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:04:16",
+                                    "text": "For a description of these risks and uncertainties, please see H&R Block's annual report on Form 10-K and quarterly reports on Form 10-Q as updated periodically with our other SEC filings."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:04:30",
+                                    "text": "Please note, some metrics we'll discuss today are presented on a non-GAAP basis."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:04:35",
+                                    "text": "We've reconciled the comparable GAAP and non-GAAP figures in the appendix of our presentation."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:04:42",
+                                    "text": "Finally, the content of this call contains time-sensitive information accurate only as of today, February 3, 2026."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:04:52",
+                                    "text": "H&R Block undertakes no obligation to revise or otherwise update any statements to reflect events or circumstances after the date of this call."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:05:03",
+                                    "text": "I will now turn it over to Curtis."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "curtiscampbell",
+                            "segments": [
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:05:05",
+                                    "text": "Thank you, Jessica."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:05:06",
+                                    "text": "Good afternoon, everyone, and thank you for joining us."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:05:08",
+                                    "text": "In January, I stepped in the role of President and CEO with a deep sense of responsibility and optimism about the future of our company."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:05:17",
+                                    "text": "This is a pivotal moment for us, given the opportunities ahead to strengthen our core business and accelerate H&R Block's growth."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:05:24",
+                                    "text": "My focus is clear."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:05:26",
+                                    "text": "Build on what works, challenge what needs to evolve and ensure every decision begins and ends with the client."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:05:33",
+                                    "text": "Today, I'll organize our discussion into three parts."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:05:36",
+                                    "text": "First, we'll focus on core tax season fundamentals."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:05:39",
+                                    "text": "The table stakes that remain critical for H&R Block."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:05:42",
+                                    "text": "Next, I'll highlight the improvements clients and tax professionals will see and feel firsthand this year."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:47",
+                                    "text": "And finally, I'll touch on some of the ways we're positioning the company for long-term growth, building the foundation for the strategy that will guide us in the years ahead."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:05:56",
+                                    "text": "Tiffany will then walk you through our quarterly results, factors shaping our performance and the momentum they bring to our full year outlook."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:06:04",
+                                    "text": "Let's start with the fundamentals that matter."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:06:06",
+                                    "text": "Our strategy begins and ends with the client."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:06:09",
+                                    "text": "We deliver meaningful value through expert-led technology-enabled experiences."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:06:13",
+                                    "text": "This season, we're focused on reducing friction and creating confidence building moments for every client whether they choose to engage in person, online or through any of the options in our omnichannel model, including access to our broader financial services offering."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:06:28",
+                                    "text": "That means attracting and converting new clients and retaining existing clients with a compelling value for the price they pay and ensuring every experience reinforces why H&R Block is the right choice."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:41",
+                                    "text": "This season also brings meaningful tax law changes due to the One Big Beautiful Bill Act."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:47",
+                                    "text": "And while the impact varies widely across taxpayers, the net effect is greater complexity, for questions and a heightened desire for confidence as clients navigate new deductions, exemptions and eligibility rules."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:00",
+                                    "text": "These shifts reinforce the essential role our tax pros play in helping people feel informed and supported at a time when confidence and accuracy matter more than ever."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:07:11",
+                                    "text": "With nearly 9,000 offices nationwide and more than 60,000 highly trained tax pros, we offer scale and expertise that cannot be matched."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:07:19",
+                                    "text": "Our tax pros averaged 10 years of tenure with H&R Block, combining deep knowledge with empathy to navigate complex tax situations and provide experiences beyond what digital-only solutions can offer."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:32",
+                                    "text": "This human connection gives clients reassurance that their returns are handled with care and backed by our accuracy guarantee."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:39",
+                                    "text": "Rooted in local presence and trusted expertise, we deliver results clients expect and deserve."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:46",
+                                    "text": "Creating confidence and convenience is at the heart of our approach."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:49",
+                                    "text": "Clients trust us with what is often their largest financial outcome of the year, and we deliver through accuracy, expertise and solutions designed to reduce friction at every step."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:59",
+                                    "text": "With our clients choose to work with a tax pro or file on their own using our award-winning online tax product, our focus is on experiences that make engagement effortless and build loyalty from day one."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:11",
+                                    "text": "Our goal is clear."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:12",
+                                    "text": "Every client completes their tax turning confident in their outcome and convinced H&R Block as a partner they want for the future."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:21",
+                                    "text": "We know that reaching the right clients is fundamental to our success."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:24",
+                                    "text": "Our marketing must connect with those who value trust, accuracy and personalized service, including consumers and small businesses with more complex needs who represent our greatest opportunity for long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:38",
+                                    "text": "This means showing up where they are with messages that resonate and build confidence."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:42",
+                                    "text": "And because the landscape is evolving rapidly, from our consumer search to where they engage, we're committed to testing new approaches and learning it real time to help ensure our strategy stays effective."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:53",
+                                    "text": "By targeting the right audiences, and managing our pipeline thoughtfully, we aim to drive engagement and loyalty while staying agile in a changing environment."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:09:04",
+                                    "text": "Our clients expect more than promises."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:09:06",
+                                    "text": "They expect progress they can see and feel in a process that makes filing easy."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:11",
+                                    "text": "This season, we're introducing meaningful improvements designed to make the experience whether with a tax professional or through our digital channels more seamless, more outcome oriented and more valuable."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:09:22",
+                                    "text": "From onboarding that builds trust from day one to tools that reduce friction and instill confidence."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:27",
+                                    "text": "These changes reflect our commitment to elevating the client experience while equipping our tax pros to perform with greater consistency and efficiency."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:37",
+                                    "text": "Second, look, a service where we review the last 3 years of a new client's tax returns define errors or see if any refund dollars were left on the table has been a part of Blocks offering for years."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:47",
+                                    "text": "This year, we transformed it from a niche offering into a core component of the new client experience."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:53",
+                                    "text": "We're significantly scaling this industry-leading service and embedding it as a standard part of how we serve new clients."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:59",
+                                    "text": "By integrating second look into onboarding and using technology to meaningfully scale, we expect to deepen engagement, improve retention and foster longer-term loyalty."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:10:10",
+                                    "text": "At the same time, we're further elevating our DIY solutions."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:10:15",
+                                    "text": "Customers who use our top-rated online DIY pay products will experience an even stronger value proposition designed to build confidence at every step."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:24",
+                                    "text": "Earlier this season, CNET named H&R Block, the best online tax product for 2026 and the enhancements we're introducing this year build on that strong foundation."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:34",
+                                    "text": "Our paid SKUs feature AI tax assist and human health providing real-time guidance to help clients navigate complexity with these."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:42",
+                                    "text": "This year, new clients can also receive second look at no cost."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:10:45",
+                                    "text": "And for new early season filers, we're providing tax per review free of charge."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:10:51",
+                                    "text": "This service includes a professional review of the completed return in supporting documents."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:56",
+                                    "text": "This unique offering gives DIY clients a bridge to professional insight creating a distinctive way to sample human expertise, the Block has delivered for 70 years."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:11:07",
+                                    "text": "Just as technology is strengthening the value of our DIY products, it's also transforming how our tax growth deliver for our clients."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:15",
+                                    "text": "Our tax ports have entered this season with enhanced training and advanced AI tools, positioning them to be more effective than ever at the center is our nationally launched AI-enabled tax pro system which provides real-time guidance during client interactions."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:30",
+                                    "text": "This empowers our tax pros to quickly service the insights clients need to achieve their best possible results on the spot."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:11:38",
+                                    "text": "In a year significant tax law change, when complexity is rising and clients are seeking assurance and clarity more than ever, these capabilities underscore our commitment to leading the assisted channel through expert-led technology-enabled services."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:11:52",
+                                    "text": "Because the real advantage comes when technology enhances not replaces the judgment of tax pros, giving clients both a seamless experience and the confidence that only Expert Insight can provide."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:12:05",
+                                    "text": "We've also introduced tools and workflows that make the experience more consistent and outcome oriented."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:12:10",
+                                    "text": "Features such as save the date, 2-year comparisons and personalized product offerings will be delivered more consistently supported by automation, so clients feel informed, confident and cared for throughout the process."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:12:24",
+                                    "text": "I'm optimistic about the plans we've put in place and the discipline guiding every decision."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:12:29",
+                                    "text": "As we move to the season, we're staying closely connected to the metrics that help us understand how work is resonating, especially new client acquisition, conversion through the funnel and retention of clients we serve before."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:12:41",
+                                    "text": "We're also watching the elements of strength in satisfaction and loyalty, including offerings like second look and save the date, along with consistent delivery of what clients value most."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:12:52",
+                                    "text": "In Small Business, we anticipate continued momentum in tax preparation services, bookkeeping, payroll, payments and invoicing, combining human expertise with digital-first offerings."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:13:03",
+                                    "text": "These insights help refine our road map and prioritization."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:13:08",
+                                    "text": "Lastly, I want to share how we think about the future."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:13:11",
+                                    "text": "Block has a proud legacy, but we also have meaningful opportunities to improve deepening customer centricity, strengthening our learning mindset, harnessing technology to accelerate progress, operating with significantly higher velocity."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:13:26",
+                                    "text": "Historically, our season-to-season approach limited experimentation, speed and long-term thinking."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:13:33",
+                                    "text": "We've developed a multiyear client center strategy focused on delivering confidence, convenience and transformative experiences."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:13:40",
+                                    "text": "Shifting from a short-term seasonal lens to a clear long-term view of the ideal client and tax for experience allows us to test and learn continuously, move faster with sharper hypotheses and increase our pace of delivery and transformation."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:13:55",
+                                    "text": "This is a fundamental change in our intend to lead."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:14:00",
+                                    "text": "As we experiment and test, not every test will succeed, but each one creates insight."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:14:05",
+                                    "text": "By embedding disciplined experimentation into our operating rhythm, will identify opportunities sooner, adapt more quickly and create greater value for all stakeholders over time."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:14:16",
+                                    "text": "As we begin to bring this strategy to life, with more to come in the quarters ahead, the first area of focus is elevating our role as trusted advisers."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:14:25",
+                                    "text": "When clients engage with us, they're looking for confidence and convenience, and we're transforming our organization to ensure experiences are grounded in both."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:14:34",
+                                    "text": "Our technology-enabled human expertise positions us to deliver insights that matter, helping clients feel informed and empowered while turning a once-a-year task into a meaningful opportunity to support their broader financial lives."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:14:48",
+                                    "text": "While we're early in this work, we're committed in our vision to combine the judgment and empathy of our tax pros with technology to create personalized guidance that goes beyond tax filing."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:14:58",
+                                    "text": "This approach reinforces what sets H&R Block apart and lays the groundwork for deeper lasting client relationships."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:15:06",
+                                    "text": "To enable this, we're piloting automation capabilities that streamline work behind the scenes, bring tax pros to focus on insight that matter."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:15:14",
+                                    "text": "By embedding AI into workflows, we can extract data from documents prepopulate returns and automate repetitive back-office tasks."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:15:23",
+                                    "text": "These efficiencies should reduce manual effort, create greater consistency across the network and enable more time for meaningful client interactions."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:15:31",
+                                    "text": "While early in testing, this represents an important step towards combining human judgment with technology to significantly elevate the client experience."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:15:41",
+                                    "text": "Turning to small business."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:15:42",
+                                    "text": "We continue to see substantial long-term opportunity including the chance to grow our share in a very large market and deepen the value we provide through more year-round engagement with each client."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:15:53",
+                                    "text": "As we advance this strategy, we're also taking thoughtful near-term steps to strengthen our foundation, including integrating way into H&R Block small business in ways that combine our scale and brand trust with Wave's SaaS capability."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:16:08",
+                                    "text": "This integration enhances our ability to tackle complexity for small business owners today while supporting the broader vision we see ahead."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:16:17",
+                                    "text": "Lastly, AI is a critical enabler of our long-term vision."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:16:22",
+                                    "text": "Having spent my career building technology platforms and leading product and engineering teams, I've seen firsthand how technology can unlock step-change improvements in the client experience, productivity and growth when applied with discipline and purpose."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:16:37",
+                                    "text": "Our approach is intentional, disciplined and responsible, not focused on using AI for its own sake, but on applying it to real client and associate challenges at scale."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:16:48",
+                                    "text": "We evaluate every opportunity through our framework."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:16:51",
+                                    "text": "Now technology elevates the client experience, and it strengthens our associates expertise and how it drives productivity across the organization."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:17:00",
+                                    "text": "Throughout today's remarks, I've highlighted several initiatives made possible by advances in AI, technology and innovation."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:17:08",
+                                    "text": "I'm optimistic about the speed and possibilities this will unlock as we move forward on our journey and I look forward to sharing more progress in the future."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:17:16",
+                                    "text": "I'll now hand the call over to Tiffany."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tiffanymason",
+                            "segments": [
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:17:18",
+                                    "text": "Thank you, Curtis, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:17:22",
+                                    "text": "We are pleased with our results for the first half of the fiscal year."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:17:25",
+                                    "text": "And as Curtis shared, I believe we are well positioned for the tax season, which gives us the confidence to reaffirm our fiscal 2026 outlook."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:17:34",
+                                    "text": "Before I get into the details of the quarter, I'd like to remind everyone that our business is highly seasonal."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:17:39",
+                                    "text": "And historically, Q2 contributes approximately 5% of our annual total revenue and typically results in a net loss."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:17:47",
+                                    "text": "For the second quarter, we delivered revenue of $199 million, an increase of 11% over the prior year."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:17:55",
+                                    "text": "This increase was primarily driven by higher assisted tax prep volume and net average charge or NAC, continued double-digit wage growth and higher DIY software sales."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:18:07",
+                                    "text": "In our company-owned offices, we saw strong demand for tax prep services through the end of the extension season and drove improved conversion year-over-year."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:18:17",
+                                    "text": "NAC also improved, reflecting a favorable mix of more complex clients and disciplined pricing actions."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:18:25",
+                                    "text": "At Wave, we were pleased to once again deliver strong results in our high-margin subscription product, Pro-Tier, as well as increased payments volume."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:18:35",
+                                    "text": "This reinforces our commitment to fully integrate Wave into H&R Block's small business solution by year-end."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:18:42",
+                                    "text": "In Q2, we also completed our Emerald Advance offer period. applications exceeded our expectations, and the average loan amount was above the prior year, resulting in favorable loan volume."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:18:56",
+                                    "text": "Total operating expenses for the quarter were $498 million, a 5% increase over the prior year."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:19:03",
+                                    "text": "This increase was primarily due to higher field wages as a result of higher assisted revenue and increased consulting costs associated with the strategic sourcing and cost optimization initiative."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:19:15",
+                                    "text": "We expect this initiative to drive sustainable savings over the next several years."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:19:20",
+                                    "text": "These operating expense increases were expected and contemplated in our full year outlook."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:19:27",
+                                    "text": "Our second quarter EBITDA loss was $266 million compared to a prior year loss of $261 million."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:19:36",
+                                    "text": "The effective tax rate was 24.3% compared to 22.4% in the prior year."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:19:44",
+                                    "text": "Our net loss from continuing operations was $242 million, representing a 40 basis point improvement over the prior year."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:19:53",
+                                    "text": "Loss per share from continuing operations was $1.91 and while adjusted loss per share was $1.84 compared to $1.73 last year."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:20:05",
+                                    "text": "As a reminder, in quarters with the loss, having fewer shares outstanding increases the loss per share."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:20:12",
+                                    "text": "However, this is accretive as we generate earnings for the full year."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:20:17",
+                                    "text": "This dynamic is reflected in the $0.11 year-over-year increase in adjusted loss per share even as our net loss improved."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:20:26",
+                                    "text": "Our disciplined approach to capital allocation continues to drive meaningful value for our shareholders."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:20:32",
+                                    "text": "We generate significant stable cash flow and expect this year to be no different."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:20:38",
+                                    "text": "We then invest in the business, grow the dividend and return excess capital to shareholders through share repurchases."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:20:45",
+                                    "text": "In the first half of this fiscal year, we have returned $508 million to shareholders in the form of dividends and share repurchases."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:20:53",
+                                    "text": "We have approximately $700 million remaining on our current share repurchase program."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:21:00",
+                                    "text": "Turning to our full year outlook."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:21:02",
+                                    "text": "We are reaffirming the following ranges as provided in today's earnings release."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:21:07",
+                                    "text": "Revenue between $3.875 billion and $3.895 billion, EBITDA between $1.015 billion and $1.035 billion, an effective tax rate of approximately 25% and adjusted EPS between $4.85 and $5."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:21:28",
+                                    "text": "Our outlook continues to contemplate certain key assumptions."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:21:32",
+                                    "text": "First, industry growth in line with historical norms for about 1%, a continued emphasis on achieving a healthier balance of volume, price and mix over time."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:21:44",
+                                    "text": "The strategic prioritization of assisted and paid DIY, the two areas that deliver the strongest lifetime value for H&R Block."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:21:54",
+                                    "text": "And expanding contribution from small business as a meaningful revenue driver in fiscal 2026 and beyond and continued franchise acquisitions when opportunities arise at attractive EBITDA multiples which remains a prudent and value accretive use of capital."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:22:10",
+                                    "text": "Taken together, these inputs underpin our fiscal 2026 outlook and reinforce our focus on disciplined execution of our strategy, which we believe positions us well to continue delivering meaningful value for our shareholders."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:22:24",
+                                    "text": "With that, I'll turn it back over to Curtis for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "curtiscampbell",
+                            "segments": [
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:22:27",
+                                    "text": "Thanks, Tiffany."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:22:29",
+                                    "text": "Our priorities are clear."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:22:30",
+                                    "text": "We're focused on the client, equipping our tax pros to build trust and deliver meaningful outcomes at every turn, coupled with products designed for clarity, confidence and convenience, we focus on meeting clients where they are on their terms."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:22:44",
+                                    "text": "By combining disciplined execution with a commitment to progress, we're positioning H&R Block for lasting growth."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:22:51",
+                                    "text": "I am confident in our team's ability to adapt deliver and strengthen our company for the future."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:22:57",
+                                    "text": "Thank you for your continued trust and partnership."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:22:59",
+                                    "text": "Now operator, we will open up the line for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:23:23",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:23:23",
+                                    "text": "Alex Paris, Barrington Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexanderparis",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:23:31",
+                                    "text": "Congrats on the better-than-expected off-season quarter."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:23:34",
+                                    "text": "I just wanted to ask the typical first question."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:23:43",
+                                    "text": "The IRS opened for e-files about a week ago, last Monday."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:23:48",
+                                    "text": "First off, was there any impact of this partial government shutdown in the last few days?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "curtiscampbell",
+                            "segments": [
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:23:58",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:23:58",
+                                    "text": "Alex, thank you for the question."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:23:59",
+                                    "text": "So I'll go ahead and jump in."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:24:02",
+                                    "text": "We don't see any material impact from the government shutdown."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:24:05",
+                                    "text": "I'll remind everybody that Block has been in business for 70 years."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:24:08",
+                                    "text": "So we are not unfamiliar with government shutdowns."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:24:11",
+                                    "text": "So our tax flows are prepared to guide our clients for any uncertainty, especially any connected to the One Big Beautiful Bill."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexanderparis",
+                            "segments": [
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:24:20",
+                                    "text": "Got you."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:24:21",
+                                    "text": "And then again, data is limited."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:24:27",
+                                    "text": "It's very, very early in the tax season, but any trends to note out of the first 10 days or so?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "curtiscampbell",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:24:32",
+                                    "text": "It's early in the tax season, without a doubt that fall opened up last Monday, Tiffany talked about this, but we expect the industry to grow at approximately 1% this year."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:24:42",
+                                    "text": "I'll tell you I'm confident in the work the teams have done to prepare for this season."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:24:45",
+                                    "text": "As I mentioned in my prepared remarks, we're focused on executing not just for the season, but we're also focused on testing and experimenting on new capabilities and experiences that are connected to our multiyear strategy that we'll share more about as we go throughout the year."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:24:59",
+                                    "text": "I also want to highlight, Alex, a couple of other things that are important."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:25:02",
+                                    "text": "The changes that we made in the second look to scale it."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:25:04",
+                                    "text": "The work that we've done to embed AI enabled text for assistance into the tools of our tax pros, the advancements we've made to TPR, the work we've done to optimize our assisted virtual experience and especially the training our tax pros had to help clients navigate any uncertainty due to the One Big Beautiful Bill."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:25:23",
+                                    "text": "I'm just -- I feel like we're well positioned for the season."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexanderparis",
+                            "segments": [
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:25:26",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:25:26",
+                                    "text": "No, sounds like it."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:25:28",
+                                    "text": "One of the other things I think we talked about on the last call is you expect not only normal growth 1%-ish for tax filing this year."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:25:38",
+                                    "text": "But also that assisted should take some share from DIY, again, say, to the tune of about 20 basis points."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:25:47",
+                                    "text": "Any change in that expectation, perhaps driven by One Big Beautiful bill and increased complexity?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "curtiscampbell",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:25:53",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:25:54",
+                                    "text": "We'd expect a tailwind from the One Big Beautiful Bill."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:25:56",
+                                    "text": "What we historically see is when there's significant tax complexity, it drives clients to seek assistance."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexanderparis",
+                            "segments": [
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:26:03",
+                                    "text": "And you're still thinking low single-digit price increases across both assisted in DIY?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "curtiscampbell",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:26:09",
+                                    "text": "That's correct."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexanderparis",
+                            "segments": [
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:26:11",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:26:12",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:26:12",
+                                    "text": "Well, I appreciate good luck on the balance of the season."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:26:15",
+                                    "text": "We'll have checkpoints between now and then, and I'll get back in the queue."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:26:26",
+                                    "text": "Kartik Mehta, Northcoast Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kartikmehta",
+                            "segments": [
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:26:31",
+                                    "text": "As you look at this tax season, are you anticipating similar behavior to last year in terms of the peaks?"
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:26:39",
+                                    "text": "Or do you think the One Big Beautiful Bill will change that in any way?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "curtiscampbell",
+                            "segments": [
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:26:49",
+                                    "text": "Thanks for your question."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:26:51",
+                                    "text": "And what we've seen over the last several years is slower starts to the season from an industry perspective, I wouldn't expect that to change."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:27:00",
+                                    "text": "Without a doubt the One Big Beautiful Bill will drive uncertainty."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:27:04",
+                                    "text": "I don't think that it's going to dramatically change taxpayer behavior other than the fact that they may reach out for assistance more."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:27:11",
+                                    "text": "But I don't think that's going to change the timing of which they reach out to get their taxes done."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kartikmehta",
+                            "segments": [
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:27:16",
+                                    "text": "And then, Chris, I know it's early in 10 days, but have you seen a change in the refund amount?"
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:27:24",
+                                    "text": "Is that -- the expectation is that it will be larger than last year."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:27:29",
+                                    "text": "Have you -- has that come to fruition even though it might be early?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "curtiscampbell",
+                            "segments": [
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:27:34",
+                                    "text": "Yes, it's really, really early, but I would say that I would expect, depending on the client, there to be a portion of their client base that does receive a bigger refund."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:27:43",
+                                    "text": "And when you look at the standard deduction, that's up $750."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:27:48",
+                                    "text": "We look at the other incremental changes with the [TIPS] income deduction, the overtime pay deduction, the new senior deduction an increase in default deduction."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:27:56",
+                                    "text": "Those are, in some cases, pretty big moves."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:27:59",
+                                    "text": "So I would expect, depending on who you are as a taxpayer, you could see a slightly higher refund."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:28:04",
+                                    "text": "But it's too early to address the share data that confirms what we're seeing."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:28:11",
+                                    "text": "It's too early for that, but I would expect that to be the case."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:28:24",
+                                    "text": "George Tong, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "saminasir",
+                            "segments": [
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:28:26",
+                                    "text": "This is Sami on for George."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:28:31",
+                                    "text": "Given expectations for greater complexity and a shift towards the business filing this tax season, what's driving your outlook for assisted share loss rather than stabilization or even gains since this type of environment has your strength?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "curtiscampbell",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:28:46",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:28:46",
+                                    "text": "Let me jump in on this one."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:28:48",
+                                    "text": "So for what's important to understand is why our market share hasn't consistently grown in a system."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:28:56",
+                                    "text": "So I start there from a CEO perspective."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:28:58",
+                                    "text": "We've got millions of clients that choose to start with us every year, and we lease far too many in our mid- to lower funnel, this comes down to at the end of the day, us understanding why."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:29:09",
+                                    "text": "And we spent quite a bit of time over the last 6 months examining every aspect of the client journey in our assisted business, in the same thing for tax examining every separate majority for our tax pros as they work to engage with our clients."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:29:23",
+                                    "text": "In a large portion of the reason why we've had some challenges is a significant amount of manual processes that are dependent on our tax pros to operate consistently at a high level."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:29:34",
+                                    "text": "As I mentioned in my prepared remarks, right, we're focused on leveraging technology to reduce that manual non-value-added work."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:29:41",
+                                    "text": "We believe this is going to help automate workflows, ensure consistent funnel management."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:29:45",
+                                    "text": "At the end of the day, deliver better client experiences."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:29:48",
+                                    "text": "Our clients care about confidence, convenience and the belief that they're getting every dollar that they deserve."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:29:53",
+                                    "text": "And us enabling tax pros to lean into that via technology enables that."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:29:57",
+                                    "text": "This is not going to be an overnight transformation at H&R Block."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:30:00",
+                                    "text": "This will be a multiyear journey, but we believe this is the best journey for us a Block to best improve that client experience."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tiffanymason",
+                            "segments": [
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:30:07",
+                                    "text": "And I just want to make 1 -- 2 points of clarification really."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:30:09",
+                                    "text": "So we've been chipping away at the assisted share loss over the last couple of tax seasons and we're making progress."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:30:17",
+                                    "text": "That's point number one."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:30:18",
+                                    "text": "And then point number two is when you think about our full year outlook, the high end of our range assumes that we hold share in the assisted category."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:30:26",
+                                    "text": "So that's the top end of our guidance range."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:30:29",
+                                    "text": "And I just want to make sure we make that point very clearly on the call today."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "saminasir",
+                            "segments": [
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:30:34",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:30:34",
+                                    "text": "And as you implement AI tools that make DIY filing easier such as AI Tax Assist, is that a long-term threat to your assisted business as customers start to find it easier to use the DIY channel?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "curtiscampbell",
+                            "segments": [
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:30:50",
+                                    "text": "Thank you for the question."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:30:51",
+                                    "text": "We don't think so."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:30:52",
+                                    "text": "It's important for us to meet clients where they are, and we envision a future where there's blended experiences."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:30:58",
+                                    "text": "And a part of our multiyear strategy is to ensure that our DIY clients do have the ability to connect with tax pros, especially when they run in a fear uncertainty and doubt."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:31:07",
+                                    "text": "So we don't think that that's going to be a challenge or a headwind to our business."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:31:10",
+                                    "text": "We think that's a core part of our multiyear strategy."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:31:38",
+                                    "text": "."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:31:38",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:31:38",
+                                    "text": "Scott Schneeberger, Oppenheimer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottschneeberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:31:41",
+                                    "text": "Curtis, and/or Tiffany."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:31:43",
+                                    "text": "Just curious, with the 1% industry volume growth that you anticipate and you've been carrying that view for a while."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:31:51",
+                                    "text": "What are some drivers that may lead to upside or downside as you contemplate that as you look out over the season?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tiffanymason",
+                            "segments": [
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:32:03",
+                                    "text": "Scott, thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:32:04",
+                                    "text": "So certainly, the 1% industry growth is historically what we've seen."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:32:11",
+                                    "text": "That's total industry growth."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:32:13",
+                                    "text": "As we talked about earlier in the call today, we think as we look between the two channels assisted in DIY, we certainly think there's an opportunity given the tailwind from One Big Beautiful Bill that we could see benefit to the assisted channel."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:32:27",
+                                    "text": "So we expect to see some movement from DIY to assisted, and we've seen that 3 out of the last 4 years."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:32:34",
+                                    "text": "To the extent that we see potentially larger refund sizes."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:32:41",
+                                    "text": "There might be some upside to industry growth overall as a result, but we don't expect that to be outsized."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:32:50",
+                                    "text": "So I think 1% is the right place to be, and that's certainly what we've embedded in our guidance."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottschneeberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:32:55",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:32:58",
+                                    "text": "Appreciate that."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:33:01",
+                                    "text": "On your marketing approach this year, just maybe some discussion on timing on a year-over-year basis and magnitude of spending, obviously, it's all captured in guidance, but just some nuances there as you care to share?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "curtiscampbell",
+                            "segments": [
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:33:19",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:33:19",
+                                    "text": "Thank you for the question."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:33:20",
+                                    "text": "We don't see any incremental changes in our historical marketing spend."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:33:24",
+                                    "text": "But what I do want to talk about from a marketing perspective is our focus this season."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:33:28",
+                                    "text": "As I mentioned a couple of times, it's on meeting customers where they are with a specific focus on our highest lifetime value customers."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:33:35",
+                                    "text": "And our focus this year from a theme perspective is leveraging the expertise of our tax pros to navigate complexity."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:33:41",
+                                    "text": "You'll see that in our TV commercials."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:33:42",
+                                    "text": "You'll see that in our digital display ads."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:33:45",
+                                    "text": "Let me talk a little bit about connecting AI to marketing."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:33:50",
+                                    "text": "Without a doubt, you guys probably see that consumer behavior is changing in how they search."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:33:55",
+                                    "text": "And we're responding to that from an H&R Block perspective, we're evolving from SEO search to AI engine optimization to ensure that we've got the right content, the right visibility and the right measurement in place."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:34:05",
+                                    "text": "But I think more about AI, I do want to talk about AI specific to H&R Block."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:34:12",
+                                    "text": "From an H&R Block perspective, we see AI as an enabler."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:34:16",
+                                    "text": "It's an opportunity to help us significantly improve the client and tax pro experience."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:34:21",
+                                    "text": "And once again, as I mentioned in the prepared remarks, I shared numerous examples of how we're leveraging AI to drive improved experiences."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:34:28",
+                                    "text": "First being AI-enabled tax pro assistance embedded in the tools for our tax pros."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:34:33",
+                                    "text": "The second one being leveraging AI to enable us to be able to scale second look."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:34:37",
+                                    "text": "Historically, second look was a very manual process."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:34:40",
+                                    "text": "It required a lot of work by tax pros."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:34:43",
+                                    "text": "Because it was so manual, not all of our tax pros were eager to offer that to our clients, leveraging AI and technology, we've streamlined that to the extent where it's going to be available to the bulk of our clients in our assisted business this year."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:34:56",
+                                    "text": "The third thing is leveraging AI to reduce the manual work of our tax pros."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:35:01",
+                                    "text": "Today, our tax pros spend a large majority of their time on data collection and data entry."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:35:06",
+                                    "text": "Our focus in our multiyear strategy is our tax growth spend more time on relationship building, guidance and coaching, helping their clients give the financial success versus tactical work."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:35:18",
+                                    "text": "The other thing that I want to call that I think is important to understand is why clients choose to work with the tax pro."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:35:24",
+                                    "text": "Now technically, most clients could choose to use DIY solutions."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:35:28",
+                                    "text": "However, there's a reason out of the almost 150 million people in the US that do taxes today, 55% seek assistance."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:35:36",
+                                    "text": "And it's not because they're looking for an answer to a math problem."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:35:40",
+                                    "text": "We are looking for confidence, trust and judgment with the personal connection that comes from working with a tax pro, and that 55% of the population that leverages the assist of a tax pro, that's been pretty consistent through multiple technology innovations from paper to desktop software to online software to mobile."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:35:59",
+                                    "text": "So we don't think about AI as a disruptor."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:36:01",
+                                    "text": "We absolutely think about it as an opportunity."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottschneeberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:36:07",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:36:08",
+                                    "text": "And then just the last one, Tiffany, real quick."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:36:10",
+                                    "text": "I saw in the release, increased consulting costs year-over-year."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:36:14",
+                                    "text": "Just curious what that is, if that's something that's going to perpetuate."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tiffanymason",
+                            "segments": [
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:36:20",
+                                    "text": "Yes, Scott, thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:36:21",
+                                    "text": "So we had -- we entered into an arrangement with a consulting firm to take a look at some strategic sourcing opportunities as a way to drive cost out of the organization."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:36:33",
+                                    "text": "As we think about funding growth going forward, we have to look for ways to self-fund that growth because, obviously, we're committed to our long-term growth algorithm."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:36:42",
+                                    "text": "So we completed that exercise in the last -- the first half of this year."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:36:47",
+                                    "text": "Those -- that initiative, that consulting engagement that we entered into is going to create some savings for us, sustainable savings going forward, that we'll be able to reinvest in some of the work that we need to do from a strategy perspective."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:37:02",
+                                    "text": "That was all contemplated in our outlook, by the way."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:37:04",
+                                    "text": "So no step change."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:37:07",
+                                    "text": "I'm showing no further questions at this time."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:37:17",
+                                    "text": "I would now like to turn it back to Jessica Hazel, for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jessicahazel",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:37:20",
+                                    "text": "Thank you, everyone, for joining us today."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:37:24",
+                                    "text": "We look forward to reconnecting with you again soon."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:37:30",
+                                    "text": "This concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:37:33",
+                                    "text": "Thank you for participating."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:37:34",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

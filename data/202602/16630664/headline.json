@@ -1,0 +1,60 @@
+{
+    "EventId": 16630664,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Capital Southwest Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-03T22:16:51.453000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Capital Southwest Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CSWC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9906F6D8-78D4-4AD4-9A28-C60E87A12A87"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3A00DE65-05CC-4195-9BFA-1BDD1225AA54"
+    },
+    "Transcript": {
+        "TranscriptId": "6D990431-FA54-4DF6-A81D-E4F77867CB83",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

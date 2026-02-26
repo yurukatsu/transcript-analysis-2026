@@ -1,0 +1,49 @@
+{
+    "company": "Endava PLC",
+    "date": "2026-02-19 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "John Cotterell",
+            "quote": "Today, my mindset is no different as the AI shift is underway. Over the past several quarters, we've been investing heavily in our pivot towards AI to establish Endava as an AI leader.",
+            "interpretation": "Management frames generative AI as a major strategic shift and positions it as an opportunity to lead, not as a threat."
+        },
+        {
+            "speaker": "John Cotterell",
+            "quote": "We're helping a leading global payments network modernize... the chargeback dispute system that currently needs more than 1,000 people to run... will sharply cut manual effort",
+            "interpretation": "Explicitly describes AI automating work that currently requires very large staffing on the client side\u2014clear job/workforce-structure disruption signal, though not framed as a risk to Endava jobs."
+        },
+        {
+            "speaker": "John Cotterell",
+            "quote": "Autonomous agents manage routine tasks under policy as code governance, freeing engineers for orchestration and critical decisions.",
+            "interpretation": "Signals task substitution and role re-shaping (agents doing routine work; engineers moved to higher-level work)."
+        },
+        {
+            "speaker": "John Cotterell",
+            "quote": "We ended the quarter with 11,385 Endavans... We continue to streamline roles in areas of softer demand. While broadening and upskilling our AI talent base",
+            "interpretation": "Indicates workforce restructuring and role streamlining alongside AI upskilling; not explicitly stated as AI-caused, but occurs in parallel with the AI-native shift."
+        },
+        {
+            "speaker": "John Cotterell",
+            "quote": "I think a lot of the reaction is looking at some of these things at a very simplistic level... we actually see a lot of opportunity... the uplift in market opportunity... outweighing... the productivity, headwind that people are concerned about.",
+            "interpretation": "Acknowledges market concerns about AI-driven productivity displacing services work, but management downplays it and emphasizes net demand growth opportunity."
+        },
+        {
+            "speaker": "Mark Thurston",
+            "quote": "Our investment in our AI native delivery model and in next-gen talent has impacted our adjusted PBT margin... We estimate it has reduced the adjusted PBT margin by approximately 3% through Q2 FY26.",
+            "interpretation": "Shows a concrete, material financial commitment to AI-native transformation\u2014evidence of a core strategic program rather than experimentation."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

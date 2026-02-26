@@ -1,0 +1,49 @@
+{
+    "company": "Pinterest Inc",
+    "date": "2026-02-12 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "William Ready (organizer)",
+            "quote": "AI is changing how people discover, how they form intent, narrow choices and move from inspiration to action.",
+            "interpretation": "Management frames AI as a major industry shift affecting discovery/search behavior; sets context for strategy, not as a jobs threat."
+        },
+        {
+            "speaker": "William Ready (organizer)",
+            "quote": "We've taken Pinterest from a platform with declining users into a growing AI-powered visual first shopping assistant and search destination",
+            "interpretation": "Positions AI as central to product differentiation and growth (opportunity framing)."
+        },
+        {
+            "speaker": "William Ready (organizer)",
+            "quote": "Second, keep AI at the core of everything we do... to optimizing our own internal operations.",
+            "interpretation": "AI is described as a core strategic pillar, including internal operations optimization (could imply efficiency focus but not explicit job displacement)."
+        },
+        {
+            "speaker": "William Ready (organizer)",
+            "quote": "Lastly, AI is at the core of how we are improving efficiencies internally as roughly 50% of our new code is AI generated.",
+            "interpretation": "Strong productivity/automation signal in engineering work; implies potential workforce efficiency impacts, but no explicit headcount reduction tied to AI."
+        },
+        {
+            "speaker": "Julia Donnelly (organizer)",
+            "quote": "In January, we announced a restructuring... reduce layers, and increase efficiency so that we can invest more intentionally in the areas that matter most, especially AI and our go-to-market transformation.",
+            "interpretation": "Restructuring is explicitly linked to freeing capacity to invest in AI; suggests workforce/structure changes with AI as an investment priority, but does not say AI is eliminating jobs."
+        },
+        {
+            "speaker": "Julia Donnelly (organizer)",
+            "quote": "we took action on a restructuring, which we anticipate will generate approximately $100 million of annualized non-GAAP OpEx savings... reinvest... primarily in our sales transformation and in AI talent.",
+            "interpretation": "Shows serious resource reallocation and a structured response (savings + reinvestment into AI talent), indicating organizational change around AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

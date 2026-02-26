@@ -1,0 +1,34 @@
+{
+    "company": "KKR & Co Inc",
+    "date": "2026-02-09 18:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Robert Lewin (organizer)",
+            "quote": "\"But that's not to say we don't see a risk that exists in the market from the adoption of AI.\"",
+            "interpretation": "Management explicitly acknowledges AI adoption as a market risk (primarily framed as portfolio/company exposure risk rather than job displacement)."
+        },
+        {
+            "speaker": "Robert Lewin (organizer)",
+            "quote": "\"We've sold businesses over the past few years for sure that we were worried about that...\"",
+            "interpretation": "Shows AI risk has influenced investment decisions (exiting certain businesses), indicating some practical response\u2014still not framed around workforce/job threat."
+        },
+        {
+            "speaker": "Robert Lewin (organizer)",
+            "quote": "\"a significant amount of our capital investing over the past number of years has gone to support the adoption of AI through a number of our investments in digital infrastructure and data centers.\"",
+            "interpretation": "Balances the risk framing with an opportunity/positioning angle via investments that benefit from AI adoption; supports an overall neutral (mixed) framing."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

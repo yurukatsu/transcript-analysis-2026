@@ -1,0 +1,44 @@
+{
+    "company": "MSCI Inc",
+    "date": "2026-02-09 14:40:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Andrew Wiechmann (organizer)",
+            "quote": "\"AI is... super exciting for us across a number of dimensions... cost to produce, I'm seeing notable improvements... in the private markets, where we've seen improvements in the cost per data point... by 30%-plus.\"",
+            "interpretation": "Frames AI primarily as a productivity/efficiency lever and cost reducer (opportunity), not as a business-model threat."
+        },
+        {
+            "speaker": "Andrew Wiechmann (organizer)",
+            "quote": "\"It's leading to productivity benefits and efficiencies across most of what we do... pace of development and engineering, we're seeing notable improvements in productivity.\"",
+            "interpretation": "Signals broad internal productivity gains from AI, but without explicit mention of layoffs or restructuring."
+        },
+        {
+            "speaker": "Andrew Wiechmann (organizer)",
+            "quote": "\"Clients no longer need as big teams... They no longer need big risk teams to parse the massive amounts of data and scenarios.\"",
+            "interpretation": "Explicitly suggests AI reduces clients\u2019 staffing needs (job/workforce impact signal), though discussed as customer efficiency/value rather than a threat to MSCI\u2019s own workforce."
+        },
+        {
+            "speaker": "Andrew Wiechmann (organizer)",
+            "quote": "\"In 2025, we had about $10 million of sales from these true AI-enabled tools, and we're just getting started...\"",
+            "interpretation": "Concrete commercialization of AI-enabled products; indicates AI is becoming a meaningful product strategy, not merely experimentation."
+        },
+        {
+            "speaker": "Andrew Wiechmann (organizer)",
+            "quote": "\"For us, the focus is move as quickly as possible. So we're all in.\"",
+            "interpretation": "Shows high strategic seriousness and urgency in execution around AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

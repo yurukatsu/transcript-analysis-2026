@@ -1,0 +1,39 @@
+{
+    "company": "Salesforce Inc",
+    "date": "2026-02-25 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Marc Benioff (organizer)",
+            "quote": "So bringing humans, agents, apps, and data together not just to make people better at their jobs, but to redefine how work gets done.",
+            "interpretation": "Frames agentic/GenAI as a transformational shift in how work is performed; implies workflow redesign more than explicit job-loss threat."
+        },
+        {
+            "speaker": "Marc Benioff (organizer)",
+            "quote": "We have 83,000 employees here at Salesforce humans, and we have lots of agents running around as well. Miguel qualified 50,000 leads this week with agents.",
+            "interpretation": "Signals material substitution/augmentation of human tasks by AI agents (lead qualification), implying efficiency impacts but without explicit headcount reduction language."
+        },
+        {
+            "speaker": "Robin Washington (organizer)",
+            "quote": "These investments are partially funded by efficiency we've unlocked becoming the lean agentic enterprise as our own customer zero.",
+            "interpretation": "Explicitly links internal efficiency gains from becoming a 'lean agentic enterprise' to funding strategy; suggests structural productivity improvements that could affect workforce needs, but no direct layoffs mentioned."
+        },
+        {
+            "speaker": "Robin Washington (organizer)",
+            "quote": "We have rebuilt our platform to convert the raw intelligence of LLMs into real work that drives revenue... reduces costs",
+            "interpretation": "Positions GenAI as revenue and cost lever; cost reduction could be labor-related but is not explicitly tied to job cuts."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

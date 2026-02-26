@@ -1,0 +1,54 @@
+{
+    "company": "Bitdeer Technologies Group",
+    "date": "2026-02-12 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Haris Basit (organizer)",
+            "quote": "positioned the company for sustained growth as a vertically integrated Bitcoin and AI infrastructure company.",
+            "interpretation": "Frames AI (infrastructure/HPC) as a growth area and strategic direction, not as a job or business-model threat."
+        },
+        {
+            "speaker": "Haris Basit (organizer)",
+            "quote": "further investment in new talent to support our growing AI HPC initiatives.",
+            "interpretation": "Signals workforce expansion (hiring) tied to AI initiatives, opposite of job displacement concerns."
+        },
+        {
+            "speaker": "Haris Basit (organizer)",
+            "quote": "We added more headcount to support both mining site operations and our AI infrastructure expansion",
+            "interpretation": "Explicitly ties AI efforts to increased headcount; no indication of AI-driven reductions or restructuring."
+        },
+        {
+            "speaker": "Haris Basit (organizer)",
+            "quote": "we've seen a significant shift in market dynamics around AI data center development. Demand for large scale co-location capacity has increased substantially",
+            "interpretation": "AI demand is discussed as a market opportunity driving strategy (co-location/HPC buildouts)."
+        },
+        {
+            "speaker": "Haris Basit (organizer)",
+            "quote": "A key element of our strategy is how we're approaching data center development. We built an internal development team... and we're augmenting that team through strategic hires.",
+            "interpretation": "Shows a structured operational response (team buildout) to capture AI infrastructure opportunity."
+        },
+        {
+            "speaker": "Haris Basit (organizer)",
+            "quote": "the supply demand imbalance for AI compute continues to widen, and we expect this shortage to persist well into 2027.",
+            "interpretation": "Management emphasizes durable AI compute demand; again opportunity framing rather than disruption to their workforce model."
+        },
+        {
+            "speaker": "Jihan Wu (organizer)",
+            "quote": "the US right now is the center of AI innovation globally. The demand in US market is so much stronger than any other market",
+            "interpretation": "Reinforces AI as a demand/growth tailwind for their AI cloud/data center strategy."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

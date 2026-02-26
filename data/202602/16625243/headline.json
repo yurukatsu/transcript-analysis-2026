@@ -1,0 +1,64 @@
+{
+    "EventId": 16625243,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 TransUnion Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T20:15:30.570000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "BBC582D3-558A-4C3A-8EAF-99ED73811731",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "TransUnion",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TRU.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2B9FEFD2-1B07-4327-9E47-884FA9983EFD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DC66C19B-19C7-446E-927A-4CFCD100FD57"
+    },
+    "Transcript": {
+        "TranscriptId": "655F6D3E-0268-4FE9-BA5B-3F007246DA1C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

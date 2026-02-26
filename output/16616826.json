@@ -1,0 +1,49 @@
+{
+    "company": "Intercontinental Exchange Inc",
+    "date": "2026-02-05 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "As customers integrate artificial intelligence into their workflows and require ever-increasing volumes of high-quality data, we're uniquely positioned as a critical technology provider.",
+            "interpretation": "Frames AI as a demand driver for ICE\u2019s data/network offerings (opportunity), not as a business-model or jobs threat."
+        },
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "developing new artificial intelligence tools that will drive future productivity and innovation.",
+            "interpretation": "Positions AI primarily as internal productivity/innovation (mild efficiency implication, but no explicit job-loss framing)."
+        },
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "This includes installing AI infrastructure such as GPUs, storage and network equipment designed to handle AI and data-intensive workloads.",
+            "interpretation": "Shows concrete investment to support AI workloads, indicating a structured, non-trivial management response."
+        },
+        {
+            "speaker": "Benjamin Jackson (organizer)",
+            "quote": "The application of AI with agents that automate multistep manual workflows is driving our engagement with our clients across ICE mortgage technology.",
+            "interpretation": "AI is presented as an accelerator for automating customer workflows (opportunity), with implied efficiency effects."
+        },
+        {
+            "speaker": "Benjamin Jackson (organizer)",
+            "quote": "moving manual steering compare tasks to exception-based workflows where people focus only on what needs human judgment.",
+            "interpretation": "Signals workflow redesign away from manual tasks; implies potential labor efficiency but does not explicitly discuss layoffs or workforce reduction."
+        },
+        {
+            "speaker": "Benjamin Jackson (organizer)",
+            "quote": "This enables us to deliver efficiencies to maximize productivity for full-time employee, reduced cost per loan and enable scale without proportional headcount increases.",
+            "interpretation": "Most direct workforce-related language: AI enables scaling without proportional headcount increases (efficiency implication), but still not framed as a major jobs threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,44 @@
+{
+    "company": "Angi Inc",
+    "date": "2026-02-11 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Jeffrey Kip (organizer)",
+            "quote": "\"we're just -- we're very excited about our prospects in the AI landscape.\"",
+            "interpretation": "Management explicitly positions AI as a positive, strategic development for the company."
+        },
+        {
+            "speaker": "Jeffrey Kip (organizer)",
+            "quote": "\"when we look at LLMs, we see it as a great opportunity.\"",
+            "interpretation": "Directly frames generative AI/LLMs as an opportunity rather than a threat."
+        },
+        {
+            "speaker": "Jeffrey Kip (organizer)",
+            "quote": "\"We've deployed LLM technology in our SR path... About 35% of our homeowners touch that part... They convert about 3.3 times as well\"",
+            "interpretation": "Concrete internal deployment of LLM tech tied to improved conversion; suggests AI is being operationalized for growth/productivity, not discussed as displacing jobs."
+        },
+        {
+            "speaker": "Jeffrey Kip (organizer)",
+            "quote": "\"A competitor may be able to build a alternate marketplace technology metaphorically overnight in their garage now, but they cannot build our network\"",
+            "interpretation": "Acknowledges AI/agentic coding can lower build barriers for competitors (mild competitive threat), but argues Angi's network/brand is a moat."
+        },
+        {
+            "speaker": "Jeffrey Kip (organizer)",
+            "quote": "\"we are doing this all, shall we say, AI first\"",
+            "interpretation": "Signals a structured, company-wide product/tech approach to AI integration (high seriousness), without any stated job-loss intent."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

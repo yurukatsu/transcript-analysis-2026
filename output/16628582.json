@@ -1,0 +1,44 @@
+{
+    "company": "Exponent Inc",
+    "date": "2026-02-05 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Catherine Corrigan (organizer)",
+            "quote": "As artificial intelligence and other complex technologies are increasingly incorporated into novel products, infrastructure, and safety-critical systems, demand is growing for our science and engineering expertise...",
+            "interpretation": "Frames AI adoption as increasing demand for Exponent\u2019s services (business opportunity), not as a disruptive threat to their model."
+        },
+        {
+            "speaker": "Catherine Corrigan (organizer)",
+            "quote": "At the same time, we are leveraging artificial intelligence within our operations to add value and support our teams as demand for our expertise continues to grow. These tools enable our experts to work more effectively...",
+            "interpretation": "AI is positioned as an internal productivity tool that supports staff; no explicit linkage to headcount reduction."
+        },
+        {
+            "speaker": "Catherine Corrigan (organizer)",
+            "quote": "Being able to have a an AI application pull the data out of a police report... can be further automated and we're seeing more efficiency in that regard and really welcome that.",
+            "interpretation": "Acknowledges automation of lower-level tasks (mild commoditization risk), but the tone is positive and focused on efficiency rather than job loss."
+        },
+        {
+            "speaker": "Catherine Corrigan (organizer)",
+            "quote": "So far, our reactive business continues to grow. The litigation support piece of the business continues to grow... I really do believe that The use of these sorts of tools will make us more efficient and it'll unlock even greater value.",
+            "interpretation": "Directly counters the idea that automation is eroding demand; suggests AI increases efficiency and value capture rather than threatening the business."
+        },
+        {
+            "speaker": "Catherine Corrigan (organizer)",
+            "quote": "Yeah, I think it is a net benefit.",
+            "interpretation": "Explicitly characterizes AI\u2019s near-term impact as positive for growth."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

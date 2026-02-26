@@ -1,0 +1,34 @@
+{
+    "company": "Consensus Cloud Solutions Inc",
+    "date": "2026-02-10 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 3,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Johnny Hecker (organizer)",
+            "quote": "\"We're observing a shift where healthcare clients are moving beyond simple connectivity and beginning to bundle our eFax Clarity AI solution to solve specific workflow bottlenecks. We're no longer just selling a connection; we're tackling a labor problem.\"",
+            "interpretation": "Positions AI as a product feature that solves workflow issues; frames value in terms of labor/workflow improvement (opportunity framing), while explicitly linking to labor needs."
+        },
+        {
+            "speaker": "Johnny Hecker (organizer)",
+            "quote": "\"[AI is] helping them cutting down on that administrative burden and on that administrative labor... they're actually freeing up headcount\"",
+            "interpretation": "Explicitly signals workforce impact (reduced administrative labor/freeing headcount), but described as a customer benefit rather than a risk to Consensus\u2019 own workforce or business model."
+        },
+        {
+            "speaker": "Johnny Hecker (organizer)",
+            "quote": "\"2025 showed the first real success with our AI-based eFax Clarity offering... we're excited about the green shoots... increased number of POCs, and a clear go-to market focus for 2026.\"",
+            "interpretation": "Shows structured commercialization (POCs, go-to-market focus) indicating management is taking AI seriously as part of the product strategy."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

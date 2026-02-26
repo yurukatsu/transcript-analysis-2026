@@ -1,0 +1,39 @@
+{
+    "company": "Adeia Inc",
+    "date": "2026-02-23 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Paul Davis (organizer)",
+            "quote": "As demand for high-performance computing, driven by AI continues to grow, we believe the effective thermal solutions will be increasingly critical...",
+            "interpretation": "AI is referenced as a demand driver for HPC/thermal solutions; no language about job loss, workforce disruption, or business-model threat."
+        },
+        {
+            "speaker": "Paul Davis (organizer)",
+            "quote": "Hybrid bonding enables further advancement of Moore's Law in an environment where there is a growing need for innovations that support rapidly evolving AI ecosystems and related infrastructure.",
+            "interpretation": "Frames AI as an external technology trend increasing infrastructure needs; does not describe AI as a threat to Adeia\u2019s workforce or business model."
+        },
+        {
+            "speaker": "Paul Davis (organizer)",
+            "quote": "Hybrid bonding is also becoming critical in memory, especially in high-bandwidth memory and NAND, which are increasingly needed to process today's large language models and other AI applications.",
+            "interpretation": "Mentions LLMs as a workload driving semiconductor/memory demand; no threat framing regarding employment or organizational structure."
+        },
+        {
+            "speaker": "Paul Davis (organizer)",
+            "quote": "when you think about AI, NAND is becoming more important as well on that side as well. So as people are trying to deal with these AI workloads.",
+            "interpretation": "Again positions AI as a workload increasing demand; no discussion of automation replacing jobs or requiring workforce restructuring."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,44 @@
+{
+    "company": "IAC Inc",
+    "date": "2026-02-04 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Threat",
+    "key_evidence": [
+        {
+            "speaker": "Barry Diller (organizer)",
+            "quote": "People's financial performance amid increasing AI disruption speaks really loudly. AI overviews are now appearing on most of our queries",
+            "interpretation": "Frames AI (search/AI overviews) as an external disruptive force affecting their publishing discovery/traffic model."
+        },
+        {
+            "speaker": "Barry Diller (organizer)",
+            "quote": "Products that stand on their own and revenue streams with stronger immunity against disintermediation.",
+            "interpretation": "Management is explicitly adapting strategy to reduce dependence on web publishing economics vulnerable to AI-driven disintermediation."
+        },
+        {
+            "speaker": "Barry Diller (organizer)",
+            "quote": "until ChatGPT knows everything and if it does out of it long before, we will have figured out new business lines, which can't disintermediate by AI.",
+            "interpretation": "Directly acknowledges AI (ChatGPT) could disintermediate their current information/content advantage and emphasizes building AI-resistant businesses."
+        },
+        {
+            "speaker": "Christopher Halpin (organizer)",
+            "quote": "the new AI content partnership with Meta contributed a little bit to growth as well.",
+            "interpretation": "Shows operational response to AI disruption via AI-related licensing/partnerships (more opportunity/mitigation than threat, but tied to the AI-shift context)."
+        },
+        {
+            "speaker": "Christopher Halpin (organizer)",
+            "quote": "its AI products, we think, are industry changing. ... driving our AI products deeper into our customers.",
+            "interpretation": "Indicates active productization/investment in AI capabilities (strategic response), but not framed as a jobs/workforce threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

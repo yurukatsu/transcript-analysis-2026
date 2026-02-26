@@ -1,0 +1,39 @@
+{
+    "company": "IREN Ltd",
+    "date": "2026-02-05 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Daniel Roberts (organizer)",
+            "quote": "Fiscal quarter two was an important quarter for IREN as we made meaningful progress as a vertically integrated AI cloud platform.",
+            "interpretation": "Management clearly frames AI (AI cloud) as a growth platform and strategic direction, not as a threat to jobs or the business model."
+        },
+        {
+            "speaker": "Daniel Roberts (organizer)",
+            "quote": "Together with customer prepayments, this provides funding coverage for approximately 95% of the GPU related CapEx supporting our $9.7 billion AI contract with Microsoft.",
+            "interpretation": "Shows a large, concrete AI-driven commercial program and financing plan\u2014indicative of serious strategic commitment, not job-displacement concern."
+        },
+        {
+            "speaker": "Kent Draper (organizer)",
+            "quote": "We design, build, and operate our own data centers, supported by in-house engineering, procurement, construction, technology and operations teams.",
+            "interpretation": "Highlights building internal teams/capabilities (human capital) to execute on AI cloud; no suggestion of AI reducing headcount."
+        },
+        {
+            "speaker": "Daniel Roberts (organizer)",
+            "quote": "we've built a strong platform grounded in real assets, power, land, data centers and just as importantly, human capital.",
+            "interpretation": "Explicitly positions people as a core asset; no organizer language indicating generative AI is a threat to jobs or workforce structure."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

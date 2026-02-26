@@ -1,0 +1,64 @@
+{
+    "EventId": 16625633,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Amentum Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T16:44:04.130000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "8F1C5541-A122-4BEA-8CE8-AB492F3EF535",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Amentum Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMTM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3D8A9F3E-D8F6-4891-A274-F00DCDE041CB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "150A0CE8-07A1-44E2-A515-FFFB377BFDA4"
+    },
+    "Transcript": {
+        "TranscriptId": "834499AD-1DBE-4F52-8415-18F1FD17BB62",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16606924,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Pennantpark Investment Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-03T18:56:47.777000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Pennantpark Investment Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PNNT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "606EB646-6F48-471B-89C0-B7A1D7C9CC57"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-03T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7A947565-2723-4677-954B-80F05379AE63"
+    },
+    "Transcript": {
+        "TranscriptId": "2AC63496-847F-4C69-AFDF-FF2E51E614D7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

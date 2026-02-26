@@ -1,0 +1,2227 @@
+{
+    "event_id": "16616392",
+    "last_edited": "2026-02-03T05:51:06",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140755874569\nEvent Name: Q4 2025 Kforce Inc Earnings Call\nEvent Date: 2026-02-02T22:00:00 UTC\n\nP: Operator;;\nC: Joseph Liberatore;Kforce Inc;President, Chief Executive Officer, Director\nC: David Kelly;Kforce Inc;Chief Operating Officer, Corporate Secretary\nC: Jeffrey Hackman;Kforce Inc;Chief Financial Officer, Corporate Assistant Secretary\nP: Mark Marcon;Robert W. Baird & Co Inc;Analyst\nP: Trevor Romeo;William Blair Capital Partners;Equity Analyst\nP: Tyler Barishaw;Truist Securities;Analyst\nP: Kartik Mehta;Northcoast Research;Equity Analyst\nP: Joshua Chan;UBS AG;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "josephliberatore": {
+                "id": "josephliberatore",
+                "first_name": "Joseph",
+                "last_name": "Liberatore",
+                "company_name": "Kforce Inc",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "davidkelly": {
+                "id": "davidkelly",
+                "first_name": "David",
+                "last_name": "Kelly",
+                "company_name": "Kforce Inc",
+                "position": "Chief Operating Officer, Corporate Secretary",
+                "identified": true,
+                "organizer": true
+            },
+            "jeffreyhackman": {
+                "id": "jeffreyhackman",
+                "first_name": "Jeffrey",
+                "last_name": "Hackman",
+                "company_name": "Kforce Inc",
+                "position": "Chief Financial Officer, Corporate Assistant Secretary",
+                "identified": true,
+                "organizer": true
+            },
+            "markmarcon": {
+                "id": "markmarcon",
+                "first_name": "Mark",
+                "last_name": "Marcon",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "trevorromeo": {
+                "id": "trevorromeo",
+                "first_name": "Trevor",
+                "last_name": "Romeo",
+                "company_name": "William Blair Capital Partners",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "tylerbarishaw": {
+                "id": "tylerbarishaw",
+                "first_name": "Tyler",
+                "last_name": "Barishaw",
+                "company_name": "Truist Securities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kartikmehta": {
+                "id": "kartikmehta",
+                "first_name": "Kartik",
+                "last_name": "Mehta",
+                "company_name": "Northcoast Research",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "joshuachan": {
+                "id": "joshuachan",
+                "first_name": "Joshua",
+                "last_name": "Chan",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:41",
+                                    "text": "Well, good day, everyone, and welcome to the Kforce Q4 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:46",
+                                    "text": "Just a reminder that today's call is being recorded."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:49",
+                                    "text": "I would now like to hand the call over to Mr. Joe Liberatore."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:52",
+                                    "text": "Please go ahead, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephliberatore",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:55",
+                                    "text": "Good afternoon, and thank you for your time today."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:58",
+                                    "text": "This call contains certain statements that are forward-looking and are based upon current assumptions and expectations and are subject to risks and uncertainties."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:06",
+                                    "text": "Actual results may vary materially from the factors listed in Kforce's public filings and other reports and filings with the SEC."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:14",
+                                    "text": "We cannot undertake any duty to update any forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:18",
+                                    "text": "You can find additional information about our results in our earnings release and our SEC filings."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:24",
+                                    "text": "In addition, we have published our prepared remarks within the Investor Relations portion of our website."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:30",
+                                    "text": "We are pleased to have delivered fourth quarter revenues that exceeded our expectations and were reflective of the continued build of momentum that we discussed in our last earnings call."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:40",
+                                    "text": "The sequential Flex revenue growth that we delivered in our Technology business represents the highest sequential billing day growth since the second quarter of 2022."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:50",
+                                    "text": "This momentum appears to be carrying over into the first quarter as January results suggest that 2026 is our best start since 2022."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:00",
+                                    "text": "These trends are suggestive of the strength in our client portfolio, the criticality of the work that we are doing and the resilience of our people."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:09",
+                                    "text": "We also believe that our trends are evidence that clients may increasingly pursuing a flexible talent model as a means to complete critical projects in this uncertain macro landscape and the growing belief that returns that we'll be generating from continuing AI investments may take longer to realize and may be more specific in nature to unique business problems rather than an overarching solution to all technology challenges."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:38",
+                                    "text": "I'm very proud of our team's accomplishment in driving our business forward and making the necessary adjustments to maintain high levels of performance."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:47",
+                                    "text": "To that end, our results for the fourth quarter reflect certain charges related to the refinement of our internal headcount and organizational structure that further align the current revenue levels and position us well to execute in 2026 and beyond."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:03",
+                                    "text": "We also took certain actions to streamline other areas of our operating costs, which Jeff Hackman will cover in more detail in his remarks, along with the expected benefits."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:14",
+                                    "text": "We have made tremendous progress in 2025 with our strategic initiatives, including the advancement of the implementation of Workday as our future state Enterprise Cloud Application for HCM and financials, the evolution of our offshore delivery capabilities in India and the further integration of all of the firm's capabilities across the full spectrum of our service offerings as One Kforce."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:40",
+                                    "text": "Each of these initiatives are transformational in nature and will be a meaningful contributor to us meeting our long-term financial objectives. 2025 marked the third consecutive year of revenue declines for Kforce and the broader technology services sector."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:55",
+                                    "text": "The latest economic data continues to suggest a persistently weak and largely frozen labor market marked by prolonged stagnation of job gains coming off the post-pandemic peaks and companies' protective reaction to the Great Resignation."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:04:14",
+                                    "text": "That being said, our historical experience is that companies typically turn to flexible talent solutions as an initial step prior to making core hires while they assess the durability of the macroeconomic conditions."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:27",
+                                    "text": "We are optimistic that our recent operating trends are suggestive of a more typical cyclicality."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:33",
+                                    "text": "The debates continue on the relative impact of AI on the Technology services sector revenue trends versus the impact of economic uncertainty and a soft labor market."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:47",
+                                    "text": "Regardless, this uncertainty may intensify the use of flexible talent as companies prioritize agility until they gain clear insight into how these technologies and at what pace they will reshape their overall business and talent strategies."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:05:04",
+                                    "text": "We have witnessed transformative shifts before, such as migration of the Mainframe to distributed processing, the emergence of the Internet, the mobile revolution and the move to Cloud Computing."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:05:18",
+                                    "text": "The emergence of the Internet likely most closely aligns with AI."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:05:23",
+                                    "text": "Unlike other secular technology shifts, the Internet and AI directly impact operating models and broadly touch virtually all white-collar roles in some manner."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:34",
+                                    "text": "The Internet secular shift followed a typical investment and integration cycle pattern where we had initial exuberance, massive infrastructure investment, premature abandonment of legacy systems, realization of integration and modernization needs, a return to balanced strategic investment and finally, workforce transformation and skill shortage."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:06:00",
+                                    "text": "We believe generative AI and its offshoots into Agentic AI and Cognitive AI is in the early innings of the evolution and may just be starting to mirror this historical pattern, which has in past cycles been an opportunity for Kforce and the broader technology sector."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:06:18",
+                                    "text": "Securing the right talent, organizing the right teams and launching focused enterprise-level initiatives is essential for organizations to successfully adopt and maximize these new tools to remain competitive."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:06:32",
+                                    "text": "Our strong position should allow us to increase client share and expand into new clients, continuing our track record of gaining market share and reinforcing the solid foundation that drives lasting value for our shareholders."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:06:46",
+                                    "text": "Our domestically focused organic growth strategy continues to serve us well, minimizing distractions and enabling our people to fully concentrate on partnering with clients to solve their most critical business challenges."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:07:01",
+                                    "text": "Before I conclude, I want to express my appreciation for the exceptional people who make up the Kforce team."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:07:08",
+                                    "text": "I am proud of the performance, resilience and commitment demonstrated across the organization."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:07:15",
+                                    "text": "It is a privilege to work alongside such talented and dedicated group."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:07:20",
+                                    "text": "Their passion and contributions place us in a strong strategic position, and I am confident in our direction and enthusiastic about the opportunities ahead."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:31",
+                                    "text": "Dave Kelly, our Chief Operating Officer, will now give greater insight into our performance and recent operating trends."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:07:38",
+                                    "text": "Jeff Hackman, Kforce's Chief Financial Officer, will then provide additional detail on our financial results as well as our future financial expectations."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:07:47",
+                                    "text": "Dave?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:48",
+                                    "text": "Thank you, Joe. Total revenues of $332 million surpassed our expectations and represented a 3% overall sequential improvement per billing day in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:08:01",
+                                    "text": "Flex revenues in our Technology and FA businesses grew sequentially 3% and 5.7%, respectively, on a billing day basis in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:08:11",
+                                    "text": "As we enter the second half of 2025, we began to see signs of improvement across much of our portfolio."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:08:17",
+                                    "text": "The second half momentum punctuated by our Q4 sequential growth and the strong start to 2026 puts us in a position where our Q1 guidance contemplates year over year revenue growth on the high end and only a slight revenue decline on the low end."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:08:34",
+                                    "text": "Although many clients continue to take a measured approach to technology investments as they await greater evidence suggesting a sustained period of economic stability, they continue to prioritize mission-critical initiatives that require high-end talent to execute as well as investments in areas such as Data and Digital that are critical for the realization of their AI strategies."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:55",
+                                    "text": "Our recent momentum and operating trends suggest to us that clients may be reaching a point where they can no longer wait to execute their long-term road map of critical technology needs and are looking to begin addressing the significant backlog of initiatives."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:09:10",
+                                    "text": "The improvements in our business spanned many industries as evidenced by sequential growth in 8 of our top 10 industries."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:09:18",
+                                    "text": "We continue to fuel further organic investments in our Consulting Solutions business in response to increasing client demand for cost-effective access to highly skilled talent."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:09:30",
+                                    "text": "This evolution positions us to deliver greater value through flexible delivery structures and differentiated expertise."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:09:37",
+                                    "text": "Our consulting-led offerings have continued to contribute positively to the overall results in our Technology business, which is further supported by a robust pipeline of qualified opportunities."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:09:49",
+                                    "text": "The integrated approach we've taken in delivering a seamless client experience through a variety of engagement models across various technologies and skill sets is rather uncommon across our industry and has been a key driver to our success."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:10:02",
+                                    "text": "It also has enabled us to slightly enhance our margin profile against a challenging macro backdrop and maintain stability in our average bill rates."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:10:11",
+                                    "text": "Whereas many companies have siloed their staff augmentation and consulting businesses, our integrated approach leverages, our deep long-standing client relationships as the bedrock to greatly enhance the seamlessness of the client experience and ease the buying decision."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:10:29",
+                                    "text": "The expansion of solutions-based engagements underscores our adaptability and commitment to meeting evolving client needs and evolving our brand in the marketplace."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:10:38",
+                                    "text": "Our Consulting Solutions business has continued to organically grow over the last three years."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:10:44",
+                                    "text": "An increasingly important aspect of providing cost-effective solutions is our ability to source highly skilled talent from outside the United States."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:10:53",
+                                    "text": "Our development center in Pune, when combined with robust US sales and delivery capabilities and a high-quality vendor network enables us to comprehensively address client needs through a Multi-Shore Delivery model."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:11:06",
+                                    "text": "We've begun to see an acceleration in demand for this offering over the last few months, which is an encouraging sign as we head into 2026."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:11:16",
+                                    "text": "The average bill rate in our Technology business has remained steady at roughly $90 per hour over the past three years, even amid macroeconomic uncertainty."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:11:24",
+                                    "text": "The growing mix of consulting-oriented engagements, which typically command higher bill rates and deliver stronger margin profiles and wage inflation and technology skill sets is offsetting the pressure on our average bill rates from a greater mix of consultants in nearshore and offshore locations."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:11:43",
+                                    "text": "Demand across our core practices, data and AI, digital, application engineering and cloud continue to be robust, and our pipeline of consulting-led opportunities is expanding."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:11:55",
+                                    "text": "These disciplines are essential foundational pillars for the development and deployment of AI tools, and we expect companies will increasingly require access to specialized talent to achieve their objectives, creating significant opportunities for our firm."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:12:11",
+                                    "text": "Our ability to provide flexible talent, whether through traditional staff augmentation and consulting-oriented engagements positions Kforce to capitalize on growing investments in AI, including data modernization and readiness initiatives while continuing to support core technology areas that remain active."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:12:30",
+                                    "text": "Our core strength lies in delivering quality talent at scale and adapting to evolving skill demands."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:12:37",
+                                    "text": "By providing cost-effective access to the very best professionals on a nearly real-time basis who can solve complex technological challenges, we ensure our services remain indispensable even as broader industry trends fluctuate."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:12:53",
+                                    "text": "As technology has advanced over the decades, we've consistently evolved alongside it, reinforcing our role as a trusted partner in driving clients' technological progress."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:13:04",
+                                    "text": "Looking ahead to Q1, with momentum in new engagements building throughout Q4 and carrying into early Q1, we anticipate a seasonal sequential billing day decrease in our Technology business in the low single digits."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:13:18",
+                                    "text": "Flex revenues in our FA business declined 2.4% year over year, but saw a 5.7% sequential growth in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:13:26",
+                                    "text": "This marks the third consecutive quarter of sequential billing day growth after declines over the past several years as we've transformed that business and further focused our efforts organizationally."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:13:38",
+                                    "text": "Our average bill rate of approximately $53 per hour notably improved year over year and is reflective of the higher skilled areas we are pursuing."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:13:47",
+                                    "text": "As to our first quarter expectations, despite an expected seasonal sequential billing day decline in the mid-single digits, we expect F&A to be up in the mid-to-high single digits on a year over year basis for the first time since the third quarter of 2021."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:14:04",
+                                    "text": "I want to express my appreciation to our teams for their persistence in driving positive momentum in our FA business."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:14:12",
+                                    "text": "Over the last several years, we've made responsible adjustments to align headcount levels with revenue levels and productivity expectations."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:14:19",
+                                    "text": "Today, we announced further refinements."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:14:22",
+                                    "text": "While taking these actions is always difficult, we've aligned our support infrastructure to current revenue levels and continue to prioritize the retention of our most productive associates while making targeted investments to ensure we are well positioned to capitalize on accelerating market demand."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:14:39",
+                                    "text": "Despite these reductions, we believe we have sufficient capacity to absorb increased demand without adding significant resources, particularly as we enable AI solutions to gain greater efficiency."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:14:52",
+                                    "text": "We remain committed to investing in our Consulting Solutions business as well as our other strategic initiatives that we believe will drive long-term growth in both revenues and profitability."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:15:03",
+                                    "text": "The actions taken provide additional confidence in continuing these investments while allowing the firm to maintain its previously stated profitability objectives."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:15:12",
+                                    "text": "We are energized by the opportunities ahead and are confident in our ability to continue delivering exceptional results and sustaining the recent momentum."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:15:20",
+                                    "text": "Our success reflects the deep trust and partnership we share with our clients, candidates and consultants, relationships that continue to drive our growth and innovation."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:15:32",
+                                    "text": "I'll now turn the call over to Jeff Hackman, Kforce's Chief Financial Officer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreyhackman",
+                            "segments": [
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:15:37",
+                                    "text": "Thank you, Dave."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:15:38",
+                                    "text": "In my commentary, I will discuss certain non-GAAP items."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:15:42",
+                                    "text": "The non-GAAP financial measures provided should not be considered as a substitute for or superior to the measures of financial performance prepared in accordance with GAAP."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:15:52",
+                                    "text": "They are included as additional clarifying items to aid investors in further understanding the impact of certain costs on our financial results."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:16:00",
+                                    "text": "Our press release provides the reconciliation of differences between GAAP and non-GAAP financial measures."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:16:07",
+                                    "text": "Revenues for fiscal 2025 of approximately $1.33 billion decreased roughly 5% year over year."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:16:15",
+                                    "text": "GAAP earnings per share of $1.96 included fourth quarter 2025 charges of $0.13 related to refinements in our organizational structure and certain other costs that further streamline our operating costs, net of the related tax effects."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:16:31",
+                                    "text": "Adjusted earnings per share for fiscal '25 of $2.09 declined approximately 22% year over year."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:16:39",
+                                    "text": "Fourth quarter revenue of $332 million exceeded our expectations and GAAP earnings per share was $0.30. Adjusted earnings per share of $0.43 fell below the midpoint of our range of guidance due to higher health care costs and performance-based compensation given higher levels of financial performance."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:17:00",
+                                    "text": "Overall gross margins of 27.2% were down 50 basis points sequentially due to a decrease in Flex margins principally due to higher health care costs, normal seasonal declines around the holidays and a lower mix of direct hire revenues."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:17:15",
+                                    "text": "On a year over year basis, gross margins grew 20 basis points as improvements in Flex margins more than offset a lower direct-hire mix."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:17:25",
+                                    "text": "Our teams have done a nice job working effectively with our clients to recognize the value of our services from a pricing standpoint."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:17:32",
+                                    "text": "Notably, Flex margins in our Technology business increased 40 basis points year over year due to improved bill pay spreads and declined 40 basis points sequentially due to higher health care costs and normal seasonal declines around the holidays."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:17:48",
+                                    "text": "The higher health care costs experienced in the fourth quarter were on the heels of the third quarter where health care costs were significantly lower than we anticipated."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:17:57",
+                                    "text": "For the full year, health care costs were essentially as expected, though the inter-quarter timing of costs is difficult to predict."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:18:05",
+                                    "text": "We continue to refine our program through our annual renewal process to mitigate significant cost escalation and don't expect any meaningful negative impact on margins in 2026."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:18:18",
+                                    "text": "As we look forward to Q1, we expect overall Flex margins to decline as a result of normal seasonal payroll tax resets, but for spreads to be relatively stable with fourth quarter levels."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:18:30",
+                                    "text": "We expect the seasonal payroll tax resets to impact Flex margins by 60 basis points in our Technology business and 120 basis points in our FA business."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:18:40",
+                                    "text": "Overall, SG&A expense as a percentage of revenue on a GAAP basis was 24.2%."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:18:47",
+                                    "text": "As adjusted for the previously mentioned charges, SG&A expense as a percentage of revenue of 23.2% increased 120 basis points year over year, primarily driven by deleverage from the lower revenue and gross profit levels."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:19:03",
+                                    "text": "We have made appropriate adjustments to headcount levels, refinements in our organizational structure and made decisions in the fourth quarter to further reduce certain other operating costs."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:19:14",
+                                    "text": "With that said, going forward, we expect to continue to make targeted investments in our sales and solutions capabilities while maintaining investments in advancing key enterprise initiatives."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:19:26",
+                                    "text": "While impacting near-term SG&A is expected to create operating leverage and are critical to our long-term strategy."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:19:34",
+                                    "text": "As we have stated on prior calls, we anticipate beginning to realize benefits from our Workday implementation more significantly in 2027 post go-live."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:19:45",
+                                    "text": "Our operating margin on a GAAP basis was 2.6% and as adjusted for the charges, operating margin was 3.6%."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:19:54",
+                                    "text": "Our effective tax rate in the fourth quarter was 33.6% and slightly exceeded our expectations due to true-ups and certain federal income tax deductions."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:20:04",
+                                    "text": "During the quarter, we remained active in returning capital to our shareholders with $14.1 million in capital being returned through dividends of $6.7 million and share repurchases of approximately $7.4 million."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:20:18",
+                                    "text": "We continue to maintain a strong balance sheet with conservative leverage relative to trailing 12-month EBITDA."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:20:25",
+                                    "text": "Looking ahead, we expect to continue to return any excess cash generated beyond our capital requirements and quarterly dividend program to be directed towards share repurchases while maintaining reasonably stable debt levels."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:20:38",
+                                    "text": "Our dividend remains an important driver for returning capital to shareholders, the level of which leaves ample room for continued share repurchases."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:20:47",
+                                    "text": "Our Board of Directors recently approved an increase to our dividend, which marks the seventh consecutive year of increases."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:20:54",
+                                    "text": "We continue to maintain significant capacity under our credit facility."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:20:58",
+                                    "text": "Operating cash flows were $19.7 million, and our return on equity remains at approximately 30%."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:21:06",
+                                    "text": "The first quarter has 63 billing days, which is one additional day than the fourth quarter of 2025, but the same as the first quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:21:16",
+                                    "text": "We expect Q1 revenues to be in the range of $324 million to $332 million and earnings per share to be between $0.37 and $0.45. The effective income tax rate for the first quarter is expected to be 29%, which is higher than usual due to lower expected income tax credits and higher nondeductible compensation."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:21:38",
+                                    "text": "While there may be some volatility in certain quarters in 2026, we expect that the effective tax rate for 2026 also could approximate 29%."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:21:49",
+                                    "text": "Our guidance assumes a stable operating environment and excludes the potential impact of any unusual or nonrecurring items."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:21:56",
+                                    "text": "As a result of the refinements in our headcount and organizational structure, along with other decisions to reduce our operating costs, we expect the annualized benefit from these actions to be approximately $7 million or roughly $0.30 per share."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:22:11",
+                                    "text": "Our guidance for the first quarter contemplates a partial benefit from these actions given the timing of the events, though was more muted in our guidance because of greater performance-based compensation given our recent operating trends, the higher effective income tax rate and certain other nonrecurring investments we are making in the first quarter of 2026."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:22:32",
+                                    "text": "Given the actions taken, we expect to improve operating margins in 2026 even without improvement in revenue trends, which if trends accelerate, provides additional operating leverage."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:22:44",
+                                    "text": "We remain confident in our strategic position and our ability to deliver above-market results while continuing to invest in initiatives that drive long-term growth and support our profitability objective of achieving approximately 8% operating margin when annual revenues return to $1.7 billion, which is more than 100 basis points higher than when that level was achieved in 2022."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:23:07",
+                                    "text": "On behalf of our entire management team, I want to extend our sincere appreciation to our teams for their outstanding efforts."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:23:15",
+                                    "text": "We would now like to turn the call over for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:23:17",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:23:17",
+                                    "text": "Mark Marcon, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:23:21",
+                                    "text": "I'm wondering if, Joe, perhaps if you could elaborate a little bit in terms of some of your opening remarks."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:23:40",
+                                    "text": "I mean it's clearly very encouraging to see sequential improvement in terms of the revenue per billing day and how widespread it was."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:23:52",
+                                    "text": "And then you mentioned in your remarks that perhaps there's a growing belief that returns will be generated from continuing AI, but it may take longer and it may be more specific."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:24:04",
+                                    "text": "Can you elaborate a little bit on that in terms of what you're hearing from clients and also what you're hearing in terms of the pent-up demand that has basically all the projects that have basically been delayed as companies try to ascertain what the macro future is as well as AI and what that could end up meaning to you as the year unfolds?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephliberatore",
+                            "segments": [
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:24:29",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:24:29",
+                                    "text": "Thank you, Mark."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:24:30",
+                                    "text": "Yeah, I guess where I would start is when we look at performance, going back to, I think it was in August of 2025, and I know you follow this American Staffing Association Index, which tracks changes in temporary and contract employment, that turned positive after three years of being negative."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:24:49",
+                                    "text": "Probably no coincidence, that's when we started to see our sequential improvements, and we continue to see that through the end of the year with momentum here into 2026 being really our best start since 2022."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:25:02",
+                                    "text": "I think to really touch upon some of the other comments I made, every day, there's more articles, interviews, white papers referencing."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:25:12",
+                                    "text": "We're clearly in the reality stage and we're hearing from clients really moving more to that rebalancing of investment stages that I mentioned in my opening comments."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:25:24",
+                                    "text": "Let's face reality."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:25:25",
+                                    "text": "AI is real."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:25:27",
+                                    "text": "It's here to stay."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:25:28",
+                                    "text": "However, reality that we're hearing that's setting in is the pace and complexity of executing corporate AI initiatives as compared to what I'll call more simplistic consumer AI, that's really what's been surfacing."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:25:46",
+                                    "text": "There's a couple of good things that have hit the press here in January."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:25:49",
+                                    "text": "One, Gartner put out a really nice piece."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:25:52",
+                                    "text": "I don't know if you saw it, it's called the spell the fear of AI displacing jobs."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:25:56",
+                                    "text": "That write-up really touched upon humans plus AI outperform AI and that AI being leveraged by the humans will really become the more dominant operating model."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:26:07",
+                                    "text": "And they even specifically in that referenced the impact on software engineers."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:26:13",
+                                    "text": "And then I think it was on January 21, a really good article that Wall Street Journal put out, CEOs say AI is making work more efficient."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:26:25",
+                                    "text": "Employees tell a very different story."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:26:28",
+                                    "text": "I think this gets to the heart of the question that you asked."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:26:31",
+                                    "text": "And the article really talks about the disconnect of what if employees are experiencing in terms of trust, the amount of rework, accuracy and actually the amount of time they're picking up in comparison to where CEOs, and it's almost cascades from CEO to senior managers in terms of the disconnect with the employees of what they're experiencing."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:26:55",
+                                    "text": "And what we're hearing from clients is a lot of that also has to do with the change management aspect."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:27:01",
+                                    "text": "So even when there is a successful AI technology deployed, 70%, 75% of success is attributed to change management."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:27:13",
+                                    "text": "And there's just -- there's a lot of socialization that has yet to happen."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:27:17",
+                                    "text": "I mean we are in the early stages of what I'll call the behavioral changes, which are really the primary obstacles."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:27:24",
+                                    "text": "So I guess the way that I would summarize that, I think -- the one cycle, and I know Michael talks to you a lot about this when we talk about the cyclicality of contract versus FTE of where we are in the cycle, is that going to be exaggerated because now the concern of I don't want to hire people because of AI and may be displacing and is that going to create more demand for flexible work models."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:27:53",
+                                    "text": "Time is going to tell on that."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:27:55",
+                                    "text": "Likewise, I think only time is going to tell if AI is going to follow that same similar 5-cycle pattern that we experienced during the Internet."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:28:03",
+                                    "text": "We are seeing it, and we are hearing it from our clients, but we're still in the early stages of all that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:28:10",
+                                    "text": "So maybe, Joe, maybe amplify one other point that you made early on, and I think maybe to Mark's question about general demand, AI is only part of it for us, right?"
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:28:21",
+                                    "text": "So you mentioned what happened in the ASA stats turning positive in August."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:28:27",
+                                    "text": "A lot of that and what we have seen in our business, and we alluded to it in our prepared remarks, relates to more of our traditional staff augmentation business."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:28:35",
+                                    "text": "There are a lot of critical initiatives."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:28:36",
+                                    "text": "They're not AI-focused that also have been greenlighted recently."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:28:40",
+                                    "text": "So it is a combination of things."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:28:42",
+                                    "text": "This is not an AI on, AI off thing, right?"
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:28:45",
+                                    "text": "This is just a general need for high skilled technology talent or things that are critical to -- for businesses to continue to invest."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:28:54",
+                                    "text": "So I think you can't disassociate that from some of the revenue trends that we've seen as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:29:02",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:29:02",
+                                    "text": "And can you talk a little bit about what you ended up seeing from clients just in terms of kind of the end of year dynamics?"
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:29:08",
+                                    "text": "It sounds like some of your clients ended up keeping more of their consultants on staff instead of reducing them towards the end of the year and that you're starting out at a better point here in the first quarter, if I'm correct on that."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:29:23",
+                                    "text": "And then what that ends up pretending for the balance of the year as we kind of go through the normal seasonality?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephliberatore",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:29:31",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:29:32",
+                                    "text": "Actually, the momentum going into the holidays was the strongest that we've seen probably going back to the back end of 2021, meaning clients desiring to take client visits to evaluate submittals of applicants to interview applicants, ultimately resulting in closed deals."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:29:57",
+                                    "text": "We saw that bouncing right up to the holidays, whereas these past three years, we saw things pretty much once Thanksgiving, things really lightened up."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:30:04",
+                                    "text": "So a major difference on that front."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:30:07",
+                                    "text": "And then moving into the beginning of the year, correct."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:30:09",
+                                    "text": "We're at this point in time, at a higher jump-off point, the best that we've seen going back to 2022 as well in terms of jump off and actually better than we were in 2022."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:30:23",
+                                    "text": "So yeah, they held on to more of the consultants."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:30:27",
+                                    "text": "One of the other things we observed is they converted less of our consultants as well."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:30:33",
+                                    "text": "So conversions were down, which means the desire to keep those people on from a flexible standpoint versus committing from an FTE standpoint, also was a significant shift that we saw this cycle."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:30:46",
+                                    "text": "So where we are right now, I mean, if these trends were to continue, then where it leads us as we get back to our pre-holiday highs earlier in this quarter, which historically, you get there by the end of March."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:31:00",
+                                    "text": "If the pace were to continue, we could get there a little bit earlier, which gives us great momentum going into Q2 and really sets up the remainder of the year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:31:08",
+                                    "text": "That's great."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:31:09",
+                                    "text": "And then just on the margin side, it looks like things are holding up."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:31:14",
+                                    "text": "It sounds like from your comments on -- in the prepared remarks, it's basically due to the increase in terms of the consulting that -- and that's kind of offsetting a little bit on the traditional staff ag."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:31:27",
+                                    "text": "Is that right?"
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:31:28",
+                                    "text": "And then with the margins being up year over year despite the health care costs, how should we think about the Tech Flex gross margins over the balance of the year based on what you're currently add?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreyhackman",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:31:44",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:31:45",
+                                    "text": "Mark, good question."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:31:46",
+                                    "text": "I think you partly answered the mix dynamic there."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:31:51",
+                                    "text": "And no doubt, as you look at our margins in our Technology business, that help, if you look at it from that perspective on a year over year basis, of course, the higher skilled areas that we're playing in, of course, are continuing to see some level of wage inflation that obviously then as we work to pass that on to clients would result in an average bill rate improvement."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:32:15",
+                                    "text": "And from a margin perspective, we've been working effectively from that standpoint to pass those on."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:32:20",
+                                    "text": "The mix that we're driving in our Consulting Solutions group, which continues to grow from an overall mix standpoint, that continues to benefit us both from an average bill rate and in addition to that, to the overall Flex margin lines."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:32:38",
+                                    "text": "So I really think, Mark, we started seeing some slight spread improvement starting in the second quarter of this past year of 2025."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:32:49",
+                                    "text": "I mentioned in my prepared remarks that our teams have done a really nice job there working to be much more disciplined with the conversations that we're having with clients."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:32:59",
+                                    "text": "That's been evident to us."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:33:01",
+                                    "text": "We've done some training and put some incentives in place in that regard."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:33:04",
+                                    "text": "So really proud of what our teams are doing from a pure pricing standpoint."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:33:09",
+                                    "text": "And then certainly, from a mix perspective, to your question, Mark, that certainly is benefiting us both from a stability in bill rate and some slight improvements that we've had in spread."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:33:21",
+                                    "text": "As to your question on going forward, we obviously had the payroll tax resets in the first quarter."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:33:26",
+                                    "text": "That's very traditional, as you well know."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:33:29",
+                                    "text": "But aside from that, expect stability in spreads moving into the first quarter with a potential opportunity for us to see some continued mix benefit as we move through 2026."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:33:40",
+                                    "text": "But overall, very pleased and encouraged with the trends there, Mark."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markmarcon",
+                            "segments": [
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:33:44",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:33:45",
+                                    "text": "Last one for me, and then I'll jump back in the queue."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:33:47",
+                                    "text": "Just can you talk a little bit about what the software write-off was for in terms of that $2.2 million?"
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:33:57",
+                                    "text": "And in terms of the guide, are you anticipating any sort of possibility of any other restructurings?"
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:34:05",
+                                    "text": "Or do you think the table is pretty well set now?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreyhackman",
+                            "segments": [
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:34:10",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:34:11",
+                                    "text": "I think, Mark, to answer the last one first."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:34:13",
+                                    "text": "I think the table is pretty well set, certainly not anticipating any additional actions in the first quarter, certainly not from a write-off perspective."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:34:22",
+                                    "text": "And then as we communicated on the call, we made some refinements in our organizational structure as well."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:34:29",
+                                    "text": "Part of that $0.13 that we recognized in the fourth quarter was certainly related to severance."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:34:35",
+                                    "text": "It was about one-third of that."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:34:37",
+                                    "text": "The overall write-off of the asset was something that we had implemented many years ago and just frankly, haven't gotten the value that we expected out of it and made the decision to discontinue using that in the fourth quarter, but nothing that's critical to the operation of the business, Mark, moving forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:34:53",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:34:54",
+                                    "text": "So the only thing I would add to Jeff's comment as it relates to your question about expectations in the future, actually, the thought process and the timing of this action was a result of what we believe is a bit more stability and a bit better visibility."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:35:11",
+                                    "text": "And so refining things today with an expectation that things are stable, and we are optimistic and improving was the driver here."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:35:21",
+                                    "text": "So maybe a bit contrarian if you might think about what you see other companies do."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:35:25",
+                                    "text": "But this is a result for us of a positive expectation of what the future holds, at least in the near term."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:35:38",
+                                    "text": "Trevor Romeo, William Blair."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "trevorromeo",
+                            "segments": [
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:35:42",
+                                    "text": "I guess maybe I wanted to do one follow-up on kind of the demand confidence environment."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:35:50",
+                                    "text": "I think in Joe's remarks, you talked about clients not being able to wait anymore to execute on some of their technology projects."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:35:58",
+                                    "text": "And I think the pent-up backlog of IT projects has been there for a while."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:36:04",
+                                    "text": "So I guess when you think about the more visits, more interviews, willingness to have conversations you're seeing now, what is it about the environment right now that's kind of making clients unable to wait any longer at this point qualitatively?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephliberatore",
+                            "segments": [
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:36:20",
+                                    "text": "Trevor, it's a great question."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:36:22",
+                                    "text": "And I think, again, it ties back to those five stages that I mentioned in my opening comments."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:36:28",
+                                    "text": "Reality is set in and organizations that had started experimenting and playing with AI realize how much work they have ahead of them."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:36:38",
+                                    "text": "So ultimately, what we're seeing is that modernization and the digital aspects and the data aspects are really what's turned up."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:36:48",
+                                    "text": "In fact, our data practice and our digital practice are on a percentage basis, our fastest-growing practices."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:36:55",
+                                    "text": "So I think many organizations got the wake-up call as they started to go down these paths with experimenting with AI, just how much foundational work they need to do to really be prepared to maximize the opportunity and leverage."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:37:10",
+                                    "text": "And modernization in these phases, this isn't something that's going to happen overnight."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:37:15",
+                                    "text": "I mean these are multiyear endeavors."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:37:18",
+                                    "text": "In fact, we've also heard more conversation at the client front of upgrades happening with ERP-oriented systems."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:37:27",
+                                    "text": "And I think that's organizations now that had not migrated to the cloud, looking to get to the cloud."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:37:33",
+                                    "text": "So again, that they are prepared for when they can start leveraging AI that they have the Foundation Setup to be able to do so."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:37:42",
+                                    "text": "So just to think about that translation into our business, right?"
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:37:46",
+                                    "text": "So we talk about our Consulting business, right?"
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:37:49",
+                                    "text": "So those data and digital backlogs that we're seeing in terms of demand for talent continue to increase at double-digit rates, right, on a percentage basis."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:38:00",
+                                    "text": "So that's part of the reason why Joe's earlier comments about the companies and the work that they need to do will manifest in a positive environment for our business for the foreseeable future."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "trevorromeo",
+                            "segments": [
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:38:13",
+                                    "text": "That's really helpful."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:38:14",
+                                    "text": "I guess maybe to quickly follow up on that, do you see the sequential momentum that you're seeing now as more of a -- I guess, more of an increase of aggregate spending by clients on IT projects?"
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:38:26",
+                                    "text": "Or is it more of a shifting around of their priorities that you guys are starting to benefit from?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephliberatore",
+                            "segments": [
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:38:32",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:38:33",
+                                    "text": "I think it's really more of a shifting around of priorities and diverting dollars in given areas into laying this foundation because they get benefit from the foundation even before they start to potentially leverage AI down the road."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:38:48",
+                                    "text": "So it's definitely more that."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:38:50",
+                                    "text": "And I would say in combination with that, what we're also hearing from our clients is they're tapped out internally, meaning their workforces have basically migrated to a level where they're doing everything they can internally and they don't have capacity to be assuming some of these initiatives as they're coming on."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:39:13",
+                                    "text": "So we've been picking up some of that work as well, both from a staff augmentation standpoint and from a solution standpoint."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "trevorromeo",
+                            "segments": [
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:39:21",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:39:22",
+                                    "text": "Very helpful."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:39:23",
+                                    "text": "And then maybe just one more would be, I think you also talked about an acceleration in demand for the India development center in the last few months."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:39:30",
+                                    "text": "So I would just love any more color on what's driving that?"
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:39:34",
+                                    "text": "Maybe any examples of wins you've had recently or anything you can kind of share on that solution would be great."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:39:42",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:39:42",
+                                    "text": "So just as a reminder, so that business that we set up is meant to provide support for our domestic project work, right?"
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:39:52",
+                                    "text": "So there is, as we stated in the past, a continuing demand, obviously, for a more blended model because cost obviously is something that's really important."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:40:02",
+                                    "text": "The ability to access highly skilled talent at very attractive rates in India is something very important."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:40:08",
+                                    "text": "So this is tying into everything that we're doing, right?"
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:40:12",
+                                    "text": "So we mentioned the data and digital work, right?"
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:40:15",
+                                    "text": "That is part of it, right?"
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:40:17",
+                                    "text": "Any type of consulting-related engagements, in particular, large companies are the type of engagements that they'll be looking for that type of support."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:40:28",
+                                    "text": "Additionally, obviously, given its cost effectiveness, some of the demand that we're seeing is also in our traditional staff augmentation business."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:40:37",
+                                    "text": "So it really plays to both sides of our -- I mean, of our value proposition for our clients."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:40:43",
+                                    "text": "So pretty broadly, pretty broadly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:40:54",
+                                    "text": "Tobey Sommer, Truist Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tylerbarishaw",
+                            "segments": [
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:41:00",
+                                    "text": "This is Tyler Barishaw on for Tobey."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:41:02",
+                                    "text": "On the tech bill rates, those rates -- tech bill rates have been remaining stable for about 3 years."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:41:07",
+                                    "text": "Can you maybe discuss some strategies you're pursuing to raise those bill rates this year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:41:14",
+                                    "text": "Well, good question."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:41:17",
+                                    "text": "So stable is right for -- actually for three plus years now."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:41:24",
+                                    "text": "So we obviously don't make markets per se, right?"
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:41:30",
+                                    "text": "So part of the reason why those bill rates are stable is the fact that there is still a scarcity of highly skilled talent in the marketplace."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:41:40",
+                                    "text": "And so our clients recognize that."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:41:42",
+                                    "text": "We pass through those pay rates and with a reasonable margin in them."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:41:48",
+                                    "text": "And so therefore, it is really, in many respects, a market-driven opportunity as we think about our staff augmentation business."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:41:57",
+                                    "text": "From a project perspective, obviously, we're delivering, I think, a very valuable project delivery method for many of our clients, and we price appropriately there."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:42:11",
+                                    "text": "That still is a model that is very attractive relative to maybe some of the other higher-end Consulting businesses that we see."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:42:21",
+                                    "text": "So it is actually gives us an opportunity to be attractively pricing for our clients and make a reasonable margin."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:42:29",
+                                    "text": "So again, it's a competitive marketplace."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:42:33",
+                                    "text": "So we're always looking for those opportunities, but it's about delivering the right talent and the right solutions that's going to provide the opportunity to provide price opportunities for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreyhackman",
+                            "segments": [
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:42:45",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:42:45",
+                                    "text": "And I think the only thing just to tag on to Dave's comments, I had mentioned earlier that our Consulting solutions mix has been continuing to grow on a year over year basis."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:42:56",
+                                    "text": "That certainly is going to help from an average bill rate perspective."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:43:00",
+                                    "text": "And of course, the higher skilled areas that we play in, that also, I think, would be a help when you think about average bill rates."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:43:10",
+                                    "text": "Dave mentioned the acceleration that we've seen in our -- in the operation, the number of consultants on assignment that we have nearshore and offshore also on a year over year basis has grown significantly."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:43:22",
+                                    "text": "That would tend to put pressure on your average bill rate."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:43:24",
+                                    "text": "So you have a little bit of a netting effect as you look at the overall average bill rate in our Technology business being stable, which we take to be an encouraging sign as you look over the last three years, especially against a difficult macro environment against revenue declines that have been fairly persistent in the industry to have a stable average bill rate."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:43:45",
+                                    "text": "And in addition to that, seeing stability, if not some slight improvement as you look at our Flex margin profile as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tylerbarishaw",
+                            "segments": [
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:43:57",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:43:58",
+                                    "text": "And then just on operating margins."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:44:00",
+                                    "text": "You mentioned you expect those can improve in 2026 even without revenue trends materially improving."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:44:05",
+                                    "text": "Can you maybe just give us some guidelines for how much you think those can improve in 2026?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreyhackman",
+                            "segments": [
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:44:10",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:44:11",
+                                    "text": "I think part of that is going to depend upon what the assumption is from a top line perspective."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:44:15",
+                                    "text": "But of course, we continue to drive the right mix of business as we look into 2026."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:44:23",
+                                    "text": "So you look at Flex margins have improved, as I mentioned, in the back half of this year."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:44:28",
+                                    "text": "So that gives us a little bit of year over year help from that perspective."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:44:33",
+                                    "text": "Of course, we're continuing to get ourselves more cost efficient."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:44:36",
+                                    "text": "We had mentioned some of the actions that we took in the fourth quarter to refine our headcount, our organizational structure and a few other areas."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:44:45",
+                                    "text": "That's going to give ourselves a bit of leverage on a year over year basis as well."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:44:51",
+                                    "text": "And I think I mentioned in my commentary, even if revenues were to be flat for the full year that we would expect some operating margin improvement in '26 versus 2025."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidkelly",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:45:03",
+                                    "text": "So the only other thing I would say, and Jeff started with saying the revenue trajectory is really important."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:45:09",
+                                    "text": "So he alluded to the fact or maybe I did, that we've got significant capacity in our model, right?"
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:45:18",
+                                    "text": "So as productivity improves, the cost to drive revenue go down."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:45:22",
+                                    "text": "So just as has always been the case, when revenues start to improve in this business, you generate pretty significant operating leverage."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:45:30",
+                                    "text": "So yes, the actions that we've taken and the careful management of cost is going to help us."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:45:37",
+                                    "text": "But we really have built this model for the long term for sizable productivity improvements and a really strong fixed infrastructure that's going to drive significant leverage as revenues increase."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:45:58",
+                                    "text": "Kartik Mehta, Northcoast Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kartikmehta",
+                            "segments": [
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:46:03",
+                                    "text": "Jeff, maybe I know this is going to be a hard question to answer, but any perspective you can give would be great."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:46:11",
+                                    "text": "If the trends kind of continue the way they are, would you anticipate we've kind of turned the corner and we should see positive revenue growth kind of year over year going forward for the rest of 2026?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreyhackman",
+                            "segments": [
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:46:27",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:46:28",
+                                    "text": "Kartik, we like difficult questions."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:46:30",
+                                    "text": "So thank you for that."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:46:32",
+                                    "text": "We had mentioned, I think it was in Dave's commentary and maybe in Joe's as well, as you look at our first quarter guidance, on the low end of the expectation, it contemplates a slight decline on a year over year basis."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:46:48",
+                                    "text": "And when you look at the high end of our expectation, it suggests some year over year growth."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:46:53",
+                                    "text": "So if you look at the midpoint, it's effectively flat."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:46:56",
+                                    "text": "It's down very slightly in Q1."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:46:59",
+                                    "text": "Of course, the acceleration that Joe had mentioned in the first quarter that we typically see heading into the second quarter."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:47:07",
+                                    "text": "We've seen sequential growth in the second quarter over the last couple of years."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:47:12",
+                                    "text": "So it's certainly, Kartik, as we think about 2026, provided that the macro stays relatively intact with no adverse change, the momentum that we've built through the fourth quarter, the better start that we've had to January, which is factoring into our guidance for the first quarter, it certainly could get you to the point where you could see some year over year growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kartikmehta",
+                            "segments": [
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:47:36",
+                                    "text": "And I think, Joe, you mentioned that this is the best start since 2022."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:47:41",
+                                    "text": "And I realize 2022 was a lifetime ago right now, it seems like."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:47:47",
+                                    "text": "But if you compare kind of cancel rates or order entry or size of the pipeline, whatever metrics you think are most relevant?"
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:47:59",
+                                    "text": "How would you compare that to where we are today?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephliberatore",
+                            "segments": [
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:48:04",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:48:05",
+                                    "text": "I think -- well, the way I always look at the front-end indicators are probably the best indicators of what's to come."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:48:11",
+                                    "text": "I think our client visits in Q1 so far are the highest levels that I can recall, maybe in our firm history."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:48:21",
+                                    "text": "So that tells you that clients are wanting to meet with our individuals to begin scoping work and understanding demand."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:48:30",
+                                    "text": "So that's probably one of the more optimistic, what I'll call, front-end indicators that we see."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:48:36",
+                                    "text": "Likewise, usually, when we come into the beginning of the year, things are a little bit slower and there's a lull to build."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:48:44",
+                                    "text": "We saw things hit the ground running from day one."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:48:47",
+                                    "text": "I mean in certain of our operating units, they jump right back to pre-holiday peak levels, which, again, we haven't seen that since the beginning of 2022."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:48:59",
+                                    "text": "And 2022, it's interesting, right, because as we started to move to that mid part of 2022, that's when we saw enterprise clients start to slow things down."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:49:09",
+                                    "text": "And then as we move through the back end and into '23, that's when things got much more challenging."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:49:14",
+                                    "text": "So we are hearing very positive things from our people as I go around the horn and talk to all of our different regions and different individuals in operating units and some of our top-performing salespeople."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:49:29",
+                                    "text": "Clients are wanting conversations."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:49:31",
+                                    "text": "Order flow also jumped right back to where it was pre-holiday, which usually, again, takes the better part of January to pick up."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:49:38",
+                                    "text": "So very positive on those front-end indicators."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:49:57",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:49:57",
+                                    "text": "Josh Chan, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshuachan",
+                            "segments": [
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:49:59",
+                                    "text": "Just two quick ones for me, I think."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:50:02",
+                                    "text": "I think, Jeff, you mentioned margin expansion in '26."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:50:05",
+                                    "text": "It sounds like it's maybe both a gross margin and an SG&A-driven expansion."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:50:11",
+                                    "text": "Could you just confirm that?"
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:50:13",
+                                    "text": "Because I think in Q1, it seems like you're still guiding to some SG&A headwind on a revenue -- percentage of revenue basis."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreyhackman",
+                            "segments": [
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:50:23",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:50:23",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:50:24",
+                                    "text": "I think, Josh, I think it is a bit of a combination from top line gross margins and in addition to SG&A leverage that we would expect in 2026."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:50:37",
+                                    "text": "A couple of dynamics that I did put in my prepared remarks."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:50:41",
+                                    "text": "The tax rate assumption that we've made for the first quarter is 29%."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:50:45",
+                                    "text": "I also mentioned in my prepared remarks that, that's the rate that we expect for the full year."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:50:51",
+                                    "text": "Normally, you see about 26%."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:50:54",
+                                    "text": "That's what we had for all of 2025."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:50:57",
+                                    "text": "The drivers to that, Josh, are we had a couple of tax credits, one of which was referred to as the Work Opportunity Tax Credit that we had expected might be extended."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:51:09",
+                                    "text": "That was not extended moving into 2026."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:51:11",
+                                    "text": "So that has a bit of an impact to the tax rate."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:51:14",
+                                    "text": "In addition to that, our Research and Development Tax Credits are informed by the level of spend on our Workday implementation."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:51:23",
+                                    "text": "They incentivize you to spend more year over year."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:51:25",
+                                    "text": "So that's expected to be down a bit."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:51:28",
+                                    "text": "And then we've got some nondeductible compensation that's also driving our tax rate up."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:51:33",
+                                    "text": "So that is part of the dynamic that you could be seeing from a compression perspective."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:51:40",
+                                    "text": "In addition to that, Josh, I had mentioned that some of the actions that we took had a more muted effect."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:51:46",
+                                    "text": "We are continuing to make investments in the business."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:51:50",
+                                    "text": "In the first quarter, we're making some investments in the business that I don't expect -- that I do not expect to continue moving into the second quarter, so we should get the full benefit of the annual benefit associated with our realignment of headcount in addition to the abatement of some of the investments that we're making in the first quarter moving into Q2."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshuachan",
+                            "segments": [
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:52:11",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:52:11",
+                                    "text": "That's great color."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:52:12",
+                                    "text": "And then I guess, based on your view of the cycle and where we are, what's a reasonable path for the direct hire business from here?"
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:52:20",
+                                    "text": "I know that usually lags, but what's your view for that in '26?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephliberatore",
+                            "segments": [
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:52:27",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:52:29",
+                                    "text": "It's an interesting question because one of the things that we've been noticing is small to mid businesses, which is where we do a lot of our direct hire business, they've actually become more active."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:52:45",
+                                    "text": "And I think it's because they've had so many years of running so lean from a staff standpoint that they're having to backfill or add to their staff to prepare."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:52:56",
+                                    "text": "So that's what we're seeing there."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:52:58",
+                                    "text": "When we talk about the conversions that I mentioned earlier, those conversions that we usually see, which are predominantly on our tech side of our business, that's usually in the, what I'll call the Fortune 1000, which are actually down."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:53:12",
+                                    "text": "So I would say from a small to midsize, I'm pretty optimistic in terms of the direct hire from a large enterprise, they've been -- they've actually slowed their direct hire here over the course of, let's just say, the better part of the second half of last year as we head into this year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:53:39",
+                                    "text": "And everyone, at this time, there are no further questions."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:53:42",
+                                    "text": "I'd like to hand the conference back to Mr. Joe Liberatore for any additional or closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephliberatore",
+                            "segments": [
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:53:48",
+                                    "text": "Thank you for your interest and support in Kforce."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:53:51",
+                                    "text": "I'd like to express my gratitude to every Kforcer for your efforts and to our consultants and clients for your trust and faith in partnering with Kforce and allowing us the privilege of serving you."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:54:02",
+                                    "text": "And we look forward to talking with you again after first quarter 2026."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:54:09",
+                                    "text": "Again, everyone, that does conclude today's conference."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:54:11",
+                                    "text": "We would like to thank you all for your participation today."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:54:14",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

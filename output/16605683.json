@@ -1,0 +1,59 @@
+{
+    "company": "Intapp Inc",
+    "date": "2026-02-25 16:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 3,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "\"AI is disrupting the software industry and the markets that we serve.\"",
+            "interpretation": "Sets AI (including agentic AI) as a major industry disruption impacting Intapp and its customers\u2014an explicit business-model risk backdrop."
+        },
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "\"Seat-based pricing, a foundation of SaaS companies for 20 years is under pressure.\"",
+            "interpretation": "Explicitly frames AI-driven agents as threatening a core SaaS commercialization model (seats), implying potential structural business model disruption."
+        },
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "\"AI can now research, draft contracts, and build financial models. Will that reduce demand for the professional services firms that we serve and the size of our market.\"",
+            "interpretation": "Directly raises the possibility that AI could reduce end-market demand (TAM risk) by automating knowledge work historically done by firm employees."
+        },
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "\"As AI automates the work in a professional firm, we can move beyond software budgets and capture a larger share of their overall personnel budget.\"",
+            "interpretation": "Links AI automation to substituting for human labor spend; implies job/workforce displacement dynamics at customers, while positioning it as monetization upside for Intapp."
+        },
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "\"Firm leaders ... have estimated that 40% to 60% of the department labor cost could be automated with AI.\"",
+            "interpretation": "Strong quantitative signal of material workforce cost displacement potential (at least in specific back-office functions like conflicts) driven by AI."
+        },
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "\"you can make a business case to say, we will help you avoid certain types of hiring and replace that with an agent spend\"",
+            "interpretation": "Explicitly connects AI to workforce structure changes (avoided hiring / replacement by agents), indicating a clear job-impact framing."
+        },
+        {
+            "speaker": "John Hall (organizer)",
+            "quote": "\"This is the biggest launch in our company's history.\"",
+            "interpretation": "Shows management is treating agentic AI as a core strategic pivot, not an experiment."
+        },
+        {
+            "speaker": "Thad Jampol (organizer)",
+            "quote": "\"Firms are going to be moving from working with standalone models into agentic systems of work, and we think this is transformational\"",
+            "interpretation": "Reinforces that AI/agents are a strategic platform transition; management expects significant operational change in customer firms."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

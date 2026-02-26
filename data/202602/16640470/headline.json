@@ -1,0 +1,60 @@
+{
+    "EventId": 16640470,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Forrester Research Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T11:43:17.413000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Forrester Research Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FORR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C789392B-DB02-4FA6-83D0-F85305C26222"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4010CDC7-D7CC-463E-9B0C-D7A73E400E2A"
+    },
+    "Transcript": {
+        "TranscriptId": "35858504-5849-4089-B5DD-9DE39502D774",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

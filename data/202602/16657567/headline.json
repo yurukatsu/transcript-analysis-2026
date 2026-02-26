@@ -1,0 +1,71 @@
+{
+    "EventId": 16657567,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Clear Secure Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T16:10:53.667000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Clear Secure Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "YOU.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774073089",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2654E32E-60BE-4B94-BC0C-947E284C2844"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3FE3F21C-115C-4AE5-9EBF-B56A789339C9"
+    },
+    "Transcript": {
+        "TranscriptId": "61CFB9D7-8F27-45F1-8F5E-31AE20BA5391",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

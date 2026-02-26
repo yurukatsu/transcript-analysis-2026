@@ -1,0 +1,64 @@
+{
+    "EventId": 16635634,
+    "EventType": "ConferencePresentations",
+    "Name": "KKR & Co Inc at UBS Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T14:02:51.037000",
+    "Duration": {
+        "StartDateTime": "2026-02-09T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-09T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "AAD372EC-A0B8-42DB-9FC1-1C04155AD85E",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "KKR & Co Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KKR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-09T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "82BA85EB-F0C0-427E-8CC1-7336C4A85219"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "60D13C70-8007-4C90-A675-6C15F9BCC7C1"
+    },
+    "Transcript": {
+        "TranscriptId": "959C837B-1048-46D5-8F4B-F173B4629E1B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

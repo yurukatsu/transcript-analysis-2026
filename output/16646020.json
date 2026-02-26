@@ -1,0 +1,39 @@
+{
+    "company": "XP Inc",
+    "date": "2026-02-12 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Thiago Maffra (organizer)",
+            "quote": "Technology is a core pillar of XP's growth strategy. Our proprietary platforms and AI-driven capabilities enable scalable expansion while maintaining strong governance and improving adviser productivity. We believe in what we call an augmented adviser, which is an adviser whose capabilities are enhanced by AI.",
+            "interpretation": "Frames AI primarily as an internal capability to improve productivity and scalability (opportunity/enablement), not as a job-displacement threat."
+        },
+        {
+            "speaker": "Thiago Maffra (organizer)",
+            "quote": "By reducing the operational workload of advisers, automation allows them to focus on higher-value client relationships.",
+            "interpretation": "Signals efficiency/automation impact on work allocation; implies potential workforce-structure change (more productivity per adviser), but without explicit headcount reduction."
+        },
+        {
+            "speaker": "Victor Mansur (organizer)",
+            "quote": "SG&A totaled BRL6.3 billion, reflecting continued investments in technology such as AI... it is the operational leverage capture from technology and innovation developments that will allow us to keep our elevated investment base... while keeping the same efficiency level.",
+            "interpretation": "Management ties AI investment to operational leverage and efficiency, indicating a structured, material initiative; still not framed as a labor threat."
+        },
+        {
+            "speaker": "Thiago Maffra (organizer)",
+            "quote": "we do not believe in taking the financial adviser, the human out of the equation here... it's not about replacing the human or the human adviser. It's about enhancing the adviser.",
+            "interpretation": "Explicitly rejects AI-driven replacement of advisers; downplays job-threat framing and positions AI as augmentation."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

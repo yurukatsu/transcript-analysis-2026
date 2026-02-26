@@ -1,0 +1,2961 @@
+{
+    "event_id": "16646787",
+    "last_edited": "2026-02-18T04:38:09",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139101300638\nEvent Name: Q2 2026 Palo Alto Networks Inc Earnings Call\nEvent Date: 2026-02-17T21:30:00 UTC\n\nC: Nikesh Arora;Palo Alto Networks Inc;Chairman of the Board, Chief Executive Officer\nC: Dipak Golechha;Palo Alto Networks Inc;Chief Financial Officer, Executive Vice President\nC: Hamza Fodderwala;Palo Alto Networks Inc;Senior Vice President, Investor Relations and Strategic Finance\nC: Lee Klarich;Palo Alto Networks Inc;Chief Product and Technology Officer and Director\nP: Robbie Owens;Piper Jaffray Inc;Analyst\nP: Brad Zelnick;Deutsche Bank AG;Analyst\nP: Saket Kalia;Barclays Services Corp;Analyst\nP: Meta Marshall;Morgan Stanley;Analyst\nP: Joshua Tilton;Wolfe Research LLC;Equity Analyst\nP: John DiFucci;Guggenheim Securities LLC;Analyst\nP: Gabriela Borges;Goldman Sachs Group Inc;Analyst\nP: Adam Tindle;Raymond James;Analyst\nP: Adam Borg;Stifel Nicolaus & Company Inc;Analyst\nP: Gregg Moskowitz;Mizuho Securities USA LLC;Analyst\nP: Editor;;\n  ",
+    "transcript": {
+        "speakers": {
+            "nikesharora": {
+                "id": "nikesharora",
+                "first_name": "Nikesh",
+                "last_name": "Arora",
+                "company_name": "Palo Alto Networks Inc",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "dipakgolechha": {
+                "id": "dipakgolechha",
+                "first_name": "Dipak",
+                "last_name": "Golechha",
+                "company_name": "Palo Alto Networks Inc",
+                "position": "Chief Financial Officer, Executive Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "hamzafodderwala": {
+                "id": "hamzafodderwala",
+                "first_name": "Hamza",
+                "last_name": "Fodderwala",
+                "company_name": "Palo Alto Networks Inc",
+                "position": "Senior Vice President, Investor Relations and Strategic Finance",
+                "identified": true,
+                "organizer": true
+            },
+            "leeklarich": {
+                "id": "leeklarich",
+                "first_name": "Lee",
+                "last_name": "Klarich",
+                "company_name": "Palo Alto Networks Inc",
+                "position": "Chief Product and Technology Officer and Director",
+                "identified": true,
+                "organizer": true
+            },
+            "robbieowens": {
+                "id": "robbieowens",
+                "first_name": "Robbie",
+                "last_name": "Owens",
+                "company_name": "Piper Jaffray Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "bradzelnick": {
+                "id": "bradzelnick",
+                "first_name": "Brad",
+                "last_name": "Zelnick",
+                "company_name": "Deutsche Bank AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "saketkalia": {
+                "id": "saketkalia",
+                "first_name": "Saket",
+                "last_name": "Kalia",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "metamarshall": {
+                "id": "metamarshall",
+                "first_name": "Meta",
+                "last_name": "Marshall",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "joshuatilton": {
+                "id": "joshuatilton",
+                "first_name": "Joshua",
+                "last_name": "Tilton",
+                "company_name": "Wolfe Research LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "johndifucci": {
+                "id": "johndifucci",
+                "first_name": "John",
+                "last_name": "DiFucci",
+                "company_name": "Guggenheim Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "gabrielaborges": {
+                "id": "gabrielaborges",
+                "first_name": "Gabriela",
+                "last_name": "Borges",
+                "company_name": "Goldman Sachs Group Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "adamtindle": {
+                "id": "adamtindle",
+                "first_name": "Adam",
+                "last_name": "Tindle",
+                "company_name": "Raymond James",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "adamborg": {
+                "id": "adamborg",
+                "first_name": "Adam",
+                "last_name": "Borg",
+                "company_name": "Stifel Nicolaus & Company Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "greggmoskowitz": {
+                "id": "greggmoskowitz",
+                "first_name": "Gregg",
+                "last_name": "Moskowitz",
+                "company_name": "Mizuho Securities USA LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "editor": {
+                "id": "editor",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "(technical difficulty) ARR up 28% and revenue growth of 15%, excluding the impact of recently closed Chronosphere."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:08",
+                                    "text": "We saw broad-based strength across our products from SASE, software firewalls and XSIAM in through our emerging leadership in AI security and Prisma AIRS."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:16",
+                                    "text": "We paired this growth with improving profitability achieving a 30% plus operating margin for the third consecutive quarter."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:24",
+                                    "text": "We're excited to head into the second half of the year having closed both the CyberArk and Chronosphere acquisitions, and I want to extend a warm welcome to both teams."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:33",
+                                    "text": "Both companies continue to deliver record numbers in their most recent quarters, and we look forward to building on the momentum as we hit the ground running on our integration plans."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:43",
+                                    "text": "These investments are a direct response to the inflections we see taking shape in the market."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:47",
+                                    "text": "And while it's still early, initial feedback from our customers has been very encouraging."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:53",
+                                    "text": "We believe we are now entering the next phase of AI adoption."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:57",
+                                    "text": "Large enterprises are moving beyond experimentation and beginning to integrate foundational models into real workflows."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:04",
+                                    "text": "As AI becomes embedded in day-to-day work, the central question that organizations face is shifting from capability to control."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:13",
+                                    "text": "That shift has meaningful implications for security."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:16",
+                                    "text": "As AI becomes more pervasive across the enterprise, it expands the attack surface area, more agents, more infrastructure, more machine-to-machine activity and new classes of risk that simply did not exist before."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:29",
+                                    "text": "In that environment, security cannot sit on the sidelines."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:32",
+                                    "text": "Despite the current sentiment about AI and software, we firmly believe that security is enabling layer that allows innovation to move forward safely and at scale."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:42",
+                                    "text": "And as AI agents become autonomous employees, the old security playbook is not just slow, it's obsolete."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:47",
+                                    "text": "Security must operate in real time at the critical control points where decisions are made across network, endpoint, cloud, browser and identity."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:57",
+                                    "text": "This is where Palo Alto Networks operates."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:00",
+                                    "text": "And as AI becomes more embedded across the enterprise, those control points are converging."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:05",
+                                    "text": "A fragmented defense of disparate products is no longer a viable strategy."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:09",
+                                    "text": "The risk is simply too high and adversaries are moving at machine speed."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:14",
+                                    "text": "Our latest Unit 42 research confirms this and in nearly a quarter of the cases, attackers were able to break in and exfiltrate data in under an hour."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:24",
+                                    "text": "The good news is that 90% of those breaches were preventable, caused by basic gaps in visibility and controls across multiple attack vectors."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:33",
+                                    "text": "This is why we committed to our platformization strategy a few years ago."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:37",
+                                    "text": "A platformized approach built on a real-time data-driven model that gets smarter with scale is the only way to secure the modern enterprise and our results continue to prove that out."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:02:48",
+                                    "text": "In Q2, we delivered approximately 110 net new platformizations, a quarterly record outside of our seasonally strong Q4."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:02:57",
+                                    "text": "This brings our total platformization count to approximately 1,550, up 35%."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:05",
+                                    "text": "The success of this strategy is also reflected in our best-in-class net retention rate amongst platformized customers, which stands at 119% with low single-digit churn."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:13",
+                                    "text": "This proves that once customers adopt our platform, they not only stay, but continue to invest more with us over time."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:21",
+                                    "text": "This momentum isn't accidental."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:23",
+                                    "text": "It is a result of a deliberate flywheel motion we've built."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:26",
+                                    "text": "When we committed to our platformization strategy years ago, we're betting the shift that has now become an industry standard."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:32",
+                                    "text": "This approach allows us to not only solve today's problems, but also provides the foundation to address new ones as they emerge."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:03:39",
+                                    "text": "It starts by providing multiple clear landing paths."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:03:42",
+                                    "text": "In network security, customers can begin with SASE, hardware or software firewalls and now AI security with Prisma AIRS."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:03:49",
+                                    "text": "In the SOC, they can land on our Cortex platform via XDR, cloud security or directly under XSIAM."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:03:55",
+                                    "text": "From any starting point, customer experienced the superior outcomes of an integrated platform, which leads them to adopt more deeply across our ecosystem."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:03",
+                                    "text": "In a market changing this quickly, we believe our responsibility is to anticipate the next inflection and ensure our platform is ready."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:11",
+                                    "text": "That philosophy guides our strategic investments and results give us the confidence to continue."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:20",
+                                    "text": "A secure browser, for example, was one such early investment that is now accelerating our SASE business with over 9 million licenses sold to date."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:04:23",
+                                    "text": "Similarly, in AI security, Prisma AIRS, launched just a few quarters ago and already rapidly scaling with over 100 customers ending in Q2."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:04:29",
+                                    "text": "This is the discipline we now plan to apply to two large established markets poised for inflection, identity and observability."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:04:37",
+                                    "text": "If AI becomes a new interface for how work gets done, identity security will be required to create the permissions and boundaries that teams can trust."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:04:44",
+                                    "text": "And as AI introduced unprecedented scale, observability is essential for building resilient systems that can operate reliably."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:04:52",
+                                    "text": "By bringing our platformization discipline to these new pillars, we believe we can deliver even greater value to our customers and solidify our role as their trusted partner to navigate the complex security and data challenges of the AI era."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:03",
+                                    "text": "Let me share a few examples of how this strategy is translating into deeper, more strategic customer relationships."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:09",
+                                    "text": "First, a global automotive leader selected us for a major security transformation."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:14",
+                                    "text": "Their goal was to modernize their security architecture and dramatically improve efficacy."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:05:19",
+                                    "text": "This resulted in an over $50 million deal, including $30 million for SASE and $20 million for XSIAM to run their global SOC."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:05:26",
+                                    "text": "Similarly, a global technology supplier selected us for our transformation initiative for over $40 million, choosing XSIAM to modernize their security operations globally while expanding their investment in SASE."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:05:37",
+                                    "text": "Finally, a transaction with a leading IT service provider perfectly illustrates our flywheel."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:05:42",
+                                    "text": "Building on existing investments, they committed for a $20 million expansion centered on XSIAM and have now platformized across network security and security operations."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:05:51",
+                                    "text": "These aren't just transactions, they're architectural decisions."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:05:55",
+                                    "text": "When the stakes are highest, these wins validate that industry leaders are choosing the superior outcomes delivered by Palo Alto Networks."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:01",
+                                    "text": "With that, let's dive deeper into the individual performance of our platforms, starting with our largest segment."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:08",
+                                    "text": "Our Network Security business delivered a standout quarter demonstrating the power of a platform designed to meet customers wherever they are in their hybrid journey."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:16",
+                                    "text": "In Q2, our SASE business continued to go from stand to stand, surpassing the $1.5 billion ARR milestone while growing approximately 40% year-on-year, solidifying our position as the fastest-growing SASE provider at scale."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:06:30",
+                                    "text": "What's particularly telling in the shift we are seeing in the market, many early adopters of SASE, who made choices four or five years ago during the pandemic are now finding that those early solutions are not comprehensive enough for today's threats and complexity."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:43",
+                                    "text": "As a result, they are reconsidering their first-generation point products in favor of a platform approach that provides a single unified architecture to secure the entire hybrid environment. from the data center to the cloud and the remote workforce."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:06:56",
+                                    "text": "A key driver of these wins is also our secure browser, which stems from a strategic bet we made a few years ago with the acquisition of Talon."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:07:04",
+                                    "text": "Our thesis was that the browser is the most critical unmanaged edge for users, data and now AI agents intersect."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:07:12",
+                                    "text": "The results show our customers agree."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:07:14",
+                                    "text": "As of Q2, Prisma Browser has been adopted by over 1,500 customers 10% of which are in the Global 2000, with an additional 2 million licenses seats sold in Q2."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:26",
+                                    "text": "This success has clearly not gone unnoticed."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:29",
+                                    "text": "It's encouraging to see others in the industry waking up to the idea that they must secure the browser layer validating the importance of this increasingly critical control point."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:07:38",
+                                    "text": "While many of these approaches similarly extend existing architectures into the browser, we continue to believe the browser itself should function as a native security platform, architected for real-time control rather than retrofitted through extensions."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:07:51",
+                                    "text": "We also continue to see strong momentum in our software firewall business."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:07:55",
+                                    "text": "Last quarter, we called it our hidden gem."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:07:58",
+                                    "text": "That was validated once again in Q2."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:00",
+                                    "text": "Our ARR growth was approximately 25%, driven by the need to secure increasingly dynamic multi-cloud environments, a need that grows as AI workloads scale."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:08:10",
+                                    "text": "This is complemented by our strongest hardware performance in several quarters revenue up nearly 10%, driven in part by early adoption of our latest Gen 5 firewalls."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:08:19",
+                                    "text": "Finally, we remain focused on where the market is going, and that includes preparing our customers to the post-quantum era."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:08:26",
+                                    "text": "The threat is already here."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:08:28",
+                                    "text": "Adversaries are using a harvest now decrypt later strategy, stealing encrypted data today to break in the future."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:08:34",
+                                    "text": "We're seeing this become a C-level priority in our early customer conversations."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:08:39",
+                                    "text": "The broader interest in this topic was confirmed by nearly 5,000 attendees at our quantum summit last month."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:08:44",
+                                    "text": "This is a critical part of our customers' long-term road map, and we believe we are uniquely positioned to guide them through this coming architectural uplift and shift."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:08:53",
+                                    "text": "Now moving to Cortex."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:08:54",
+                                    "text": "Customers continue to partner with us on their AI SOC modernization."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:08:58",
+                                    "text": "In Q2, XSIAM surpassed the $0.5 billion ARR milestone."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:09:02",
+                                    "text": "We welcomed almost 150 new customers, bringing our total base to over 600, paying an average of nearly $1 million in ARR."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:09:09",
+                                    "text": "But the key story here remains not just the growth, it's the outcomes."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:09:13",
+                                    "text": "Over 60% of our deployed customers are now achieving meantime remediation of less than 10 minutes, a profound shift from the days or weeks they measured before."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:09:23",
+                                    "text": "The success of XSIAM is a great example of our ability to identify a market inflection early, invest aggressively and execute to scale."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:09:30",
+                                    "text": "We made a bet on the AI-driven SOC well before he became an industry-wide team."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:09:35",
+                                    "text": "The results are showing at scale just 3.5 years after GA."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:09:38",
+                                    "text": "The same focus on what's next led us to develop AgentiX."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:09:43",
+                                    "text": "The simplest way to think about it is we're enabling our customers to build a workforce of autonomous AI agents, but the key differentiator and what makes this a real breakthrough is where these agents can operate."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:09:54",
+                                    "text": "Unlike traditional security tools confined to their own ecosystem, our agents can securely extend into first and third-party infrastructure."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:10:01",
+                                    "text": "This means an agent can not only detect the issue in XSIAM, but then can go out and or to remediate it directly in a cloud console, an identity provider or a firewall and machine speed."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:10:11",
+                                    "text": "This capability already enabled by 200 XSIAM customers is the key to delivering true enterprise-wide automation."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:10:19",
+                                    "text": "This is a powerful example of how we use to create better security outcome."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:10:23",
+                                    "text": "But that's only one part of our AI security strategy."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:10:28",
+                                    "text": "Over the last couple of years, we have expanded our AI security capabilities aligned to what our customers need as they deploy AI at scale."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:10:35",
+                                    "text": "We're bringing those capabilities together as part of a universal AI security platform."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:10:40",
+                                    "text": "One designed to protect AI deployments of models, agents and the environments in which they operate."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:10:44",
+                                    "text": "It starts with Prisma AIRS to secure AI models and AI-powered applications across our life cycle from model sanding and red teaming to runtime defense."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:10:51",
+                                    "text": "We launched this platform just a few quarters ago, and its adoption has been remarkably strong."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:10:56",
+                                    "text": "From Q1 to Q2, we more than tripled our customer count to over 100."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:11:01",
+                                    "text": "While bookings also doubled during the same period with the nine figure pipeline already materializing is clear, the market has been waiting for a comprehensive platform to secure AI."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:11:09",
+                                    "text": "At the same point, we're also seeing a new class of autonomous agents emerge, software that can perform to us and interact with local systems on its own."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:11:19",
+                                    "text": "This naturally extends security requirements to the endpoint."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:11:22",
+                                    "text": "This is why I'm excited to announce our intent to acquire Koi, a pioneer in securing the next major inflection point in security, the agentic endpoint."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:11:32",
+                                    "text": "Koi will enhance our endpoint capabilities within XTR 2.0, while also becoming an integrated part of our universal AI security platform, extending security and governance to autonomous agents at the device layer."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:11:43",
+                                    "text": "We are witnessing a dramatic shift in now software lives on the endpoint, traditional security tools are often blind to the new AI layer of software."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:11:51",
+                                    "text": "The massive rise of MCP servers, browser extensions, plug-ins, an ephemeral code that bypasses standard security controls."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:11:59",
+                                    "text": "This represents a significant unmanaged attack surface."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:12:05",
+                                    "text": "We identified this new threat vector early and Palo Alto Networks has been a customer of Koi since summer of 2025."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:12:11",
+                                    "text": "On my recent trip to Israel in December, Lee Klarich and I met with the Koi team and were immediately impressed by their foresight into the next generation of endpoint threats."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:12:21",
+                                    "text": "Since then, we've seen the risk pattern intensify, including security concerns that have been recently popularized by the widespread adoption of open cloud."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:12:29",
+                                    "text": "We believe this is the latest example of what the future of an AI attack surface will look like and Koi will help our XDR platform remain well positioned to provide the most innovative security solutions to our customers."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:12:42",
+                                    "text": "After closing, Koi will also be able to buy unique extensions to Prisma AIRS and Prisma browser to ensure that our customers have visibility to any AI software and browser that are only present on the endpoint, resulting in the most comprehensive visibility to the AI attack surface."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:12:57",
+                                    "text": "Over time, this will help ensure that the end point becomes more agentic, our customers will remain fully protected."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:13:02",
+                                    "text": "Now this focus on visibility is critical."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:13:04",
+                                    "text": "But to act with precision, you first need to see with clarity."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:13:08",
+                                    "text": "This is why a new level of observability is so essential which brings me to Chronosphere."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:13:14",
+                                    "text": "In the age of AI, Chronosphere offers a unique value proposition, delivers observability at a massive scale, proven in production today by many of the world's leading born-in-the-cloud and AI native companies."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:13:25",
+                                    "text": "During Q2 and after we closed the Chronosphere acquisition, we signed a multiyear nine figure expansion deal with the leading AI model provider, a testament to Chronosphere's ability to scale in the largest and most complex environments."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:13:41",
+                                    "text": "The momentum is clear in the numbers with the company generating approximately $200 million in ARR as of Q2, well above our expectations."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:13:49",
+                                    "text": "The end-to-end observability platform is also getting traction with over 80% of new logos last year, landing with multiple products such as metrics, logs and traces."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:13:57",
+                                    "text": "By combining Chronosphere deep visibility with the automated reaction of AgentiX, we are enabling our customers to build a self-healing autonomous enterprises of the future."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:14:06",
+                                    "text": "So we have prevention, we have visibility and we have automation."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:14:08",
+                                    "text": "But every action, whether by a human or any agent is governed by an identity, which brings me to our newest major pillar."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:14:16",
+                                    "text": "We're delighted to have closed the acquisition of CyberArk early in Q3 and are ready to execute on what I believe is a massive opportunity in identity security."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:14:25",
+                                    "text": "As many of you noticed earlier this month, CyberArk is coming off an exceptional December quarter, the record net new ARR and 30% of subscription ARR growth at scale."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:14:34",
+                                    "text": "We've been rigorously building and refining our integration plans and we're moving fast to put these plans into execution."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:14:40",
+                                    "text": "This includes aligning our go-to-market engines, we're already well underway on detailed account planning and aligned sales incentives to ensure our teams are collaborating from day one."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:14:50",
+                                    "text": "From a product perspective, innovation road app here is massive."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:14:55",
+                                    "text": "We aren't just looking at legacy IM which, in our view, is basic hygiene."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:15:00",
+                                    "text": "We're building a next-generational identity security platform that protects across humans, machines and AI agents."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:15:12",
+                                    "text": "We also look forward to delivering machine identity and certificate life cycle management to our 65,000-plus firewall customers."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:15:18",
+                                    "text": "Longer term, we remain excited about the opportunity to address the growing needs of identity to secure AI agents."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:15:18",
+                                    "text": "We bought CyberArk because when AI agents start logging in at machine speed, logging in becomes a primary attack factor."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:15:18",
+                                    "text": "We believe we are now the only company that can verify the who has secure the what simultaneously."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:15:24",
+                                    "text": "Given the momentum in the business currently and our innovation road map, we believe we are well positioned to become the largest energy security player over time."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:15:32",
+                                    "text": "In summary, we continue to execute against our platformization strategy in Q2 with momentum building across multiple areas of business."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:15:40",
+                                    "text": "Our core innovation engine remains strong with great traction in new products like AIRS and AgentiX and are ready to put our integration plans into action with CyberArk and Chronosphere."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:15:48",
+                                    "text": "Before I hand over to Dipak, I want to take a few minutes to reflect on the recent advancements in AI."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:15:52",
+                                    "text": "We're seeing significant innovation in new agentic platforms targeting the enterprise."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:15:56",
+                                    "text": "And while it's still early, it is causing some companies to reassess how the applications are built, our workflows are automated and decisions are made."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:16:04",
+                                    "text": "Long-standing assumptions about systems of record are being revisited and perhaps even more so, the analytics layer built on top of them."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:16:13",
+                                    "text": "In many enterprise applications, data reflects structured business processes within defined workflows."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:16:19",
+                                    "text": "Security data is different."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:16:21",
+                                    "text": "In our case, it is real-time threat activity generated at the control point where our platforms operate and continuously refine through more than 30 billion attacks blocked daily and 15 petabytes of telemetry processed in our AI SOC."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:16:31",
+                                    "text": "That distinction matters."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:16:33",
+                                    "text": "When we say precision AI, it is not AI layered on to a feature set."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:16:37",
+                                    "text": "It is AI-trained on our proprietary asset and embedded directly at those critical control points."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:16:42",
+                                    "text": "As AI begins interacting autonomously across application infrastructure, fragmented security introduces delay at precisely the wrong moment."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:16:50",
+                                    "text": "Security must operate as according to system, unified, consistent and real time."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:16:57",
+                                    "text": "Because our platform sits at these control points, we see these shifts as they happen."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:17:00",
+                                    "text": "They data generated across the network, cloud, identity, endpoint and browser continually informs our models, creating a feedback loop that compounds at scale."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:17:08",
+                                    "text": "But scale is not enough."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:17:09",
+                                    "text": "Sustaining leadership requires a willingness to adapt and challenge our own assumptions."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:17:13",
+                                    "text": "Technology cycles change, architectures evolve."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:17:17",
+                                    "text": "For the past 7.5 years, we have consistently aimed to invest ahead of inflection points and technology even when the path is not fully defined."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:17:25",
+                                    "text": "Maintaining this discipline is vital to ensuring that we remain the digital guardian for our consumers."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:17:27",
+                                    "text": "However, the technology stack could evolve."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:17:28",
+                                    "text": "With that, I will hand over the call to Dipak to review the quarterly results in detail."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dipakgolechha",
+                            "segments": [
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:17:31",
+                                    "text": "Thank you, Nikesh, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:17:37",
+                                    "text": "As Nikesh noted, our strong Q2 results reflect the consistent execution of our platformization strategy, coupled with a robust demand environment."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:17:46",
+                                    "text": "The increasing adoption of our platforms is most evident in our next-generation security ARR, which grew 33% to $6.33 billion."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:17:57",
+                                    "text": "This includes a $200 million contribution from our recent acquisition of Chronosphere."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:18:02",
+                                    "text": "On an organic basis, NGS ARR was up 28% year over year and net new ARR was up 11% year over year."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:18:12",
+                                    "text": "This performance was driven by an acceleration in SASE and software firewall ARR, alongside continued momentum in XSIAM."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:18:18",
+                                    "text": "A key contributor to our software firewall growth in recent quarters is Prisma AIRS."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:18:22",
+                                    "text": "As customers increase their AI deployments, they're looking for a trusted partner to secure this critical transformation."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:18:29",
+                                    "text": "Prisma AIRS directly addresses this need."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:18:32",
+                                    "text": "And as Nikesh mentioned, it is scaling rapidly with over 100 customers ending Q2."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:18:38",
+                                    "text": "Our remaining performance obligation, or RPO, grew 23% to $16.0 billion."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:18:44",
+                                    "text": "This includes approximately $150 million of RPO from our Chronosphere acquisition."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:18:45",
+                                    "text": "It's important to note that RPO balances for Chronosphere can fluctuate from period to period given usage-based pricing with ARR and revenue being more representative of business performance."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:18:57",
+                                    "text": "Our current RPO, which represents a near-term revenue realization was $7.1 billion, representing 18% growth."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:19:07",
+                                    "text": "Total revenue was $2.59 billion and grew 15%."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:19:12",
+                                    "text": "Given the close of our Chronosphere acquisition came near the end of fiscal Q2, the revenue contribution was immaterial during the quarter."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:19:22",
+                                    "text": "Product revenue was up 22% with 45% of the product revenue coming from software form factors over the trailing 12 months, which was up from 38% in the trailing 12 months ending Q2 '25."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:19:33",
+                                    "text": "This was driven in part by strong demand for software firewalls as noted earlier."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:19:38",
+                                    "text": "Our software growth was complemented by improving hardware demand led by the adoption of our latest Gen 5 firewall appliances and SD-WAN."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:19:49",
+                                    "text": "Total services revenue grew slightly above 13%."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:19:53",
+                                    "text": "Within this, subscription revenue was up 14%, while support revenue grew 12%."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:19:59",
+                                    "text": "From a geographical perspective, we saw broad-based strength across all of our major theaters with the Americas growing 14%, EMEA growing 17% and JPAC growing 17%."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:20:14",
+                                    "text": "Moving further down the income statement, our disciplined focus on profitability and operational leverage continued to deliver strong results in Q2."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:20:21",
+                                    "text": "Given the timing of the Chronosphere acquisition, the impact of this transaction to our P&L financials was immaterial."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:20:28",
+                                    "text": "Our total gross margin for the quarter was 76.1%."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:20:32",
+                                    "text": "Within this, product gross margin was 78.2%, an increase of 150 basis points year over year, driven by a higher software mix compared to last year."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:20:43",
+                                    "text": "As noted earlier, we did see improvement in our hardware business during Q2."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:20:48",
+                                    "text": "Therefore, on a sequential basis, the higher mix of hardware and product revenue resulted in a 180 basis points decrease to product gross margin versus Q1."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:20:59",
+                                    "text": "The services segment delivered gross margin of 75.6%, down 100 basis points year over year."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:21:05",
+                                    "text": "The year-over-year change in services gross margin reflects a positive mix shift towards a high-growth SASE offerings, which remain in the earlier part of their scaling curve."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:21:17",
+                                    "text": "We continue to be pleased by the growth of our SASE offerings and remain focused on driving efficiencies here."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:21:24",
+                                    "text": "Now turning to the supply chain."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:21:26",
+                                    "text": "We observed a marginal impact on product COGS this quarter from higher memory and storage pricing, but we believe we are well positioned to manage through these dynamics."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:21:36",
+                                    "text": "First, our high and growing software mix provides a natural hedge."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:21:40",
+                                    "text": "Second, we will leverage our scale, deep supply chain expertise and lessons learned through COVID and prior supply chain constraints."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:21:48",
+                                    "text": "And third, pricing actions taking effect later this fiscal year will help offset corresponding cost increases."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:21:51",
+                                    "text": "We have proactively factored these considerations into our Q3 and full year outlook."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:21:52",
+                                    "text": "We delivered our third consecutive quarter of 30%-plus operating margins with Q2 operating margin of 30.3%, a 190 basis points expansion versus Q2 of last year."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:22:04",
+                                    "text": "The strong expansion reflects our ability to drive consistent scale and efficiency across all OpEx line items."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:22:12",
+                                    "text": "Our diluted non-GAAP EPS reached $1.03, which once again came in above the high end of our guidance."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:22:24",
+                                    "text": "Q2 adjusted free cash flow was $502 million."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:22:27",
+                                    "text": "On a trailing 12-month basis, we generated $3.75 billion in adjusted non-GAAP free cash flow, representing a margin of 37.9%."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:22:37",
+                                    "text": "Our cash and cash equivalents for the period was $7.9 billion, reflecting a $2.6 billion cash consideration for the Chronosphere acquisition."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:22:47",
+                                    "text": "Given the recent close of our CyberArk acquisition, we expect the $2.3 billion cash outlay in Q3."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:22:54",
+                                    "text": "This results in a total combined cash outlay of $4.9 billion."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:23:00",
+                                    "text": "In connection with our acquisition of CyberArk, we guaranteed the payment obligations on the CyberArk's convertible senior notes due 2030."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:23:09",
+                                    "text": "The acquisition resulted in a make-whole fundamental change under the notes, and we will be making an offer to repurchase the notes in the coming days."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:23:17",
+                                    "text": "We also issued 112 million shares in consideration for the CyberArk acquisition."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:23:25",
+                                    "text": "Before I turn to guidance, I also want to extend the warm welcome to the over 4,000 talented individuals from CyberArk and Chronosphere."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:23:33",
+                                    "text": "We're thrilled to have them on board and excited to execute on our integration plans to unlock the full value of these acquisitions."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:23:40",
+                                    "text": "Our focus is on a frictionless onboarding experience for our new colleagues."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:23:45",
+                                    "text": "And within just the first few days, we've provided access to collaboration tools for every individual to work as one cohesive team."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:23:53",
+                                    "text": "We remain confident in our ability to deliver significant scale and leverage across every line of each of our financial statements."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:24:02",
+                                    "text": "From an operational standpoint, integration is being executed with the same rigor that we apply to running our core business."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:24:08",
+                                    "text": "We've established clear governance, defined work streams across all functions, including IT, finance, IT, HR, product and go-to-market and implemented measures to ensure continuity for customers, partners and employees."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:24:24",
+                                    "text": "Our priority is maintaining business momentum while methodically bringing platforms, reporting structures and operating rhythms together."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:24:34",
+                                    "text": "Taken together, we believe this disciplined approach to integration reinforces our confidence in delivering sustained growth and operating leverage, enabling us to achieve our target of 40% free cash flow margin by fiscal 2028."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:24:49",
+                                    "text": "And our longer-term goal of $20 billion in NGS ARR by fiscal 2030."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:24:55",
+                                    "text": "Now let me take you through the guidance."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:24:58",
+                                    "text": "Please note that our Q3 and full year 2026 guidance is inclusive of both the CyberArk and Chronosphere acquisitions, which have been aligned to our fiscal year and our definitions of certain non-GAAP metrics."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:25:13",
+                                    "text": "This includes NGS ARR, which reflects only the subscription portion of CyberArk's ARR and has been conformed to our standard revenue-based definition."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:25:23",
+                                    "text": "Our Q3 and full year 2026 guidance assumes reported NGS ARR for CyberArk will be approximately 2% to 3% lower than the equivalent on the CyberArk previous bookings-based ARR definition."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:25:39",
+                                    "text": "Please see the appendix of our earnings presentation for more detail on the comparison of the two ARR definitions."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:25:45",
+                                    "text": "For the fiscal third quarter 2026, we expect NGS ARR to be in the range of $7.94 billion to $7.96 billion, an increase of 56%."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:25:59",
+                                    "text": "This includes a $1.47 billion contribution from M&A, remaining performance obligation of $17.85 billion to $17.95 billion, an increase of 32% to 33%."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:26:13",
+                                    "text": "This includes a $1.6 billion contribution from M&A."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:26:18",
+                                    "text": "Revenue to be in the range of $2.941 billion to $2.945 billion, an increase of 28% to 29%."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:26:27",
+                                    "text": "This includes a $340 million contribution from M&A."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:26:29",
+                                    "text": "A fully diluted share count of 812 million to 817 million shares, which accounts for the close of the CyberArk acquisition on February 11."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:26:40",
+                                    "text": "Diluted non-GAAP EPS to be in the range of $0.78 to $0.80. For the fiscal year 2026, we expect NGS ARR to be in the range of $8.52 billion to $8.62 billion an increase of 53% to 54%."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:26:54",
+                                    "text": "This includes a $1.52 billion contribution from M&A, remaining performance obligation of $20.2 billion to $20.3 billion, an increase of 28% which includes a $1.6 billion contribution from M&A, revenue to be in the range of $11.28 billion to $11.31 billion, an increase of 22% to 23%."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:27:18",
+                                    "text": "This includes a $760 million contribution from M&A."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:27:24",
+                                    "text": "Operating margins to be in the range of 28.5% to 29%, diluted non-GAAP EPS to be in the range of $3.65 to $3.70 per share."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:27:37",
+                                    "text": "Our fully diluted share count of 768 million to 773 million shares, which accounts for the close of the CyberArk acquisition and adjusted free cash flow margin of 37%."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:27:51",
+                                    "text": "We have included our typical modeling points in the presentation for your review, but I would like to highlight a few now."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:28:00",
+                                    "text": "First, note that under our accounting policy, the upfront portion of term licenses and any perpetual license revenue from CyberArk will be recognized as product revenue, all of our Chronosphere revenue will be included in services."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:28:15",
+                                    "text": "For Q3, we expect product revenue growth of 25%."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:28:19",
+                                    "text": "And for the year, we expect product revenue growth in the low 20s."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:28:24",
+                                    "text": "With that, I will turn it back to Hamza for Q&A."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "hamzafodderwala",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:28:45",
+                                    "text": "(Event Instructions)"
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:28:45",
+                                    "text": "Rob Owens, Piper Sandler."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robbieowens",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:28:46",
+                                    "text": "Nikesh, looking back at 2018, 2019, there was a prevailing fear that cloud computing would render parts of the Cybersecurity stack obsolete."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:28:55",
+                                    "text": "At that time you leaned in via M&A, and repositioned the portfolio."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:29:00",
+                                    "text": "Obviously, the business has tripled since that today."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:29:03",
+                                    "text": "Now we entered this AI era and the narrative feels oddly similar."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:29:07",
+                                    "text": "Could you compare that existential nature of this AI shift to what we saw in cloud, maybe what areas you think will be obsolesced."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:29:16",
+                                    "text": "And then specifically, is M&A the primary lever again this time around?"
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:29:20",
+                                    "text": "Or does your starting position differ at Palo Alto from where you were, let's say, at the start of the cloud cycle."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:29:26",
+                                    "text": "That's the long one question, Rob."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:29:29",
+                                    "text": "Nice to see you again."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:29:30",
+                                    "text": "So that's a good question, Rob."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:29:33",
+                                    "text": "Look, I think when we looked at in 2018, '19, we were trying to manage two challenges."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:29:38",
+                                    "text": "One challenge was, how do we get customers to get off on-prem to cloud and then deliver them cloud security."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:29:46",
+                                    "text": "And the other challenge was how do we deliver services off the cloud, the customers would accept because they're being delivered from the cloud."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:29:56",
+                                    "text": "And that's kind of where us, we had to refactor our entire security service in the firewall, delivered them from the cloud, which was a huge opportunity."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:30:04",
+                                    "text": "We made a lot of acquisitions to deliver cloud security."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:30:06",
+                                    "text": "We fundamentally architected XSIAM at that point in time as a cloud-delivered SOC, which is generally not a prevailing trend."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:30:14",
+                                    "text": "I think this time, I'm still confused why the market is treating AI as a threat to at least cybersecurity."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:30:24",
+                                    "text": "I can't speak for all the software because one thing we're definitely seeing that customers have figured out that they need to drive more consistency in their security stack to be able to respond faster using AI."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:30:36",
+                                    "text": "You cannot respond fast if you've got 70 different vendors who have different data, different logs, different APIs running."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:30:43",
+                                    "text": "So we are seeing a trend towards more consolidation, more platformization and that's evident in what we said."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:30:49",
+                                    "text": "We did our best number of platformizations this quarter, and we've ever done, barring the Q4, which is seasonally strong."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:30:54",
+                                    "text": "So I think that's one trend we're seeing."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:30:57",
+                                    "text": "And the other trend arcing is slow adoption on the enterprise side, slower than the consumer side of AI, but as the adoption is beginning to happen, we're begging to hear conversations around security, which as you see with Prisma AIRS, we delivered 100-plus customers."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:31:13",
+                                    "text": "This is much faster than we did in cloud security."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:31:16",
+                                    "text": "So people are adopting it faster."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:31:17",
+                                    "text": "So from my perspective, AI is inevitable."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:31:21",
+                                    "text": "It's going to be used by enterprises."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:31:23",
+                                    "text": "As enterprises start putting more critical functionality in the hands of AI, they will want control of AI agents or of their AI infrastructure."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:31:33",
+                                    "text": "That requires more security."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:31:35",
+                                    "text": "So I think generally, it's a positive trend towards more security adoption."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:31:39",
+                                    "text": "I particularly believe it's a bigger trend towards platformization and consistency of data and harmonization of data in the enterprise."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:31:48",
+                                    "text": "We're not collecting enough data right now to get good security outcomes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamzafodderwala",
+                            "segments": [
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:31:56",
+                                    "text": "Brad Zelnick, Deutsche Bank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bradzelnick",
+                            "segments": [
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:32:01",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:32:02",
+                                    "text": "Nice to see everybody."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:32:04",
+                                    "text": "Nikesh, I pay close attention to the acquisitions you make and the things that you tell us because you've proven very astute at identifying future opportunities."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:32:13",
+                                    "text": "As we think about XSIAM and the AI-driven SOC, I've heard investors concerned lately that LLMs are going to kill SIEM tools."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:32:22",
+                                    "text": "How do we think about the balance of opportunity and threat of LLMs doing a lot of the things that we relied upon SIEMs for."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:32:29",
+                                    "text": "And even if you're competitive from a product standpoint, is there a risk that you now face a new strong competitor for these modernization opportunities?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:32:37",
+                                    "text": "So I think, Brad, the LLMs are a net positive and additive to our capability to diverse security."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:32:45",
+                                    "text": "Like LLMs are very useful for data classification or doing DLP, because we've relied on very traditional approaches towards matching -- exact matching data and trying to do DLP, and LLM are much able to understand context and say, no, this definitely looks like something that is data that is restricted or PII."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:33:02",
+                                    "text": "So I think there are certain examples where generative AI and LLMs are extremely useful."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:33:07",
+                                    "text": "All the examples you see, they're really good at looking at patterns and finding gaps and you'll see an offensive security or red teaming, LLMs are being helpful."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:33:16",
+                                    "text": "I think the challenge that LLMs will face or do face in providing comprehensive security is it's not the 95% of the time they're right."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:33:24",
+                                    "text": "It is the 5% of the time they're not right, you need to be right, right?"
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:33:29",
+                                    "text": "This is like we're fighting bad guys who had to be right at once. We have to be write 100% of the time."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:33:29",
+                                    "text": "So LLMs until they get to 99%, 99.9% accuracy are not a threat to delivering security."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:33:34",
+                                    "text": "They are tools that can be used to summarize capabilities."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:33:38",
+                                    "text": "There will be agentic actions that can be used to get a lot of the prework done from a precision AI perspective and get data together."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:33:45",
+                                    "text": "So I think AI helps the cause."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:33:48",
+                                    "text": "Every security company is going to have to use AI to deliver the capabilities that they deliver today."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:33:52",
+                                    "text": "So I think it's not a secret."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:33:54",
+                                    "text": "Every one of us is working hard."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:33:56",
+                                    "text": "Almost every security product has some version of a copilot that now runs in tandem with the product."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:34:02",
+                                    "text": "This helps you understand the pattern, understand the capabilities and be able to answer questions faster."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:34:07",
+                                    "text": "I don't think it's going to replace the security product anytime soon."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:34:11",
+                                    "text": "And don't forget that, one more thing is, in most cases, our security products sit at edges and create new data and logs that didn't exist for everything that's around them."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:34:20",
+                                    "text": "So to the extent we are creating proprietary data and security, that is not going to be replaced by an LLM."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:34:27",
+                                    "text": "We're not a system of record."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:34:28",
+                                    "text": "We're not a system of work."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:34:29",
+                                    "text": "We are generating specific domain specific data based on threats we see out in the environment and then using that analytically to figure out how the customers should protect themselves."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamzafodderwala",
+                            "segments": [
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:34:50",
+                                    "text": "Saket Kalia, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "saketkalia",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:34:52",
+                                    "text": "Congrats on closing Chronosphere and CyberArk."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:34:56",
+                                    "text": "Nikesh, maybe on that point, I'd love to dig into the joint pipeline opportunity with CyberArk a little bit."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:35:03",
+                                    "text": "You have a big go-to-market machine that we can leverage here."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:35:06",
+                                    "text": "So I'm just kind of curious how you think that opportunity unfolds."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:35:10",
+                                    "text": "And maybe relatedly, Dipak for you, you gave some breadcrumbs earlier on CyberArk, but -- on inorganic."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:35:18",
+                                    "text": "But wondered if you could help us bridge maybe how much ARR we can include for CyberArk this year as we kind of think about that buildup of organic versus inorganic?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:35:25",
+                                    "text": "So Saket, the good news is that CyberArk has a phenomenal team out there in the field, so does Palo Alto Networks."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:35:30",
+                                    "text": "We have very carefully sort of been working with them after the close."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:35:35",
+                                    "text": "Both teams have been made aware of how to pursue joint opportunities together."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:35:39",
+                                    "text": "We understand our pipeline."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:35:40",
+                                    "text": "We understand their pipeline."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:35:41",
+                                    "text": "We've built a road map for overlapping pipeline where both customer has opportunities in the fray in the next 3 to 6 months."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:35:48",
+                                    "text": "And we've already armed the teams with plans as to how to address the joint opportunity."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:35:52",
+                                    "text": "But what's fascinating is just anecdotally, just as you were informing the teams, we already have had CyberArk reps coming us to have an opportunity for Palo Alto's products in an account."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:36:03",
+                                    "text": "They're particularly strong at."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:36:04",
+                                    "text": "And I know that Peter Jenkin, their President, was on a call over the weekend, trying to help close a customer for CyberArk's reps with Palo Alto capability."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:36:11",
+                                    "text": "It's happening in both directions, but I think it's early days, but I think the opportunity is real."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:36:16",
+                                    "text": "And as the teams get to know each other, as they get to know each other processes, I think, we're going to see more and more momentum with both the teams."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:36:23",
+                                    "text": "It is going to be a bit of a crawl, walk, run because right now, both our systems are different."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:36:26",
+                                    "text": "So we have to do this stuff manually, and we have people helping us build sort of a central acceleration team, which drives both."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:36:32",
+                                    "text": "But as CyberArk teams understand more and more of the Palo Alto products and the capability of the platform and as the Palo Alto teams understands the CyberArk capabilities and also as we work with CyberArk team to build the next generation of products that we've been sort of ideating with them recently, I think, we're going to see continued momentum in both those pursuits."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dipakgolechha",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:36:53",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:36:55",
+                                    "text": "And then if I can just take the breakout."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:36:58",
+                                    "text": "So look, we're not breaking out every M&A deal that we do separately all the time."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:37:03",
+                                    "text": "However, just as a baseline, Saket, we did say that CyberArk NGS ARR was about $1.2 billion at the -- as of December 2025."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:37:13",
+                                    "text": "And I just said that in my prepared remarks that $200 million of ARR came from Chronosphere."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:37:18",
+                                    "text": "And then I've also guided what the total M&A contribution is."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:37:22",
+                                    "text": "So I think it's -- hopefully, you'll agree that it's a lot more than bread crumbs to be able to allow you to do the math there, yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:37:28",
+                                    "text": "Full English breakfast."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamzafodderwala",
+                            "segments": [
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:37:29",
+                                    "text": "Meta Marshall, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "metamarshall",
+                            "segments": [
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:37:38",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:37:41",
+                                    "text": "Congrats on the quarter."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:37:42",
+                                    "text": "Maybe just a question for me on the SASE business."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:37:47",
+                                    "text": "We saw nice reacceleration in that business in fiscal Q2."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:37:52",
+                                    "text": "Just any commentary about what you're kind of seeing driving some of that strength?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "leeklarich",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:37:59",
+                                    "text": "Good question."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:38:00",
+                                    "text": "We're obviously very excited by seeing that business accelerate at scale."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:38:05",
+                                    "text": "The -- I think Nikesh said it fairly well when he talked about sort of this notion of a first-gen adoption of customers that was tended to be more sort of point product type adoption."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:38:16",
+                                    "text": "They're trying to solve a particular problem."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:38:19",
+                                    "text": "And the existing solution at the time, we're pretty good at solving that one problem."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:38:26",
+                                    "text": "And now we're seeing both new customers as well as many of those customers come back and look for a more comprehensive solve."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:38:32",
+                                    "text": "Their employees might all in one day, show up to an office and work, work from home and work while traveling."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:38:38",
+                                    "text": "And if they get three completely different experiences and application access and everything else, it doesn't work for them from a productivity perspective."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:38:46",
+                                    "text": "And so what we're able to do by delivering this as a platform is we can bridge how we apply network security from a hardware perspective, software perspective, SASE protective and even all the way down into the browser with Prisma browser, all in a very consistent way, both for security outcomes as well as the end user experience and the productivity they achieve."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:39:07",
+                                    "text": "Like that is the overarching trend that I see and what's driving the business right now in SASE and the customer excitement about what we do."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamzafodderwala",
+                            "segments": [
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:39:25",
+                                    "text": "Josh Tilton, Wolfe Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshuatilton",
+                            "segments": [
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:39:34",
+                                    "text": "Maybe just a high level one for me."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:39:37",
+                                    "text": "What are you guys seeing in regards to the volume of network traffic from your customers as they move more out of the experimentation phase and actually start to really adopt agents enterprise-wide."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:39:47",
+                                    "text": "And how, if at all, will that impact the demand for the broader network security suite, whether that's firewall or SASE."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:39:55",
+                                    "text": "It's too early to tell."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:39:56",
+                                    "text": "I think if you look at the AI adoption in the enterprise, there is a surge of adoption in the coding space."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:40:03",
+                                    "text": "So people using Codex, Cursor, Claude Code and equivalent."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:40:07",
+                                    "text": "You're seeing a lot of that."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:40:09",
+                                    "text": "Those are very application-specific."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:40:11",
+                                    "text": "And actually, that fits exactly where Koi operates."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:40:15",
+                                    "text": "Because when you start doing coding and Vibe coding off your desktop, you'll see server -- MCP servers and clients spun up on edge -- edges."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:40:23",
+                                    "text": "You'll see a whole bunch of code that is sitting at the edge, which is not visible to traditional XDR capability."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:40:29",
+                                    "text": "And that's why that was a solution we were using Koi and there's where we saw they had traction."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:40:34",
+                                    "text": "They had 40, 50 customers, and we were a customer of theirs."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:40:37",
+                                    "text": "So this is an unsolved problem in security, and this is kind of where all the action is from an enterprise adoption perspective."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:40:44",
+                                    "text": "Outside of that, there is now enterprise adoption that we're beginning to see where customers are running perhaps millions of tokens in one or two particular applications they're working with some of the LLM providers on, and that's where we see the traffic."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:40:58",
+                                    "text": "That traffic is again more within the network."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:41:01",
+                                    "text": "I don't think it's traffic that networks cannot handle."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:41:04",
+                                    "text": "I think the challenge right now is consolidating that traffic."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:41:06",
+                                    "text": "How do you get all the AI traffic to be in one place."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:41:09",
+                                    "text": "So you can understand it, provide visibility, look at the ability to control it and be able to act on it."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:41:15",
+                                    "text": "So I think that's going to be the next bastion as to how do we figure out the solution for all this traffic that is beginning to have a different nature in enterprise, and it needs a different set of controls and tools, but it's not really impacting the network level traffic yet."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:41:33",
+                                    "text": "And I say yet because as adoption grows, I fully expect, I mean, you can't build $600 billion worth of data centers and not expect traffic to grow and you can't expect that not to happen."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:41:43",
+                                    "text": "So I think that's going to happen."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:41:44",
+                                    "text": "The data centers being built."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:41:46",
+                                    "text": "It's early days, and consumer actually are far outstripping enterprise for the moment, but we expect enterprise will surely and slowly get on that bandwagon."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamzafodderwala",
+                            "segments": [
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:41:59",
+                                    "text": "John DiFucci, Guggenheim."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johndifucci",
+                            "segments": [
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:42:00",
+                                    "text": "Nikesh, I agree with you on, everything you said"
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:42:01",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:42:01",
+                                    "text": "Thank you, John."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:42:01",
+                                    "text": "I am going to sleep better tonight."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:42:01",
+                                    "text": "You can stop now."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:42:02",
+                                    "text": "It's good."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:42:04",
+                                    "text": "Great question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johndifucci",
+                            "segments": [
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:42:07",
+                                    "text": "I don't always agree with you, but I really do on this."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:42:16",
+                                    "text": "I really do."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:42:21",
+                                    "text": "I agree with you on everything you're saying about AI, its positive effects on security."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:42:26",
+                                    "text": "I actually really like the acquisitions you've done here."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:42:29",
+                                    "text": "But if AI is going to be good for security, and I think it will -- in both cases, both you need to secure AI."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:42:37",
+                                    "text": "Also AI is going to -- I could be a hacker if I want to be."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:42:41",
+                                    "text": "But if that's the case, when are we going to see it?"
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:42:44",
+                                    "text": "Because it doesn't show up in the number -- it doesn't show up -- I mean, not that -- it doesn't show up in your numbers yet."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:42:49",
+                                    "text": "It doesn't show up in anybody's numbers yet, really, maybe a couple, but not really."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:42:55",
+                                    "text": "I mean when -- is this -- I don't know."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:42:58",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:42:58",
+                                    "text": "I think that -- look, I think, John, if you -- I think the best analogy I can give you is we look at cloud security."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:43:03",
+                                    "text": "You didn't see cloud security numbers for a while because typically, cloud adoption in enterprises lagged the consumer."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:43:12",
+                                    "text": "And then even then, it was literally a two year cycle, a three year cycle before enterprises fully got all their applications and workloads moved onto the cloud."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:43:21",
+                                    "text": "So I expect the -- right now, if you look at it, tell me how many enterprise AI apps are you using which are driving tremendous amounts of throughput."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:43:29",
+                                    "text": "And I can't think of anything but coding apps."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:43:31",
+                                    "text": "Now coding apps are not resource-intensive on your infrastructure, they are resource intensive on the endpoint."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:43:38",
+                                    "text": "So like endpoint capability and LLMs are where all the action is."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:43:41",
+                                    "text": "So I think it's early days."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:43:44",
+                                    "text": "What I'm heartened by the fact is that our number of customers with Prisma AIRS is kind of following the same trajectory as XSIAM."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:43:50",
+                                    "text": "The volume isn't there because the throughput is not coming through LLMs right now."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:43:54",
+                                    "text": "So I think it's early days."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:43:56",
+                                    "text": "Look, you have to have one or two beliefs, John."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:43:58",
+                                    "text": "You have to be in one camp or the other."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:43:59",
+                                    "text": "Either you have to believe that the $600 billion of data centers are being built are going to be consumed."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:44:04",
+                                    "text": "And if you believe that, which most people seem to do, so that consumption is going to be 80-20, 80% consumer, 20% enterprise."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:44:10",
+                                    "text": "But those data centers is yet to be built."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:44:12",
+                                    "text": "I think what's happening is we're all laying the groundwork right now is a bit of a sort of an arms race to try and see who can get the AI security sort of platform up and running as quickly as we can."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:44:21",
+                                    "text": "And you can see innovation is happening in every direction."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:44:24",
+                                    "text": "That's why you see us buy protect.ai, which is now well integrated."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:44:27",
+                                    "text": "We took the firewall, made an AI firewall."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:44:30",
+                                    "text": "Now we're taking Koi."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:44:31",
+                                    "text": "We see that that's where the action is."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:44:33",
+                                    "text": "The next question is going to be how do you consolidate all AI traffic in one place."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:44:36",
+                                    "text": "So I think you're seeing the piece parts being built right."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:44:40",
+                                    "text": "I think you just have to be a bit patient."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamzafodderwala",
+                            "segments": [
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:44:47",
+                                    "text": "Gabriela Borges, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gabrielaborges",
+                            "segments": [
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:44:57",
+                                    "text": "This one is for Lee."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:45:00",
+                                    "text": "It's a CyberArk question, but it's a product-based CyberArk question."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:45:03",
+                                    "text": "If we think about CyberArk historically being strong for privileged users at the high end, what is the technical lift that has to be done to make that technology more accessible for every user."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:45:14",
+                                    "text": "And I'm curious what you've learned in the last 6 months or so from your customer base on the method to securing agentic identity between PAM, IGA and IAM."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:45:24",
+                                    "text": "Any learnings from the last six months, would be curious to hear."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "leeklarich",
+                            "segments": [
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:45:27",
+                                    "text": "Good question."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:45:31",
+                                    "text": "First, let me start with the first question."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:45:32",
+                                    "text": "The -- I think just the general space of Privileged Access Management has largely been a more sort of sophisticated category."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:45:41",
+                                    "text": "And as such, it's been the more sort of security-conscious enterprises have been the biggest adopters."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:45:47",
+                                    "text": "And there's already sort of a transformation underfoot of sort of this notion of modern PAM and moving to just-in-time controls and 0 standing privileges and things like that."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:45:59",
+                                    "text": "And part of that is actually improving security, but part of it actually is also about making it easier for the end user to actually interact with these systems."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:46:09",
+                                    "text": "We -- so that's already happening."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:46:11",
+                                    "text": "The further we have ideas for how we can leverage integrations between CyberArk and, for example, Prisma Browser in terms of how do we integrate capabilities in the place where the user is already doing work in order to make it even easier for them to take advantage of these capabilities."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:46:28",
+                                    "text": "So -- we -- there's already a lot of progress and we have more ideas for how we're going to continue to make that easier, so we can drive broader adoption across the existing customers, but also make it easier for noncustomers to adopt."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:46:40",
+                                    "text": "And ultimately, we think that leads to the broader sort of full human identity solution that we're excited about."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:46:44",
+                                    "text": "Now as that is happening, yes, there is the agentic identity sort of market that is rapidly forming."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:46:53",
+                                    "text": "And look, the -- my view on agentic identity is it's going to have sort of aspects of machine identity and privileged users sort of wrapped into one."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:47:07",
+                                    "text": "And this is partly why I think CyberArk is well suited for being able to go after this because of their leadership in both of those foundational spaces."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:47:18",
+                                    "text": "And then it's how do we adapt, add to and then optimize for agentic use cases."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:47:24",
+                                    "text": "And again, some of that will be sort of call it, send alone CyberArk from an identity platform perspective."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:47:29",
+                                    "text": "And some of it will be how we think about that in concert with Prisma AIRS where we already have hooks into the AI infrastructure, and we'll have, again, integration opportunities to be able to bring solutions to our customers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamzafodderwala",
+                            "segments": [
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:47:44",
+                                    "text": "Adam Tindle, Raymond James."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamtindle",
+                            "segments": [
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:47:46",
+                                    "text": "Nikesh, in your comments, you talked about it with Chronosphere, a nine figure expansion deal with a leading AI provider."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:47:56",
+                                    "text": "I just want to pick on that and just ask about the key attributes that help Chronosphere get that level of commitment."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:48:02",
+                                    "text": "Were you displacing an existing vendor, the timing for that, the rationale for it?"
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:48:07",
+                                    "text": "And maybe even the pipeline beyond that and just a quick clarification, Dipak, just because I know this is coming up in after hours after you talked about ARR in total."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:48:17",
+                                    "text": "Think investors are shipping out the $1.47 billion from Q3 NGS ARR and looking like organic net new NGS ARR is down a lot."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:48:25",
+                                    "text": "I think there's probably some flaws to that, but I just want to toss that out there to have you clear the air."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:48:31",
+                                    "text": "All right, Adam."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:48:31",
+                                    "text": "First thing first, look, Chronosphere is a highly scalable solution and its scalability is dependent on a net new architecture design for observability, which is different from what the current incumbents in the space have."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:48:48",
+                                    "text": "So that capability allows them to deliver those capabilities at approximately half the price, if not more, than or less than some of the other players out there."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:48:59",
+                                    "text": "So they are displacing another vendor in that space."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:49:03",
+                                    "text": "They have been partnering with the large language model over the last six months or so, and they have passed every technical hurdle, which allowed them to make a commitment to Chronosphere."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:49:17",
+                                    "text": "We expect the full transformation over the next 6 to 12 months or a full transition from the other vendor."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:49:24",
+                                    "text": "Part of the $200 million ARR is from one of those large LLM vendors."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:49:30",
+                                    "text": "We expect that to continue to grow."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:49:31",
+                                    "text": "In addition to that, they have other customers who are significant customers, and they are going to pursue significant customers over the next three, six months in partnership with us."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:49:42",
+                                    "text": "But that's why we bought the company because of the scalability, because of the capability from a technical as well as a commercial perspective."
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:49:50",
+                                    "text": "And we're at least going -- we can talk more about the product capabilities that we're going to give it."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:49:55",
+                                    "text": "But we hope that will allow it to be a full sort of full-scale replacement option for both DIY."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:50:02",
+                                    "text": "Many customers do DIY in the situation as well as being able to compete effectively with some of the big observability players out there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "leeklarich",
+                            "segments": [
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:50:12",
+                                    "text": "Look, I'll just give you a high level."
+                                },
+                                {
+                                    "sync_id": "L458",
+                                    "time": "00:50:14",
+                                    "text": "There's -- look, they've built something very unique for that very high end of the market, scalability and the economic aspects even the start of some of the AI analytics and that will complement with AgentiX."
+                                },
+                                {
+                                    "sync_id": "L459",
+                                    "time": "00:50:29",
+                                    "text": "The next phase is going to be how do we build out a lot of sort of enterprise sort of off-the-shelf kind of features that make it just really easy to do integrations to basically replace existing incumbent infrastructure, whether that's commercial products or open source."
+                                },
+                                {
+                                    "sync_id": "L460",
+                                    "time": "00:50:46",
+                                    "text": "We think in both cases, the Chronosphere will scale down into that large enterprise segment very nicely."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dipakgolechha",
+                            "segments": [
+                                {
+                                    "sync_id": "L461",
+                                    "time": "00:50:52",
+                                    "text": "And then, Adam, just on your question on NGS ARR just to be clearer, organic NGS ARR is roughly in line with consensus for Q3 and we reiterated the full year."
+                                },
+                                {
+                                    "sync_id": "L462",
+                                    "time": "00:51:09",
+                                    "text": "So maybe folks just haven't fully appreciated that Chronosphere closed for 4Q, but we'll make sure that's all cleared up."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamzafodderwala",
+                            "segments": [
+                                {
+                                    "sync_id": "L463",
+                                    "time": "00:51:23",
+                                    "text": "Adam Borg, Stifel."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamborg",
+                            "segments": [
+                                {
+                                    "sync_id": "L464",
+                                    "time": "00:51:25",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L465",
+                                    "time": "00:51:26",
+                                    "text": "Maybe, Nikesh, you talked about a little bit in the prepared remarks about the quantum opportunity."
+                                },
+                                {
+                                    "sync_id": "L466",
+                                    "time": "00:51:30",
+                                    "text": "You talked about a little bit last quarter."
+                                },
+                                {
+                                    "sync_id": "L467",
+                                    "time": "00:51:32",
+                                    "text": "Love to hear more about kind of the early learnings from kind of the discussions with the customers from the panel a few weeks back and ultimately how you're thinking about the opportunity in coming years."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L468",
+                                    "time": "00:51:43",
+                                    "text": "As part of the CyberArk deal, we've acquired Venafi."
+                                },
+                                {
+                                    "sync_id": "L469",
+                                    "time": "00:51:49",
+                                    "text": "And I'm going to have Lee talk about a new capability we're building called the next-generation trust subscription plus our quantum capability."
+                                },
+                                {
+                                    "sync_id": "L470",
+                                    "time": "00:51:58",
+                                    "text": "We have been in discussion with 100 customers who are experimenting or beta customers of product."
+                                },
+                                {
+                                    "sync_id": "L471",
+                                    "time": "00:52:04",
+                                    "text": "We have tremendous feedback from them."
+                                },
+                                {
+                                    "sync_id": "L472",
+                                    "time": "00:52:06",
+                                    "text": "Our quantum capability is not just for Palo Alto firewalls."
+                                },
+                                {
+                                    "sync_id": "L473",
+                                    "time": "00:52:12",
+                                    "text": "It actually looks at the enterprise capability."
+                                },
+                                {
+                                    "sync_id": "L474",
+                                    "time": "00:52:14",
+                                    "text": "So we have actually integrated 10 other vendors worth of quantum data into our quantum sub, but I'm going to let Lee talk about the sub."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "leeklarich",
+                            "segments": [
+                                {
+                                    "sync_id": "L475",
+                                    "time": "00:52:22",
+                                    "text": "I think the -- yeah, the -- in both of these cases, whether it's cryptography and PQC or certificates and managing the -- the alternative is largely a very manual sort of human-centric repetitive kind of task approach."
+                                },
+                                {
+                                    "sync_id": "L476",
+                                    "time": "00:52:42",
+                                    "text": "It's either some poor person or people that have to constantly sort of manually go look at certificates, look at the renewal dates and ages and other things like that and then redo them manually or we can do it through technology."
+                                },
+                                {
+                                    "sync_id": "L477",
+                                    "time": "00:52:58",
+                                    "text": "The same is true with quantum cryptography."
+                                },
+                                {
+                                    "sync_id": "L478",
+                                    "time": "00:53:00",
+                                    "text": "It's either a lot of manual consultation going through and trying to figure out what exists or we can use technology."
+                                },
+                                {
+                                    "sync_id": "L479",
+                                    "time": "00:53:09",
+                                    "text": "And so in both cases, we figured out."
+                                },
+                                {
+                                    "sync_id": "L480",
+                                    "time": "00:53:11",
+                                    "text": "Obviously, Venafi in one case that we'll be joining the team and then the NetSec team is how do we use technology, largely our next-gen firewalls, but not only our next-gen firewalls, other data sources as well to do that discovery to be able to technologically discover everything that is needed and then through automation to then also be able to automate the process of remediation."
+                                },
+                                {
+                                    "sync_id": "L481",
+                                    "time": "00:53:36",
+                                    "text": "And so this has obviously security benefits, but it also has reliability and uptime benefits as well because you have to remember, in both of these cases, these are fundamental to how production systems operate."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamzafodderwala",
+                            "segments": [
+                                {
+                                    "sync_id": "L482",
+                                    "time": "00:53:55",
+                                    "text": "Gregg Moskowitz, Mizuho."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "greggmoskowitz",
+                            "segments": [
+                                {
+                                    "sync_id": "L483",
+                                    "time": "00:53:58",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L484",
+                                    "time": "00:53:59",
+                                    "text": "Last question."
+                                },
+                                {
+                                    "sync_id": "L485",
+                                    "time": "00:54:00",
+                                    "text": "Thank you, Hamza."
+                                },
+                                {
+                                    "sync_id": "L486",
+                                    "time": "00:54:01",
+                                    "text": "So closing in Palo Alto's two largest ever acquisitions within a couple of weeks of each other."
+                                },
+                                {
+                                    "sync_id": "L487",
+                                    "time": "00:54:06",
+                                    "text": "It's exciting."
+                                },
+                                {
+                                    "sync_id": "L488",
+                                    "time": "00:54:07",
+                                    "text": "The potential is tremendous."
+                                },
+                                {
+                                    "sync_id": "L489",
+                                    "time": "00:54:08",
+                                    "text": "But it could also add an unprecedented amount of stress on the management team, engineering, go to market teams, et cetera."
+                                },
+                                {
+                                    "sync_id": "L490",
+                                    "time": "00:54:15",
+                                    "text": "Nikesh, how do you keep everyone's eye on the ball, yourself included, and not be subject to execution or distraction issues?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L491",
+                                    "time": "00:54:23",
+                                    "text": "Well, Gregg, these acquisitions, at least in the case of Chronosphere, has been in the works for the last two or three months, and CyberArk has been in the works for the last seven months."
+                                },
+                                {
+                                    "sync_id": "L492",
+                                    "time": "00:54:32",
+                                    "text": "I've visited their Boston facility spend days there with them."
+                                },
+                                {
+                                    "sync_id": "L493",
+                                    "time": "00:54:36",
+                                    "text": "Lee and I were in Israel with the team and spend time with them."
+                                },
+                                {
+                                    "sync_id": "L494",
+                                    "time": "00:54:39",
+                                    "text": "So CyberArk just didn't come upon us this week."
+                                },
+                                {
+                                    "sync_id": "L495",
+                                    "time": "00:54:42",
+                                    "text": "It has been in the works for the last many six or seven months."
+                                },
+                                {
+                                    "sync_id": "L496",
+                                    "time": "00:54:46",
+                                    "text": "As you might have read, we had worked for the management team to fully understand what role every employee at CyberArk was going to have."
+                                },
+                                {
+                                    "sync_id": "L497",
+                                    "time": "00:54:53",
+                                    "text": "So we were able to, on the date of close, inform every employee with their role in the future joint organization was going to be, what their plans are."
+                                },
+                                {
+                                    "sync_id": "L498",
+                                    "time": "00:55:01",
+                                    "text": "Gave OKRs, give targets to every one of them."
+                                },
+                                {
+                                    "sync_id": "L499",
+                                    "time": "00:55:03",
+                                    "text": "So they all have that within the first 48 hours."
+                                },
+                                {
+                                    "sync_id": "L500",
+                                    "time": "00:55:06",
+                                    "text": "So it's not like we've been waiting."
+                                },
+                                {
+                                    "sync_id": "L501",
+                                    "time": "00:55:08",
+                                    "text": "There are some system transitions that we do in the case of CyberArk, which the teams are working in hard, fast and furious on."
+                                },
+                                {
+                                    "sync_id": "L502",
+                                    "time": "00:55:15",
+                                    "text": "We have had the opportunity to plan where they need to be."
+                                },
+                                {
+                                    "sync_id": "L503",
+                                    "time": "00:55:17",
+                                    "text": "So where we have our eye on the ball."
+                                },
+                                {
+                                    "sync_id": "L504",
+                                    "time": "00:55:19",
+                                    "text": "That's our job, right, from a CyberArk perspective."
+                                },
+                                {
+                                    "sync_id": "L505",
+                                    "time": "00:55:23",
+                                    "text": "And Chronosphere is, honestly, other than the fact that the price tag was big, that it's still a 250 people engineering team that does observability, which is fundamentally different from anything we've done."
+                                },
+                                {
+                                    "sync_id": "L506",
+                                    "time": "00:55:33",
+                                    "text": "The only point of product interaction is they're working hard with the Cortex team to figure out how to incorporate AgentiX into their platforms, so they can have agents solve the observability problem just not just sort of be an observability company."
+                                },
+                                {
+                                    "sync_id": "L507",
+                                    "time": "00:55:44",
+                                    "text": "And separate to that, because they are sort of they are whale hunters, they go after big observability clients."
+                                },
+                                {
+                                    "sync_id": "L508",
+                                    "time": "00:55:50",
+                                    "text": "We are able to selectively and surgically help them on a client-by-client basis to help them drive what they need to do."
+                                },
+                                {
+                                    "sync_id": "L509",
+                                    "time": "00:55:56",
+                                    "text": "So this is our thirty second or thirty third acquisition between two of them."
+                                },
+                                {
+                                    "sync_id": "L510",
+                                    "time": "00:56:02",
+                                    "text": "We have a lot of lessons from prior acquisitions, which we have brought to bear."
+                                },
+                                {
+                                    "sync_id": "L511",
+                                    "time": "00:56:08",
+                                    "text": "Our teams have been working really hard over the last many months, and we have been actually adding capacity at our end to make sure we can handle some of these transitions that are required."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hamzafodderwala",
+                            "segments": [
+                                {
+                                    "sync_id": "L512",
+                                    "time": "00:56:17",
+                                    "text": "That concludes the Q&A portion of this call."
+                                },
+                                {
+                                    "sync_id": "L513",
+                                    "time": "00:56:24",
+                                    "text": "I'll pass it back to Nikesh for any closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nikesharora",
+                            "segments": [
+                                {
+                                    "sync_id": "L514",
+                                    "time": "00:56:27",
+                                    "text": "Well, I just want to say thank you to all of our customers, to all of our employees around the world and thank you to all of you for joining us on our conference call."
+                                },
+                                {
+                                    "sync_id": "L515",
+                                    "time": "00:56:34",
+                                    "text": "We will see you guys next quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "editor",
+                            "segments": [
+                                {
+                                    "sync_id": "L516",
+                                    "time": "00:56:34",
+                                    "text": "Portions of this transcript marked (technical difficulty) indicate audio problems."
+                                },
+                                {
+                                    "sync_id": "L517",
+                                    "time": "00:56:35",
+                                    "text": "The missing text will be supplied if a replay becomes available."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

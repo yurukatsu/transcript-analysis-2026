@@ -1,0 +1,44 @@
+{
+    "company": "Blackstone Inc",
+    "date": "2026-02-10 14:40:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Michael Chae (organizer)",
+            "quote": "we subscribe to the view that AI-related productivity is going to have a meaningful deflationary pull over time.",
+            "interpretation": "Frames AI primarily as a macro/productivity force (neutral-to-positive), not as a direct threat to Blackstone\u2019s jobs or business model."
+        },
+        {
+            "speaker": "Michael Chae (organizer)",
+            "quote": "the market has been focused... on the AI disruption risk, in particular, in software... we expect larger, well-entrenched businesses to be better protected and in many cases, beneficiaries of AI",
+            "interpretation": "Acknowledges AI disruption risk (for software holdings/sector sentiment), but downplays severity and emphasizes resilience/benefit for incumbents\u2014more risk management than existential threat framing."
+        },
+        {
+            "speaker": "Michael Chae (organizer)",
+            "quote": "AI coding assistants have made our engineers, we think about twice as -- 2 times more efficient",
+            "interpretation": "Clear internal productivity/automation benefit; implies efficiency gains but does not explicitly connect to headcount reductions."
+        },
+        {
+            "speaker": "Michael Chae (organizer)",
+            "quote": "we have a lot of them... to make our teams in this area with this use case, 50% or so more efficient.",
+            "interpretation": "Strong productivity language in specific functions (legal/compliance review), creating an implicit efficiency-to-workforce leverage signal, but without explicit job cuts or restructuring."
+        },
+        {
+            "speaker": "Michael Chae (organizer)",
+            "quote": "we're employing AI-enabled tools and processes across multiple areas... strategic partners with emerging application providers... very promising early results.",
+            "interpretation": "Shows active, multi-function adoption and partnerships, indicating a structured approach rather than experimentation only."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

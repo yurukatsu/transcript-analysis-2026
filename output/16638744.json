@@ -1,0 +1,34 @@
+{
+    "company": "Blue Owl Capital Inc",
+    "date": "2026-02-10 15:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 1
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Douglas Ostrover (organizer)",
+            "quote": "\"...we do work with the biggest companies, the most sophisticated people when it comes to AI. And they think it's the equivalent of the industrial revolution, and it's going to be life changing.\"",
+            "interpretation": "AI is discussed as a major secular technology shift, but not framed as a threat to Blue Owl\u2019s business model or jobs."
+        },
+        {
+            "speaker": "Douglas Ostrover (organizer)",
+            "quote": "\"...we're not making an AI bet. What we are doing is making a bet that those firms over a 20-year lease... are going to be able to honor their obligations.\"",
+            "interpretation": "Management positions AI exposure as indirect/asset-level (long-duration leases to IG tenants), not as a disruptive threat requiring workforce or business-model changes."
+        },
+        {
+            "speaker": "Douglas Ostrover (organizer)",
+            "quote": "\"...There's a misconception... In terms of lending, we have nothing.\"",
+            "interpretation": "Clarifies limited direct credit exposure to data centers/AI-linked lending; reduces any implied business-model risk from AI-cycle volatility."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

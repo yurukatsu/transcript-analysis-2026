@@ -1,0 +1,44 @@
+{
+    "company": "Spotify Technology SA",
+    "date": "2026-02-10 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Gustav Soderstrom (organizer)",
+            "quote": "\"there is no question in my mind that we will continue to be one of the big beneficiaries of AI.\"",
+            "interpretation": "Explicitly frames AI as a tailwind/opportunity rather than a threat to Spotify\u2019s business model."
+        },
+        {
+            "speaker": "Gustav Soderstrom (organizer)",
+            "quote": "\"in the consumer space that we are in, we believe the dominant business model will continue to be ads plus subscription.\"",
+            "interpretation": "Addresses fears of AI-driven business-model disruption and asserts Spotify\u2019s model remains resilient; limited threat framing."
+        },
+        {
+            "speaker": "Gustav Soderstrom (organizer)",
+            "quote": "\"it's allowing us to move with much higher speed\"",
+            "interpretation": "Positions AI as an internal productivity accelerator (process/velocity benefits), not as a labor displacement narrative."
+        },
+        {
+            "speaker": "Gustav Soderstrom (organizer)",
+            "quote": "\"When I speak to my most senior engineers... they actually say that they haven't written a single line of code since December. They actually only generate code and supervise it.\"",
+            "interpretation": "Strong signal of role/task transformation in engineering via GenAI; implies potential efficiency effects but does not explicitly mention headcount reductions."
+        },
+        {
+            "speaker": "Gustav Soderstrom (organizer)",
+            "quote": "\"We're retooling the entire company for this age and it's going to be a lot of change.\"",
+            "interpretation": "Indicates a company-wide, strategic response to AI (high seriousness), but not framed as a jobs threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

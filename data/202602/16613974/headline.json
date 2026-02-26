@@ -1,0 +1,64 @@
+{
+    "EventId": 16613974,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Robinhood Markets Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T06:05:48.903000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2D7331CD-31FE-45E7-8169-CAB9D1246199",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Robinhood Markets Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HOOD.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "17820CEF-93DF-4B37-913D-6992347E36D6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3F7EB4D8-EE2E-434F-95F4-B75F879FDCBE"
+    },
+    "Transcript": {
+        "TranscriptId": "2D5F94E9-920A-47BA-A84A-1D1AE1B8F94A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

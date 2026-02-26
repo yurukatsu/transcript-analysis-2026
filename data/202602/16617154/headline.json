@@ -1,0 +1,71 @@
+{
+    "EventId": 16617154,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 PennantPark Floating Rate Capital Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T17:38:06.090000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "PennantPark Floating Rate Capital Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PFLT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003306710",
+        "Password": "#9076698",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C1BE6A17-440E-4047-BF9C-C41C066E10A8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "105E16AB-CDDC-4596-8BDA-CB4CA4CE670B"
+    },
+    "Transcript": {
+        "TranscriptId": "44F9CBC6-0D0E-4809-8A10-716964C82849",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

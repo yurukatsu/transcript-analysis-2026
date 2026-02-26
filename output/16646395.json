@@ -1,0 +1,44 @@
+{
+    "company": "CarGurus Inc",
+    "date": "2026-02-19 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Jason Trevisan",
+            "quote": "Our performance was supported by faster, more prolific AI-driven innovation, which increased product velocity and strengthened our differentiation among both dealers and consumers.",
+            "interpretation": "Frames AI as a driver of innovation and competitive differentiation (opportunity), not a threat to the business model."
+        },
+        {
+            "speaker": "Jason Trevisan",
+            "quote": "Our generative AI search experience, CG Discover, continued to scale.",
+            "interpretation": "Explicit generative AI product discussion; positioned as product enhancement and growth lever."
+        },
+        {
+            "speaker": "Jason Trevisan",
+            "quote": "AI is reshaping discovery across many categories... To date, AI traffic has been additive to our overall acquisition mix, increasing visibility rather than displacing existing channels.",
+            "interpretation": "Acknowledges AI-driven discovery shift but downplays displacement risk; suggests limited threat and currently positive impact."
+        },
+        {
+            "speaker": "Jason Trevisan",
+            "quote": "We have gotten a lot of efficiency from AI. And so we're taking that efficiency and translating it into productivity.",
+            "interpretation": "Mentions internal AI efficiency/productivity, but does not link it to headcount reductions or restructuring\u2014only mild workforce-impact signal."
+        },
+        {
+            "speaker": "Samuel Zales",
+            "quote": "continuing to invest in [consumer experience], particularly with AI at the center of that.",
+            "interpretation": "Positions AI as a core investment area, indicating strategic seriousness and opportunity framing."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

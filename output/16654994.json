@@ -1,0 +1,49 @@
+{
+    "company": "DigitalOcean Holdings Inc",
+    "date": "2026-02-24 14:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Paddy Srinivasan (organizer)",
+            "quote": "AI is reshaping entire industries, and we are built for this shift.",
+            "interpretation": "Management frames AI as a major market shift that the company is positioned to benefit from, not as a threat to its own jobs/workforce."
+        },
+        {
+            "speaker": "Paddy Srinivasan (organizer)",
+            "quote": "The last generation of Software as a Service or SaaS monetized per user per seat, value, scale with headcount. This next generation of AI-centric software monetizes per token for inference request",
+            "interpretation": "Explicitly contrasts seat-based software with token-based AI software; this implies structural changes in software economics, but it is described as an industry evolution/opportunity rather than a job-replacement threat to DigitalOcean\u2019s workforce."
+        },
+        {
+            "speaker": "Paddy Srinivasan (organizer)",
+            "quote": "Incumbents are reacting to transformational change by layering AI into their workflows... But AI native companies are starting from first principles.",
+            "interpretation": "Acknowledges disruption risk to incumbents\u2019 business models, but DigitalOcean positions itself as aligned with the disruptors."
+        },
+        {
+            "speaker": "Paddy Srinivasan (organizer)",
+            "quote": "The success of OpenClaw is an early view of how the AI market will continue to evolve... built around autonomous agents... execute [tasks] end-to-end with minimal human involvement.",
+            "interpretation": "Mentions automation/agents reducing human involvement in workflows (a general job-impact concept), but without linking it to DigitalOcean\u2019s own headcount plans or job reductions."
+        },
+        {
+            "speaker": "Matt Steinfort (organizer)",
+            "quote": "We have scaled our AI customer ARR to $120 million, growing 150% year-over-year.",
+            "interpretation": "Shows AI is a central growth driver and a major discussion theme."
+        },
+        {
+            "speaker": "Paddy Srinivasan (organizer)",
+            "quote": "we continue to pursue investments... and we'll continue to pursue investments with attractive returns... as we continue building the platform, purpose built for the inference economy.",
+            "interpretation": "Signals a structured, strategic program and sustained investment\u2014AI/inference is treated as a core pillar, not an experiment."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,49 @@
+{
+    "company": "GoDaddy Inc",
+    "date": "2026-02-24 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Amanpal Bhutani (organizer)",
+            "quote": "As we look ahead, the pace of change driven by AI continues to accelerate. AI is reshaping how businesses are built and run.",
+            "interpretation": "Management frames AI as a major external force changing customer expectations and market dynamics (strategic context), but not explicitly as a threat to jobs."
+        },
+        {
+            "speaker": "Amanpal Bhutani (organizer)",
+            "quote": "We have accelerated our path to offering the best AI native products and experiences... driving efficiency by leveraging AI adoption across all functions",
+            "interpretation": "AI is positioned as a company-wide strategic initiative (product + internal efficiency), indicating a structured, serious response."
+        },
+        {
+            "speaker": "Amanpal Bhutani (organizer)",
+            "quote": "AI tools are now generating the majority of our code. New code bases are almost entirely AI-generated... and multiple experiments on agent-only dev teams are underway.",
+            "interpretation": "Strong productivity/automation signal that could affect workforce structure over time, but no explicit headcount reduction is stated."
+        },
+        {
+            "speaker": "Amanpal Bhutani (organizer)",
+            "quote": "our internal AI sales agent... handles one of the most complex sales use cases without human intervention.",
+            "interpretation": "Explicit task automation without humans; implies potential role redesign/efficiency impacts, though management does not discuss layoffs or reductions."
+        },
+        {
+            "speaker": "Mark McCaffrey (organizer)",
+            "quote": "Continued operational execution aided by AI-driven efficiencies were the main drivers of expansion.",
+            "interpretation": "AI is linked to operating leverage/margin expansion\u2014an efficiency framing that can indirectly signal workforce impact, but remains non-specific."
+        },
+        {
+            "speaker": "Mark McCaffrey (organizer)",
+            "quote": "We expect normalized EBITDA margin to exceed our Investor Day target... This reflects continued operational efficiencies and AI-driven productivity gains, slightly offset by increased AI costs.",
+            "interpretation": "AI is embedded into forward guidance and margin strategy, showing high management seriousness; still framed as productivity, not job-loss risk."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

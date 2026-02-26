@@ -1,0 +1,39 @@
+{
+    "company": "Leidos Holdings Inc",
+    "date": "2026-02-17 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Thomas Bell (organizer)",
+            "quote": "\u201cthe proliferation of AI isn't frat, it's a force multiplier for everything we've always wanted to do... we don't see AI as being any different.\u201d",
+            "interpretation": "Management explicitly frames AI as a positive enabler rather than a business model threat."
+        },
+        {
+            "speaker": "Thomas Bell (organizer)",
+            "quote": "\u201cwe are very keen to make sure that we are the beta tester of how AI makes organizations faster and more efficient... will not only deliver bottom line results for us\u201d",
+            "interpretation": "Signals internal productivity/efficiency use cases; implies potential operating cost reduction but does not explicitly tie to headcount reductions."
+        },
+        {
+            "speaker": "Thomas Bell (organizer)",
+            "quote": "\u201cWill's mission is to deliver measurable transformational cost reduction outcomes for us and then help transfer them into our customer solutions.\u201d",
+            "interpretation": "Shows a structured, enterprise-level transformation effort where AI is positioned as a lever for cost reduction (organizational impact implied, but not described as job losses)."
+        },
+        {
+            "speaker": "Christopher Cage (organizer)",
+            "quote": "\u201cincreased use of AI to accelerate grid engineering execution within commercial energy.\u201d",
+            "interpretation": "Concrete operational deployment of AI to speed execution; again framed as efficiency/opportunity rather than workforce displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

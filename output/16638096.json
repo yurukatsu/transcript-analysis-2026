@@ -1,0 +1,44 @@
+{
+    "company": "Northern Trust Corp at Bank of America Financial Services Conference",
+    "date": "2026-02-10 17:10:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Michael Hunstad (organizer)",
+            "quote": "we acquired a team in Amsterdam in the Netherlands that is focused on really AI and alternative data within the active space.",
+            "interpretation": "Frames AI as an investment/innovation capability to enhance active strategies (opportunity/product edge), not as a business-model threat."
+        },
+        {
+            "speaker": "David Fox (organizer)",
+            "quote": "we're trying to just automate a lot of the manual stuff that we do, and that's where AI kind of comes in.",
+            "interpretation": "Positions AI as a lever for process automation and productivity improvements; implies efficiency gains but does not explicitly frame as a threat."
+        },
+        {
+            "speaker": "David Fox (organizer)",
+            "quote": "We're already using GitHub Copilot for coding. I mean that obviously saves a lot of time. You need less programmers.",
+            "interpretation": "Explicit linkage between AI tooling and reduced labor needs in at least one function (software development), indicating a workforce-impact signal."
+        },
+        {
+            "speaker": "David Fox (organizer)",
+            "quote": "we rolled out Copilot to every member of the employee base... we have a backlog of 150 use cases.",
+            "interpretation": "Shows broad, enterprise-wide adoption and an organized pipeline of use cases, indicating a structured program rather than ad hoc experimentation."
+        },
+        {
+            "speaker": "David Fox (organizer)",
+            "quote": "we have our NT Byron... our own internal AI engine... employees inside the firm can use to create their own agents",
+            "interpretation": "Indicates internal platform build-out and seriousness about scaling AI-enabled workflows."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

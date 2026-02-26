@@ -1,0 +1,71 @@
+{
+    "EventId": 16616392,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Kforce Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-03T05:52:54.490000",
+    "Duration": {
+        "StartDateTime": "2026-02-02T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-02T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Kforce Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KFRC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-02T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-02T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-02T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5CB33E33-1FF3-4499-8AEE-4CF803E50595"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-03T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7D904E2D-4F0D-4770-B680-5844A3F5A119"
+    },
+    "Transcript": {
+        "TranscriptId": "07825F59-A2AC-488E-A453-F979F935A12A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

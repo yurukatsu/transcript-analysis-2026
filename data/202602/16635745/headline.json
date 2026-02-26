@@ -1,0 +1,60 @@
+{
+    "EventId": 16635745,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Regis Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T10:41:27.863000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Regis Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RGS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "71BDF135-C300-459A-96E1-0CBDB7BEBBCD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DEB6235E-94CA-4D5B-A048-E55FBF9B9F5E"
+    },
+    "Transcript": {
+        "TranscriptId": "03BE9559-07DB-49DB-98BC-D6003C5F0A88",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

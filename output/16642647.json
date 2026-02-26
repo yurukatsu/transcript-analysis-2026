@@ -1,0 +1,39 @@
+{
+    "company": "Marketaxess Holdings Inc",
+    "date": "2026-02-09 18:50:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Ilene Bieler (organizer)",
+            "quote": "We look at AI and we put it into two buckets, really. There's what we call corporate AI and commercial AI.",
+            "interpretation": "Management frames AI as both an internal efficiency lever and a monetizable product set, indicating opportunity rather than threat."
+        },
+        {
+            "speaker": "Ilene Bieler (organizer)",
+            "quote": "So corporate AI is what we can do internally to be more efficient... And commercial AI is what we can monetize.",
+            "interpretation": "Explicitly positions AI as productivity/efficiency and revenue generation; no job-loss or disruption threat language."
+        },
+        {
+            "speaker": "Ilene Bieler (organizer)",
+            "quote": "We're actually calling it AI Everywhere.",
+            "interpretation": "Signals a structured internal push to embed AI into workflows (seriousness), but without linking it to headcount reduction."
+        },
+        {
+            "speaker": "Ilene Bieler (organizer)",
+            "quote": "[CP+] is an AI-driven pricing... product... We're monetizing the outputs of that data...",
+            "interpretation": "AI is described as a differentiated commercial offering, reinforcing an opportunity framing rather than business-model threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

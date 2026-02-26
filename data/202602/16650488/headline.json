@@ -1,0 +1,75 @@
+{
+    "EventId": 16650488,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Affiliated Managers Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T22:21:03.350000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "74A85934-1122-41F3-ADF6-7D23B412CF02",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Affiliated Managers Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774078291",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A8FC6E2F-22A5-433D-8226-6F7FB85360C2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F40992D0-8394-456C-A216-B09CD5173484"
+    },
+    "Transcript": {
+        "TranscriptId": "68D2591E-1D4C-45F9-BFA5-C525839142A4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16615691,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Ares Management Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T19:45:47.093000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F77278B3-8E28-41E5-856D-CE236199A534",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Ares Management Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ARES.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002453047",
+        "Password": "ARESQ425",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BCBF6FA6-D44D-4C2F-95DC-54B66717BC93"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C668D241-1FCB-4321-BF17-BAE8CE2E0E92"
+    },
+    "Transcript": {
+        "TranscriptId": "B8C729FE-4D1D-409C-B6B1-B28454A3E90E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

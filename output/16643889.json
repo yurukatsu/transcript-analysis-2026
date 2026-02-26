@@ -1,0 +1,29 @@
+{
+    "company": "Hut 8 Corp",
+    "date": "2026-02-25 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Asher Genoot",
+            "quote": "Phase three is more in the 5- to 10-year range, which is be at the forefront of how AI and robotics reshape infrastructure development. We're not just building infrastructure for AI. We have to be building infrastructure with AI... From a workforce perspective, increasing productivity across the organization.",
+            "interpretation": "Management explicitly discusses using AI/robotics internally, framed as a productivity/advantage lever rather than a job-loss threat."
+        },
+        {
+            "speaker": "Asher Genoot",
+            "quote": "AI is going to fundamentally change the way that, that work can be done. We can model similarly and optimize every variable for capital is deployed. And in the build process, we're in the early stages of exploring robotics and automation embedded directly into construction workflows.",
+            "interpretation": "Signals awareness that AI/automation could change engineering and construction workflows, but the language is about efficiency and capability, not workforce displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

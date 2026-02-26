@@ -1,0 +1,2521 @@
+{
+    "event_id": "16642480",
+    "last_edited": "2026-02-12T17:19:40",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138751722240\nEvent Name: Q4 2025 Service Corporation International Earnings Call\nEvent Date: 2026-02-12T14:00:00 UTC\n\nP: Operator;;\nC: Trey Bocage;Service Corporation International;Assistant Vice President, Treasury and Investor Relations\nC: Thomas Ryan;Service Corporation International;Chairman of the Board, Chief Executive Officer\nC: Eric Tanzberger;Service Corporation International;Chief Financial Officer, Executive Vice President\nP: Joanna Gajuk;Bofa Merrill Lynch Asset Holdings Inc;Analyst\nP: AJ Rice;UBS AG;Analyst\nP: Tobey Sommer;Suntrust Robinson Humphrey Capital Markets;Equity Analyst\nP: Tomohiko Sano;JPMorgan Chase & Co;Analyst\nP: Parker Snure;Hill River Capital Inc;Equity Analyst\nP: Scott Schneeberger;Oppenheimer & Co Inc;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "treybocage": {
+                "id": "treybocage",
+                "first_name": "Trey",
+                "last_name": "Bocage",
+                "company_name": "Service Corporation International",
+                "position": "Assistant Vice President, Treasury and Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "thomasryan": {
+                "id": "thomasryan",
+                "first_name": "Thomas",
+                "last_name": "Ryan",
+                "company_name": "Service Corporation International",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "erictanzberger": {
+                "id": "erictanzberger",
+                "first_name": "Eric",
+                "last_name": "Tanzberger",
+                "company_name": "Service Corporation International",
+                "position": "Chief Financial Officer, Executive Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "joannagajuk": {
+                "id": "joannagajuk",
+                "first_name": "Joanna",
+                "last_name": "Gajuk",
+                "company_name": "Bofa Merrill Lynch Asset Holdings Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "ajrice": {
+                "id": "ajrice",
+                "first_name": "AJ",
+                "last_name": "Rice",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "tobeysommer": {
+                "id": "tobeysommer",
+                "first_name": "Tobey",
+                "last_name": "Sommer",
+                "company_name": "Suntrust Robinson Humphrey Capital Markets",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "tomohikosano": {
+                "id": "tomohikosano",
+                "first_name": "Tomohiko",
+                "last_name": "Sano",
+                "company_name": "JPMorgan Chase & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "parkersnure": {
+                "id": "parkersnure",
+                "first_name": "Parker",
+                "last_name": "Snure",
+                "company_name": "Hill River Capital Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "scottschneeberger": {
+                "id": "scottschneeberger",
+                "first_name": "Scott",
+                "last_name": "Schneeberger",
+                "company_name": "Oppenheimer & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Good day, and welcome to the SCI fourth quarter 2025 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:08",
+                                    "text": "(Operator Instructions) Please note this event is being recorded."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:23",
+                                    "text": "I would now like to turn the conference over to SCI management."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:37",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "treybocage",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:40",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:41",
+                                    "text": "This is Trey Bocage."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:43",
+                                    "text": "AVP of Treasury and Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:46",
+                                    "text": "I'd like to welcome everyone to our fourth quarter earnings call."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:49",
+                                    "text": "We will have some prepared remarks about the quarter from Tom and Eric in just a minute."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:54",
+                                    "text": "But before that, let me go over our Safe Harbor Language."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:00:58",
+                                    "text": "Any comments made by our management team that state our plans, beliefs, expectations or projections for the future are forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:08",
+                                    "text": "These forward-looking statements are subject to risks and uncertainties that could cause actual results to differ materially from those contemplated in such statements."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:19",
+                                    "text": "These risks and uncertainties include, but are not limited to, those factors identified in our earnings release and in our filings with the SEC that are available on our website."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:31",
+                                    "text": "Today, we might also discuss certain non-GAAP financial measures."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:35",
+                                    "text": "A reconciliation of these measures can be found in the tables at the end of our earnings release and on our website."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:41",
+                                    "text": "I will now turn the call over to Tom Ryan, Chairman and CEO."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:46",
+                                    "text": "Thank you, Trey."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:01:48",
+                                    "text": "Hello, everyone, and thank you for joining us today on the call."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:01:51",
+                                    "text": "This morning, I'm going to begin my remarks with some high-level color on our business performance for the quarter, then provide some greater detail around our funeral and cemetery results."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:03",
+                                    "text": "I will then close with some thoughts about our 2026 business and financial outlook."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:09",
+                                    "text": "For the fourth quarter, we generated adjusted earnings per share of $1.14 and which was an 8% increase compared to $1.06 in the prior year."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:21",
+                                    "text": "We saw moderate increases in revenues and gross profit in both the funeral and cemetery segments driven by strength in comparable and noncomparable operations as well as slightly lower adjusted corporate, general and administrative expense which, when combined, resulted in $0.04 of earnings per share growth from operating income."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:45",
+                                    "text": "Below the line, the favorable impact of a lower share count contributed an additional $0.04 of earnings per share growth."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:55",
+                                    "text": "For the year, we generated adjusted earnings per share of $3.85, which was a 9% increase compared to $3.53 in the prior year."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:08",
+                                    "text": "We saw solid increases in revenue, gross profit and comparable margin percentages in both the funeral and cemetery segments contributing $0.26 to adjusted earnings per share growth from operating income."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:25",
+                                    "text": "Below the line, the favorable impact of a lower share count and slightly lower interest expense was somewhat negated by a higher effective tax rate, resulting in a net $0.06 favorable impact on earnings per share growth for the year."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:42",
+                                    "text": "If the effective tax rate had remained constant, we would have had an additional $0.07 in earnings per share for the year resulting in $3.92 or 11% earnings per share growth over the prior year."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:58",
+                                    "text": "Now let's take a deeper look into the funeral results for the quarter."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:03",
+                                    "text": "Total comparable funeral revenues increased $3 million or just less than 1% over the prior year quarter as growth in core and non-funeral home revenue was somewhat negated by lower core general agency revenue."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:20",
+                                    "text": "Comparable core funeral revenue increased by $6 million or just more than 1%, primarily due to a healthy 3.2% growth in the core average revenue per service."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:35",
+                                    "text": "This core average growth was achieved despite a modest increase of 30 basis points in the core commission rate."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:43",
+                                    "text": "The favorable impact from the average revenue per service growth was muted by a 1.9% decrease in core funeral services performed for the quarter."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:56",
+                                    "text": "For the full year 2025, comparable funeral volume declined less than 1% as we believe the impact of the COVID pull-forward effect continues to diminish."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:09",
+                                    "text": "Non-funeral home revenue increased by $3 million primarily due to a more than 11% increase in the average revenue per service."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:20",
+                                    "text": "We expect this impressive growth in the average revenue per service to continue as older preneed contracts that are maturing out of our backlog have higher cumulative trust earnings and more recent preneed contracts written will mature with higher value in the backlog due to our operational decision to no longer deliver preneed merchandise at the time of sale."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:45",
+                                    "text": "Non-funeral home preneed sales revenue increased over $2 million or more than 11%, as increased sales production with a higher percentage underwritten on insurance-funded preneed contracts generated more than an $8 million increase in general agency revenue."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:05",
+                                    "text": "This was partially offset by a $6 million reduction in revenue recognized from merchandise deliveries in the prior year quarter."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:16",
+                                    "text": "Core general agency and other revenue declined by $8 million or almost 13%, primarily due to a lower general agency commission rate versus the prior year quarter that was impacted by changes in product mix and higher cancellations resulting from the impact of our insurance partner transition."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:38",
+                                    "text": "We believe the general agency commission rate to be stabilized now in the mid-30s percentage range moving forward."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:47",
+                                    "text": "Funeral gross profit declined by almost $4 million, while the gross profit percentage declined by 70 basis points to just about 21%."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:59",
+                                    "text": "A modest increase in revenue was more than offset by a $5 million increase in recognized selling compensation costs."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:08",
+                                    "text": "While the cash rate expended for selling costs was flat versus the prior year, recognized selling costs increased for both the core and non-funeral home segments."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:20",
+                                    "text": "For core, we have shifted our sales counselor compensation to more fixed versus variable, resulting in less being deferred for preneed trust sales production."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:33",
+                                    "text": "On the SCI Direct front, our conversion from trust-funded products to insurance-funded products compels the immediate recognition of the general agency commission and the related selling costs."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:48",
+                                    "text": "This has the effect of replacing high-margin merchandise revenues in the prior year with lower margin general agency commissions, therefore, putting downward pressure on SCI Direct's margins as we compare to the prior periods."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:04",
+                                    "text": "The team managed fixed cost growth to less than 1% for the quarter, which had the effect of moderating the impact of the recognized selling cost increase."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:16",
+                                    "text": "Preneed sales production increased by $29 million or about 11% over the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:25",
+                                    "text": "Core preneed funeral sales production increased by $25 million or 12%."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:32",
+                                    "text": "Non-funeral home preneed sales production increased by over $4 million or 8% over the prior year quarter."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:40",
+                                    "text": "We feel great about our momentum in both channels, now having had the time to work out the kinks of the insurance partner transition in the core segment."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:49",
+                                    "text": "And as of the end of 2025, we have now rolled the insurance product into 100% of our SCI Direct locations."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:59",
+                                    "text": "Now shifting to cemetery."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:09:01",
+                                    "text": "Comparable cemetery revenue increased by $5 million or about 1%, primarily due to an $8 million increase in other revenue slightly offset by a $3 million decline in core revenue, the core revenue decline was primarily due to a $3 million decline in atneed revenue."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:09:22",
+                                    "text": "Total recognized preneed revenue was essentially flat as a $6 million increase in preneed merchandise and service revenue was offset by a $6 million decline in recognized preneed property revenue."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:36",
+                                    "text": "Preneed merchandise and service sales production was up $15 million over the prior year number, growing the preneed sales backlog by over $9 million."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:09:48",
+                                    "text": "Other revenue was higher by $8 million compared to the prior year quarter primarily from an increase in Endowment Care Trust Fund income."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:58",
+                                    "text": "Comparable preneed cemetery sales production increased by $8 million or about 2%."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:10:05",
+                                    "text": "Core sales accounted for a $13 million sales production increase powered by impressive velocity growth, which was slightly offset by a $5 million decline in large property sales, which was comparing against a very strong prior year large property sale quarter."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:10:24",
+                                    "text": "For the full year 2025, preneed cemetery sales production grew by about 4%."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:10:31",
+                                    "text": "We feel very good about the momentum our team carries into 2026."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:10:38",
+                                    "text": "Cemetery gross profit in the quarter grew by $5 million or about 3% and the gross profit percentage increased by 70 basis points, generating an operating margin percentage over 36%."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:10:54",
+                                    "text": "While recognized revenue growth was 1%, high-margin trust income was slightly offset by lesser margin core revenue declines."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:11:04",
+                                    "text": "And when combined with our team managing fixed cost growth slightly higher than 1%, this resulted in gross profit growth and margin percentage expansion."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:11:16",
+                                    "text": "Now let's shift to a discussion about our outlook for 2026."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:11:21",
+                                    "text": "As you saw in our earnings release, we provided a normalized earnings per share range of $4.05 to $4.35 for 2026 or a midpoint of $4.20. The 2026 range is 5% to 13% growth with a 9% growth at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:11:44",
+                                    "text": "Within our funeral segment, we expect flat to slightly down funeral volume compared to 2025 with the average revenue per case growing at inflationary rates, slight negated by the effect of a modest cremation mix increase."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:12:01",
+                                    "text": "We do expect to see higher general agency revenue from increased preneed sales production as well as slightly higher selling costs recognized, not cash, from the effect of the shift to a higher percentage of fixed compensation that does not get deferred."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:12:19",
+                                    "text": "Finally, we believe we can continue managing fixed costs slightly below inflationary levels with higher productivity, which all in, should drive profit growth for the funeral segment, increasing the gross market percentage by 20 to 60 basis points."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:12:37",
+                                    "text": "We expect preneed funeral production for both the core and SCI Direct businesses to grow in the low to mid-single-digit percentage range."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:12:47",
+                                    "text": "For the cemetery segment, we anticipate that we can grow preneed cemetery sales production in the low to mid-single-digit percentage range, resulting in cemetery revenue growth of about 2% to 5%."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:13:02",
+                                    "text": "This, combined with our continued focus on managing inflationary costs should result in impressive segment profit dollar growth, expanding our gross margin percentages by 30 to 60 basis points as compared to 2025."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:13:18",
+                                    "text": "Below the line, we expect a net favorable impact on earnings per share as the positive effect of a lower share count is slightly offset by higher interest expense and a slightly higher tax rate as compared to 2025."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:13:35",
+                                    "text": "For our shareholders, know that we are laser-focused on growing you're a great company as best we can for the long term, growing revenues, leveraging our scale and deploying capital to its highest and best use."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:13:50",
+                                    "text": "In conclusion, I want to acknowledge and thank the entire SDI team for their daily commitment to our customers, our communities and to one another."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:14:00",
+                                    "text": "Your dedication is the foundation of our success."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:14:04",
+                                    "text": "Thank you for making a difference every day."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:14:07",
+                                    "text": "With that, operator, I will now turn it over to Eric."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erictanzberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:14:12",
+                                    "text": "Thank you, Tom."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:14:12",
+                                    "text": "Good morning, everybody."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:14:14",
+                                    "text": "Thanks for joining us today."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:14:15",
+                                    "text": "Before I begin, I'm going to continue Tom's last thought and I want to take a moment to really sincerely thank our more than 25,000 associates at SCI across our entire network."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:14:29",
+                                    "text": "Your dedication, your compassion, your commitment to excellence truly make a difference each and every day."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:14:36",
+                                    "text": "We are deeply grateful for the care you provide the families we are honored to serve and the positive impact to continue to have and the communities that we are lucky enough to serve."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:14:49",
+                                    "text": "So today, I'm going to start by reviewing our cash flow results and capital investments for the fourth quarter followed by a recap of our full year performance in '25."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:15:01",
+                                    "text": "After that, I'll provide an outlook for our 2026 cash flow and capital investments, and I'll conclude with an update on our overall very positive financial position."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:15:12",
+                                    "text": "So in the fourth quarter, we generated strong adjusted operating cash flow of $213 million."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:15:18",
+                                    "text": "This exceeded the high end of our most recent guidance range for the quarter."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:15:24",
+                                    "text": "Compared to the prior year, neutralizing for an expected $21 million increase in cash taxes, our adjusted operating cash flow decreased $34 million."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:15:35",
+                                    "text": "So breaking this down a little further, adjusted operating cash flow was positively impacted by higher adjusted operating income of $8 million, highlighting the strength in our underlying funeral and cemetery operations during the quarter."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:15:51",
+                                    "text": "However, cash interest was higher by $24 million, primarily due to the timing of a lower interest in the prior year quarter due to the bond financing and reduction of our drawn bank credit facility that we completed in September of 2024."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:16:10",
+                                    "text": "Additionally, during the quarter, with a net $18 million use of other working capital, primarily due to the timing of payroll funded in the current year quarter."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:16:22",
+                                    "text": "For the year, for the full year, we finished 2025 with impressive adjusted operating cash flow of $966 million."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:16:33",
+                                    "text": "Compared to 2024, when you exclude cash taxes and special items in both years, 2025 cash provided by operating activities increased an impressive $108 million or 11%."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:16:49",
+                                    "text": "So going back to the fourth quarter, we invested $174 million of capital into our funeral homes and cemeteries, new growth opportunities, business acquisitions and real estate, all of which resulted in our full year capital investment in these categories of $508 million."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:17:10",
+                                    "text": "So in the quarter, we invested $107 million of maintenance capital back into our current businesses with $47 million allocated to high return in cemetery development projects, $51 million into our funeral and cemetery locations and $8 million into our digital strategy and other corporate investments."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:17:32",
+                                    "text": "For the full year, we invested a total of $328 million in maintenance CapEx, slightly below prior year and ahead of the high end of our guidance range."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:17:43",
+                                    "text": "We dedicated a portion of the strong cash flow from operations during the fourth quarter towards reinvestment into the maintenance of our funeral homes to improve the customer event experience and into cemetery development, creating new tiered options for our customers."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:18:01",
+                                    "text": "We also invested $31 million of growth capital in the quarter towards the construction of new funeral homes, the expansion of existing funeral homes as well as the purchase of real estate for future new build and expansion opportunities."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:18:16",
+                                    "text": "This brought total 2025 growth capital to $79 million, which is down about $25 million from 2024, which was anticipated."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:18:27",
+                                    "text": "So turning to acquisitions."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:18:29",
+                                    "text": "We invested $36 million into business acquisitions in the fourth quarter and in locations in North Carolina, Arizona, Florida and Canada."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:18:41",
+                                    "text": "In total, we finished the year with $101 million of acquisition spend, which was in the middle of our annual guidance target of $75 million to $125 million."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:18:52",
+                                    "text": "We are really thrilled about these high-quality funeral homes and cemeteries joining our company, and we're happy to welcome all of these new associates to our SCI family."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:19:04",
+                                    "text": "So moving on to capital distributions."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:19:07",
+                                    "text": "We returned $107 million of capital to shareholders in the quarter through $59 million of share repurchases and $48 million of dividends."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:19:16",
+                                    "text": "We repurchased just under 1 million shares during the quarter at an average price of about $79 per share."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:19:23",
+                                    "text": "For the year, we returned $645 million to shareholders through $461 million of share repurchases and $184 million of dividends, bringing the number of shares outstanding today to just under 140 million shares."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:19:43",
+                                    "text": "Subsequent to year-end, we repurchased another 500,000 shares for about a $40 million investment at an average price of about $80 per share."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:19:56",
+                                    "text": "So before we get into our 2026 outlook, I want to make a brief comment about our corporate G&A expense during the quarter."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:20:03",
+                                    "text": "Corporate G&A expense increased $19 million over the prior year quarter to $34 million."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:20:10",
+                                    "text": "This was primarily a result of the prior year quarter having benefited from the reduction of a legal reserve of about $20 million."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:20:19",
+                                    "text": "So when you exclude this prior year impact, G&A expenses actually declined about $1 million quarter over quarter."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:20:28",
+                                    "text": "And as we look forward to next year, 2026, I should say, we expect that corporate G&A expense will average around $40 million to $42 million per quarter with, again, a reminder that this rate could be impacted one way or the other by the timing of our accruals related to our short-term and long-term compensation plans."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:20:54",
+                                    "text": "So shifting now to outlook for cash flow."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:20:56",
+                                    "text": "As you saw disclosed in the press release, our 2026 adjusted operating cash flow guidance range consists of a $60 million range from about $1.0 billion to $1.06 billion."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:21:12",
+                                    "text": "Excuse me, the midpoint of this range assumes the following: we expect our cash earnings at the midpoint of our EPS guidance range to grow about $70 million, reflecting growth in our underlying funeral and cemetery operations."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:21:29",
+                                    "text": "Cash taxes are actually expected to decline by about $20 million, which will result in $120 million of cash taxes as the impact of higher expected earnings on cash taxes are being more than offset by an anticipated tax benefit from an investment in renewal energy projects."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:21:51",
+                                    "text": "As we look beyond 2026, though, we anticipate returning to a normalized cash tax rate of about 24% to 25%, absent additional tax planning strategies or regulatory additional changes."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:22:09",
+                                    "text": "From an effective tax rate perspective on our income statement, we expect 2026 to really trend in line with 2025, which is about a 25% to 26% effective tax rate."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:22:24",
+                                    "text": "And then lastly, we expect a modest decrease in cash paid for interest this year due to higher average balances being more than offset by lower rates."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:22:37",
+                                    "text": "So now let's talk about capital investment in 2026."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:22:41",
+                                    "text": "We expect maintenance CapEx in 2026 to be about $325 million, which is generally in line and flat with the levels we incurred in 2025."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:22:53",
+                                    "text": "Of this target spend, we expect to invest $135 million into improving our funeral homes and cemeteries, $165 million into cemetery development projects with high rates of return and $25 million into our digital strategy investments and other corporate investments."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:23:14",
+                                    "text": "We expect to invest again an additional $75 million to $125 million towards acquisitions, which is in line with kind of the annual acquisition spend target we've had in the last couple of years."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:23:29",
+                                    "text": "In addition to the maintenance CapEx and acquisition spend targets, we also plan to spend roughly $70 million to $80 million of growth capital on a new funeral home construction and real estate opportunities, which together drive low to mid-teen after-tax internal rates of return."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:23:49",
+                                    "text": "Finally, as has been our strategy for many years, we continue -- we plan to continue returning capital to our shareholders through dividends and our share repurchase program in a very consistent and disciplined manner, absent other higher return investment opportunities."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:24:09",
+                                    "text": "So in closing, I'd like to provide some commentary about our current liquidity and our financial position."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:24:16",
+                                    "text": "I'd first like to note that in November, we entered into a new $2.5 billion bank credit facility, which consists of a funded $750 million term loan and a $1.7 billion revolving credit facility both now maturing in November of 2030."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:24:39",
+                                    "text": "This transaction increased our liquidity by over $350 million and our current liquidity today is about $1.7 billion."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:24:50",
+                                    "text": "Our leverage ended 2025 generally in line with prior year-end just above 3.65 times, which is at the lower end of our long-term net debt-to-EBITDA leverage target range of 3.5 to 4 times."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:25:10",
+                                    "text": "So our strong balance sheet, this enhanced liquidity position that I just mentioned, and consistent and predictable cash flows continue to support our capital deployment program, which gives us remarkable flexibility as we enter 2026 to invest opportunistically for the long-term benefit of SCI, our associates and our shareholders."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:25:37",
+                                    "text": "So with that, operator, this concludes our prepared remarks."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:25:41",
+                                    "text": "And so I'm now going to turn it back to you to open the call for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:25:49",
+                                    "text": "(Operator Instructions) Joanna Gajuk, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joannagajuk",
+                            "segments": [
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:26:17",
+                                    "text": "So first, on the cemetery preneed sales production, it sounds like you expect low to mid-single-digit growth for '26."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:26:27",
+                                    "text": "So can you kind of break down your assumptions in there for the large sales versus the core?"
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:26:34",
+                                    "text": "I mean, it sounds like in Q4 large sales decline year over year because of the comp, but it sounds like the number must have been good so if you can give us a sense of the magnitude of the amount for the year for '25?"
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:26:48",
+                                    "text": "And then what do you assume for '26, I guess?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:26:53",
+                                    "text": "Sure, Joanna."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:26:53",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:26:55",
+                                    "text": "So on that, you're right."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:26:56",
+                                    "text": "In the fourth quarter, we were slightly down comparing against a tougher number."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:27:00",
+                                    "text": "I think for the year, we're slightly up around 2% or so on the large sales, maybe 3% for year over year."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:27:07",
+                                    "text": "And as we think about next year, I'd tell you, I feel very confident about the momentum we carry into 2026."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:27:14",
+                                    "text": "We feel really good about our start and both on the large sale and on the core sales."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:27:21",
+                                    "text": "So I think, again, as you think about large sales, it's always really hard to predict, as you can imagine."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:27:27",
+                                    "text": "But think of that as being slightly lower, so maybe a 2% to 3% increase there and then maybe a more robust increase as you think about the core customer."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:27:37",
+                                    "text": "But as you well know, large sales are tough to predict."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:27:41",
+                                    "text": "It could be -- that's the piece that can be a little bit volatile to the upside."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:27:45",
+                                    "text": "And in times of stress may be something that isn't there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joannagajuk",
+                            "segments": [
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:27:53",
+                                    "text": "If I may, in the, I guess, current period, any indications, how things are tracking so far this year, specifically in your broad field location and maybe elsewhere, if you can comment any disruption to the sales process and such because of the -- some winter storms in some of the markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:28:15",
+                                    "text": "Yes, we continue to see very positive trends on both preneed cemetery sales and on funeral sales."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:28:23",
+                                    "text": "We've had a real focus."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:28:25",
+                                    "text": "Our sales team is really focused around three things this year, and this plays a little bit into something we've talked about."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:28:32",
+                                    "text": "We've shifted more compensation to fix from variable that we talked a little bit about in my comments."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:28:39",
+                                    "text": "And that was a strategic decision to focus on people power, focus on retention of our key employees by giving them the stability of that higher guaranteed pay."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:28:50",
+                                    "text": "So the four things we're working on are people power are: call it, people retention, we believe if we can increase the number of preneed seminars that are out there, it's going to increase the number of good leads."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:29:03",
+                                    "text": "And then once we have those leads, a real focus on the lead to sale rate, which is really the conversion of the leads."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:29:10",
+                                    "text": "And then finally, really focused big time on large sales, making sure we have the inventory, making sure that we've the presentations right, that we're finding people that could be customers in this category."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:29:24",
+                                    "text": "So those four things really drive our sales, and we're laser-focused."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:29:29",
+                                    "text": "Jay has got everybody laser-focused on those things, and we're seeing great results."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:29:33",
+                                    "text": "We're seeing both at the high end and at the core level on funeral and cemetery."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joannagajuk",
+                            "segments": [
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:29:39",
+                                    "text": "Any color on Rose Hill activities so far?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:29:43",
+                                    "text": "Well, again, I don't want to give percentages, but as you think about January, two things to keep in mind."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:29:50",
+                                    "text": "One is funeral volume last year was pretty strong."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:29:54",
+                                    "text": "So we're comparing against a pretty tough number."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:29:56",
+                                    "text": "We've not seen -- it's been a bit sluggish when you think about volume."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:30:00",
+                                    "text": "But on the sales side, we're seeing tremendous out-of-the-gate results, both on funeral and cemetery, particularly cemetery."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:30:09",
+                                    "text": "But again, one month is not a year make."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:30:11",
+                                    "text": "So we're excited about it."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:30:14",
+                                    "text": "We love -- I think the team is focused on the right things, and we feel very good about our opportunities for 2026."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joannagajuk",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:30:25",
+                                    "text": "First case, last one, I guess, staying on the cemetery side."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:30:29",
+                                    "text": "Can you talk a little bit more about the opportunities to grow cementery for cremation customers."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:30:37",
+                                    "text": "So you noted the shift to cremation is slowing down, but it's 65% of services are cremations."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:30:43",
+                                    "text": "And I guess you kind of talk last time about opportunities to grow cemetery, I guess, sales for the cremation customers."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:30:52",
+                                    "text": "So can you give us an update of where things there on kind of what are your goals for this year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:30:57",
+                                    "text": "Sure, Joanna."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:30:58",
+                                    "text": "We actually have piloted in a few markets now in the process of rolling out to more a specific focus on that cremation consumer."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:31:07",
+                                    "text": "And some of that is putting videos into our locations that can show the opportunities to the cremation customer and just making it more visible to our visitors and to the clients that we're serving."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:31:22",
+                                    "text": "So, yes, we're doing a lot of things as it relates to media and the like to create that awareness and hopefully drive some opportunities in that market."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:31:32",
+                                    "text": "I'd say early days, we feel very good about it."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:31:35",
+                                    "text": "And it's going to take a while to roll it out to the entire network, but we're in the beginnings of doing that now and are excited about the results to come."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:31:52",
+                                    "text": "AJ Rice, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ajrice",
+                            "segments": [
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:32:00",
+                                    "text": "First of all, just on the comments that Eric made on G&A."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:32:04",
+                                    "text": "You explained the 4Q's impact."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:32:07",
+                                    "text": "But I think your 4Q of '24, the comp."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:32:12",
+                                    "text": "But 4Q of '25, you're only at about $34 million."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:32:16",
+                                    "text": "I think we had been thinking being more like $38 million to $40 million based on the third quarter call."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:32:22",
+                                    "text": "What drove the better performance on G&A?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erictanzberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:32:26",
+                                    "text": "Two things, really, A.J. The first one is that we have short-term and long-term ICP accruals, and this is primarily a long-term situation, an LTIP situation."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:32:38",
+                                    "text": "And just to remind you, we have some performance units that get compared to the S&P MidCap 400."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:32:45",
+                                    "text": "And that's going to move quarter to quarter, which is what I was trying to say during my conference call remarks."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:32:53",
+                                    "text": "Sometimes you have a $2 million, $3 million, $4 million headwind and sometimes you have a $2 million, $3 million, $4 million tailwind."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:33:01",
+                                    "text": "And that's what occurred during the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:33:05",
+                                    "text": "Absent that kind of volatility on LTIP, you should see a $40-ish, $42 million-ish per quarter G&A expense as we move forward."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:33:17",
+                                    "text": "That's kind of the middle-of-the-road expectations as we move forward."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:33:21",
+                                    "text": "The other thing that can move it that you kind of have seen us talk about in the last few quarters, sometimes you have some positives and negatives related to some of the insurance being self-insured."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:33:36",
+                                    "text": "This primarily could be Workers' Comp, sometimes general liabilities, sometimes auto liability, sometimes even the health care accruals."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:33:44",
+                                    "text": "Generally, those aren't moving as much as we've seen kind of the LTIP accruals move in."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:33:51",
+                                    "text": "But any of those at any point in time can do that, and we'll explain that to you."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:33:56",
+                                    "text": "But in terms of modeling, I think I'm pretty comfortable with that $40 million to $42 million a quarter right now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ajrice",
+                            "segments": [
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:34:02",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:34:05",
+                                    "text": "When you think about the changeover toward more insurance, you've got -- you've called out commission normalization and then you also talk about the impact of SCI Direct."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:34:20",
+                                    "text": "Are we pretty much going to have more straightforward going forward?"
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:34:25",
+                                    "text": "And what are the implications on the commission run rate?"
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:34:28",
+                                    "text": "It sounds like it's a little lower in the back half of '25%."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:34:32",
+                                    "text": "Do we have to annualize that in the first half of '26 or something else and then SCI Direct going forward from here, it sounds like the restructuring of that is done, and we should have more normalized trends, but I just want to make sure of that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:34:49",
+                                    "text": "Yes, that's correct, A.J. Answering the SCI Direct piece, we are 100% implemented in having the insurance product in those markets."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:34:58",
+                                    "text": "There will still be some trust sales because some people aren't insurable."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:35:02",
+                                    "text": "But I would say over 90% of the sales are going to be insurance and therefore, generate a commission and generate the associated selling costs."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:35:11",
+                                    "text": "So as we think about SCI Direct, it's going to trend in a positive direction year over year and it's been a while since that's happened."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:35:18",
+                                    "text": "So we're excited about it."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:35:21",
+                                    "text": "On the other commission front, as you think about selling costs and you look at the -- what we talked about -- when you looked at funeral, remember, we had 11% preneed sales production growth."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:35:33",
+                                    "text": "So part of our selling cost increase is the fact that we're selling a lot more that's driving that cost up."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:35:42",
+                                    "text": "We also saw a slight bit of transition to a fixed cost plan that I mentioned before as opposed to variable."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:35:50",
+                                    "text": "And so as you think about the trust product that we sell, not the insurance, less is getting deferred and more is getting recognized."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:35:58",
+                                    "text": "No cash increase, just the type of compensation that occurs."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:36:04",
+                                    "text": "And yes, I think as you think about SCI Direct, like I said, positive from here as you think about trend wise."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ajrice",
+                            "segments": [
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:36:13",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:36:15",
+                                    "text": "And you also called out -- I think this may be the second straight quarter of the improvement in velocity you're seeing in the cemetery production area."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:36:25",
+                                    "text": "Can you just maybe drill down a little bit more about what you're seeing there and what's driving that and what might implications of that be?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:36:35",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:36:36",
+                                    "text": "I think I do a lot of that's back to those four metrics or particularly the first three, having won the aim to try to have higher retention of our good people and getting them quality leads and then really focusing on the training to take that lead and convert it to a sale."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:36:55",
+                                    "text": "And so as I think about our success in being able to do that and focusing on those types of things, we're seeing, again, trends that we really like."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:37:07",
+                                    "text": "And so we are seeing velocity drive our success as we think about the core cemetery sales."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:37:14",
+                                    "text": "So I just attribute that to focus."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:37:17",
+                                    "text": "You mentioned the cremation consumer before."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:37:20",
+                                    "text": "We are seeing a higher lift of people, cremation consumers choosing to buy into our cemeteries."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:37:26",
+                                    "text": "So all those cumulatively bode very well as we think about cemetery production going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:37:34",
+                                    "text": "Tobey Sommer, Truist."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobeysommer",
+                            "segments": [
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:37:46",
+                                    "text": "I was wondering if you could talk about the drivers of lower than inflation expense growth that's pretty impressive, particularly if you think that your ability to achieve that has legs?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:38:07",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:38:08",
+                                    "text": "Some of the things that are happening within the current year 2025 is our focus on the products that we sell."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:38:17",
+                                    "text": "And the things that we're selling, the types of products we sell, we were buying from."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:38:22",
+                                    "text": "And so our supply chain team, led by Michael Johnson have done a lot of great things as we think about the products that we retail to consumers and how we price those and how, again, where -- what types of products we're buying and selling."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:38:38",
+                                    "text": "So we've seen on that really on the merchandising cost side, some enhancements as we think about it."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:38:45",
+                                    "text": "The other thing that I think is probably the most powerful and it gets back to kind of labor efficiency, so we utilize -- we empower our operators really to proactively managing staffing levels and giving them the tools to do it as you think about overtime, part-time roles, they're using metrics."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:39:03",
+                                    "text": "They've got daily dashboards."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:39:05",
+                                    "text": "And so what it allows us to do with those labor efficiency metrics is manage that, and then as a team, we're taking best practices and sharing those across the entire portfolio."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:39:18",
+                                    "text": "So think of it that way, and then at the very top, we've got a cross-functional margin improvement committee that's been in place for a number of years now that really focus on dissemination of these best practices."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:39:30",
+                                    "text": "So we think we've got a pretty good grip as we think about, volumes aren't as high as we thought they were."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:39:36",
+                                    "text": "We're going to manage the variable cost, particularly around staffing."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:39:40",
+                                    "text": "So really a testament to our great operations management team and how they're utilizing those tools to manage costs effectively."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobeysommer",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:39:51",
+                                    "text": "So would you say that you think that this sort of spread could be achieved beyond 2026?"
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:40:00",
+                                    "text": "Or take it one year at a time at this stage?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:40:03",
+                                    "text": "I think it's kind of a one year at a time."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:40:06",
+                                    "text": "I do believe that's true, but it kind of gets back to volume, right?"
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:40:10",
+                                    "text": "If we begin to see volumes ticking up, it becomes a little more complicated as you think about staffing costs."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:40:17",
+                                    "text": "You're going to see some rises in that because, again, these are variable costs."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:40:23",
+                                    "text": "But at the same time, I think it really allows us in the challenging volume periods to manage costs as low as you see us do it."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:40:30",
+                                    "text": "But I'd expect those to get trend back up as volumes begin to increase as we anticipate over the coming years."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobeysommer",
+                            "segments": [
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:40:39",
+                                    "text": "If I could sneak one more in from an acquisition perspective, you closed out the year and right down the fairway for your total capital deployed."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:40:51",
+                                    "text": "When you look at the pipeline, is there any change in the composition such that something might be a little bit bigger this year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erictanzberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:40:59",
+                                    "text": "I think we're seeing a similar type pipeline, Tobey."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:41:02",
+                                    "text": "I think we're very excited about it."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:41:03",
+                                    "text": "As I've said before, it's generally going to be more of larger independent type transactions that are both funeral and cemetery."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:41:14",
+                                    "text": "And the best that we could do in those situations were places that we already exist and already have local scale."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:41:23",
+                                    "text": "And that's the best of both opportunities for our company as well as those independent funeral homes that are decided to join our company, and we can continue the great service and the way they're treating their consumer in those markets that we are already in and guarantee that really."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:41:42",
+                                    "text": "But the pipeline is good."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:41:43",
+                                    "text": "The pipeline is healthy."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:41:44",
+                                    "text": "We're very busy."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:41:46",
+                                    "text": "I think I've been saying that for a couple of quarters now."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:41:49",
+                                    "text": "And I think I'm going to still say the same thing."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:41:51",
+                                    "text": "I think it's pretty good and pretty busy, and we're excited about it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:42:04",
+                                    "text": "Tomohiko Sano, JPMorgan Chase."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tomohikosano",
+                            "segments": [
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:42:10",
+                                    "text": "This is Tom from JPMorgan."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:42:18",
+                                    "text": "Could you talk about the plans for developing selling premium cemetery inventory and your outlook for recognition rates?"
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:42:26",
+                                    "text": "And could you talk about how do you view price elasticity as well, please?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erictanzberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:42:34",
+                                    "text": "We're going to deploy capital, which is the first part of your question, similar to last year, which our metric right now is about $165 million of very high return on opportunities."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:42:47",
+                                    "text": "As you're describing as you saw Memorial Oaks during your tour we're going to invest in tiered type inventory at each of our cemeteries that are going to give offerings all the way to the higher end in terms of families that want like private estates and such, then you go all the way down to the semiprivate areas, and then you get to some of the initial more lower-tier type offerings."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:43:17",
+                                    "text": "I think that it continues, coupled with our sales force to be the best value opportunity that we can get and the highest return opportunities we can get for that type of capital."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:43:29",
+                                    "text": "In terms of the cemeteries themselves, there's relatively high barriers to entry."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:43:35",
+                                    "text": "We're very lucky to have this 35,000 acres that we had that were built over many, many decades by really the founder of this company over a long period of time where metropolitan areas have grown around these cemeteries, but yet we still have a tremendous amount of capacity in years left within these cemeteries."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:43:59",
+                                    "text": "What you saw in Memorial Oaks, which Houston has now grown out and surrounded still has many years left, many decades left in terms of inventory."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:44:09",
+                                    "text": "For those of you on the call have been to Rose Hill, that's a similar situation where L.A. has grown around it and many years left in that."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:44:17",
+                                    "text": "So we're very lucky to have it."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:44:18",
+                                    "text": "We have good barriers to entry."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:44:20",
+                                    "text": "We're going to price it based on the tiering effect and type the value proposition that exists that we've always had."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:44:29",
+                                    "text": "We feel that there's a lot of opportunity with a strong cemetery consumer, especially as the demographics over the long term turn our way over a period of time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tomohikosano",
+                            "segments": [
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:44:42",
+                                    "text": "Very helpful."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:44:43",
+                                    "text": "Just one follow-up on the M&A pipeline in 2026."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:44:47",
+                                    "text": "Could you talk about prioritization for expansion, especially what drove the recent acquisition in locations of North Carolina, Arizona, Florida and Canada?"
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:44:58",
+                                    "text": "And are you continuing to target these locations or more broader-based in mandate?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erictanzberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:45:05",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:45:05",
+                                    "text": "It's going to continue to be, as I said, we want to be in markets that we already exist in as the first stack ranking because we already have -- we carry the national scale anywhere that we're buying."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:45:18",
+                                    "text": "But when we already have that local scale, it can really make two plus two equal five, so to speak, when we have these larger really nice independents joining our company."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:45:32",
+                                    "text": "So we'll continue to know we have a broad base across the United States."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:45:35",
+                                    "text": "We also have a wonderful business in Canada really from anchored in the west all the way over to the East, especially in Toronto."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:45:44",
+                                    "text": "And you'll continue to -- for us to develop very long-term relationships with a valuable pipeline that we have with those relationships and as those individual businesses and their owners and their families kind of raised their hand and are interested in discussing the next step and discussing liquidity event, we have the advantage of having tremendous liquidity and speed and really making it a win-win situation with our independent partners."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:46:24",
+                                    "text": "Parker Snure, Raymond James."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "parkersnure",
+                            "segments": [
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:46:31",
+                                    "text": "Just wanted to drill down on the GA revenue in the funeral segment a little bit more."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:46:38",
+                                    "text": "With your core preneed funeral production up 12%, but the GA commissions were down just a bit."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:46:46",
+                                    "text": "Maybe just talk us through some of the drivers there."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:46:49",
+                                    "text": "I know there were some comments on the commission rate."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:46:51",
+                                    "text": "I know you previously made some comments on a Flex product that comes in with lower commission, maybe just drill down on some of the dynamics driving that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:47:01",
+                                    "text": "Sure, Parker."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:47:02",
+                                    "text": "I'll take that."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:47:04",
+                                    "text": "So as you think about the timing of all this, the fourth quarter of 2024, we're relatively new into the new contract with our new insurance partner."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:47:15",
+                                    "text": "And so at the time, we're really hesitant to talk about what we think the rate is going to be because there are so many factors that play into that."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:47:25",
+                                    "text": "Any kind of new plans going to have new pricing, new learning, new forms, new processes, new rules."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:47:32",
+                                    "text": "So there's just a lot of change management engaging in there."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:47:35",
+                                    "text": "So the two things I mentioned on the call, Parker, were product."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:47:39",
+                                    "text": "And so as you think about that, you rightly pointed out that we opened up the flex product in the mid part of 2025 that we didn't offer at the end of '24."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:47:50",
+                                    "text": "So some of this is we're offering a flex product with a dramatically lower commission rate than the traditional insurance."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:47:57",
+                                    "text": "That's a little piece."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:47:59",
+                                    "text": "Another one is kind of what we call early payoffs."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:48:01",
+                                    "text": "You try to predict who's going to sign up for these things and then pay off within a year, with the early payoff rates slightly higher, and that again would drive it down."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:48:11",
+                                    "text": "The other factor is, if someone pays a single pay upfront versus a multi-pay over time, there's different commission rates there."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:48:20",
+                                    "text": "So we're trying to predict how many people are going to buy a single pay, how many people are going to buy a multi-pay."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:48:25",
+                                    "text": "So those are the three things that kind of impacted the product piece."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:48:29",
+                                    "text": "And then the other thing we mentioned was cancellation rate."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:48:32",
+                                    "text": "And again, two things there."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:48:35",
+                                    "text": "One is you've got cancellation rate from the old insurance provider in that business."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:48:40",
+                                    "text": "And we saw an increase of older contracts from the previous supplier that, again, kind of happens from time to time and is it as predictable."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:48:51",
+                                    "text": "And I don't think that's going to continue at those rates."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:48:54",
+                                    "text": "And then finally, we're seeing a slightly higher cancellation rate than we used to experience with the previous insurance provider."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:49:03",
+                                    "text": "I would attribute that to, again, the new plan learning."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:49:07",
+                                    "text": "We're learning how what are the points where customers are frustrated with processes, rules, forms."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:49:15",
+                                    "text": "And so I think we'll get better at that as time goes on."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:49:18",
+                                    "text": "So we came out and said, let's look for kind of a mid-30s type of percentage rate going forward."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:49:26",
+                                    "text": "We think that's probably a fair way to think about it as you model '26, '27."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:49:32",
+                                    "text": "Hopefully, we'll get a little better over time at some of these things like cancellation."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:49:36",
+                                    "text": "But we're very comfortable that now we're in a place that we understand it. and we should try to improve from here."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "parkersnure",
+                            "segments": [
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:49:44",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:49:44",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:49:45",
+                                    "text": "That's super helpful."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:49:45",
+                                    "text": "And yes, just a follow-up on that."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:49:47",
+                                    "text": "On the -- it sounds like there was almost like a bad debt accrual for the cancellation rate is maybe if you could just help us like give us a number for the magnitude of that?"
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:50:00",
+                                    "text": "And is that expected to be a onetime item?"
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:50:02",
+                                    "text": "Or is that going to be kind of an ongoing accrual that's constantly flowing through the numbers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:50:09",
+                                    "text": "Well, I think it's -- like you said, the cancellation rate experience we're having is a little higher than we thought, which requires us to under -- when you're making estimations to catch up."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:50:19",
+                                    "text": "So maybe think about 200 bps as being the impact of catching up this quarter, which again, we've factored into going forward, what we think about 2026."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:50:31",
+                                    "text": "So as you model, I'd just go back to that kind of mid-30s and that would encompass any catch-up that we think we need to have."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:50:39",
+                                    "text": "And like I said, I hope operationally over time, and I believe this is true, we're going to get better at this because there's typically a reason."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:50:47",
+                                    "text": "And again, this gets back to new product forms, processes, people, us getting used to them."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:50:52",
+                                    "text": "So I expect this over a period of time to get better."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:50:56",
+                                    "text": "It's just the part of change management that's tough."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:51:00",
+                                    "text": "But look, at the end of the day, we've got a better product for our customers."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:51:03",
+                                    "text": "We're generating higher commission rates."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:51:06",
+                                    "text": "So we're very, very pleased with our partnership and expect it to continue to trend to the positive."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "parkersnure",
+                            "segments": [
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:51:12",
+                                    "text": "Yes, absolutely."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:51:13",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:51:15",
+                                    "text": "And then just if I can squeeze in one more."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:51:17",
+                                    "text": "On the Perpetual Care Trust, that was up $8 million year over year."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:51:21",
+                                    "text": "I think for the full year, it's up about $16 million."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:51:25",
+                                    "text": "Maybe just help us with what is expected in your guidance for 2026 for Perpetual Care Trust revenue?"
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:51:32",
+                                    "text": "And maybe just remind us on the accounting treatment of how that portfolio is accounted for?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erictanzberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:51:39",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:51:39",
+                                    "text": "We had a great year across all the trust funds, as you saw Parker, at a 15% return."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:51:44",
+                                    "text": "We normally expect and model kind of about half that, kind of about a 7%-ish type market return in the trust funds."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:51:54",
+                                    "text": "That's true for the Internal Care Funds just like it's true for the MST funds."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:52:00",
+                                    "text": "The Internal Care Fund is really split into two components."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:52:06",
+                                    "text": "One is a prudent person approach, which is the same 60% equity, 30% fixed income, 10% alternatives type mix that you would expect from that type of portfolio."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:52:23",
+                                    "text": "There's still though a few states in the Internal Care Fund, which don't follow that method and primarily are invested in fixed income securities."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:52:32",
+                                    "text": "When that occurs, when there are gains or losses from those portfolios, that flow through that particular line."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:52:41",
+                                    "text": "The issue was not during the fourth quarter of '25, but in the fourth quarter of '24, we had a liquidation related to a portfolio manager, and that created a $4 million, $5 million, $6 million loss that came through."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:52:56",
+                                    "text": "So it's not that the portfolio looks so much better than last year is that last year was pressured by that particular event in the Internal Care Funds."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:53:21",
+                                    "text": "Scott Schneeberger, Oppenheimer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottschneeberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:53:23",
+                                    "text": "I have probably a total of three questions."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:53:25",
+                                    "text": "I'm going to ask the first two upfront."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:53:28",
+                                    "text": "We heard a lot about the flu in the fourth quarter, certainly carry over into the first quarter."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:53:35",
+                                    "text": "But funeral volumes were pretty light in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:53:41",
+                                    "text": "Just kind of curious what you're seeing on the flu front."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:53:44",
+                                    "text": "And then the second part of the question is the guide for 2026 on funeral volumes, flat to slightly down."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:53:54",
+                                    "text": "When are we going to see that?"
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:53:56",
+                                    "text": "I mean that's kind of been the trend, but is there a conservatism in there?"
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:54:01",
+                                    "text": "Or is that the trend?"
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:54:02",
+                                    "text": "I was thinking we might be seeing that start to improve a bit."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:54:06",
+                                    "text": "So just thoughts on those."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:54:09",
+                                    "text": "You bet, Scott."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:54:09",
+                                    "text": "So as it relates to flu, you're correct."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:54:12",
+                                    "text": "We did -- you hear about the cases."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:54:14",
+                                    "text": "I think as it relates to creating funeral volume that we're not seeing any of that."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:54:21",
+                                    "text": "We're not hearing any of that."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:54:22",
+                                    "text": "And as we think about trends in volume, it's probably good to take a step back for a second."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:54:28",
+                                    "text": "So we know that the COVID impact occurred."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:54:31",
+                                    "text": "We knew that we were going to have the COVID pull-forward effect, and we've modeled that."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:54:36",
+                                    "text": "And we think we've got a little bit of diminishment there, but less year over year."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:54:41",
+                                    "text": "The other thing just to point out that we don't talk about as much, but you'll recall us talking about it during COVID, was the term excess deaths."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:54:50",
+                                    "text": "And what did that mean?"
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:54:51",
+                                    "text": "And we said that was kind of the ripple effect of COVID."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:54:54",
+                                    "text": "We saw increases in drug overdose, suicide, traffic fatalities, murders, lack of cancer screenings."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:55:03",
+                                    "text": "And so we couldn't explain this excess volume that has occurred even beyond COVID."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:55:10",
+                                    "text": "And I think as you look at the statistics now, and this is a positive for us as a society, I think goodness, right, drug overdose down, suicide down, traffic fatalities down, murders down, cancer screenings back to levels, and you're seeing deaths from cancer trend down."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:55:26",
+                                    "text": "So as you look at the national data and again, it's not perfect, as a country, volumes were down in 2024."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:55:34",
+                                    "text": "Preliminary '25, they're down."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:55:37",
+                                    "text": "So I think what we're going through is a little bit of a trying to normalize out of this strange period."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:55:47",
+                                    "text": "The other thing that we do is we go back and look at the CAGR of the 2019 numbers."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:55:52",
+                                    "text": "So if you go back and look at pre-COVID and you said, let's expect volumes to increase 1% over the next few years."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:55:59",
+                                    "text": "If you do that and look at our current volumes, you'd be very pleased about where we stand."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:56:05",
+                                    "text": "As you think about market share, as you think about demographics, so it's very confusing, and I understand why it is."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:56:11",
+                                    "text": "It's frustrating for us sometimes, too."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:56:13",
+                                    "text": "And look, we're paranoid."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:56:14",
+                                    "text": "We're going to fight for volume for market share."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:56:18",
+                                    "text": "Are there markets we could do better as you think of cremation pricing?"
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:56:21",
+                                    "text": "Maybe and we're doing that every day and trying to fix it."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:56:25",
+                                    "text": "But I think if you really take a step back and do the compounded impact of '19, you feel very good about the volumes that we're experiencing today."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:56:35",
+                                    "text": "We still believe the demographics of this business, just the pure aging of society is going to have an impact, and it's just challenging to understand exactly when you're going to be able to see that."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:56:47",
+                                    "text": "It isn't being clouded by some of these other trends."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:56:50",
+                                    "text": "But again, we're going to manage our costs."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:56:52",
+                                    "text": "We're ready to take care of that."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:56:57",
+                                    "text": "On the good news front, so as I think about '26, yes, we think it's probably going to be flat to slightly down."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:57:03",
+                                    "text": "January is a little soft, as we mentioned earlier, but we'd expect it to trend back towards flat."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:57:09",
+                                    "text": "I think as you get out to '27, '28, '29, we expect to see funeral volumes increase is the way our models are working."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:57:18",
+                                    "text": "So we think we're close."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:57:20",
+                                    "text": "We're poised and ready to do it."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:57:23",
+                                    "text": "I'd say on the positive front, on the cemetery side, we're seeing a lot of great things in our sales activity, both in large sales and in core."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:57:32",
+                                    "text": "So still feeling good about '26, volumes could be slightly down to flat, like we said."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottschneeberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:57:41",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:57:41",
+                                    "text": "Appreciate that color, Tom."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:57:42",
+                                    "text": "And then the last question, it kind of dovetails off all that."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:57:46",
+                                    "text": "The guide for 2026 EPS is growth of 5% to 13%."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:57:53",
+                                    "text": "That certainly encompasses your 8% to 12% midpoint kind of in the bottom half of that."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:58:01",
+                                    "text": "It feels about right, but just curious what has you concerned that, that could put you at the lower end?"
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:58:09",
+                                    "text": "What are the drivers that could put you up at the higher end or above?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:58:14",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:58:14",
+                                    "text": "So I think at the lower end right now, I think we think that would be continued soft funeral volumes."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:58:20",
+                                    "text": "If we saw volumes that came in at down and down, let's say, 200 basis points or something, that's tough to overcome."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:58:32",
+                                    "text": "If we get flat, I think we feel very good about the higher end because, again, what we're seeing in our through the windshield is a lot of sales activity and feeling really, really good about it."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:58:45",
+                                    "text": "I think we feel good about SCI Direct trending the other direction."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:58:50",
+                                    "text": "I think we feel good about our arms around the expense category."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:58:54",
+                                    "text": "So to me, the part that would put you challenging to the lower end would be a continued year-over-year decline in volumes."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:59:04",
+                                    "text": "And again, we're going to do everything we can to push you towards the higher end of that EPS guidance."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:59:11",
+                                    "text": "But that's probably the most difficult one for us to overcome if it's not there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:59:25",
+                                    "text": "This concludes our question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:59:28",
+                                    "text": "I would like to turn the conference back over to SCI management for any closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:59:34",
+                                    "text": "We want to thank everybody for being on the call today."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:59:37",
+                                    "text": "We look forward to speaking to you again soon."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:59:40",
+                                    "text": "I guess, next call will be at the end of April."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:59:43",
+                                    "text": "So everybody be safe out there."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:59:46",
+                                    "text": "Thanks again."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:59:46",
+                                    "text": "The conference has now concluded."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:59:51",
+                                    "text": "Thank you for attending today's presentation."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:59:53",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

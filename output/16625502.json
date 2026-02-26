@@ -1,0 +1,39 @@
+{
+    "company": "Jacobs Solutions Inc",
+    "date": "2026-02-03 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Robert Pragada",
+            "quote": "We see PA's core competencies in digital consulting, innovation, and AI advisory as a force multiplier for Jacobs...",
+            "interpretation": "Frames AI (via PA Consulting capabilities) as a strategic accelerant/opportunity rather than a business-model threat."
+        },
+        {
+            "speaker": "Robert Pragada",
+            "quote": "We are growing headcount while we are using digital enablement to continue to grow at the same time as that scarcity.",
+            "interpretation": "Explicitly indicates AI/digital tools are being used alongside headcount growth; no job displacement framing, but signals productivity/efficiency focus."
+        },
+        {
+            "speaker": "Robert Pragada",
+            "quote": "How we're describing it to our clients, and our clients are co-creating with us in the platforms that we develop...",
+            "interpretation": "Shows an active commercialization/solution-building posture around AI (structured approach), consistent with opportunity framing."
+        },
+        {
+            "speaker": "Robert Pragada",
+            "quote": "How we're articulating this to our clients is not in the form of thoughts or agents or people being replaced with AI figures.",
+            "interpretation": "Directly rejects a workforce-replacement narrative; reduces evidence of perceived AI job-threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

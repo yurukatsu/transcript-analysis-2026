@@ -1,0 +1,60 @@
+{
+    "EventId": 16636844,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Virtus Investment Partners Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-07T07:38:15.150000",
+    "Duration": {
+        "StartDateTime": "2026-02-06T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-06T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Virtus Investment Partners Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VRTS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9F8C6C62-A33B-4058-A54B-D47C62B60BCF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-02-07T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "47C6B224-EBA8-4CBD-B92B-F5F41925D4F6"
+    },
+    "Transcript": {
+        "TranscriptId": "41D6588B-EBC7-46BA-9C21-850CC4A8FE5E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

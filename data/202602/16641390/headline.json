@@ -1,0 +1,64 @@
+{
+    "EventId": 16641390,
+    "EventType": "ConferencePresentations",
+    "Name": "KKR & Co Inc at Bank of America Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T22:00:41.113000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T19:40:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T19:40:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "890218F1-6107-4BB3-B847-FC0EA92400D2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "KKR & Co Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KKR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T19:40:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T21:40:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C4E97347-A778-45F0-91D9-90B031B50A4A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T21:40:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2D71E011-E01E-4121-831A-E8DE52F8E241"
+    },
+    "Transcript": {
+        "TranscriptId": "0473A2C4-C07A-44D6-AF3B-A2B75451F178",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

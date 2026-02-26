@@ -1,0 +1,71 @@
+{
+    "EventId": 16636131,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Liveramp Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T13:56:07.250000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Liveramp Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RAMP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "1807799",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E1EC1399-7D0F-4591-AD3C-C00E4B403A4F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T07:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "12E87823-216E-417B-86F5-A4215B2DB2CD"
+    },
+    "Transcript": {
+        "TranscriptId": "FA9B6CCD-AF28-4BEE-87BE-1C65A49BD386",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

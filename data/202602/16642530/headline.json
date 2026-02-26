@@ -1,0 +1,60 @@
+{
+    "EventId": 16642530,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Appian Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-19T19:19:22.723000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Appian Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "APPN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0FE4E0FB-AFEB-48C2-AF38-1F5E4FA7C804"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3CF2C74D-16E0-41BC-97EF-8EBE7652EEA0"
+    },
+    "Transcript": {
+        "TranscriptId": "0BC6F6DC-A1C4-4FA3-92C8-D7A9208E1E2A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

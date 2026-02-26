@@ -1,0 +1,44 @@
+{
+    "company": "Zoom Communications Inc",
+    "date": "2026-02-25 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Eric Yuan (organizer)",
+            "quote": "FY26 was a pivotal year... innovations like AI Companion 3.0 as our platform expands and evolves into an AI-powered system of action for modern work.",
+            "interpretation": "Management frames generative AI as a core product/platform evolution and growth driver, not as a job threat."
+        },
+        {
+            "speaker": "Eric Yuan (organizer)",
+            "quote": "Within customer experience itself, Zoom delivers a cohesive set of intelligent capabilities that empower both human and virtual agents... improved service outcomes and cost savings for our customers",
+            "interpretation": "AI is linked to customer cost savings and use of virtual agents; this implies potential labor-efficiency impacts, but is not discussed as a Zoom workforce threat."
+        },
+        {
+            "speaker": "Eric Yuan (organizer)",
+            "quote": "[customer] decided to... automate call triage reduce agent workload and increase overall efficiency.",
+            "interpretation": "Explicit signal that AI reduces customer agent workload (efficiency/automation). Still, no explicit headcount reductions or layoffs are stated."
+        },
+        {
+            "speaker": "Eric Yuan (organizer)",
+            "quote": "...AI model providers... could build AI native collaboration suites... how do you think about that risk?... I have very high confidence... it's extremely hard to replicate what we built... reliability... security...",
+            "interpretation": "Management acknowledges a potential competitive/disintermediation risk from AI-native entrants, but downplays it and expresses confidence in Zoom\u2019s moat; not framed as an existential threat."
+        },
+        {
+            "speaker": "Michelle Chang (organizer)",
+            "quote": "The slight margin decline was due to changes in our bonus structure and investments in AI.",
+            "interpretation": "Shows concrete resource allocation to AI as a strategic priority (seriousness of response), without discussing workforce displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

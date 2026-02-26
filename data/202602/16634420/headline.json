@@ -1,0 +1,71 @@
+{
+    "EventId": 16634420,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Digital Turbine Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T02:10:58.040000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Digital Turbine Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "APPS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883176003 ",
+        "Password": "8758955",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3E4ED74D-F583-4733-B43D-F7860E08A96C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BC3CF00C-F7BD-4345-B068-9D1C6AAB5E61"
+    },
+    "Transcript": {
+        "TranscriptId": "3854E815-07FE-4127-8D12-B674F754D5F8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

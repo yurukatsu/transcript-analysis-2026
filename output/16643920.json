@@ -1,0 +1,39 @@
+{
+    "company": "Blackstone Secured Lending Fund",
+    "date": "2026-02-25 14:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Brad Marshall (organizer)",
+            "quote": "Key driver of that momentum is the ongoing technology and AI-driven investment cycle... focused on AI, digital infrastructure, and related technologies",
+            "interpretation": "Frames AI primarily as a macro investment tailwind (capex build-out), not as a threat to jobs/workforce."
+        },
+        {
+            "speaker": "Brad Marshall (organizer)",
+            "quote": "there has been significant external focus on AI's impact... on software companies specifically... Blackstone sees the AI revolution creating generational opportunities, and we want to stay ahead of this as leaders in the space.",
+            "interpretation": "Explicitly positions AI as an opportunity and emphasizes strategic positioning/leadership rather than disruption to their business model or staffing."
+        },
+        {
+            "speaker": "Brad Marshall (organizer)",
+            "quote": "There are sub verticals of software... that may be more protected or see tailwinds from AI adoption, while other areas will be more at risk of displacement.",
+            "interpretation": "Acknowledges displacement risk, but in the context of certain software sub-verticals (investment/credit risk), not workforce or organizational job impacts."
+        },
+        {
+            "speaker": "Brad Marshall (organizer)",
+            "quote": "we do have a small subset, less than 5% of the portfolio of assets that we think are more impacted by AI",
+            "interpretation": "Quantifies limited exposure to AI-related risk within the portfolio; suggests manageable, not existential, threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

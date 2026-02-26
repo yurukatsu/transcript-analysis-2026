@@ -1,0 +1,60 @@
+{
+    "EventId": 16654973,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Travelzoo Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T01:56:59.990000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Travelzoo",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TZOO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FE56BA8B-439C-4818-92E3-D78135881EC4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3362445A-8BF7-4F8F-896C-72A3C2293D3A"
+    },
+    "Transcript": {
+        "TranscriptId": "88C067E4-3AC9-4F3E-BA7A-42969A574145",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

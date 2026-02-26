@@ -1,0 +1,64 @@
+{
+    "EventId": 16608834,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Franklin Resources Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T19:05:20.450000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "500182A6-04D6-47B2-BD6F-36B2009CB549",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Franklin Resources Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BEN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B364FD47-1807-4E3E-96FE-055531D34038"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-03T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "93A0C588-56F5-4457-9B75-988752BB022D"
+    },
+    "Transcript": {
+        "TranscriptId": "452BDBBD-36BF-4E30-84D7-D0F085277B69",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

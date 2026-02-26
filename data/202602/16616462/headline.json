@@ -1,0 +1,75 @@
+{
+    "EventId": 16616462,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Take-Two Interactive Software Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T00:36:55.307000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "5D607319-FD3E-48FA-B930-9CCBC99730D0",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Take-Two Interactive Software Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TTWO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "9711440",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C474016C-53D9-401A-B29D-A6620141C38C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "14D04326-3DAD-4BCC-91E8-188C9321D90A"
+    },
+    "Transcript": {
+        "TranscriptId": "949E50D7-4D75-4EFF-A201-FC583FF19772",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

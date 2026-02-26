@@ -1,0 +1,75 @@
+{
+    "EventId": 16617855,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Blue Owl Capital Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T20:30:48.670000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "7BAA2CA3-6B2D-4E31-97BB-AFD4B805D4AC",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Blue Owl Capital Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OWL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883302454",
+        "Password": "4153114",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D5AA3130-99AD-49A2-B58A-C1030986135C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "904C214B-D0D1-46F0-8D9E-3528A2EBDB8D"
+    },
+    "Transcript": {
+        "TranscriptId": "30EF54C9-EFE8-4E96-B1AC-19622ACFC4E1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

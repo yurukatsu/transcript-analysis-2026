@@ -1,0 +1,60 @@
+{
+    "EventId": 16657838,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Bridgeline Digital Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T13:25:25.460000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bridgeline Digital Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BLIN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "67416FF2-8E45-455A-AEE3-48B872614CA0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E06FC674-DCFD-4A2E-AB3C-443582FA89B1"
+    },
+    "Transcript": {
+        "TranscriptId": "7CD63013-D4B0-4344-B09D-EBC1B76E7F0C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

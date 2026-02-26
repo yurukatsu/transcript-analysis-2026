@@ -1,0 +1,54 @@
+{
+    "company": "Gartner Inc",
+    "date": "2026-02-03 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Eugene Hall",
+            "quote": "\"The biggest example today is AI. AI is transforming the world. It's our highest demand topic.\"",
+            "interpretation": "Frames AI primarily as a major client-demand driver for Gartner\u2019s insights (opportunity framing, not job threat)."
+        },
+        {
+            "speaker": "Eugene Hall",
+            "quote": "\"To achieve this, we're applying automation, streamlining processes and upgrading and upscaling our analyst teams. We developed a neural network AI model...\"",
+            "interpretation": "Shows AI/automation being used to increase output/coverage; implies efficiency/process change but not explicit headcount reduction tied to AI."
+        },
+        {
+            "speaker": "Eugene Hall",
+            "quote": "\"As Gartner leverages AI to quickly identify and summarize the right high-value insights across our vast library.\"",
+            "interpretation": "AI positioned as product/user-experience enhancement (opportunity/neutral)."
+        },
+        {
+            "speaker": "Eugene Hall",
+            "quote": "\"we ask each salesperson to document any concerns clients have... if a client brings up that AI might be a substitute...\"",
+            "interpretation": "Acknowledges monitoring a potential competitive/substitution risk from AI, but treated as an infrequent objection rather than a major threat."
+        },
+        {
+            "speaker": "Eugene Hall",
+            "quote": "\"One that we do not hear frequently is that they're thinking about using AI in some way the substitute for Gartner.\"",
+            "interpretation": "Explicitly downplays AI substitution as a current material business-model threat."
+        },
+        {
+            "speaker": "Eugene Hall",
+            "quote": "\"we found that we had too many people in parts of the process... the editing part. And so we actually downsized...\"",
+            "interpretation": "Indicates workforce/process restructuring alongside automation/AI to reduce production time; not stated as AI-caused layoffs, but AI is part of the automation mix."
+        },
+        {
+            "speaker": "Eugene Hall",
+            "quote": "\"there were some staff changes... we could basically reposition skills, we have the skills we need going forward, not the skills could do in the past.\"",
+            "interpretation": "Signals workforce skill mix changes driven by transformation; not explicitly attributed to generative AI replacing jobs, but consistent with technology-driven restructuring."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "Medium"
+}

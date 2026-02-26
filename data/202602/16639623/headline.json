@@ -1,0 +1,75 @@
+{
+    "EventId": 16639623,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Moody's Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-18T18:21:25.867000",
+    "Duration": {
+        "StartDateTime": "2026-02-18T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-18T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E2FC254B-FE87-4744-8AA5-AE314F41A127",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Moody's Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MCO.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "515 6491",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "77BD00B6-4EF5-4062-9610-095FB0C33272"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-19T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0ED593FF-829B-47E1-80CF-08A584EF429E"
+    },
+    "Transcript": {
+        "TranscriptId": "9D1D812D-786F-4175-803D-987F2F30050A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

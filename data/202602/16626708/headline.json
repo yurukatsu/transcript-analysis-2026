@@ -1,0 +1,64 @@
+{
+    "EventId": 16626708,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Unity Software Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T17:42:31.507000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "86473D4A-1501-4D27-90B6-4628A9252537",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Unity Software Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "U.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A094E860-475F-4E68-9C2E-BA7C1CEE6894"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "97DBCC09-EF33-483E-898A-7F51767107DB"
+    },
+    "Transcript": {
+        "TranscriptId": "16C725B8-132F-4A61-BF68-D97BA2FEED9B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

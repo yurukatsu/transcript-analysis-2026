@@ -1,0 +1,44 @@
+{
+    "company": "BlackLine Inc",
+    "date": "2026-02-10 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Owen Ryan (organizer)",
+            "quote": "They are also investing in the future, specifically our Verity AI agents.",
+            "interpretation": "Management positions AI agents as a product investment and growth driver, not primarily as a risk."
+        },
+        {
+            "speaker": "Owen Ryan (organizer)",
+            "quote": "We are currently engaged with SAP leaders to explore integrations for SAP's Joule Copilot with BlackLine's Verity agents to create a single unified digital workforce for finance.",
+            "interpretation": "AI is treated as a strategic product/platform direction (and ecosystem integration), framed as enabling an AI-driven operating model for customers."
+        },
+        {
+            "speaker": "Owen Ryan (organizer)",
+            "quote": "Customers can elevate their users from preparers to reviewers, offloading repetitive work and freeing accountants to focus on high judgment analysis. This helps to bridge the talent gap and allows customers to handle growing complexity without adding headcount.",
+            "interpretation": "Explicitly signals efficiency/automation that can reduce incremental hiring (workforce structure impact), but framed as productivity and role elevation rather than layoffs."
+        },
+        {
+            "speaker": "Owen Ryan (organizer)",
+            "quote": "This allows our customers to pursue productivity gains without compromising their controls environment.",
+            "interpretation": "AI is framed as a way to drive productivity safely/compliantly; implies efficiency but not job-loss threat."
+        },
+        {
+            "speaker": "Patrick Villanova (organizer)",
+            "quote": "Throughout the year, we're going to be releasing agents... And then once we get to that point, we will begin monetizing those agents through consumption.",
+            "interpretation": "Shows a structured commercialization plan for agentic AI (product releases, trust-building, then consumption monetization), indicating high management seriousness."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

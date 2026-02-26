@@ -1,0 +1,24 @@
+{
+    "company": "Acadian Asset Management Inc",
+    "date": "2026-02-05 16:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 1
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Scott Hynes (organizer)",
+            "quote": "\"...continued investments there, particularly around areas like data, how we work with data that does involve some ongoing AI investments just to allow our research team, for instance, to be more focused on strategies, achieving outcomes and less on manipulating data, so to speak.\"",
+            "interpretation": "AI is referenced as an internal productivity/enabling investment (helping researchers focus on higher-value work). There is no explicit framing of AI as a threat to jobs, headcount, or the business model."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

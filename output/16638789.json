@@ -1,0 +1,39 @@
+{
+    "company": "GCM Grosvenor Inc",
+    "date": "2026-02-10 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Michael Sacks",
+            "quote": "\"The consensus seems to be that the market stress has been driven by concerns of AI disruption and impact on equity and credit valuations with regard to SaaS businesses.\"",
+            "interpretation": "Management acknowledges AI-driven disruption concerns in markets, but frames it as an investment/valuation issue rather than an internal business-model or job threat to GCM."
+        },
+        {
+            "speaker": "Michael Sacks",
+            "quote": "\"SaaS businesses are not going away, and they also will benefit from AI.\"",
+            "interpretation": "Frames AI as a tailwind for parts of the market rather than a threat."
+        },
+        {
+            "speaker": "Michael Sacks",
+            "quote": "\"We have more net long opportunity from AI trends, including direct exposure to AI and to all the related AI beneficiaries than we have to exposure to loss from those disrupted.\"",
+            "interpretation": "Explicitly positions AI disruption as a net opportunity for their portfolios, not as a threat to their own workforce or operating model."
+        },
+        {
+            "speaker": "Pamela Bentley",
+            "quote": "\"[W]e're focused on continued expense management, but also just continued investment in scalability and technology... including AI\"",
+            "interpretation": "Mentions using AI as part of scalability/technology investments; implies productivity/efficiency focus, but does not explicitly connect AI to headcount reduction or restructuring."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "Medium"
+}

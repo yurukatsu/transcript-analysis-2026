@@ -1,0 +1,60 @@
+{
+    "EventId": 16633007,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Intapp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T02:37:27.243000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Intapp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "INTA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F9711A00-33BE-432E-8054-F0D2165B214E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "151027B8-9C83-418A-95AE-A93ACB559612"
+    },
+    "Transcript": {
+        "TranscriptId": "D9327481-C9CC-4D89-BA45-C50005638C01",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

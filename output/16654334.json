@@ -1,0 +1,44 @@
+{
+    "company": "NetSol Technologies Inc",
+    "date": "2026-02-12 14:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Najeeb Ghauri (organizer)",
+            "quote": "we launched our loan origination platform or Check, our AI-enabled credit decisioning engine.",
+            "interpretation": "Management positions AI as a product innovation and growth driver (AI-enabled offering), not as a threat."
+        },
+        {
+            "speaker": "Naeem Ghauri (organizer)",
+            "quote": "we have built a shared AI layer with reusable components and governance built in",
+            "interpretation": "Indicates a structured, platform-level AI program (beyond experimentation), suggesting strategic seriousness."
+        },
+        {
+            "speaker": "Naeem Ghauri (organizer)",
+            "quote": "It combines reasoning, automation and agentic workflows to help underwriting teams move faster with greater precision, while keeping humans in the loop.",
+            "interpretation": "AI is framed as augmenting decision workflows with explicit human oversight; no job-displacement framing."
+        },
+        {
+            "speaker": "Naeem Ghauri (organizer)",
+            "quote": "we are applying AI internally horizontally to streamline delivery and improve productivity",
+            "interpretation": "Internal productivity/efficiency use is stated, but without explicit headcount reduction or restructuring; only a mild workforce-impact signal."
+        },
+        {
+            "speaker": "Naeem Ghauri (organizer)",
+            "quote": "the new hirings are primarily in the AI teams... We are also incurring some expense on cross-training... cross-train our existing workforce",
+            "interpretation": "Signals workforce upskilling and added AI hiring (investment), not workforce reduction due to AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,39 @@
+{
+    "company": "VeriSign, Inc",
+    "date": "2026-02-05 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 1
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "D. James Bidzos (organizer)",
+            "quote": "\"We believe with confidence that a good portion of that is due to AI, and AI is benefiting us, as we've said, in several different ways.\"",
+            "interpretation": "Management frames AI as a net positive demand driver for VeriSign\u2019s DNS/domain business, not as a disruptive threat."
+        },
+        {
+            "speaker": "D. James Bidzos (organizer)",
+            "quote": "\"the registrars are putting AI to work and developing tools that users find easier to build a website and also to select a good domain name.\"",
+            "interpretation": "AI is described as improving customer/registrar tooling that supports domain registrations (opportunity framing, not job displacement)."
+        },
+        {
+            "speaker": "D. James Bidzos (organizer)",
+            "quote": "\"we're also seeing that AI, building LLMs are... basically scraping the internet and collecting data. We see that in the increase in our... queries.\"",
+            "interpretation": "Links LLM activity to higher DNS query volume/traffic\u2014again an operational tailwind rather than a business model threat."
+        },
+        {
+            "speaker": "John Calys (organizer)",
+            "quote": "\"planned capacity expansion both of which are facing significantly higher costs, largely attributable to intense AI industry-driven demand and supply constraints.\"",
+            "interpretation": "AI is discussed as an external factor affecting hardware/capex costs (supply/demand dynamics), not as a workforce/job threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

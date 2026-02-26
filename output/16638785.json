@@ -1,0 +1,44 @@
+{
+    "company": "eGain Corp",
+    "date": "2026-02-03 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Ashutosh Roy (organizer)",
+            "quote": "Our AI Knowledge Hub momentum continues to grow, with ARR from these customers up 27% year-over-year, and our total AI knowledge ARR now representing 64% of our total SaaS ARR.",
+            "interpretation": "Management frames generative AI as a core product growth driver (opportunity), not as a job threat."
+        },
+        {
+            "speaker": "Ashutosh Roy (organizer)",
+            "quote": "Basic programming and even complex programming... is accelerating the phase of software creation... So that part is definitely true, and we are taking advantage of it just as anyone else is.",
+            "interpretation": "Acknowledges generative AI is changing software development productivity and barriers to entry, but not described as an existential business-model threat."
+        },
+        {
+            "speaker": "Ashutosh Roy (organizer)",
+            "quote": "we've been reducing from some of the other sort of distributed teams that we had. Thanks to automation that we are driving in the business.",
+            "interpretation": "Explicit link between automation and workforce reallocation/reduction in some areas (moderate workforce-impact signal), though not framed as large-scale layoffs driven specifically by generative AI."
+        },
+        {
+            "speaker": "Ashutosh Roy (organizer)",
+            "quote": "there's a lot of reallocation going into much more high-end engineering and technology talent... and AI.",
+            "interpretation": "AI is driving a shift in workforce composition (toward AI/engineering) more than an explicit headcount-reduction story."
+        },
+        {
+            "speaker": "Eric Smit (organizer)",
+            "quote": "we're obviously benefiting from the AI innovations that are sort of helping us save some of those money... some of those cost savings are resulting in those improved, profits in the short term",
+            "interpretation": "AI is positioned as an internal efficiency lever with financial benefits; implies cost savings but does not explicitly commit to AI-driven headcount cuts."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

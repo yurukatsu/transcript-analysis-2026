@@ -1,0 +1,29 @@
+{
+    "company": "T Rowe Price Group Inc",
+    "date": "2026-02-04 13:45:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Robert Sharps (organizer)",
+            "quote": "We advanced our use of artificial intelligence across the firm, amplifying our investment professionals capabilities without replacing their judgment, improving the speed and personalization of client service and adopting new technologies with disciplined governance and thoughtful onboarding.",
+            "interpretation": "Management frames AI primarily as an internal capability and service enhancer, explicitly stating it is not intended to replace investment professionals\u2019 judgment (limited job-threat framing) and indicating a governed, structured rollout."
+        },
+        {
+            "speaker": "Eric Veiel (organizer)",
+            "quote": "...what happened yesterday in terms of the potential disruption of AI across different parts of the software industry is not a surprise to us.",
+            "interpretation": "Acknowledges AI-driven disruption risk in parts of the software industry (investment risk factor), but does not describe it as a direct threat to T. Rowe Price\u2019s business model or workforce."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

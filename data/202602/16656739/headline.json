@@ -1,0 +1,60 @@
+{
+    "EventId": 16656739,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Zeta Global Holdings Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T06:24:31.283000",
+    "Duration": {
+        "StartDateTime": "2026-02-24T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-24T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Zeta Global Holdings Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ZETA.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-24T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3668C2C3-8950-4717-80D2-E941628D4D79"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "67624525-BB8E-4C1D-AE8B-3EFC2DE44573"
+    },
+    "Transcript": {
+        "TranscriptId": "B50E9B0F-A3A7-4C77-95AC-3B28DA463BFF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

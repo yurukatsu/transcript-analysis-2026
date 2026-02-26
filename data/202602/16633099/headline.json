@@ -1,0 +1,71 @@
+{
+    "EventId": 16633099,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 ASGN Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T00:48:56.547000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "ASGN Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ASGN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774070792",
+        "Password": "13757428",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E74733C6-2B31-420B-8647-1DC12AA97825"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "793ACA73-2972-479E-BA22-B0A5490C0ED4"
+    },
+    "Transcript": {
+        "TranscriptId": "49DDA79F-B0E6-4A41-9CD4-E114738EE660",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16633345,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Angi Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T17:44:31.413000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Angi Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ANGI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "81CCE569-F222-4D6E-9321-F78604F2C7B0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "86881ED3-BC41-49DC-84ED-E666D133B953"
+    },
+    "Transcript": {
+        "TranscriptId": "DB2CDDCD-E96D-4141-AC3C-ECA7934896B4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

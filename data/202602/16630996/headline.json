@@ -1,0 +1,64 @@
+{
+    "EventId": 16630996,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Coinbase Global Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-16T02:50:46.140000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T22:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T22:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "584165EF-5F84-494D-88DB-E8B899BC996C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Coinbase Global Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "COIN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-13T00:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0708FB0A-0056-4D32-8F72-82AA0C3FB8E5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T00:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T06:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "994C36CD-2A31-4EB0-9576-14A48F6A2141"
+    },
+    "Transcript": {
+        "TranscriptId": "02AC5695-E1F5-4D4E-BDDD-E4873CB7008B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

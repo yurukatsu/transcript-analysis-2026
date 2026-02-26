@@ -1,0 +1,71 @@
+{
+    "EventId": 16616309,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Ares Capital Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T23:11:55.110000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Ares Capital Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ARCC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T17:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002453047",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2F12FF30-AD83-47E3-9A73-BBDD12957B9A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F13AE018-82FA-4B91-8B27-5288885179D7"
+    },
+    "Transcript": {
+        "TranscriptId": "79DFB9DC-1064-4843-89D7-F670B188F86E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

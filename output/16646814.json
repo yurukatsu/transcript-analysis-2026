@@ -1,0 +1,39 @@
+{
+    "company": "ReposiTrak Inc",
+    "date": "2026-02-17 21:15:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "John Merrill (organizer)",
+            "quote": "...we continue to invest in our systems and core software stack, adding artificial intelligence and modernized features and setting us up for improved operational efficiency.",
+            "interpretation": "Management describes AI as part of internal tech modernization aimed at efficiency (but not explicitly tied to headcount reductions)."
+        },
+        {
+            "speaker": "Randall Fields (organizer)",
+            "quote": "We use our artificial intelligence tools to do this. It's extraordinarily robust and has the advantage that not only identifies the errors, but it's able to correct them... This process is self-learning.",
+            "interpretation": "AI is positioned as a core enabler of product functionality (error detection and auto-correction) and competitive differentiation."
+        },
+        {
+            "speaker": "Randall Fields (organizer)",
+            "quote": "...we remain confident in the future even as AI impacts the SaaS industry. Companies that offer software but don't have proprietary data or proprietary process improvements or at risk from AI.",
+            "interpretation": "Explicitly frames AI as a business-model threat to generic SaaS vendors; implies competitive risk in the industry, though mitigated by ReposiTrak\u2019s proprietary data/process moat."
+        },
+        {
+            "speaker": "Randall Fields (organizer)",
+            "quote": "In the short term, the AI craze may serve as a modest headwind for our business. Yes, AI will give the false impression to some companies that they can do it on their own.",
+            "interpretation": "AI is cited as a near-term commercial headwind (customer perception/DIY risk), but characterized as modest and not existential."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

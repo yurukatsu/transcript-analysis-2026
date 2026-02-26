@@ -1,0 +1,60 @@
+{
+    "EventId": 16658181,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 GEE Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-13T20:42:57.180000",
+    "Duration": {
+        "StartDateTime": "2026-02-13T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-13T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "GEE Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "JOB.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-13T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EF2C87CA-CDBC-4489-82B7-1E18370F5786"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-13T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-14T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D7F55C4A-D2CF-4F41-9A5F-65334CDE5F5D"
+    },
+    "Transcript": {
+        "TranscriptId": "6F7B5C55-ECC2-4082-8326-EB527FFFA8C3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

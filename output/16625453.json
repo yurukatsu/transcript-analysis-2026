@@ -1,0 +1,54 @@
+{
+    "company": "Vertex Inc",
+    "date": "2026-02-11 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Christopher Young",
+            "quote": "I believe Vertex has an incredible opportunity to transform our business and help our customers transform theirs through artificial intelligence.",
+            "interpretation": "Frames AI as a major strategic growth/innovation opportunity, not primarily a threat."
+        },
+        {
+            "speaker": "Christopher Young",
+            "quote": "It's my personal goal to transform Vertex into an AI-first business, both in how we work internally and through the new capabilities we deliver to our customer.",
+            "interpretation": "Signals AI is a core strategic pillar with broad internal and product implications."
+        },
+        {
+            "speaker": "Christopher Young",
+            "quote": "[Smart categorization] reduces the manual work, tax departments undertake every day...",
+            "interpretation": "Explicitly positions AI as automating manual customer work; implies job/task displacement on the customer side, but not described as a threat to Vertex\u2019s own workforce."
+        },
+        {
+            "speaker": "Christopher Young",
+            "quote": "we are taking several actions to mitigate controllable attrition... leveraging AI tools to better serve our customer. Our AI Copilot in the product will help customers address more questions without needing to call us for help.",
+            "interpretation": "AI used to deflect support demand and change support interaction model\u2014an efficiency/workforce-structure signal, but without explicit headcount reduction language."
+        },
+        {
+            "speaker": "Christopher Young",
+            "quote": "we have an opportunity to make our team members more efficient so they can actually spend more time with customers... We believe we can -- we're going to automate all of that with AI",
+            "interpretation": "Internal productivity/automation framing; suggests role redesign and efficiency, but not explicit job cuts."
+        },
+        {
+            "speaker": "Christopher Young",
+            "quote": "I see it more as an opportunity for us rather than a detriment... I worry about AI disintermediating us in any sort of a reasonable time frame.",
+            "interpretation": "Directly downplays AI as a competitive/business-model threat; reinforces opportunity framing."
+        },
+        {
+            "speaker": "Christopher Young",
+            "quote": "We have not seen [AI tech budget crowding out] explicitly in our -- in the activity that's going on in the field.",
+            "interpretation": "Rejects an AI-driven demand threat narrative (budget crowd-out) in the near term."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

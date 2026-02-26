@@ -1,0 +1,71 @@
+{
+    "EventId": 16635205,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Atlanta Braves Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T17:16:15.487000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Atlanta Braves Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BATRA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "7251864",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "17053327-8E3F-4345-8114-E2BF64A90281"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "85464EC9-76C4-4B36-B847-2CFC21B7EA5E"
+    },
+    "Transcript": {
+        "TranscriptId": "D6C0C81A-CAE6-41EA-B323-CF39BB951BCF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

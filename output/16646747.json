@@ -1,0 +1,44 @@
+{
+    "company": "Backblaze Inc",
+    "date": "2026-02-23 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Gleb Budman",
+            "quote": "Today, I want to focus on three things... how we're positioning Backblaze to take advantage of the AI opportunity.",
+            "interpretation": "Management explicitly frames AI as a growth opportunity (not a threat), positioning the company to benefit from AI-driven infrastructure demand."
+        },
+        {
+            "speaker": "Gleb Budman",
+            "quote": "With AI, a big focus is who's disrupting and who's getting disrupted. We believe Backblaze is one of the disruptors... as a storage backbone for the next wave of cloud infrastructure.",
+            "interpretation": "AI is discussed as a competitive landscape shift, but Backblaze positions itself as benefiting (\"disruptor\"), not being threatened."
+        },
+        {
+            "speaker": "Gleb Budman",
+            "quote": "Now let's talk about how we're positioning Backblaze to take advantage of the massive AI opportunity ahead... We're doing that with two growth vectors.",
+            "interpretation": "Signals a structured, strategic AI growth plan (supply-side Neoclouds + demand-side AI developers)."
+        },
+        {
+            "speaker": "Gleb Budman",
+            "quote": "To drive our road map forward for the AI opportunity ahead, we strengthened our product and engineering leadership.",
+            "interpretation": "Shows concrete organizational investment (leadership hires/adviser) indicating high management seriousness, but not job displacement or workforce threat."
+        },
+        {
+            "speaker": "Marc Suidan",
+            "quote": "This capital-efficient model allows us to pursue the massive AI-driven opportunity ahead, while maintaining financial discipline...",
+            "interpretation": "CFO reiterates AI as an opportunity tied to investment and growth; no workforce-reduction framing."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

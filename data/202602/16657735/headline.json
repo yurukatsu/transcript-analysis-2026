@@ -1,0 +1,71 @@
+{
+    "EventId": 16657735,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Onespaworld Holdings Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T14:56:43.950000",
+    "Duration": {
+        "StartDateTime": "2026-02-18T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-18T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "OneSpaWorld Holdings Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OSW.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8772838977",
+        "Password": "10206221",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EE9A13CD-8A99-44B2-9D35-0B968E45AD94"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-19T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2294456B-24E5-4A8E-AABE-D345025CBEF5"
+    },
+    "Transcript": {
+        "TranscriptId": "411B9309-056D-4BE3-9FDF-A671AE791BC0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16642510,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Lee Enterprises Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T18:32:08.083000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Lee Enterprises Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LEE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B584182F-967B-4527-AA2B-A7F062806D87"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "334D4383-5264-40B6-B4C4-48C2DD72B842"
+    },
+    "Transcript": {
+        "TranscriptId": "C2CDA3C8-3F0D-4E0E-A766-5EFA49EBD921",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

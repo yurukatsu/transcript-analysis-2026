@@ -1,0 +1,44 @@
+{
+    "company": "Marketaxess Holdings Inc",
+    "date": "2026-02-06 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Christopher Concannon (organizer)",
+            "quote": "\"...keeping our data, which is proprietary in-house to then leverage through our own use of AI is going to be a critical ingredient going forward.\"",
+            "interpretation": "Frames AI as a strategic capability enabled by proprietary data (opportunity/competitive positioning), not as a threat to jobs."
+        },
+        {
+            "speaker": "Christopher Concannon (organizer)",
+            "quote": "\"There's what I refer to as the corporate AI use where it will make us more productive... We're already seeing the benefits...\"",
+            "interpretation": "Explicitly positions AI as internal productivity enhancer; mild workforce signal (productivity) but no headcount-reduction language."
+        },
+        {
+            "speaker": "Christopher Concannon (organizer)",
+            "quote": "\"I think we're still in the early stages of leveraging AI to increase our productivity, both in terms of product design as well as product and code writing.\"",
+            "interpretation": "Indicates active use in development workflows and product creation; suggests structured adoption, but not framed as workforce displacement."
+        },
+        {
+            "speaker": "Christopher Concannon (organizer)",
+            "quote": "\"...we are leveraging AI to produce transparency in those local markets.\"",
+            "interpretation": "Commercial/product opportunity: applying AI to enhance data/market transparency as a value-add for clients."
+        },
+        {
+            "speaker": "Christopher Concannon (organizer)",
+            "quote": "\"The opportunities are huge... an exciting new area that we're going to clearly leverage here in 2026.\"",
+            "interpretation": "Signals meaningful strategic intent and planned execution, supporting a higher management seriousness score."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,34 @@
+{
+    "company": "A10 Networks Inc",
+    "date": "2026-02-04 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Dhrupad Trivedi (organizer)",
+            "quote": "A key contributor continues to be the sustained investment in an environment supporting AI-driven workloads as customers scale high performance computing, inference platforms, and data intensive applications.",
+            "interpretation": "Frames AI as a demand driver for A10\u2019s networking/security infrastructure rather than a threat to jobs or the business model."
+        },
+        {
+            "speaker": "Dhrupad Trivedi (organizer)",
+            "quote": "We have reallocated our research and development budgets, focusing on accelerating some of our future AI-related solutions and integrating AI across all of our offerings, supporting current and future growth.",
+            "interpretation": "Shows management is investing in AI-related product integration as a growth initiative (strategic response), not as a workforce-reduction narrative."
+        },
+        {
+            "speaker": "Dhrupad Trivedi (organizer)",
+            "quote": "Tight there is where AI also facilitates, kind of ease of deploying more complex, more sophisticated attacks, and therefore also drives volume.",
+            "interpretation": "AI is discussed as increasing cyber threats/traffic volumes that customers must manage\u2014an opportunity for A10\u2019s security/networking products, not a job/workforce threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

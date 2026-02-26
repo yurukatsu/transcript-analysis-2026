@@ -1,0 +1,60 @@
+{
+    "EventId": 16644961,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 CleanSpark Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T03:50:56.750000",
+    "Duration": {
+        "StartDateTime": "2026-02-05T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-05T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "CleanSpark Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CLSK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-05T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8B38C1CF-2AA1-46C6-A396-757C865B226E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-05T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-06T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "699DED5C-ACB4-4586-AFBB-DF0E30C0427F"
+    },
+    "Transcript": {
+        "TranscriptId": "B5599A5E-05A5-4F46-8B5E-4A7CD3324DDB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,34 @@
+{
+    "company": "Blue Owl Capital Inc",
+    "date": "2026-02-05 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 1
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Marc Lipschultz (organizer)",
+            "quote": "Since the launch of ChatGPT in November 2022, which is widely regarded as a turning point in AI, borrowers in our tech portfolio have achieved cumulative weighted average revenue growth of nearly 40% and cumulative weighted average EBITDA growth of nearly 50% through September.",
+            "interpretation": "Management explicitly references GenAI (ChatGPT) and frames it as contextual backdrop while emphasizing portfolio strength rather than business-model/job threat to Blue Owl."
+        },
+        {
+            "speaker": "Marc Lipschultz (organizer)",
+            "quote": "They're the ones that are then turning around and saying, here, I can offer you an agentic solution to replace some of your human costs, some of your labor costs by integrating these capabilities into the software...",
+            "interpretation": "Organizer acknowledges AI can replace certain human/labor costs at portfolio companies (workforce efficiency signal), but does not present it as a direct threat to Blue Owl\u2019s own jobs/workforce structure."
+        },
+        {
+            "speaker": "Alan Kirshenbaum (organizer)",
+            "quote": "We've had headwinds in private credit, AI, software.",
+            "interpretation": "AI is mentioned as part of market headwinds/noise affecting the sector sentiment, without explicit claims of structural workforce/job threat or existential business-model disruption for Blue Owl."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "Medium"
+}

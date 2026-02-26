@@ -1,0 +1,1618 @@
+{
+    "event_id": "16633684",
+    "last_edited": "2026-02-10T13:02:02",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140280739758\nEvent Name: Q1 2026 Mitek Systems Inc Earnings Call\nEvent Date: 2026-02-05T22:00:00 UTC\n\nP: Operator;;\nC: Edward West;Mitek Systems Inc;Chief Executive Officer, Director\nC: David Lyle;Mitek Systems Inc;Chief Financial Officer, Senior Vice President, Principal Accounting Officer, Principal Financial Officer\nP: Ryan Flanagan;ICR;Analyst\nP: Allen Klee;Maxim Group LLC;Analyst\nP: Unidentified Participant;William Blair Capital Partners;Analyst\nP: Mike Grondahl;Northland Securities;Analyst\nP: Logan Lillehaug;Craig-Hallum Holdings LLC;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "edwardwest": {
+                "id": "edwardwest",
+                "first_name": "Edward",
+                "last_name": "West",
+                "company_name": "Mitek Systems Inc",
+                "position": "Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "davidlyle": {
+                "id": "davidlyle",
+                "first_name": "David",
+                "last_name": "Lyle",
+                "company_name": "Mitek Systems Inc",
+                "position": "Chief Financial Officer, Senior Vice President, Principal Accounting Officer, Principal Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "ryanflanagan": {
+                "id": "ryanflanagan",
+                "first_name": "Ryan",
+                "last_name": "Flanagan",
+                "company_name": "ICR",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "allenklee": {
+                "id": "allenklee",
+                "first_name": "Allen",
+                "last_name": "Klee",
+                "company_name": "Maxim Group LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "William Blair Capital Partners",
+                "position": "Analyst",
+                "identified": false,
+                "organizer": false
+            },
+            "mikegrondahl": {
+                "id": "mikegrondahl",
+                "first_name": "Mike",
+                "last_name": "Grondahl",
+                "company_name": "Northland Securities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "loganlillehaug": {
+                "id": "loganlillehaug",
+                "first_name": "Logan",
+                "last_name": "Lillehaug",
+                "company_name": "Craig-Hallum Holdings LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:15:00",
+                                    "text": "Good afternoon, ladies and gentlemen, and welcome to Mitek Systems Inc Report's fiscal first quarter 2026 financial results."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:15:08",
+                                    "text": "(Operator Instructions) This call is being recorded on Thursday, February 5, 2026."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:15:28",
+                                    "text": "I would now like to turn the conference over to Ryan Flanagan with ICR."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:15:33",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanflanagan",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:15:36",
+                                    "text": "Thank you, operator."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:15:37",
+                                    "text": "Good afternoon and thank you for joining us today to discuss Mitek's fiscal first quarter 2026 financial results."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:15:44",
+                                    "text": "Joining me today are Chief Executive Officer Ed West and Chief Financial Officer Dave Lyle."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:15:50",
+                                    "text": "Please note that today's call will include forward-looking statements and because these statements are based on the company's current intent, expectations, and projections."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:15:58",
+                                    "text": "They are not guarantees of future performance, and a variety of factors could cause actual results to differ materially."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:16:04",
+                                    "text": "The description of these risks and uncertainties can be found in our 10-Q filing dated February 5, 2026 and our other SEC filings."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:16:12",
+                                    "text": "These forward-looking statements include, but are not limited to our expectations around customer demand for our products and services, expansion of our check fraud defender or CFD, data consortium, the ongoing stability of our check verification business."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:16:26",
+                                    "text": "Our growth and investment plans expected improvements in gross profits and unit economics, improvement to operating leverage and scale, expected free cash flow conversion rates, and our FY26 financial outlook and guidance, except as required by law, we do not undertake any obligation to update these forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:16:44",
+                                    "text": "This call will also include references to non-GAAP adjusted results."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:16:47",
+                                    "text": "Please reference this afternoon's press release and our investors relations investors relations website."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:16:52",
+                                    "text": "For further information regarding forward-looking statements and reconciliation GAAP to non-GAAP financial measures, with that, I'd like to turn the call over to Ed."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:17:01",
+                                    "text": "Thanks, Ryan."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:17:02",
+                                    "text": "Good afternoon, everyone, and thank you for joining us today."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:17:05",
+                                    "text": "For those less familiar with my tech, we provide the verification, authentication, and fraud decisioning infrastructure that high assurance institutions rely on to onboard customers, authenticate users and transactions, and in essence to protect what's real across digital interactions."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:17:23",
+                                    "text": "Turning to our results, we delivered a strong fiscal first quarter and are raising our outlook."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:17:29",
+                                    "text": "As early execution against our unify and grow ethos continues to take hold in fiscal '26."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:17:37",
+                                    "text": "And with that as context, there are several key takeaways from this past quarter."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:17:42",
+                                    "text": "First, generative AI is accelerating synthetic fraud globally, driving a growing need for our solutions."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:17:50",
+                                    "text": "Second, fraud and identity revenue grew 30% year over year."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:17:55",
+                                    "text": "Third, [Sass] revenue grew 21% year over year, representing 43% of the last 12 months' revenue."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:18:03",
+                                    "text": "Fourth, check verification continues to be stable with $1.2 billion transactions annually."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:18:11",
+                                    "text": "Fifth, we simplified the balance sheet by paying off our convertible notes and today announced a new $50 million share repurchase program."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:18:19",
+                                    "text": "And finally, our unify and grow ethos is taking hold."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:18:23",
+                                    "text": "One my tech is working."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:18:26",
+                                    "text": "The last quarter I outlined our unify and grow operating ethos for 2026."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:18:31",
+                                    "text": "The key elements of this plan are to fortify and unify our business and invest in key areas to accelerate growth."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:18:39",
+                                    "text": "I'll touch briefly on how we're executing against each of the four pillars that I outlined last quarter, starting with fortifying check verification."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:18:48",
+                                    "text": "Our check verification portfolio continues to serve as a critical and convenient infrastructure for our customers."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:18:55",
+                                    "text": "During the quarter, we sustained an annual run rate of approximately 1.2 billion mobile deposit transactions, while last 12 months' revenue remains stable at approximately $91 million."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:19:09",
+                                    "text": "Even though the broader check market continues its gradual secular decline, mobile deposit volumes have remained resilient."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:19:16",
+                                    "text": "Reflecting deeper penetration as well as the embedded mission critical role these workflows play across financial institutions."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:19:26",
+                                    "text": "Check verification, renewal activity and expansions were solid and came in at the high end of our expectations for the quarter."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:19:35",
+                                    "text": "Overall, we are encouraged by the outperformance in check verification and its continued role as a durable, cash generative foundation for the business."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:19:44",
+                                    "text": "The long-standing relationships in this portfolio continue to open doors for broader senior-level fraud and identity conversations with partners and processors that historically engaged with my tech primarily through check verification."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:20:00",
+                                    "text": "Now turning to our second pillar, which is unifying and scaling our fraud and identity portfolio, which now represents a majority of the business as fraud accelerates its march towards being democratized as a result of generative AI and attackers become more sophisticated, customers are moving away from siloed point in time verification towards more continuous signal-rich decisioning."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:20:27",
+                                    "text": "In response, we are going to market as one my tech with unified workflows that combine documents, biometrics, liveness, and data insights into a single platform experience."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:20:39",
+                                    "text": "Our first quarter results reflect solid progress in executing against that strategy."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:20:45",
+                                    "text": "During the quarter, transaction volumes experienced attractive growth levels as customers responded to the increase in fraud and activity."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:20:55",
+                                    "text": "As fraud becomes more democratized and easier to execute at scale, customers are routing more transactions through our solutions to detect."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:21:04",
+                                    "text": "Assess and mitigate risk in real time."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:21:07",
+                                    "text": "This reflects two structural dynamics taking hold across our platform."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:21:12",
+                                    "text": "First, customers are running more journeys across more use cases."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:21:16",
+                                    "text": "Existing customers are extending beyond onboarding into authentication and other in-life workflows, while new customers are coming to my tech specifically for those journeys."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:21:28",
+                                    "text": "Because authentication and in-life verification are persistent needs rather than one-time events, they apply across a much broader set of industries than onboarding alone, expanding the relevance of our platform beyond traditional financial services."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:21:44",
+                                    "text": "Now second, we're seeing more transactions per journey as we continue to add additional capabilities, data sources, and third-party checks alongside our proprietary technologies."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:21:56",
+                                    "text": "Each journey becomes richer, more secure, and more valuable to the customer."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:22:02",
+                                    "text": "That increased richness drives higher value capture per journey for us as customers rely on my tech for more of the decisioning within a single workload."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:22:12",
+                                    "text": "Importantly, the momentum we're seeing is broad-based across geographies and customer segments, reflecting platform-led adoption rather than reliance on any single customer, product, or use case."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:22:26",
+                                    "text": "In North America, performance is driven by large enterprise renewals and targeted expansions, including a new platform entry point at a TOP5 financial institution with clear expansion potential."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:22:40",
+                                    "text": "We made tangible progress migrating several legacy customers onto my VIP in Spain, enabling new digital channel use cases and supporting expansion across various industries beyond core banking use cases, including telecommunications, insurance, mobility, and payments."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:22:58",
+                                    "text": "Taken together, these wins reinforce two important themes."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:23:02",
+                                    "text": "First, growth is increasingly being driven by more journeys and more transactions per journey rather than isolated point solutions or pricing changes."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:23:12",
+                                    "text": "Second, my VIP-led journeys are continuing to deliver higher gross profit per journey as richer, more secure workflows create greater value for our customers and improved economics as the platform scales."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:23:28",
+                                    "text": "Now alongside this momentum, check fraud defender continued to scale as a core component of our broader fraud and identity portfolio."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:23:37",
+                                    "text": "While our identity solutions focus on verifying and re-verifying who a customer is across the life cycle, Check fraud Defender addresses a complementary problem preventing payment fraud through consortium-based network intelligence."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:23:52",
+                                    "text": "During the quarter we continued to expand participation across the consortium with new institutions joining and existing participants deepening their engagement."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:24:02",
+                                    "text": "As a result, annualized contract value across check fraud Defender now stands at approximately $17 million up 44% year over year, reflecting continued momentum and growing confidence in the value of the network."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:24:18",
+                                    "text": "Data sets compiled in the consortium now cover in excess of 50% of US checking accounts, including institutions in production and active pilots, representing billions in transactions annually."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:24:31",
+                                    "text": "As coverage expands, detection, accuracy, and loss prevention outcomes continue to improve, reinforcing the network effects that underpin the model and strengthening the value proposition for all participants."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:24:46",
+                                    "text": "Each transaction contributes behavioral and payment related signals that enhance the intelligence of the platform over time, allowing risk models to continuously improve as scale increases."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:24:58",
+                                    "text": "We believe this growing data asset will represent a durable, competitive advantage that is extremely difficult to replicate."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:25:05",
+                                    "text": "Through point solutions or isolated on-premise deployments, taken together, our check fraud defender product continues to scale as intended, expanding coverage, strengthening network effects, and delivering increasingly differentiated fraud prevention outcomes as participation grows."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:25:25",
+                                    "text": "Now progress across fraud and identity would not be possible without deliberate targeted investment, which brings me to our third pillar, which is investing where we believe we can lead and differentiate."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:25:36",
+                                    "text": "Our investments continue to be focused on innovation and strengthening the core of the platform and extending its capabilities in areas that matter most to customers and can create competitive advantages."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:25:49",
+                                    "text": "During the quarter."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:25:50",
+                                    "text": "Investments included targeted work to improve platform infrastructure."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:25:55",
+                                    "text": "Automation and model performance as well as continued expansion of capabilities within my VIP and our fraud solutions."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:26:04",
+                                    "text": "The objective is to deliver more accurate insights and decisions while improving scalability and operating leverage over time."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:26:12",
+                                    "text": "Equally important, we're investing in the organization itself."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:26:16",
+                                    "text": "During the quarter, we reallocated resources towards higher value initiatives, upgraded key skill sets across product, engineering, and go to market, and sharpened accountability to improve execution, speed, and consistency."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:26:31",
+                                    "text": "I feel good about the team's progress, and we all recognize that we must continue to execute to capitalize on the growing opportunity in front of us."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:26:40",
+                                    "text": "I want to turn now to our fourth and final pillar, which is discipline capital allocation."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:26:46",
+                                    "text": "Execution and investment discipline ultimately show up in how capital is deployed."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:26:51",
+                                    "text": "As we scale the platform and advance, unify, and grow."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:26:54",
+                                    "text": "We are focused on ensuring that operational progress is matched by a strong balance sheet and deliberate capital deployment."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:27:02",
+                                    "text": "At a high level, our approach is simple."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:27:05",
+                                    "text": "We protect financial flexibility."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:27:07",
+                                    "text": "We invest in high ROI, organic opportunities aligned with our roadmap, and we return excess capital to shareholders, all with an eye towards maximizing shareholder value."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:27:18",
+                                    "text": "We've also taken deliberate actions to strengthen flexibility and simplify the balance sheet, including the retirement of our convertible senior notes."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:27:27",
+                                    "text": "With that behind us today, we also announced a new $50 million share repurchase authorization."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:27:35",
+                                    "text": "This quarter reflects the operating cadence that we've been building towards, which is discipline, execution, hitting singles and doubles, and compounding progress as data, participation, and customer engagement reinforce one another across the platform, essentially creating a durable flywheel or network effect grounded in trust, long-standing customer relationships, and proven performance, and highly regulated mission critical environments."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:28:04",
+                                    "text": "As AI lowers the cost of writing code and accelerates the pace and sophistication of fraud, these attributes become more valuable for us."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:28:14",
+                                    "text": "Our customers are not simply buying software features, they're buying real-time risk mitigation and reduction."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:28:22",
+                                    "text": "Regulatory confidence and a trusted intermediary with a long track record in regulated industries across multiple geographies."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:28:31",
+                                    "text": "My tech is uniquely positioned to aggregate signals, govern models, and continuously improve outcomes in ways that a single institution or point solution approach simply cannot."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:28:44",
+                                    "text": "We believe this will lead to a strong competitive differentiation in business durability and ultimately translates into long-term shareholder value."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:28:54",
+                                    "text": "And with all that as context, I'd like to turn the call over to Dave to walk through our financial performance for the quarter and review our updated guidance."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidlyle",
+                            "segments": [
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:29:05",
+                                    "text": "Thanks, Ed. I'll start with a review of our first quarter financial performance."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:29:09",
+                                    "text": "I'll then touch on our balance sheet and recent capital allocation actions, particularly in light of the fact that we retired our $155 million convertible senior notes in full, drew $50 million on our term loan, and authorized a new $50 million share repurchase program."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:29:29",
+                                    "text": "Finally, I'll close with our updated outlook."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:29:32",
+                                    "text": "For the first quarter of fiscal 2026, total revenue was $44.2 million up 19% year over year, driven by strength across the portfolio, led by 30% growth in fraud and identity, 21% growth in fraud and identity sass, and overall SaaS growth of 21%."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:29:55",
+                                    "text": "Adjusted EBITDA was $13.3 million up 69% year over year, representing a margin of 30% driven by revenue scale, mix, and incremental capitalized R&D."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:30:09",
+                                    "text": "Looking at revenue by portfolio, fraud and identity revenue was $25.5 million up 30% year over year, or $5.9 million."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:30:20",
+                                    "text": "Growth was driven by $3.6 million of SaaS growth led by my VIP and check fraud defender, reflecting continued transaction volume momentum."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:30:30",
+                                    "text": "And broad-based adoption across the portfolio with the balance coming from stand-alone biometrics licensing primarily from volume overages."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:30:41",
+                                    "text": "Turning to check verification, revenue for the quarter was $18.8 million up 6% year over year."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:30:48",
+                                    "text": "On an LTM basis, check verification revenue was approximately $91 million consistent with a year ago, with annual transaction volumes remaining broadly stable at approximately $1.2 billion reflecting the durability of the franchise."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:31:05",
+                                    "text": "Within the quarter, performance was driven by renewals, strong services activity, and continued conversions from check reader to check intelligence, with incremental license activity increasing late in the quarter."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:31:18",
+                                    "text": "Non-GAAP gross margin was 82%, a decline of approximately 280 basis points year over year."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:31:25",
+                                    "text": "The majority of the decline was related to early stage tech fraud defender pilot deployments that incurred costs in the quarter ahead of associated revenue, which we expect to moderate as those pilots convert into full production."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:31:41",
+                                    "text": "We also saw pressure from Sass and services delivery economics as we supported higher volumes, onboarding activity, and customer implementations."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:31:50",
+                                    "text": "Finally, revenue mix continued to impact margins as Sass and services continued to represent a higher proportion of revenue."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:32:01",
+                                    "text": "Despite this near term pressure, underlying unit economics across the platform remain attractive."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:32:07",
+                                    "text": "We continue to see more transactions per journey and increasing gross profit dollars per journey as adoption scales, which we believe supports operating leverage on these costs as volumes mature."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:32:21",
+                                    "text": "Total non-GAAP operating expense for the quarter was $23.2 million improving 3% from last year."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:32:28",
+                                    "text": "As revenue scaled, operating expense as a percentage of revenue, improved by approximately 1,200 basis points to 52%."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:32:38",
+                                    "text": "This operating leverage reflects a combination of revenue growth, the disciplined redirection of spend toward higher ROI investment, and an increase in capitalized software development consistent with the nature of the work being performed."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:32:54",
+                                    "text": "Sales and marketing expense was $7.9 million down from $8.7 million last year, with sales and marketing as a percentage of revenue improving by approximately 550 basis points to 18%."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:33:08",
+                                    "text": "This improvement reflects a more focused platform-led go to-market model where teams are selling the full portfolio in a more unified way across existing customers, partners, and new customer opportunities, allowing us to scale more efficiently while continuing continuing to invest behind growth initiatives."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:33:29",
+                                    "text": "Non-GAAP R&D expense was $7.6 million up 6% from $7.2 million last year, with R&D as a percentage of revenue declining by approximately 215 basis points to 17%."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:33:44",
+                                    "text": "This reduction as a percentage of revenue is fully explained by a higher proportion of development work that required capitalization in the quarter and reflect reflects continued execution of our unify and grow strategy, including the realignment of R&D talent toward platform-level reusable capabilities that support enterprise scale adoption."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:34:08",
+                                    "text": "Capitalized development remained a low single-digit percentage of revenue consistent with software peers operating in an investment phase."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:34:16",
+                                    "text": "The full cash impact of these investments is reflected in free cash flow, which remains our key measure of underlying performance."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:34:25",
+                                    "text": "Finally, non-GAAP G&A expense was $7.7 million down from $8.1 million last year, with G&A as a percentage of revenue improving by approximately 430 basis points to 17%."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:34:40",
+                                    "text": "This improvement reflects continued operating discipline and simplification across core corporate functions we cited last quarter, including more standardized contracting and procurement, increased automation across finance and administrative workflows, tighter vendor management, and continued consolidation of internal systems."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:35:03",
+                                    "text": "Strong fiscal Q1 revenue performance and operating leverage translated into an increase in adjusted EBITD of 69% year over year or $13.3 million representing an adjusted EBITDA margin of 30%, an improvement of roughly 900 basis points versus last year."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:35:24",
+                                    "text": "Non-GAAP income tax expense was approximately 12% of pre-tax income, resulting in non-GAAP net income of $12.4 million and adjusted EPS of $0.26 per diluted share, representing approximately 80% growth year over year."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:35:42",
+                                    "text": "Overall, first quarter results reflect continued improvement in earnings quality with revenue growth, operating leverage, and earnings per share scaling together."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:35:53",
+                                    "text": "Free cash flow for the quarter was $6.6 million and $60.5 million on last 12 months basis, representing 102% conversion of LTM adjusted EBITDA compared to 83% last year."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:36:08",
+                                    "text": "This elevated conversion reflects non-structural tailwinds that will moderate over time, including interest arbitrage prior to the repayment of our convertible notes, a step change improvement in working capital efficiency, and temporarily lower cash taxes in 2026 and 2027 following recent tax legislation."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:36:30",
+                                    "text": "Over the longer-term, we continue to view free cash flow conversion of approximately 70% to 80% of adjusted EBITDA as a more representative steady-state range consistent with recurring revenue software appears."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:36:45",
+                                    "text": "Our capital allocation priorities remain disciplined and unchanged."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:36:49",
+                                    "text": "We prioritize funding high ROI growth initiatives, maintaining balance sheet resilience, and returning excess capital to shareholders."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:36:59",
+                                    "text": "We ended the quarter with $192 million of cash and investments and approximately $159 million of total debt, resulting in a net cash position of $33 million."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:37:12",
+                                    "text": "Subsequent to quarter end, we retired our $155 million convertible senior notes in full and drew $50 million on our term loan."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:37:22",
+                                    "text": "These actions were neutral to net cash, simplified the balance sheet, and extended our debt maturity profile to 2030."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:37:31",
+                                    "text": "Turning to capital return during the first quarter, we repurchased approximately $10 million of shares, which left approximately $11 million remaining under the authorization at quarter end."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:37:43",
+                                    "text": "Since quarter end through February 4, we repurchased an additional $7 million leaving just over $4 million remaining under the current authorization."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:37:54",
+                                    "text": "Given our confidence in the business and cash generation profile, today we announced a new two year, $50 million repurchase authorization, which will become effective upon completion of the current program."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:38:09",
+                                    "text": "At current equity levels, we believe disciplined share repurchases represent an attractive use of capital and a compelling opportunity to drive long-term per share value creation."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:38:21",
+                                    "text": "Turning to our updated fiscal 2026 outlook, we are raising our fiscal 2026 revenue guidance range by $2 million to $187 million to $197 million compared to our prior range of $185 million to $195 million."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:38:39",
+                                    "text": "This update reflects two distinct factors."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:38:42",
+                                    "text": "First, we increased the lower end of the implied check verification range by $1 million reflecting completed renewals and improved visibility into remaining fiscal year activity."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:38:55",
+                                    "text": "Second, we increased the lower end of the fraud and identity range by $1 million and the upper end of the range by nearly $2 million resulting in a new annual range of $102 million to $107 million."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:39:11",
+                                    "text": "This increase reflects strong first quarter execution, continued momentum into Q2, and improved visibility into deal timing and customer expansion early in the year."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:39:23",
+                                    "text": "For the second fiscal quarter, we expect revenue to be in the range of $50 million to $55 million."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:39:29",
+                                    "text": "The variability in this range primarily reflects the timing of check verification license renewals, where revenue can shift between quarters based on closing timing rather than changes in demand or execution."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:39:42",
+                                    "text": "Q2, typically our most active quarter for check verification, and a small."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:39:49",
+                                    "text": "Number of large renewals can be recognized on a single day, resulting in wider than usual quarterly guidance range."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:39:56",
+                                    "text": "As visibility improves through the year, we currently expect second half revenue to be more heavily weighted to fiscal Q3, driven by the timing of check verification license renewals."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:40:08",
+                                    "text": "Turning to profitability, we are updating our fiscal 2026 adjusted EBITDA margin guidance to 29% to 32%, up from our prior range of 27% to 30%."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:40:22",
+                                    "text": "The 200 basis points increase is driven primarily by a higher level of capitalized software development than we assumed when we set guidance in December."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:40:32",
+                                    "text": "Following a complete quarter of execution, we now have greater confidence that a larger portion of our development activity requires capitalization."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:40:41",
+                                    "text": "Importantly, on a cash basis, total R&D spend is higher year over year, reflecting our investment roadmap, and these costs are fully reflected in free cash flow."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:40:54",
+                                    "text": "From a cash flow and modeling perspective, we expect capital expenditures to be approximately 3% of revenue and depreciation and amortization to be approximately 1% of revenue, and reflecting increased capitalization of R&D and an overall increase in cash R&D investment year over year."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:41:14",
+                                    "text": "We continue to expect gross margins to remain in the low 80% range with operating expenses stepping up sequentially through the year as we invest behind our growth initiatives."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:41:27",
+                                    "text": "More broadly, these outcomes reflect continued progress under our unify and grow ethos as the organization operates more cohesively as one my tech."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:41:38",
+                                    "text": "Execution across the platform is becoming more consistent."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:41:41",
+                                    "text": "Investments are increasingly aligned to scale capabilities, and that discipline is increasingly showing up in growth, margins, and free cash flow."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:41:51",
+                                    "text": "With that operator, we are ready to take questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:41:57",
+                                    "text": "Thank you so much, ladies and gentlemen."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:42:00",
+                                    "text": "(Operator Instructions) Allen, Maxim Group."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "allenklee",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:42:34",
+                                    "text": "Yes, hi, good evening, for your, broad and identity segment, can you discuss a little bit competitive environment and why you think you're winning and in what cases would you maybe be losing?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:42:57",
+                                    "text": "Well, good afternoon, Allen."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:42:58",
+                                    "text": "Thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:43:00",
+                                    "text": "So the way we see the environment, frankly, through the tight relationships that we have with many institutions around the world, the environment is growing and the needs are growing, driven by AI, generative AI, and the synthetic fraud that's accelerating and frankly all applications that we see."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:43:24",
+                                    "text": "Across the board that's creating more demand, more need, and I think we're pretty well situated because of our broad platform, the capabilities going back to to our heritage, as well as the capabilities around the biometrics, the liveness to detect synthetic fraud, deep fake detection."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:43:45",
+                                    "text": "And other risk elements and we're increasingly combining other data elements in this to make it a data rich experience and detection and assessment for our customers."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:43:57",
+                                    "text": "And I think that's also unique in the market when you combine it with our heritage with high assurance businesses like financial institutions that becomes a smaller and smaller group."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:44:09",
+                                    "text": "That in the market and so we feel good about the position and as I mentioned in my talks, the durability of the business by adding more and more data into the business and the more customers that come in, the richer the environment becomes and it's that network effect and it offers richer signals."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:44:31",
+                                    "text": "So again, we look forward to that and continue to build and grow."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "allenklee",
+                            "segments": [
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:44:37",
+                                    "text": "Okay great."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:44:38",
+                                    "text": "Thank you very much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:44:39",
+                                    "text": "Thank you, Allen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:44:47",
+                                    "text": "Jake, William Blair."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:44:51",
+                                    "text": "Hi, this is Jacob Zerbevo for Jake Roberge and congrats on the solid quarter."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:44:57",
+                                    "text": "I wanted to ask, great to see, the tech verification business continuing to do well."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:45:03",
+                                    "text": "I guess from a growth perspective, how are you thinking about the pricing lever, for growth over the longer-term?"
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:45:11",
+                                    "text": "And then I have one follow-up after that."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:45:13",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:45:14",
+                                    "text": "So, let's step back, thank you, Jacob, and we were very pleased with the outcome from this past quarter."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:45:21",
+                                    "text": "So I mentioned in my comments around renewals and expansions coming in at the high end of expectations."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:45:30",
+                                    "text": "The pricing, continues on."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:45:32",
+                                    "text": "It's a very strong foundation that we have."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:45:36",
+                                    "text": "And relationships with our core partners."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:45:40",
+                                    "text": "We're also having broad discussions around expanding in particular around fraud and identity on the market and bringing in the broader suite of solutions that we can bring forth to help support our partners' growth, which we look forward to continuing to deepen those conversations."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:46:03",
+                                    "text": "On overall in the market, as I mentioned, checks continue to decline, but fortunately our solution clearly shows us the convenience and the mission critical nature for financial institutions and obviously as a result, the penetration continues to deepen and we still see stable activity with with nominal prices."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:46:31",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:46:32",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:46:32",
+                                    "text": "And then you talk a lot about the linking between fraud and identity."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:46:38",
+                                    "text": "You called it out over the past couple of calls."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:46:40",
+                                    "text": "Can you talk a little bit about what you're doing from a go to market perspective to help drive that value for customers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:46:47",
+                                    "text": "Absolutely, it is, because of the growing need and that's why it was so important, as we announced, this past quarter."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:46:55",
+                                    "text": "Around our focus around unify and grow, bringing all of our capabilities and solutions together into a single platform approach and that also includes our go to market team."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:47:08",
+                                    "text": "From a sales standpoint that we're now showing up at customers and prospects as one business bringing forward the full suite, and we see both fraud solutions as well as identity as well as authentication capabilities, deep fake detection, all being offered in an integrated way and have trained our sales team to talk more broadly."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:47:31",
+                                    "text": "Against that and also another important aspect I believe is that we've moved way up the stack within our core customers in terms of who we're talking with and meeting with at the institutions, as head of fraud, head of product, head of the retail bank because of the mission critical nature of what we're providing, not only on new customer onboarding but ongoing customer engagement through authentication."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:47:58",
+                                    "text": "And synthetic fraud detection."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:48:00",
+                                    "text": "So because we're bringing all this together, that has changed."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:48:03",
+                                    "text": "We're also now been bringing in people looking at other markets, other verticals beyond the heritage financial institutions and financial services."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:48:12",
+                                    "text": "We now have relationships in business through other partner channels who are also taking us into other verticals as well, including government, insurance, telecom as well as our own hunters on that front as well."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:48:27",
+                                    "text": "So a lot of investment is taken, and we'll continue to invest more because of the demand that we've seen and growing."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:48:35",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:48:35",
+                                    "text": "Thank you very much."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:48:36",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:48:41",
+                                    "text": "Mike, Northland Security."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mikegrondahl",
+                            "segments": [
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:48:46",
+                                    "text": "Hey, thanks guys."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:48:48",
+                                    "text": "First question just, has there been any expansion of the sales force like in terms of head count or marketing budget?"
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:48:57",
+                                    "text": "Just kind of curious on those two after the last question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:49:01",
+                                    "text": "Yeah, I'll start off with some, and then Dave can elaborate as well."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:49:04",
+                                    "text": "Yes, we have expanded headcount."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:49:07",
+                                    "text": "We've gone through a lot of changes, as I mentioned in the last question, in terms of consolidating the people and the training, bringing on additional hunters and capabilities as we also expand into other markets."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:49:19",
+                                    "text": "We've brought in more."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:49:22",
+                                    "text": "On the channel partner side as well, expanding to the channel capabilities as well as STRs and qualification delivering leads and opportunities into the sales team."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:49:36",
+                                    "text": "The marketing dollars, I mean that's, that can be jumpy from quarter to quarter, up and down."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:49:41",
+                                    "text": "In terms of where we see and where we're investing, I don't know if Dave, if you want to talk more about what we see in the changes ahead there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidlyle",
+                            "segments": [
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:49:48",
+                                    "text": "Sure, we talked about in the last call that we would be investing in 2026 both in R&D on a whole bunch of different fronts as well as sales and marketing specifically on GTM."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:50:02",
+                                    "text": "Go to market, you'll see that across the year quarter to quarter as we both hire, Salesforce talent, but also enforce, and enhance some of the programs that we have out there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mikegrondahl",
+                            "segments": [
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:50:18",
+                                    "text": "I guess like would you say the sales force is expanding headcount 5%, can you quantify it at all?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidlyle",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:50:29",
+                                    "text": "Yeah, we haven't gone to that level of guidance detail, but we're not going to see, if you're asking, we're going to see a big spike here to start generating revenue, the answer is no."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:50:41",
+                                    "text": "Ed talked about in his prior comments and prior quarter that, the unification of the sales force has created some real synergy."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:50:49",
+                                    "text": "And having everybody sell the entire portfolio is really helping we're already seeing the results of that in the numbers and I think that will continue so we should get some more leverage revenue leverage out of the existing sales force and then putting some more talent on the team we should be able to accelerate that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:51:07",
+                                    "text": "And like it's an area where we'll continue to invest in making sure we're bringing in the skills and talent, and we're seeing the demand, continuing to increase on both the direct as well as the channel side, which is why we're broadening out on both sides, but we've also been able to drive more efficiency through tighter arrangement offsetting some of that investment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mikegrondahl",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:51:35",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:51:35",
+                                    "text": "Okay, next with check fraud defender, it sounded like you guys had maybe started a couple interesting, maybe a couple larger pilots."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:51:46",
+                                    "text": "Any more color you can provide there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:51:50",
+                                    "text": "Yes, we have with the pilots that are underway, as I mentioned, one of the ways of looking at that is the data sets that have now been accumulated from all the data that's coming through."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:52:01",
+                                    "text": "We're now seeing volume and transactions, literally in the billions of transactions that are going through on an annualized basis now."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:52:12",
+                                    "text": "Those pilots continue to track."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:52:16",
+                                    "text": "We're very pleased with the progress, pleased with the platform, the progress of the platform, the deepening engagement with our customers, the value that's being returned, and the size of the institutions that are now continuing to seek and potentially participate in overall into the consortium."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:52:38",
+                                    "text": "That the more data that comes in, the more partners that come in, the more and more valuable that franchise and data asset is."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:52:46",
+                                    "text": "So we're, encouraged by the progress and enthusiastic about continuing to build it out."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidlyle",
+                            "segments": [
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:52:53",
+                                    "text": "Yeah, the point about increase in coverage is really important because as the coverage increases, the value per participant increases, which improves conversion and expansion economics."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mikegrondahl",
+                            "segments": [
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:53:08",
+                                    "text": "Great, yeah, 50% kind of jumped out at me."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:53:12",
+                                    "text": "Maybe last year, last, is there an average life to a pilot?"
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:53:17",
+                                    "text": "Like, are some of these getting to a point where they going to convert or, is that next quarter we'll hear that or is that something over the course of '26?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:53:30",
+                                    "text": "There, there's not an average life, obviously this is a relatively new solution and continuing to bring in more partners and, we'll keep you, updated, as progress ensues, so it's, we feel good and encouraged about the progress so far."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:53:50",
+                                    "text": "Obviously we like them all to be quicker but and we'll continue to try to accelerate that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mikegrondahl",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:53:56",
+                                    "text": "Sounds good thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:54:01",
+                                    "text": "Thank you, Mike."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:54:11",
+                                    "text": "(Operator Instructions) George, Craig Hallam."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "loganlillehaug",
+                            "segments": [
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:54:15",
+                                    "text": "Hey guys, this is Logan on for George."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:54:17",
+                                    "text": "Thanks for taking the question and congrats on another nice quarter here."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:54:21",
+                                    "text": "Ed, when we think about, what is obviously very rapidly changing."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:54:25",
+                                    "text": "Kind of environment out there when it comes to AI driven fraud, synthetic fraud, things of that nature, are you seeing that creep into sales cycles at all on the fraud and identity side where, maybe FIs are pushing a bit more, there's a bit more urgency to kind of bring you guys in."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:54:40",
+                                    "text": "Yeah, thank you, Logan."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:54:42",
+                                    "text": "Great question."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:54:43",
+                                    "text": "If an institution's been through an attack, yes, we do see that moving, potentially, more quickly on it from a sales cycle standpoint."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:54:55",
+                                    "text": "But this is, a comprehensive solution bringing in a lot of different factors can take time and frankly what we've seen mostly is a first level of engagement."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:55:07",
+                                    "text": "And going off onto a certain part of the business, let's just say for example, maybe starts off at an FY and opening up digital checking accounts, and that can broaden into auto loans, and broaden into mortgages and credit cards, and moving into various other countries."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:55:25",
+                                    "text": "So that's where we see that engagement continuing to broaden out and then also into fuller authentication from verification and continuing to get deeper and then bringing in other signals."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:55:38",
+                                    "text": "And if there has been an attack or something they've experienced or vulnerability, we do see those those times accelerate."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "loganlillehaug",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:55:49",
+                                    "text": "And I guess on a similar note, like, are you seeing kind of more activity maybe from some of your channel partners on that side, just kind of there's more engagement from them."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:56:00",
+                                    "text": "Yes, there is and bringing additional opportunities."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:56:04",
+                                    "text": "That's where if we look at some of the channel partners who operate outside of financial services are bringing us, coming into as a partner into other verticals, for example, government or insurance verticals, which has been terrific in seeing opportunities and also opportunities around authentication, like for example with"
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:56:28",
+                                    "text": "[MyPass]."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:56:28",
+                                    "text": "On that front, and that's also in multiple countries."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:56:31",
+                                    "text": "And when we talk about with our core partners in financial services, they all recognize, and you've mentioned to me, the number one issue that they're hearing from their customers today is around synthetic fraud."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:56:46",
+                                    "text": "It's one of the top topics out there, which is why, we're they're bringing their in full force, to help support both our partners growth and solutions for their customers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "loganlillehaug",
+                            "segments": [
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:57:00",
+                                    "text": "Okay, got it."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:57:01",
+                                    "text": "I'll leave it there."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:57:02",
+                                    "text": "Thanks for taking the questions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:57:04",
+                                    "text": "Thank you, Logan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:57:09",
+                                    "text": "All right, there are no further questions at this time."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:57:12",
+                                    "text": "I'll turn the call back over to Ed West."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardwest",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:57:14",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:57:15",
+                                    "text": "Thank you, operator."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:57:16",
+                                    "text": "And we want to thank you for joining our quarterly progress report today and speaking for our terrific and enthusiastic employees."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:57:23",
+                                    "text": "We all look forward to executing on the growing opportunity ahead for my tech."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:57:27",
+                                    "text": "So, thank you very much and have a great day."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:57:33",
+                                    "text": "Ladies and gentlemen, this concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:57:36",
+                                    "text": "Thank you for participating, and you may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

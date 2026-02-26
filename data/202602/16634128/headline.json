@@ -1,0 +1,75 @@
+{
+    "EventId": 16634128,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Verisk Analytics Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-18T19:40:27.010000",
+    "Duration": {
+        "StartDateTime": "2026-02-18T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-18T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "9CE233D9-B450-44F5-8353-E83354FDFCAE",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Verisk Analytics Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VRSK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3F63115B-8187-4633-9E78-612F6DDCFC57"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-19T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D5C19749-724C-4B38-A4B8-67E4A6AB16AA"
+    },
+    "Transcript": {
+        "TranscriptId": "DB768448-7A8C-4F2F-B80C-C09DB571CDC7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16632817,
+    "EventType": "ConferencePresentations",
+    "Name": "Lazard Inc at Bank of America Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T17:46:05.247000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T14:40:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T14:40:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "9AF5DC00-52D7-4328-9528-839CD6841F72",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Lazard Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LAZ.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T14:40:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T16:40:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D404F873-19EB-4332-81A8-17B1879723FE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T16:40:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "683E07E7-1785-4F3E-A081-0675356026C3"
+    },
+    "Transcript": {
+        "TranscriptId": "D8724C62-6922-45E5-AAA6-5C2D90B1E80F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

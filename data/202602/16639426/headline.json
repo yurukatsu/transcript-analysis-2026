@@ -1,0 +1,71 @@
+{
+    "EventId": 16639426,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Hackett Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-18T06:00:48",
+    "Duration": {
+        "StartDateTime": "2026-02-17T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-17T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Hackett Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HCKT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-17T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8005930486",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1C0777AE-D07B-46B4-9636-8249C678C3D4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8CC0BD22-B7C8-42F5-893E-B7896D231D03"
+    },
+    "Transcript": {
+        "TranscriptId": "DD61651E-BC48-4B77-A16F-8F1FE4453FBB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

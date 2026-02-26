@@ -1,0 +1,44 @@
+{
+    "company": "Kelly Services Inc",
+    "date": "2026-02-12 14:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Christopher Layden (organizer)",
+            "quote": "With our technology modernization initiative gaining momentum, we also accelerated the integration of AI across the enterprise. In the fourth quarter, we launched a proprietary internal AI platform, GRACE boost, to every employee at Kelly.",
+            "interpretation": "Clear management-led discussion of AI deployment at enterprise scale; framed as capability-building rather than a disruptive threat."
+        },
+        {
+            "speaker": "Christopher Layden (organizer)",
+            "quote": "In IT... We continue to see some headwinds from AI-driven productivity increases, reducing some demand for roles like programmers or areas like quality assurance.",
+            "interpretation": "Explicit acknowledgment that AI is reducing demand for certain job categories (demand-side impact), indicating a moderate threat signal to parts of the staffing business."
+        },
+        {
+            "speaker": "Christopher Layden (organizer)",
+            "quote": "We remain confident that AI presents a net positive opportunity for Kelly.",
+            "interpretation": "Management\u2019s net framing is opportunity, despite noting targeted headwinds."
+        },
+        {
+            "speaker": "Troy Anderson (organizer)",
+            "quote": "we continue to drive durable and sustainable efficiencies in our operating model through technology enhancements and process efficiencies, including leveraging AI.",
+            "interpretation": "AI is tied to structural efficiency initiatives (potentially implying reduced labor needs), but without explicit headcount reduction commitments."
+        },
+        {
+            "speaker": "Christopher Layden (organizer)",
+            "quote": "During the quarter, we deployed a tailored AI recruiting solution... The AI agent calls, screens and answers questions from applicants... and we're meeting their needs faster and at a lower cost.",
+            "interpretation": "AI is positioned as a scalable operational improvement and productized service enhancement, strengthening competitiveness and cost position."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

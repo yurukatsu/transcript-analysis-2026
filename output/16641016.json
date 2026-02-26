@@ -1,0 +1,39 @@
+{
+    "company": "IDW Media Holdings Inc",
+    "date": "2026-02-02 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 1,
+        "management_seriousness": 1
+    },
+    "overall_label": "Threat",
+    "key_evidence": [
+        {
+            "speaker": "Davidi Jonas (organizer)",
+            "quote": "\"I wouldn't say that AI is widely used in IDW. ... There's no mandate to use it.\"",
+            "interpretation": "Management confirms limited current adoption and no company-driven push, framing AI as not yet operationally central."
+        },
+        {
+            "speaker": "Davidi Jonas (organizer)",
+            "quote": "\"I think if we decided that we were going to put out AI-generated material, I think that would probably not be well received... bringing AI into as an intermediary in that relationship is a potentially dangerous consideration.\"",
+            "interpretation": "Frames generative AI as risky to IDW\u2019s creator\u2013fan relationship and brand acceptance (business-model/market risk), i.e., a threat framing rather than a growth opportunity."
+        },
+        {
+            "speaker": "Davidi Jonas (organizer)",
+            "quote": "\"I don't see any immediate areas where IDW would plan to employ AI in any commercial or creative way.\"",
+            "interpretation": "Signals a cautious/no-near-term deployment stance rather than an active AI strategy."
+        },
+        {
+            "speaker": "Davidi Jonas (organizer)",
+            "quote": "\"If anything, I think our team sees it as potentially being detrimental to the relationship between the creators and the fans; and detrimental to creators... because it could undermine the work that they bring because then, there's just a bot that's trying to mimic what they do.\"",
+            "interpretation": "Explicitly characterizes generative AI as potentially undermining creators\u2019 work\u2014an implicit labor/role-value threat, though not tied to headcount reductions."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

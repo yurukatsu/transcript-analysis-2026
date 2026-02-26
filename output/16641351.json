@@ -1,0 +1,34 @@
+{
+    "company": "TriNet Group Inc",
+    "date": "2026-02-12 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Mike Simonds",
+            "quote": "We're also seeing how this influx of AI-native talent is accelerating adoption of AI across our sales processes.",
+            "interpretation": "Frames AI as an internal productivity/enablement lever (sales process adoption), not as a job threat."
+        },
+        {
+            "speaker": "Mike Simonds",
+            "quote": "In the coming weeks, we will launch TriNet Assistant, an AI-powered HR tool that enables customers to receive accurate, immediate answers across a broad range of HR topics.",
+            "interpretation": "Clear productization of AI as a customer-facing capability; positioned as value creation rather than workforce displacement."
+        },
+        {
+            "speaker": "Mike Simonds",
+            "quote": "Importantly, the Assistant will be expanding and improving rapidly post launch. The foundational work has been laid with the right security and compliance layers in place.",
+            "interpretation": "Signals a structured, serious execution approach (security/compliance groundwork), indicating strategic commitment."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

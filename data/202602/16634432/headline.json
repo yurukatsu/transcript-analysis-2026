@@ -1,0 +1,71 @@
+{
+    "EventId": 16634432,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Adeia Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-24T06:03:40.147000",
+    "Duration": {
+        "StartDateTime": "2026-02-23T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-23T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Adeia Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ADEA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-23T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-23T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8886606411",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-23T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-24T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BD97DCA6-5C86-4B13-BD40-DDFF771643B4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-02-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1D435F4F-66DD-449B-973F-EBA8292E373A"
+    },
+    "Transcript": {
+        "TranscriptId": "C21E428C-40BB-4A17-81E4-156F4ACBA31B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

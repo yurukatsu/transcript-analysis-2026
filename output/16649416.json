@@ -1,0 +1,44 @@
+{
+    "company": "Ziprecruiter Inc",
+    "date": "2026-02-25 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Ian Siegel (organizer)",
+            "quote": "In addition to addressing our business specifically, we have been receiving many questions about AI and its impact on the labor market.",
+            "interpretation": "Management explicitly raises AI in the context of labor market impacts (job displacement concern is acknowledged as a topic), establishing that AI\u2019s employment effects are being discussed."
+        },
+        {
+            "speaker": "Ian Siegel (organizer)",
+            "quote": "While some attribute the current hiring slowdown to AI displacement... AI is currently having little to no impact on our customers\u2019 hiring plans.",
+            "interpretation": "Directly downplays near-term job displacement/automation effects on customers\u2019 hiring, implying low perceived threat to workforce levels from GenAI in the near term."
+        },
+        {
+            "speaker": "Ian Siegel (organizer)",
+            "quote": "Over the long term, we expect AI to be a substantial boon to the labor market. History shows that major technological shifts displace specific roles but ultimately unlock productivity and enhance labor demand.",
+            "interpretation": "Frames AI primarily as positive overall for labor demand while acknowledging some role displacement (mild threat signal, but not framed as a major risk)."
+        },
+        {
+            "speaker": "David Travers (organizer)",
+            "quote": "In response to the shifting SEO landscape, we optimized our marketplace for generative AI discovery.",
+            "interpretation": "Shows AI (GenAI/LLM ecosystem) is treated as a channel/platform shift to adapt to, more opportunity/defensive optimization than an existential business-model threat."
+        },
+        {
+            "speaker": "Ian Siegel (organizer)",
+            "quote": "I would expect you will hear many more AI-driven features coming through the ZipRecruiter development team... AI becomes a fundamental tool and a fundamental advantage for ZipRecruiter",
+            "interpretation": "Indicates a structured, ongoing product roadmap incorporating AI, suggesting serious management attention and investment\u2014positioned as competitive advantage rather than job threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

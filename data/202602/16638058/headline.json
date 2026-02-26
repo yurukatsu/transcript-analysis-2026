@@ -1,0 +1,71 @@
+{
+    "EventId": 16638058,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Rimini Street Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T06:23:04.673000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Rimini Street Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RMNI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8008368184",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-20T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1CADAED1-4784-445F-8BC5-0C52D642F9B1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-20T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "89DF9A4B-6505-4C50-B962-7EA48A5F46F9"
+    },
+    "Transcript": {
+        "TranscriptId": "956685F6-18DF-4387-9F33-BFA21D3594FE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

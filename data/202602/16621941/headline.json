@@ -1,0 +1,75 @@
+{
+    "EventId": 16621941,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 S&P Global Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T18:00:35.477000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "84FDB72E-C4CB-4AE4-A585-7A2524FCE440",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "S&P Global Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SPGI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8886039623",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EE961712-D7F6-4180-BF28-66323CED6973"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9FFEC3FE-E7F7-4FD3-AC60-F27C768C4A66"
+    },
+    "Transcript": {
+        "TranscriptId": "9D30D542-28EE-4E79-8296-0551389A95D9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

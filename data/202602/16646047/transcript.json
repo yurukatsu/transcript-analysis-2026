@@ -1,0 +1,1946 @@
+{
+    "event_id": "16646047",
+    "last_edited": "2026-02-20T04:21:37",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137084992593\nEvent Name: Q4 2025 RingCentral Inc Earnings Call\nEvent Date: 2026-02-19T22:00:00 UTC\n\nP: Operator;;\nC: Steven Horwitz;RingCentral Inc;Vice President of Investor Relations\nC: Vladimir Shmunis;RingCentral Inc;Chairman of the Board, Chief Executive Officer, Co-Founder\nC: Kira Makagon;RingCentral Inc;President, Chief Operating Officer\nC: Vaibhav Agarwal;RingCentral Inc;Chief Transformation Officer, Deputy Chief Financial Officer\nP: Brian Peterson;Raymond James Holdings (Canada) Inc;Equity Analyst\nP: Siti Panigrahi;Mizuho Securities USA LLC;Analyst\nP: James Faucette;Morgan Stanley;Analyst\nP: Andrew King;Rosenblatt Securities Inc;Analyst\nP: Cyrus Nautica;Wells Fargo;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "stevenhorwitz": {
+                "id": "stevenhorwitz",
+                "first_name": "Steven",
+                "last_name": "Horwitz",
+                "company_name": "RingCentral Inc",
+                "position": "Vice President of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "vladimirshmunis": {
+                "id": "vladimirshmunis",
+                "first_name": "Vladimir",
+                "last_name": "Shmunis",
+                "company_name": "RingCentral Inc",
+                "position": "Chairman of the Board, Chief Executive Officer, Co-Founder",
+                "identified": true,
+                "organizer": true
+            },
+            "kiramakagon": {
+                "id": "kiramakagon",
+                "first_name": "Kira",
+                "last_name": "Makagon",
+                "company_name": "RingCentral Inc",
+                "position": "President, Chief Operating Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "vaibhavagarwal": {
+                "id": "vaibhavagarwal",
+                "first_name": "Vaibhav",
+                "last_name": "Agarwal",
+                "company_name": "RingCentral Inc",
+                "position": "Chief Transformation Officer, Deputy Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "brianpeterson": {
+                "id": "brianpeterson",
+                "first_name": "Brian",
+                "last_name": "Peterson",
+                "company_name": "Raymond James Holdings (Canada) Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "sitipanigrahi": {
+                "id": "sitipanigrahi",
+                "first_name": "Siti",
+                "last_name": "Panigrahi",
+                "company_name": "Mizuho Securities USA LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jamesfaucette": {
+                "id": "jamesfaucette",
+                "first_name": "James",
+                "last_name": "Faucette",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "andrewking": {
+                "id": "andrewking",
+                "first_name": "Andrew",
+                "last_name": "King",
+                "company_name": "Rosenblatt Securities Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "cyrusnautica": {
+                "id": "cyrusnautica",
+                "first_name": "Cyrus",
+                "last_name": "Nautica",
+                "company_name": "Wells Fargo",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Good afternoon, and welcome to the RingCentral fourth-quarter 2025 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:29",
+                                    "text": "(Operator Instructions) Please note this event is being recorded."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:36",
+                                    "text": "I would now like to turn the conference over to Steven Horwitz, Vice President of Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:41",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenhorwitz",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:43",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:44",
+                                    "text": "Good afternoon, and welcome to RingCentral's fourth quarter and full-year '25 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:51",
+                                    "text": "Joining today are Vlad Shmunis, Founder, Chairman, and CEO; Kira Makagon, President and Chief Operating Officer; and Vaibhav Agarwal, Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:03",
+                                    "text": "Our remarks today include forward-looking statements regarding the company's business operations, financial performance, and outlook."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:09",
+                                    "text": "These statements are subject to risks and uncertainties, some of which are beyond our control and are not guarantees of future performance."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:16",
+                                    "text": "Actual results may differ materially from our forward-looking statements, and we undertake no obligation to update these statements after this call."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:25",
+                                    "text": "If the call is replayed after today, the information presented may not contain current or accurate information."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:31",
+                                    "text": "For a complete discussion of the risk and uncertainties related to our business, please refer to the information contained in our filings with the Securities and Exchange Commission as well as today's earnings release."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:43",
+                                    "text": "Unless otherwise indicated, all measures that follow are non-GAAP with year-over-year comparisons."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:48",
+                                    "text": "A reconciliation of all GAAP and non-GAAP results is provided with our earnings release and in the slide presentation, which you can find under the financial results section at ir.ringcentral.com."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:00",
+                                    "text": "With that, I'll turn the call over to Vlad."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vladimirshmunis",
+                            "segments": [
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:03",
+                                    "text": "Good afternoon, and thank you for joining us."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:07",
+                                    "text": "Before I begin, let me work with welcome Mahmoud to our Board of Directors."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:14",
+                                    "text": "As Senior Vice President and Chief Technology Officer at UnitedHealth Group, Mahmoud lead technology infrastructure, platforms, and services, including corporate systems."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:28",
+                                    "text": "Previously, Mahmood held senior leadership roles at Google and Verizon, where he led major AI and cloud network and platform transformation initiatives, powering global enterprise and consumer services."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:43",
+                                    "text": "Mahmoud brings deep expertise in AI native platforms, cloud infrastructure, real-time data systems, security and large-scale product engineering."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:56",
+                                    "text": "This perspective will be invaluable as we scale RingCentral through the next phase of our AI-led evolution."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:06",
+                                    "text": "Moving on to the results."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:09",
+                                    "text": "We had a strong Q4 capping a solid 2025, in which we met or exceeded all our key operating metrics."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:20",
+                                    "text": "Total revenue for the year grew nearly 5%, and subscription revenue grew just over 5.5%."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:29",
+                                    "text": "Of particular note, we generated record free cash flow of more than $0.5 billion, up 32% versus 2024."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:40",
+                                    "text": "This translates to over $5.80 of free cash flow per share in 2025."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:50",
+                                    "text": "I am also pleased with the progress we have made in meaningfully reducing the value of new shares granted by over 35% year over year."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:01",
+                                    "text": "Managing SBC is a key priority."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:05",
+                                    "text": "Our steady-state SBC target is 3% to 4% of annual revenue as we expect to achieve it in the next three to four years."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:16",
+                                    "text": "Improving profitability, combined with the reduction in SBC translated to our full year of positive GAAP operating margin."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:26",
+                                    "text": "We achieved nearly 5% GAAP operating margin in 2025, which we expect to approximately double in 2026."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:36",
+                                    "text": "We are targeting to achieve approximately 20% GAAP operating margin in the next three to four years."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:44",
+                                    "text": "With this in mind, we are now in a position to expand and diversify our overall capital allocation strategy."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:53",
+                                    "text": "I'm happy to share that today, we announced our first-ever quarterly dividend of $0.075 per share."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:03",
+                                    "text": "We believe that these strong results are not an aberration but an early sign of good things yet to come."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:11",
+                                    "text": "Here is why."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:12",
+                                    "text": "RingCentral is an acknowledged leader in cloud-based business communications."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:17",
+                                    "text": "We have built a $2.5 billion business from scratch by making human connections simpler, cheaper, and more reliable."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:27",
+                                    "text": "Our global platform is carrier-grade, secure, and regulatory compliant."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:33",
+                                    "text": "It is trusted by 0.5 million businesses and over 8 million end users worldwide and support tens of billions of minutes and billions of calls and SMS messages annually."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:46",
+                                    "text": "Critical technical requirements are low latency and reliability, with the system designed to avoid any downtime even during maintenance windows."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:59",
+                                    "text": "Scratchy voice or worse, no dial tone are simply not acceptable."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:05",
+                                    "text": "With a multibillion-dollar cumulative investment and thousands of highly specialized real-time communication specialists, expanding and improving our cloud-native platform over the last two decades, this asset is a strong differentiator as the world gets transformed by AI."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:25",
+                                    "text": "Simply put, RingCentral's investment and know-how serve a mission-critical need, and they're very hard and likely not cost effective to replicate."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:37",
+                                    "text": "Far from being outdated by forthcoming AI agents, RingCentral's platform is a natural bedrock for emerging agentic voice AI."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:48",
+                                    "text": "Looking forward, consumers communicate with their providers, predominantly via voice and text, and these interactions are growing."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:58",
+                                    "text": "When a consumer calls or text their business provider, it can be answered by a human or an AI agent."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:06",
+                                    "text": "And in the case, it is RingCentral's platform that makes this interaction possible."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:12",
+                                    "text": "And as workflows gradually incorporate more AI agents, RingCentral is in a strong position to provide additional value by incorporating agentic voice AI at the very top of the B2C communications funnel."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:30",
+                                    "text": "At the recent Investor Product Day, I laid out our vision for RingCentral 3.0, whereby RingCentral is well on its way to transforming itself into a leading agentic voice AI platform."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:47",
+                                    "text": "With agentic voice AI, we are now in a position to not only make connections but also to add significant value to those interactions themselves, before, during, and after every call for text messaging."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:03",
+                                    "text": "Thus enabling businesses to answer more calls."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:07",
+                                    "text": "This makes our service substantially stickier and more valuable to our customers as we are able to answer questions, provide insights, and analyze conversations for better customer experience and outcomes."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:22",
+                                    "text": "While it is still early, recent results are encouraging."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:26",
+                                    "text": "Firstly, our pure AI ARR revenues have almost tripled year over year and has contributed significantly toward us meeting our stated goal of $100 million ARR from new products in 2025."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:46",
+                                    "text": "But even more importantly, ARR from customers who utilize at least one of our monetized AI products, which we refer to as RCAI utilizing customers, has now more than doubled year over year and is now approaching 10% of our overall ARR."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:08",
+                                    "text": "With new logo acquisitions, AI attach rate is meaningfully higher, making it a long-term tailwind."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:17",
+                                    "text": "Importantly, our RCAI utilizing customers average significantly better ARPU and they're stickier with net retention rate exceeding 100%."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:30",
+                                    "text": "This is another strong tailwind."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:33",
+                                    "text": "Looking forward, I could not be more excited about 2026 and beyond."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:39",
+                                    "text": "We are leveraging a scaled, cloud native, real-time communications global platform and are able to spend over $250 million on innovation annually."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:52",
+                                    "text": "AI is a natural tailwind to our business."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:56",
+                                    "text": "The majority of this ongoing investment is now directed towards our new AI-led product portfolio."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:07",
+                                    "text": "Our investments are showing good early results."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:11",
+                                    "text": "Our brand is strong, competitive moat is wide and increasing, and our GTM is well established and differentiated."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:20",
+                                    "text": "We are embedding intelligence across every interaction and creating new monetization and differentiation opportunities to further widen our moat and increase wallet share."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:10:34",
+                                    "text": "Our financial performance is strong and improving, allowing us multiple avenues to return capital to our shareholders."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:10:42",
+                                    "text": "With a proven team and the rapidly expanding portion of our revenue attributable to AI, we are in a unique position to revolutionize business communications yet again, now through AI."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:54",
+                                    "text": "With that, I'll turn it over to Kira."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kiramakagon",
+                            "segments": [
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:10:59",
+                                    "text": "Thank you, Vlad."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:00",
+                                    "text": "Let me now expand on a few points."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:03",
+                                    "text": "Agentic Voice AI is our strategic priority that is delivering clear ROI."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:11:10",
+                                    "text": "RCAI utilizing customers are driving tangible value."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:11:15",
+                                    "text": "They have higher usage, increased spend and stronger retention."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:11:22",
+                                    "text": "As Vlad highlighted, approximately 10% of our ARR now comes from customers using at least one AI product and that adoption more than doubled over the last year."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:11:39",
+                                    "text": "AI is driving structural improvements, making every customer more valuable."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:11:50",
+                                    "text": "Our AI solutions, AIR, AVA, and ACE, deliver measurable outcomes at every stage of a conversation before, during and after, respectively."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:12:04",
+                                    "text": "Each plays a distinct role in driving automation, productivity, and insights."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:12:11",
+                                    "text": "Built upon our proven mission-critical communications platform, our agentic voice AI portfolio extends a durable moat grounded in scale, reliability, and over two decades of customer trust, is a virtual receptionist that ensures businesses never miss an important call or lead."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:12:33",
+                                    "text": "It can handle multiple call simultaneously, is multilingual, and is able to answer questions, schedule appointments and meetings, and route calls."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:12:45",
+                                    "text": "AIR is easy to set up with no professional services acquired in most cases."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:12:51",
+                                    "text": "As a matter of fact, we have proof points of AIR being set up by human receptionists who are not technically savvy."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:13:02",
+                                    "text": "AIR is our fastest-growing Agentic Voice AI offering, and it is helping us capture greater wallet share."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:13:11",
+                                    "text": "In Q4, AIR customer count reached 8,300, up 44% sequentially, with customers adding usage-based minute bundles to drive more efficient front-office operations, higher call intake, and ultimately more revenue."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:13:31",
+                                    "text": "With a usage-based model, AIR revenue scales directly with our customers' business activity and is not subject to potential reduction in seat counts."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:13:42",
+                                    "text": "If and when a call is connected to a human, that is where our AI Virtual Assistant, or AVA, steps in to assist in real time."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:13:53",
+                                    "text": "AVA captures notes and surface recommendations accelerating workflows for our RingEX [closes the loop], analyzing every recorded interaction for insights that improve coaching, quality, and performance across the organization."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:14:11",
+                                    "text": "ACE has been well received with customer count now exceeding 4,800 up 144% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:14:23",
+                                    "text": "Together, AIR, AVA and ACE made a layer of intelligence at every point of interaction, automating upfront, assisting in the moment, and analyzing for ongoing improvement, helping customers drive better performance, stronger customer experiences, and more informed decision-making."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:14:46",
+                                    "text": "Let me now provide some real old examples."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:14:51",
+                                    "text": "A large multi-specialty healthcare provider in Tennessee, deployed AIR in Q4 to address persistent challenges with long wait times, inefficient routing, and schedule appointments was integrated SMS."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:15:07",
+                                    "text": "After a three-month trial, which enabled them to route 100% of incoming calls properly, they expanded AIR minutes from 30,000 to 0.5 million minutes per quarter."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:15:23",
+                                    "text": "Destination Pet, a nationwide premium pet care provider, purchased RingEX and AIR in Q2 2025."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:15:33",
+                                    "text": "And shortly after in Q4, they added ACE."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:15:37",
+                                    "text": "They are leveraging AIR and ACE across 180-plus locations to capture every call and monitor call quality across every site, demonstrating that tangible ROA customers look to drive as they expand adoption of our AI portfolio."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:15:56",
+                                    "text": "PM Pediatrics, largest specialized urgent care provider in United States, is leveraging AIR, AVA, and ACE to enable faster routing, higher first-contact resolution, and nature of patient engagement across their 80-plus locations."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:16:17",
+                                    "text": "In particular, AIR is enabling them to handle 30% more patient calls."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:16:25",
+                                    "text": "This integrated AI approach modernizes operations, reduces friction, and enhances patient experience."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:16:37",
+                                    "text": "The key point is that AIR, AVA, and ACE are designed to automate, assist, and analyze across the entire conversation journey."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:16:47",
+                                    "text": "With RingCentral sitting at the very top of the B2C funnel and serving hundreds of thousands of businesses and millions of end users globally, we now have tangible early proof points of our ability to deliver significant customer value via Agentic Voice AI."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:17:05",
+                                    "text": "The compounding flywheel of AIR, AVA, and ACE is building upon the strength of our carrier-grade secure global business communications platform and sets us apart from point solutions contributing to ARPU extension and higher retention."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:17:31",
+                                    "text": "In the number, alongside our Agentic Voice AI suite, we introduced customer engagement bundle, or CEB for EX."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:17:39",
+                                    "text": "CEB is a purpose-built solution who don't need the complexity of a full-scale contact center."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:17:48",
+                                    "text": "Just months after launch, we crossed 1,000 customers, confirming strong demand."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:17:53",
+                                    "text": "CEB is also quickly becoming another vector for RingCentral Agentic Voice AI growth."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:18:04",
+                                    "text": "For customers with dedicated agents that require formal contact centers, RingCX provides an AI-powered customer experience suite, including WEM."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:18:17",
+                                    "text": "Momentum with RingCX remains strong, with adoption by more than 1,500 customers, nearly doubling year over year, while revenue and ARR also more than doubled."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:18:33",
+                                    "text": "In Q4, over half of our $1 million-plus TCV deals included RingCX, and more than 50% of overall RingCX deals included AI."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:18:46",
+                                    "text": "For example, Patient Connect, a specialized health care call center and scheduling provider, uses RingCX with AVA Agent Assist to surface patient insights, cutting handle times by 50%."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:19:04",
+                                    "text": "We also use ACE quality management to replace time-consuming spot checks of call recordings, reducing escalations by 40%."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:19:16",
+                                    "text": "Patient Connect reflects a broader pattern."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:19:21",
+                                    "text": "Our Agentic Voice AI is delivering transformative results across customers of all sizes and industries, ourself included."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:19:32",
+                                    "text": "RingCentral customer support runs the full RingCX suite with WEM and Agentic Voice AI, resulting more interactions upfront, cutting queue volumes by over 50%, accelerating resolution times, and elevating customer experiences."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:19:54",
+                                    "text": "This is reflected in our latest Gartner Peer Insights ranking where service and support scored a new high, placing us in the top tier of communications members."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:20:12",
+                                    "text": "In summary, we're executing on our Agentic Voice AI vision, where AIR, AVA, and ACE create an intelligence layer across every conversation."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:20:24",
+                                    "text": "RCAI utilizing customers spend more, stay longer, and represent a growing share of our business."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:20:33",
+                                    "text": "This sets RingCentral up for hearable growth, expanding profitability, and meaningful long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:20:42",
+                                    "text": "With that, I will hand it over to Vaibhav now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vaibhavagarwal",
+                            "segments": [
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:20:46",
+                                    "text": "Thank you, Kira, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:20:49",
+                                    "text": "As Vlad noted in his comments, we have a durable TAM, well-established competitive mode, a rapidly emerging Agentic Voice AI portfolio, and a well-established GPM."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:21:03",
+                                    "text": "Our AI, while early, is making a meaningfully positive impact on our performance and is already contributing to all key financial metrics."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:21:16",
+                                    "text": "Let me provide more details on our performance and outlook."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:21:21",
+                                    "text": "Q4 was a strong finish to a good year, reflecting our strong position in a growing market and disciplined execution across the board."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:21:31",
+                                    "text": "Over the course of 2025, we meaningfully strengthened our financial profile across all key metrics."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:21:39",
+                                    "text": "Our business is robust, growing, and poised to further benefit from Agentic Voice AI."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:21:47",
+                                    "text": "We believe we are well positioned to continue strengthening our balance sheet and enhancing capital returns, thus positioning the company for sustained long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:22:01",
+                                    "text": "As Vlad noted, in 2025, we surpassed $2.5 billion in revenue, achieved $100 million in ARR from new products, delivered record free cash flow of over $0.5 billion, achieved full-year GAAP profitability, reduced net leverage in SBC, and returned our absolute share count to 2019 levels."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:22:29",
+                                    "text": "These milestones enabled us to drive record free cash flow per share while continuing to invest in innovation at a world-class level."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:22:39",
+                                    "text": "Based on our strong financial performance and outlook that I will be sharing with you shortly, I am now incredibly excited to announce our first-ever quarterly dividend of $0.075 per share."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:22:52",
+                                    "text": "This strategic enhancement to our capital return strategy is reflective of our confidence in the future of our business and our ability to drive long-term cash flows."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:23:04",
+                                    "text": "More details of this dividend are available in our press release."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:23:09",
+                                    "text": "Turning to Q4."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:23:10",
+                                    "text": "Subscription revenue was $622 million, up 5.5% year over year; and total revenue was $644 million, up 4.8%, both in line with guidance."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:23:25",
+                                    "text": "Our core business remained durable in Q4 with stable monthly net retention rate above 99%."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:23:34",
+                                    "text": "Within our customer cohorts, small business and global service provider business, totaling over $1.1 billion in ARR, both grew in double digits with strong unit economics."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:23:48",
+                                    "text": "As Vlad indicated, a key metric moving forward is performance from customers using at least one of our AI products."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:23:56",
+                                    "text": "We refer to these as RCAI utilizing customers."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:24:02",
+                                    "text": "This is currently approaching 10% of our overall ARR, more than doubling year over year."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:24:08",
+                                    "text": "As these RCAI utilizing customers come from all cohorts, this metric better reflects how we manage our business."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:24:17",
+                                    "text": "We plan to report on our progress with RCAI utilizing customers periodically instead of previously disclosed cohort-based metrics."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:24:29",
+                                    "text": "Moving to profitability."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:24:30",
+                                    "text": "Q4 subscription gross margin remained above 80%."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:24:36",
+                                    "text": "Non-GAAP operating margin reached 22.8%, up more than 140 basis points year over year, driven by operating leverage and improved sales and marketing efficiency."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:24:50",
+                                    "text": "Our disciplined approach to equity management resulted in an SBC reduction by over 300 basis points as a percentage of revenue year over year."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:25:01",
+                                    "text": "This contributed to us delivering GAAP operating margin of 6.6%, up about 4 points year over year and GAAP EPS of $0.26. Non-GAAP EPS increased more than 20% to $1.18, above the high end of our guidance."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:25:23",
+                                    "text": "In Q4, we generated $126 million of free cash flow, up 13% year over year."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:25:31",
+                                    "text": "During the quarter, we also repurchased approximately 5 million shares for $135 million."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:25:39",
+                                    "text": "For the full-year 2025, subscription revenue grew 5.6% to $2.43 billion and total revenue increased 4.8% to $2.52 billion."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:25:53",
+                                    "text": "Subscription gross margin was 80.5% and non-GAAP operating margin improved 150 basis points to 22.5%, or $566 million of operating profit."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:26:09",
+                                    "text": "Revenue growth again outpaced operating expense growth, reflecting disciplined hiring, expanded offshoring, vendor consolidation, increased internal use of AI and investments in higher return products and go-to-market more."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:26:28",
+                                    "text": "Our strong operating performance, combined with working capital improvements drove a record $530 million in free cash flow up 32% year-over-year, representing a 21% margin."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:26:40",
+                                    "text": "New equity grants declined 36% to approximately $160 million or 6% of revenue, driving a 340 basis points reduction in SBC as a percent of revenue."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:26:55",
+                                    "text": "As a result, we achieved a full year of GAAP operating profitability with GAAP operating margin of 4.8% and GAAP EPS of $0.48. Non-GAAP EPS grew 18% to $4.36, above the high end of guidance."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:27:15",
+                                    "text": "Weighted average fully diluted shares were approximately 91 million."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:27:20",
+                                    "text": "Free cash flow per share increased 36% to $5.81. Expanding free cash flow per share as well as our GAAP profitability remain core priorities."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:27:33",
+                                    "text": "Turning to our balance sheet."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:27:34",
+                                    "text": "We reduced debt by more than $275 million, ending the year at 1.7x net leverage."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:27:42",
+                                    "text": "We have $955 million of undrawn credit facility, which we expect to use to address the $609 million convertible maturity in March 2026."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:27:54",
+                                    "text": "After that, we have no maturities until 2030."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:27:59",
+                                    "text": "We also used $334 million towards repurchase of shares in 2025."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:28:06",
+                                    "text": "Before I get into specific guidance for Q1 and 2026, let me highlight a few key pillars that are foundational to our long-term strategy."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:28:17",
+                                    "text": "First, we remain committed to investing in durable growth rooted in world-class ongoing innovation."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:28:23",
+                                    "text": "We are spending over $250 million in innovation with the majority going towards our new AI-led products."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:28:32",
+                                    "text": "Second, improving GAAP and non-GAAP profitability and free cash flow."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:28:37",
+                                    "text": "We expect free cash flow of $590 million in 2026 at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:28:44",
+                                    "text": "As Vlad noted, we also expect GAAP operating margins of 9% in 2026 at the midpoint, with a goal of reaching 20% over the next three to four years."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:28:56",
+                                    "text": "Third, we remain focused on reducing SBC to drive improvements in EPS and free cash flow per share."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:29:04",
+                                    "text": "We expect annual grants in dollars to decline further to approximately $150 million in 2026 with further reductions over time."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:29:14",
+                                    "text": "Our goal is to reach a steady state of 3% to 4% SBC as a percentage of revenue over the next three to four years."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:29:25",
+                                    "text": "Fourth, continued deleveraging with a near-term goal of achieving investment-grade credit rating."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:29:32",
+                                    "text": "To that end, we remain committed to reducing our gross debt to $1 billion by the end of 2026."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:29:40",
+                                    "text": "Fifth, returning additional capital in the form of dividends and share buybacks."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:29:46",
+                                    "text": "On the latter note, our Board has approved a $250 million increase in our share repurchase plan, bringing the total authorization to $500 million."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:29:57",
+                                    "text": "With that context, let me turn over to guidance."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:30:00",
+                                    "text": "For the full year 2026, we expect subscription revenue growth of 4.5% to 5.5%; total revenue growth of 4% to 5%; GAAP operating margin of 8.6% to 9.6%, expanding approximately 430 basis points at the midpoint; non-GAAP operating margin of 23% to 23.5%, expanding approximately 75 basis points at the midpoint; free cash flow of $580 million to $600 million, up 11% at the midpoint; SBC of $240 million to $250 million, down about 2 points to approximately 9% of revenue at the midpoint; in-year new stock grants of $145 million to $155 million; free cash flow per share of $6.67 to $6.94, up 17% at the midpoint based on 86.5 million to 87 million shares; non-GAAP EPS of $4.76 to $4.97, up 11% at the midpoint."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:31:21",
+                                    "text": "For Q1 2016, we expect subscription revenue of $622 million to $625 million; total revenue of $640 million to $645 million; GAAP operating margin of 7.1% to 8.2%; non-GAAP operating margin of 22.8% to 22.9%, up approximately 100 basis points year over year; non-GAAP EPS of $1.16 to $1.19; SBC of $60 million to $65 million."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:31:57",
+                                    "text": "In closing, I would like to thank our customers and employees for a strong 2025."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:32:03",
+                                    "text": "And now we look forward to another strong year of execution with Agentic Voice AI, providing a durable tailwind to our business."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:32:12",
+                                    "text": "With that, we will open the call for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:32:22",
+                                    "text": "(Operator Instructions) Brian Peterson, Raymond James."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianpeterson",
+                            "segments": [
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:32:55",
+                                    "text": "Congrats on that above consensus free cash flow outlook for '26."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:32:58",
+                                    "text": "Just maybe double-clicking on that."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:33:00",
+                                    "text": "And with that cash flow, I'd love to understand what are your capital allocation priorities as we think about 2026 and beyond and maybe the longer-term strategy with the opportunity, both for debt payback or the dividends would let be more perspective there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vaibhavagarwal",
+                            "segments": [
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:33:16",
+                                    "text": "Thanks, Brian, for the question."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:33:17",
+                                    "text": "So yes, on free cash flows, we are super proud of what we've accomplished over the last five years -- sorry, the last three years, if you look at our trajectory, we've gone from $100 million to $500 million in free cash flow."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:33:34",
+                                    "text": "And this year, at the midpoint, we are guiding to $590 million, so up 11% year over year."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:33:41",
+                                    "text": "So we are super happy with the progress there."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:33:46",
+                                    "text": "Now with those levels of free cash flows and the consistency with how we are producing them, we have a lot of optionality in terms of our capital allocation priorities."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:34:01",
+                                    "text": "So clearly, the first priority is investing in the growth of the business."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:34:04",
+                                    "text": "So as you read probably in the transcript, we are spending over $0.25 billion of R&D spend."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:34:13",
+                                    "text": "Majority of which is going in our AI LED products."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:34:16",
+                                    "text": "So think of that as 4% to 5% of margin that's getting invested in growth."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:34:23",
+                                    "text": "From there, we are looking to strengthen the balance sheet by reducing our leverage to being investment grade."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:34:32",
+                                    "text": "So we remain committed to bringing our gross debt down to $1 billion by the end of 2026."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:34:39",
+                                    "text": "And also, as a reminder for people, we have a $609 million convert that's coming due in March, and we expect to refi that with the undrawn term loan A facilities."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:34:51",
+                                    "text": "So once we pay down the debt, there is no debt maturities until 2030."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:34:57",
+                                    "text": "So net-net, we've taken care of any near-term debt maturities."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:35:04",
+                                    "text": "After deleveraging, we are returning additional capital through a balanced combination of buybacks, and super excited to announce our first quarterly dividend."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:35:16",
+                                    "text": "So we repurchased about $300 million of stock."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:35:21",
+                                    "text": "Our Board has authorized an incremental $250 million, which takes our available share repurchase balance to $500 million, and we've lowered share count to 2019 levels."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:35:37",
+                                    "text": "And dividends will just complement share buybacks."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:35:40",
+                                    "text": "It's an incremental way of returning capital to our shareholders."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:35:46",
+                                    "text": "And the reason we are very excited about that, and the reason we initiated it now is because of the confidence that we have in our business as well as the strong free cash flows that we are generating."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:36:00",
+                                    "text": "So overall, look, with our recurring revenue model as well as a growing portfolio of AI products and improving profitability profile, we feel comfortable in our capital allocation strategy."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianpeterson",
+                            "segments": [
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:36:18",
+                                    "text": "Great to hear."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:36:18",
+                                    "text": "And maybe just following up."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:36:19",
+                                    "text": "Would love to understand how you would characterize the demand environment versus enterprise, mid-market, SMB."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:36:26",
+                                    "text": "Any color you can kind of share on the various customer segments?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vladimirshmunis",
+                            "segments": [
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:36:33",
+                                    "text": "Repeat the question, please."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianpeterson",
+                            "segments": [
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:36:36",
+                                    "text": "Yes, Vlad."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:36:37",
+                                    "text": "I'm just going to get some perspective on what you're seeing in terms of demand kind of enterprise, mid-market, SMB, just by customer size."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:36:43",
+                                    "text": "What are you seeing in the environment out there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vladimirshmunis",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:36:47",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:36:49",
+                                    "text": "Great question."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:36:51",
+                                    "text": "So demand actually continues very strong across all segments."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:36:56",
+                                    "text": "And we're doing well with new logos, and we're actually doing pretty well with upsells as well across all segments."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:37:08",
+                                    "text": "We are seeing more pricing pressure in the enterprise than in SMB, and in particular, in small business where contracts are shorter duration, and we don't have any [COVID left in] contracts at this point in those segments."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:37:30",
+                                    "text": "Because of that, they are doing -- they are, specifically small business, is growing in double digits and have actually accelerated year-over-year."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:37:46",
+                                    "text": "By the way, this was not always the case, okay?"
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:37:51",
+                                    "text": "So that seems to be very much an area of strength."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:37:55",
+                                    "text": "And as a reminder, between small business and global service providers, in total, there is a bit over $1 billion -- closer to $1.1 billion of combined revenue, and that's growing in double digits and performing well above the Rule of 40 if it were standalone."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:38:24",
+                                    "text": "So we are seeing that."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:38:28",
+                                    "text": "With enterprise, there are still pricing pressures still mostly having to do with COVID left in contracts."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:38:38",
+                                    "text": "And I think as we've indicated on some of the past calls, we expect for that headwind to subside over this current year, entering '27 with a clean fleet from that perspective."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:39:00",
+                                    "text": "Siti Panigrahi, Mizuho."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sitipanigrahi",
+                            "segments": [
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:39:09",
+                                    "text": "I want to dig into a little bit on your profitability."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:39:12",
+                                    "text": "That's impressive seeing the in GAAP profitability and the target for further expansion."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:39:21",
+                                    "text": "So Vaibhav, could you talk about the levers that you're seeing to get there?"
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:39:26",
+                                    "text": "Is it more like gross margin expansion with your own product mix?"
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:39:31",
+                                    "text": "Or you're expecting some kind of operating leverage on any particular line?"
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:39:36",
+                                    "text": "And also in the same context, where do you see this stock risk compensation to come down in the next few years?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vaibhavagarwal",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:39:46",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:39:47",
+                                    "text": "Thank you, Siti, for the question."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:39:48",
+                                    "text": "So let me unpack maybe the three-part question that you had."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:39:54",
+                                    "text": "So relative to operating margins, again, if you look at our trajectory over the last three years, we've doubled operating margins from 12% to 24%."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:40:06",
+                                    "text": "And this year, we are also guiding to a 75-basis-point expansion, and we are expanding margins while we are continuing to invest in innovation."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:40:17",
+                                    "text": "So where that expansion is coming from is a few areas."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:40:20",
+                                    "text": "Number one, as you mentioned, our gross margins continue to be strong at above 80%."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:40:27",
+                                    "text": "Number two, we are very disciplined in terms of spend."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:40:33",
+                                    "text": "And we also have operating leverage in our business."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:40:36",
+                                    "text": "So we've been consistently driving revenue growth, which is outpacing expense growth."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:40:42",
+                                    "text": "And then in terms of our spend, we are really disciplined in terms of our hiring practices."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:40:49",
+                                    "text": "We are offshoring."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:40:51",
+                                    "text": "There is a lot of vendor consolidation."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:40:53",
+                                    "text": "And then Kira talked about this in her script that we have increasing use of AI internally."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:41:01",
+                                    "text": "So all of that is driving operating margin expansion."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:41:06",
+                                    "text": "Now operating margin for us has a broader definition."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:41:09",
+                                    "text": "We also look at it in the context of SBC reduction as well as conversion into free cash flow and free cash flow per share."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:41:19",
+                                    "text": "So we are continuously driving reductions in SBC."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:41:23",
+                                    "text": "We are disciplined in terms of our practices."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:41:27",
+                                    "text": "So if you'll see from our guide, we are going from almost 11% of SBC to 9%."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:41:32",
+                                    "text": "So there's a 200 basis points improvement."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:41:35",
+                                    "text": "And over the longer term -- in the medium term, I apologize, we have laid out a target of SBC being 3% to 4% in the next three to four years."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:41:48",
+                                    "text": "So I think that's point number one."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:41:51",
+                                    "text": "Point number two is we also look at operating margin in the context of free cash flow conversion."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:41:58",
+                                    "text": "So if you go back a few years, there was a delta between our operating margins and free cash flow, and that has come down pretty significantly."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:42:09",
+                                    "text": "So now the quality of the operating margin conversion is pretty high, and we've guided to $590 million this year or up 11%."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:42:19",
+                                    "text": "So net-net, overall, look, we have a lot of operating leverage in our model, and we can always drive higher margins, but we are balancing that expansion in margins with reinvestment in innovation and growth."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:42:34",
+                                    "text": "Overall, from a long-term perspective, we feel comfortable with the long-term sustainability of both operating margins and free cash flows because there are a number of structural drivers."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:42:47",
+                                    "text": "And we have a scaled revenue model, which produces recurring revenue and as high as net retention rates, as Vlad indicated, we have embedded operating leverage in the model, and we are being very disciplined in terms of how we are deploying that cash."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:43:04",
+                                    "text": "So overall, we believe we have a strong foundation to continue to keep improving both operating margin as well as free cash flow."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sitipanigrahi",
+                            "segments": [
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:43:16",
+                                    "text": "And then a quick follow-up on AIR that grew 8,000-plus customer."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:43:24",
+                                    "text": "So that's pretty good."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:43:26",
+                                    "text": "But what's the average contract value for those AIR customers?"
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:43:31",
+                                    "text": "Are you seeing the ARPU for AI-related customer different -- I mean, anything changes?"
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:43:39",
+                                    "text": "How does it compare that versus non-AI customer."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:43:43",
+                                    "text": "Basically, I'm trying to understand if you're seeing any kind of meaningful dollar expense and per se with AI."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vladimirshmunis",
+                            "segments": [
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:43:55",
+                                    "text": "Yeah, I'll take that."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:43:58",
+                                    "text": "Vaibhav can add additional details."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:44:03",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:44:03",
+                                    "text": "I'll start with your last question."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:44:05",
+                                    "text": "Are we seeing lift?"
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:44:06",
+                                    "text": "Absolutely."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:44:08",
+                                    "text": "We already said that -- so here are a few things that really want people to appreciate."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:44:18",
+                                    "text": "So one is we have achieved a $100 million ARR exit rate with new products, which we said two years ago, we had zero revenue."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:44:28",
+                                    "text": "We said would be in and we have achieved that."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:44:32",
+                                    "text": "So that's -- yeah."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:44:34",
+                                    "text": "We also said that AI, pure AI comprises a meaningful portion of that, okay?"
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:44:45",
+                                    "text": "And just as a reminder, our new product initiatives include our three AI products, AIR, AVA, and ACE as well as contact center, which is RingCX, okay?"
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:45:03",
+                                    "text": "So AIR, AVA, and ACE together are contributing to that 100."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:45:11",
+                                    "text": "But even more importantly, and this is a new metric that we have put out there, and that would urge people to be judging us on that moving forward."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:45:23",
+                                    "text": "And that is a percentage of overall revenue that comes from customers that utilize at least one of our paid AI products."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:45:35",
+                                    "text": "Now why say paid?"
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:45:38",
+                                    "text": "Because all of our customers are utilizing some AI in their portfolio, okay?"
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:45:49",
+                                    "text": "But a subset is paying for AI."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:45:52",
+                                    "text": "So this is the dollars -- AI dollars, paid AI dollars that comprised the 100."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:45:59",
+                                    "text": "But they pull together at this point, almost 10% of our ARR, so in the $250 million range to date, okay?"
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:46:11",
+                                    "text": "So it has a direct impact but a much more stronger and $0.25-like billion indirect impact, both in ARR and also very importantly, it is showing significantly better retention and our overall is pretty good, world-class, we think."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:46:37",
+                                    "text": "But now it is showing net retention substantially above 100% across the board."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:46:45",
+                                    "text": "That includes small business."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:46:46",
+                                    "text": "So I hope I answered that question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:46:51",
+                                    "text": "Elizabeth Porter, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesfaucette",
+                            "segments": [
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:46:52",
+                                    "text": "This is Jamie on for Elizabeth."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:46:56",
+                                    "text": "Could you great to just get a sense on how you're seeing the different uptake of AI across different go-to-market channels, maybe like thinking about the GSP space or sort of verticals, whether it's enterprise versus SMB?"
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:47:18",
+                                    "text": "SP-3 Gary, you want to take that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kiramakagon",
+                            "segments": [
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:47:22",
+                                    "text": "Yeah, sure."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:47:23",
+                                    "text": "So James, the uptake has been good across segments on direct and channel."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:47:33",
+                                    "text": "I would say that AIR -- where we launched our AS, we have three products, AIR, AVA, and ACE."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:47:42",
+                                    "text": "AIR is having particularly a good uptake in the smaller customers as it's really easy to set up and especially in the small business, where they're pressed for just pure resources to be able to take in-coming calls, for example, that's been like a lifesaver for customers, being able to go from anywhere in improved taking to all the way that translates to real revenue."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:48:18",
+                                    "text": "Our AVA product, particularly sells well with our midsized customers and ACE across the world."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:48:30",
+                                    "text": "This is the product that does a post-call analysis."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:48:35",
+                                    "text": "In terms of a similar direct end channel, and I would say that on the GSP side, we announced last quarter a AT&T taking it to market."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:48:48",
+                                    "text": "Now we've got TELUS taking to markets."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:48:50",
+                                    "text": "We've got other GSP speaking of our AI products to market."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:48:55",
+                                    "text": "So seeing very consistent and repeated uptake on AI products with the GSP constituency as well."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:49:08",
+                                    "text": "And in terms of the results, we spoke a little bit during the script was real numbers that support why customers are using it, and it goes from essentially improving their revenue profile to be able to expand, to be able to monitor quality, to be able to achieve their strategic goals such as, for example, one of the customers that we quoted achieving their rating classification so they can take in and attract more providers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:49:53",
+                                    "text": "Andrew King, Rosenblatt."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewking",
+                            "segments": [
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:49:55",
+                                    "text": "Just wanted to get some extra color on how you might have adjusted your partner program in order to reflect the company's new AI priorities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vladimirshmunis",
+                            "segments": [
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:50:09",
+                                    "text": "Really, really good question."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:50:14",
+                                    "text": "Look, we have a well-established and a well-differentiated partner network."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:50:22",
+                                    "text": "We have a pretty good understanding of which partners cater to what audiences."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:50:28",
+                                    "text": "We also know what our golden verticals are, and a couple that really stick out at this point is healthcare and financial services."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:50:42",
+                                    "text": "And then there is also SLED which is doing very well for us as well."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:50:51",
+                                    "text": "So at a high level, we are going with those partners."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:50:59",
+                                    "text": "And I would say that, that would be a tip of the spear for us."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:51:05",
+                                    "text": "Over time, we believe that AI will be utilized across the board and adding virus in all -- but this is the one that come to mind first."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:51:19",
+                                    "text": "Also, GSPs generally tend to -- their user bases tend to be SMB in their own right."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:51:33",
+                                    "text": "And this is another testament to how well our AI and AIR in particular, is playing in SMB is that not only is it doing well for us, but also most of our GSP partners have now lined up and is deployed or we'll be deploying shortly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:52:07",
+                                    "text": "(Operator Instructions) Ryan MacWilliams, Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "cyrusnautica",
+                            "segments": [
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:52:13",
+                                    "text": "Hey, this is Cyrus on for Ryan."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:52:18",
+                                    "text": "With the recent announced integration with open AI like 5.2 voice model, what are OpenAI's models bringing specifically to the Ring platform that are enhancing your voice offering?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kiramakagon",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:52:36",
+                                    "text": "Well, in the press release, we clearly spoke about 5.2 model."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:52:42",
+                                    "text": "Generally, I would say that we utilize the models that make the most sense for the transaction that is being analyzed and most cost effective."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:52:56",
+                                    "text": "So we always test all the models, 5.2 is the latest model and shows very good results."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:53:03",
+                                    "text": "So we look for accuracy, we look for latency."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:53:07",
+                                    "text": "We look for things to optimize during essentially processing and apply what's best in that particular scenario."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:53:18",
+                                    "text": "And I should add to that as well that the platform generally is model agnostic, and so we also utilize other models as they're applicable to specific needs of what's being processed at the time, whether it's a real-time transaction or post-processing transactions."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:53:41",
+                                    "text": "So different models apply and there -- we always do arbitrage between the models."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:53:50",
+                                    "text": "I would like to turn the conference back over to Steven Horwitz for any closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenhorwitz",
+                            "segments": [
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:53:58",
+                                    "text": "Thank you, everyone, for joining us today."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:54:00",
+                                    "text": "We look forward to seeing you next quarter and also seeing you at Enterprise Connect in March."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:54:08",
+                                    "text": "Please contact the Investor Relations at ir@ringcentral.com, if you'd like to attend."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:54:15",
+                                    "text": "I will be also sending out an invitation soon."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:54:18",
+                                    "text": "Thank you very much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:54:20",
+                                    "text": "The conference has now concluded."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:54:22",
+                                    "text": "Thank you for attending today's presentation."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:54:25",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "company": "Rapid7 Inc",
+    "date": "2026-02-10 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Corey Thomas",
+            "quote": "We are operating in a period of significant disruption across the software sector, driven by a fundamental reevaluation of what AI means for software businesses... The rapid advancement of agentic AI capabilities has created a real uncertainty about the durability of many software business models, particularly those built around per seat pricing.",
+            "interpretation": "Management explicitly frames AI as disruptive to software business models (industry-level threat framing), though they position Rapid7/cybersecurity as structurally resilient."
+        },
+        {
+            "speaker": "Corey Thomas",
+            "quote": "First, we're shipping significant portions of our operational services work to our AI layer and redeploying our expert talent towards higher-value customer engagement.",
+            "interpretation": "Clear signal of workflow reallocation enabled by AI; implies efficiency/role redesign rather than direct job cuts."
+        },
+        {
+            "speaker": "Corey Thomas",
+            "quote": "many of the repetitive pattern-based tasks within our SOC operations... are being systematically transitioned to our agentic AI workflows. This is not about reducing our commitment service. It's about freeing our experienced security professionals to focus on what they do best",
+            "interpretation": "Explicitly discusses AI replacing parts of human work in SOC operations, but frames it as productivity and redeployment (not layoffs)."
+        },
+        {
+            "speaker": "Corey Thomas",
+            "quote": "customers are asking for us is they want us to do more, they help them do more or less... it's also crowded out staff and customers are dealing with increasingly complex environments",
+            "interpretation": "Links AI-driven environment to staffing constraints on the customer side; indicates demand for vendors to deliver more with less labor."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

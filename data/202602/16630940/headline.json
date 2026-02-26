@@ -1,0 +1,75 @@
+{
+    "EventId": 16630940,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 New York Times Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T23:55:26.393000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "EE0887EB-241B-463C-91F4-992A1BB24F3B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "New York Times Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NYT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8444133940",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "514FC948-DB27-413A-8A27-AE750158E461"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "731D1255-48BC-487D-8956-DF4224D74BB4"
+    },
+    "Transcript": {
+        "TranscriptId": "4499A68B-2832-4C4A-ADEE-520290C422CE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

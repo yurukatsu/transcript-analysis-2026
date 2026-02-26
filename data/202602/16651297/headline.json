@@ -1,0 +1,60 @@
+{
+    "EventId": 16651297,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 UL Solutions Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T18:33:17.723000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "UL Solutions Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ULS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3E0442EE-CB28-4650-ABBA-4C4382EA2787"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CF5BE725-7DB5-4464-AB9A-66FC95F87E18"
+    },
+    "Transcript": {
+        "TranscriptId": "9BD037AB-7EB8-4828-8703-7480F240EE25",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

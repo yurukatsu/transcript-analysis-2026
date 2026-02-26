@@ -1,0 +1,60 @@
+{
+    "EventId": 16656292,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Huron Consulting Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T01:58:53.817000",
+    "Duration": {
+        "StartDateTime": "2026-02-24T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-24T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Huron Consulting Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HURN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "14681099-723D-4427-BBCC-E3CD45D05950"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "698A9156-E4C1-4EE3-955B-7369574FB8C1"
+    },
+    "Transcript": {
+        "TranscriptId": "4F7BF8E0-AF35-4E96-8FDC-C8F4AFE8BB7B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

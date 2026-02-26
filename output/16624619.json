@@ -1,0 +1,44 @@
+{
+    "company": "Roblox Corp",
+    "date": "2026-02-05 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "David Baszucki (organizer)",
+            "quote": "We're sharing more and more the AI tech we're building on top of our enormous data to continue this expansion with the use of AI. This week, we launched 4D generation, which allows experiences to include creation of new objects simply by users prompting and creating by AI.",
+            "interpretation": "Frames generative AI as a product/platform capability that expands creation on Roblox (opportunity), not as a job/workforce threat."
+        },
+        {
+            "speaker": "David Baszucki (organizer)",
+            "quote": "Every day, we capture roughly 30,000 years of human interaction data on Roblox... We're actively using this data to develop and train AI models... I want to highlight that we're internally now running over 400 AI models.",
+            "interpretation": "Indicates AI is a major, ongoing investment area (high management seriousness), but without linking to workforce reductions or job displacement."
+        },
+        {
+            "speaker": "Naveen Chopra (organizer)",
+            "quote": "the pace of innovation in AI is a tremendous accelerant and has the potential to help us grow beyond gaming",
+            "interpretation": "Explicitly positions AI as a growth accelerant (opportunity framing)."
+        },
+        {
+            "speaker": "Naveen Chopra (organizer)",
+            "quote": "It incorporates investments that we've talked about related to continued growth in users and engagement and also AI workloads.",
+            "interpretation": "Shows AI is being funded as part of operational planning (serious response), again without threat-to-jobs language."
+        },
+        {
+            "speaker": "David Baszucki (organizer)",
+            "quote": "I would flip it and share how we think about it internally, which is an opportunity for disruption in the opposite direction, which is an opportunity for the expansion of the Roblox division beyond gaming",
+            "interpretation": "Directly responds to disruption concerns by reframing AI as an opportunity rather than a strategic threat to the business model."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

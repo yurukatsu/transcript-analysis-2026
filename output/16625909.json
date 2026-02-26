@@ -1,0 +1,39 @@
+{
+    "company": "Gladstone Investment Corp",
+    "date": "2026-02-04 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 1
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "David Dullum (organizer)",
+            "quote": "\"most of our companies are -- to the extent that AI is important, they're actually using it to some degree.\"",
+            "interpretation": "Management describes AI as being adopted within portfolio companies, framing it as generally beneficial/usage-oriented rather than a disruptive threat."
+        },
+        {
+            "speaker": "David Dullum (organizer)",
+            "quote": "\"a number of our portfolio companies are utilizing various aspects of AI, which is enhancing their -- either their efficiency\"",
+            "interpretation": "Positions AI as an efficiency enabler; implies productivity gains but does not explicitly connect to job losses or workforce reductions."
+        },
+        {
+            "speaker": "David Dullum (organizer)",
+            "quote": "\"they've been using some aspect of AI in helping them to really design efficiently some of their products\"",
+            "interpretation": "Concrete example of AI used in product design, reinforcing opportunity framing (process improvement) rather than business model or employment threat."
+        },
+        {
+            "speaker": "David Dullum (organizer)",
+            "quote": "\"I would say, yes, we're more a beneficiary to some extent than necessarily... there may be real competition for that, I would say we don't have that in our portfolio.\"",
+            "interpretation": "Explicitly downplays AI as a competitive/business-model threat to the portfolio; suggests limited exposure to AI-driven displacement risk."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

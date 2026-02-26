@@ -1,0 +1,60 @@
+{
+    "EventId": 16603363,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Golub Capital BDC Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-03T20:29:49.193000",
+    "Duration": {
+        "StartDateTime": "2026-02-02T16:45:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-02T16:45:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Golub Capital BDC Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GBDC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-02T16:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-02T18:45:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "33DE425D-CF41-4DBD-924B-93272A8D0B42"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-02T18:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-02T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7FB5667B-8EF4-4246-917A-7EA6AF0EB10C"
+    },
+    "Transcript": {
+        "TranscriptId": "7A216A1B-16F9-4556-A909-F529EBF9FB61",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

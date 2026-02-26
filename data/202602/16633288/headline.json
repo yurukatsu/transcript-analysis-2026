@@ -1,0 +1,75 @@
+{
+    "EventId": 16633288,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Teradata Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T00:15:42.310000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "54B9ADDC-C595-48D5-B96C-DC83FF55E199",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Teradata Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TDC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-6468446383",
+        "Password": "738113",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "73C92BFF-4952-429A-8957-0C5FEA14270B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T06:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "460BED6D-87BA-4E94-AB86-3A638AF26483"
+    },
+    "Transcript": {
+        "TranscriptId": "EA4C5CD7-F984-4AA5-B1C4-9EDBFC5B46A2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

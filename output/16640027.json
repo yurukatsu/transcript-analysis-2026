@@ -1,0 +1,24 @@
+{
+    "company": "TKO Group Holdings Inc",
+    "date": "2026-02-25 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Mark Shapiro (organizer)",
+            "quote": "We are insulated from AI disruption.",
+            "interpretation": "AI is mentioned only in passing and framed as not a risk; no discussion of job displacement, restructuring, or business-model threat from generative AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

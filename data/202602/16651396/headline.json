@@ -1,0 +1,71 @@
+{
+    "EventId": 16651396,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Unisys Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T16:38:14.340000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Unisys Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UIS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8446955518",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9CEB1F57-C591-48FE-A85D-3DD7BDF374F4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0416CFCA-415C-46AC-BF25-8DCB66381494"
+    },
+    "Transcript": {
+        "TranscriptId": "8E6D7471-F201-4A06-B5E9-20EE658E20A9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

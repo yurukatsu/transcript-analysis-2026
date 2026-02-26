@@ -1,0 +1,75 @@
+{
+    "EventId": 16606640,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 CME Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T19:30:50.810000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "6601698D-3DF0-47DA-8771-D8BA0A365E3C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "CME Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CME.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8779183040",
+        "Password": "1944793",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "69C36B2F-20A6-4ED9-B3EB-0B656EF4EE77"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "68748F97-8B0E-4045-9A60-98F2D105902A"
+    },
+    "Transcript": {
+        "TranscriptId": "F0FD6250-7BDD-4CA6-A9B4-9DA39F524E3B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

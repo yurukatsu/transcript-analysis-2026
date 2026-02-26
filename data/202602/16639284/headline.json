@@ -1,0 +1,71 @@
+{
+    "EventId": 16639284,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 PJT Partners Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-03T17:48:46.277000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "PJT Partners Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PJT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8333161983",
+        "Password": "PJTP4Q25",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "196E92E2-3600-4C75-A4BE-6E4421AF8A4B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-06-04T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "68EA3645-3B70-4404-A4BD-DAF6F87BC56A"
+    },
+    "Transcript": {
+        "TranscriptId": "8AB3B39A-DA25-438B-AE42-27845C523C57",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

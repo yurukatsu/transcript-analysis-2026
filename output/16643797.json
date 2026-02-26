@@ -1,0 +1,24 @@
+{
+    "company": "Sohu.com Ltd",
+    "date": "2026-02-09 12:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 1
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Unidentified Company Representative_2 (organizer)",
+            "quote": "We were seeing pushing the application of AI, especially in terms of the creation of game device plan, which we think is the essential thing for the company's production of gaming industry.",
+            "interpretation": "Management frames AI as something they are adopting to support game production/creation (an internal capability/productivity opportunity), with no language about disruption risk, job losses, or workforce restructuring."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": false
+    },
+    "confidence": "Medium"
+}

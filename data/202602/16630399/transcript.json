@@ -1,0 +1,2503 @@
+{
+    "event_id": "16630399",
+    "last_edited": "2026-02-11T07:04:39",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138510163315\nEvent Name: Q4 2025 Cloudflare Inc Earnings Call\nEvent Date: 2026-02-10T22:00:00 UTC\n\nP: Operator;;\nC: Phil Winslow;Cloudflare Inc;Vice President, Strategic Finance and Investor Relations\nC: Matthew Prince;Cloudflare Inc;Co-Chairman of the Board, Chief Executive Officer, Co-Founder\nC: Thomas Seifert;Cloudflare Inc;Chief Financial Officer\nP: Matthew Hedberg;RBC Capital Markets Inc;Analyst\nP: Keith Weiss;Morgan Stanley;Analyst\nP: Jonathan Ho;William Blair Capital Partners;Analyst\nP: Gabriela Borges;Goldman Sachs Group Inc;Analyst\nP: Fatima Boolani;Citi Infrastructure Investments LLC;Analyst\nP: Gray Powell;BTIG LLC;Analyst\nP: Shrenik Kothari;Robert W. Baird & Co Inc;Analyst\nP: Adam Borg;Stifel Nicolaus & Company Inc;Analyst\nP: Jackson Ader;KeyBanc Capital Markets Inc;Equity Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "philwinslow": {
+                "id": "philwinslow",
+                "first_name": "Phil",
+                "last_name": "Winslow",
+                "company_name": "Cloudflare Inc",
+                "position": "Vice President, Strategic Finance and Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "matthewprince": {
+                "id": "matthewprince",
+                "first_name": "Matthew",
+                "last_name": "Prince",
+                "company_name": "Cloudflare Inc",
+                "position": "Co-Chairman of the Board, Chief Executive Officer, Co-Founder",
+                "identified": true,
+                "organizer": true
+            },
+            "thomasseifert": {
+                "id": "thomasseifert",
+                "first_name": "Thomas",
+                "last_name": "Seifert",
+                "company_name": "Cloudflare Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "matthewhedberg": {
+                "id": "matthewhedberg",
+                "first_name": "Matthew",
+                "last_name": "Hedberg",
+                "company_name": "RBC Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "keithweiss": {
+                "id": "keithweiss",
+                "first_name": "Keith",
+                "last_name": "Weiss",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jonathanho": {
+                "id": "jonathanho",
+                "first_name": "Jonathan",
+                "last_name": "Ho",
+                "company_name": "William Blair Capital Partners",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "gabrielaborges": {
+                "id": "gabrielaborges",
+                "first_name": "Gabriela",
+                "last_name": "Borges",
+                "company_name": "Goldman Sachs Group Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "fatimaboolani": {
+                "id": "fatimaboolani",
+                "first_name": "Fatima",
+                "last_name": "Boolani",
+                "company_name": "Citi Infrastructure Investments LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "graypowell": {
+                "id": "graypowell",
+                "first_name": "Gray",
+                "last_name": "Powell",
+                "company_name": "BTIG LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "shrenikkothari": {
+                "id": "shrenikkothari",
+                "first_name": "Shrenik",
+                "last_name": "Kothari",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "adamborg": {
+                "id": "adamborg",
+                "first_name": "Adam",
+                "last_name": "Borg",
+                "company_name": "Stifel Nicolaus & Company Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jacksonader": {
+                "id": "jacksonader",
+                "first_name": "Jackson",
+                "last_name": "Ader",
+                "company_name": "KeyBanc Capital Markets Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:27",
+                                    "text": "Hello, and welcome to the Cloudflare fourth quarter 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:45",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:45",
+                                    "text": "I would now like to turn the conference over to Phil Winslow."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:48",
+                                    "text": "You may begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "philwinslow",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:49",
+                                    "text": "Thank you for joining us today to discuss Cloudflare's financial results for the fourth quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:56",
+                                    "text": "With me on the call, we have Matthew Prince, Co-Founder and CEO; Michelle Zatlyn, Co-Founder and President; and Thomas Seifert, CFO."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:05",
+                                    "text": "By now, everyone should have access to our earnings announcement."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:08",
+                                    "text": "This announcement as well as our supplemental financial information may be found on our Investor Relations website."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:15",
+                                    "text": "As a reminder, we will be making forward-looking statements during today's discussion, including, but not limited to, our customers, vendors and partners, operations and future financial performance, our anticipated product launches and the timing and market potential of those products, our anticipated future financial and operating performance and our expectations regarding future macroeconomic conditions."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:38",
+                                    "text": "These statements and other comments are not guarantees of future performance and are subject to risks and uncertainty, much of which is beyond our control."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:47",
+                                    "text": "Our actual results may differ significantly from those projected or suggested in any of our forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:54",
+                                    "text": "These forward-looking statements apply as of today, and you should not rely on them as representing our views in the future."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:00",
+                                    "text": "We undertake no obligation to update these statements after this call."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:05",
+                                    "text": "For a more complete discussion of the risks and uncertainties that could impact our future operating results and financial condition, please see our filings with the SEC as well as in today's earnings press release.Unless otherwise noted, all financial numbers we talk about today other than revenue will be on an adjusted non-GAAP basis."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:25",
+                                    "text": "You may find a reconciliation of GAAP to non-GAAP financial measures that are included in our earnings release on our Investor Relations website."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:34",
+                                    "text": "For historical periods, a GAAP to non-GAAP reconciliation can be found in our supplemental financial information referenced a few moments ago."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:42",
+                                    "text": "We would also like to inform you that we will be participating in Baird's Silicon Slopes Conference on February 26 and Morgan Stanley's Technology, Media & Telecom Conference on March 3."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:53",
+                                    "text": "Now I'd like to turn the call over to Matthew."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:55",
+                                    "text": "Thank you, Phil."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:57",
+                                    "text": "We had a terrific quarter."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:59",
+                                    "text": "We achieved $614.5 million in revenue, up 34% year over year."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:06",
+                                    "text": "We now have 4,298 customers paying us more than $100,000 per year, up 23% year over year."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:14",
+                                    "text": "Revenue from these large customers grew 42% year over year, contributing 73% of our revenue in the quarter, up from 69% in the fourth quarter last year."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:25",
+                                    "text": "Our dollar-based net retention was 120%, up 1% quarter over quarter and 9% year over year."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:32",
+                                    "text": "Our gross margin was 74.9%, just below our long-term target range of 75% to 77%."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:40",
+                                    "text": "We delivered operating profit of $89.6 million, representing an operating margin of 14.6% and we generated strong free cash flow of $99.4 million during the quarter, again exceeding expectations."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:56",
+                                    "text": "We blew away our previous record for new ACV in the quarter, with strong year over year and quarter over quarter acceleration."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:03",
+                                    "text": "In Q4, new ACV book grew nearly 50% year over year, making it not only a record quarter in absolute ACV dollars but also the fastest growth rate we've delivered since 2021."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:16",
+                                    "text": "We've talked for the last two years about our journey from product-led growth to true enterprise sales."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:22",
+                                    "text": "I'm proud to report our go-to-market engine is firing on all cylinders."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:27",
+                                    "text": "Some highlights."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:28",
+                                    "text": "Global sales productivity increased year over year for the eighth consecutive quarter, surpassing our all-time high productivity set back in Q4 of 2021, and we believe there's still significant headroom."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:40",
+                                    "text": "Year over year growth in net sales capacity increased at the fastest pace since 2022."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:46",
+                                    "text": "Our sales team achieved the highest quota attainment we've seen in the last four years."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:51",
+                                    "text": "For the fifth consecutive quarter, we added a record number of customers that spend over $1 million per year."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:58",
+                                    "text": "And after starting the year, signing our largest total contract value deal in Cloudflare's history of $130 million over five years, this quarter, we closed the largest annual contract value deal in our history, $42.5 million per year."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:15",
+                                    "text": "This momentum today is the cumulative result of two years of effort to retool our go-to-market team to match our already world-class engineering and product teams."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:25",
+                                    "text": "We've long been a place where the best engineers came to earn their stripes."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:29",
+                                    "text": "The team, Mark Anderson has built deserves credit for making Cloudflare a destination where the best salespeople now know they can come and win."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:38",
+                                    "text": "Speaking of winning, let me highlight some of our customer wins in the quarter."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:42",
+                                    "text": "A leading AI company expanded their relationship with Cloudflare, signing a two year $85 million pool of funds contract for our full platform, selecting Cloudflare as their single long-term infrastructure provider with 100% traffic allocation."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:57",
+                                    "text": "Following a rigorous RFP, they selected Cloudflare over major hyperscalers not just for our unified stack and rapid innovation, but also for our strategic neutrality."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:08",
+                                    "text": "This win underscores a growing trend, the most sophisticated AI companies are choosing Cloudflare as their mission-critical, independent platform to connect, protect and build the future of the AI-driven Internet."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:21",
+                                    "text": "Another leading AI company expanded their relationship with Cloudflare, signing a one year $5.4 million contract for our Workers developer platform and application services."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:31",
+                                    "text": "What's most compelling about this win is that it was a classic build versus buy scenario against the hyperscalers."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:38",
+                                    "text": "In an industry where being first matters, our ready-to-deploy developer platform provided the agility and speed to market they couldn't find elsewhere."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:47",
+                                    "text": "With Cloudflare, this customer is now able to manage heavy global traffic with 99.999% availability."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:53",
+                                    "text": "This deal is a testament to our shift from being just a vendor to instead being a strategic co-innovation partner for the world's most sophisticated AI companies."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:02",
+                                    "text": "A Fortune 100 technology company expanded their relationship with Cloudflare, signing a three year $5.8 million contract, representing a notable upsell from their initial engagement with us in mid-2025."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:16",
+                                    "text": "As a leader in AI, this customer operates under a strict mandate for global resiliency requiring a multi-vendor architecture to ensure zero downtime for their application performance."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:28",
+                                    "text": "We beat out the competition not on price but rather on performance and engineering innovation."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:34",
+                                    "text": "A Fortune 500 technology company expanded their relationship with Cloudflare, signing a two year $45 million pool of funds contract."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:42",
+                                    "text": "While this customer leverages hyperscalers for their primary infrastructure, they found those providers unable to manage the complexity of global third-party applications at scale."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:51",
+                                    "text": "They chose Cloudflare to displace a longtime incumbent, not only for the extensibility of our Workers developer platform and our superior application services but for our ability to fill critical gaps in the hyperscaler model, underscoring Cloudflare's role as a necessary fabric for secure, performant multi-cloud operations."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:12",
+                                    "text": "A major international consumer goods company expanded their relationship with Cloudflare, signing a 3.5-year $6.6 million contract for application services and our Workers developer platform."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:25",
+                                    "text": "For years, this company relied on a fragmented architecture of multiple legacy vendors, which created significant operational complexity and gaps in their security."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:34",
+                                    "text": "Despite an incumbent offering significant discounts to keep the business, this customer chose Cloudflare because of our next-generation architecture and Workers developer platform, which allowed them to customize their edge traffic."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:47",
+                                    "text": "We didn't just replace 3 incumbents, we replaced a legacy mindset, proving once again that when you give developers the best tools, the entire enterprise follows."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:58",
+                                    "text": "A European Global 2000 technology company expanded their relationship with Cloudflare, signing a three year $5.8 million pool of funds contract to provide seamless access to our entire platform."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:11",
+                                    "text": "We signed our first deal with this customer back in February."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:14",
+                                    "text": "After quickly realizing the power of Cloudflare's platform, they came back to us looking to move from a small variable commitment to a deep strategic partnership."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:25",
+                                    "text": "Unlike their legacy incumbents, our combination of best-of-breed security and our Workers developer platform enables sophisticated automation to manage their global infrastructure and greater flexibility to innovate at scale."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:39",
+                                    "text": "It's early days with this customer, and we're already in discussions regarding AI Crawl Control."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:09:45",
+                                    "text": "A large United States government entity expanded their relationship with Cloudflare, signing a 2.5-year $2.2 million contract for our Zero Trust portfolio, including Access, Gateway, DLP, CASB and E-mail Security."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:59",
+                                    "text": "We solved complex compliance requirements that the first-generation zero trust incumbent we displaced could only handle manually and demonstrated our ability to address their most sophisticated use cases that neither a hyperscaler nor the incumbent could solve."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:14",
+                                    "text": "After seeing Cloudflare in action, their security team told us they were shook by the simplicity, automation capabilities and power of our platform."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:10:25",
+                                    "text": "A US media company signed a three year $3.1 million contract for AI Crawl Control, along with application services and Workers."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:10:34",
+                                    "text": "This customer was facing a massive increase in AI scraping, which was crushing their network and driving up infrastructure costs."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:41",
+                                    "text": "They chose Cloudflare to gain visibility into which AI models are consuming their data, allowing them to protect and eventually monetize their unique content."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:10:50",
+                                    "text": "By leveraging Cloudflare Workers to replace years of complex technical debt from an incumbent, they were able to migrate massive Internet properties into production in just two weeks."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:01",
+                                    "text": "This deal proves that as AI accelerates, Cloudflare is the partner of choice for companies looking to protect their IP while improving performance, reducing operational costs and enhancing their security postures."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:14",
+                                    "text": "So what's the trend across all these wins?"
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:11:17",
+                                    "text": "I think first, vendors are once again being sorted between nice-to-haves and must-haves."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:11:22",
+                                    "text": "The quantitative metrics and qualitative wins this quarter again demonstrates that Cloudflare is squarely in the must-have bucket as a non-negotiable linchpin of the modern technology stack."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:11:35",
+                                    "text": "Second, we are seeing the shift to AI and agents drive more demand for Cloudflare services."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:11:40",
+                                    "text": "What we're witnessing is a fundamental replatforming of the Internet."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:11:44",
+                                    "text": "AI is driving a paradigm shift in how software is both created and consumed, and that is turning out to be the biggest tailwind for Cloudflare's network and Workers developer platform."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:55",
+                                    "text": "If you look at the last 30-plus years of the Internet and software ecosystem, they were built for human consumption, people in seats and clicks."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:12:04",
+                                    "text": "Now the agentic Internet is emerging, and we can already see its trends."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:12:09",
+                                    "text": "If humans looked at five sites when they were making a decision, agents might look at 5,000."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:12:15",
+                                    "text": "If humans had to fall back on generalized software and interfaces, agents allow for infinite customizability of every software application for every need."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:12:24",
+                                    "text": "If humans follow a common circadian rhythm to work, agents never need to sleep."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:12:29",
+                                    "text": "Agents in other words, are the ultimate infrastructure multiplier."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:12:33",
+                                    "text": "In turn, they are reshaping the very economics of software."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:12:37",
+                                    "text": "The industry is transitioning from a business model defined by seat licenses to one where the winners are those providing the compute, connectivity and rails and guardrails for these new digital workers at scale."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:12:51",
+                                    "text": "Cloudflare was built for this moment."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:54",
+                                    "text": "We are uniquely architected to capture value on both sides of the agentic interactions."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:59",
+                                    "text": "That means we win when AI applications are built on Cloudflare Workers, but we also win just from the increased usage of all of our products and agentic Internet drives."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:13:09",
+                                    "text": "Let me explain."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:13:11",
+                                    "text": "When the cost of generating code drops to near zero, the volume of new applications explode."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:13:17",
+                                    "text": "It's not a coincidence that most so-called vibe coding platforms are either built on Cloudflare Workers or have us as their preferred deployment target."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:13:25",
+                                    "text": "We exited 2025 with more than 4.5 million human developers active on our platform."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:13:31",
+                                    "text": "It's a lot more if we count their agents."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:13:33",
+                                    "text": "Developers are using workers to run autonomous logic across our global network, containers for sandboxes and AI gateway to manage inference with caching, rate limiting and observability."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:45",
+                                    "text": "AI usage is even driving adoption of our Zero Trust platform to ensure that data is compartmentalized and access granted in limited and controlled ways."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:54",
+                                    "text": "And it's not just established developers, I'm proud that we're ranked the number one cloud platform in the latest Stack Overflow Survey for developers learning to code."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:14:05",
+                                    "text": "But the opportunity extends beyond just the developers building on workers."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:14:09",
+                                    "text": "We're seeing agentic workloads generate an order of magnitude more outbound request to the web than traditional user-driven applications."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:14:18",
+                                    "text": "Over the month of January alone, the number of weekly requests generated by AI agents more than doubled across the Cloudflare network."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:14:26",
+                                    "text": "This is driving increased demand for our whole platform."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:14:30",
+                                    "text": "This is where Cloudflare's scale becomes our moat."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:14:33",
+                                    "text": "With more than 20% of the web already sitting behind Cloudflare's network, we are effectively the global control plane for the agentic Internet."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:42",
+                                    "text": "That's creating a number of new growth opportunities, both with our traditional business as well as what we've begun calling Act 4, helping invent the future business model of the Internet."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:53",
+                                    "text": "If AI agents are the new users of the Internet, Cloudflare is the platform they run on and the network they pass through."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:59",
+                                    "text": "This creates a virtuous flywheel, more agents drive more code execution on our Workers development platform, which in turn drives more demand for Cloudflare's performance, security and networking services."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:15:12",
+                                    "text": "At scale, this compounds powerfully."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:15:15",
+                                    "text": "Given the opportunity we have ahead and how effectively and efficiently our team is executing on it, I wouldn't trade places with any CEO of any other company, public or private."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:15:26",
+                                    "text": "But just to keep things grounded."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:15:28",
+                                    "text": "Let me turn it over to Thomas to walk through our financials."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:15:31",
+                                    "text": "Thomas, take it away."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasseifert",
+                            "segments": [
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:33",
+                                    "text": "Thank you, Matthew, and thank you to everyone for joining us."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:36",
+                                    "text": "Entering the year, we outlined the specific factors that gave us confidence to invest in reaccelerating growth over the course of 2025."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:45",
+                                    "text": "We are proud to report robust fourth quarter and full year 2025 results that validate the strategy and demonstrate our ability to execute our commitments, driving accelerating growth innovating rapidly and delivering financial and operational excellence."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:16:04",
+                                    "text": "We achieved total revenue for the fourth quarter of $614.5 million, accelerating for the third consecutive quarter to 34% year over year, providing clear evidence of the continued momentum in our business."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:16:20",
+                                    "text": "From a geographic perspective, the US represented 49% of revenue and increased 31% year over year."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:16:29",
+                                    "text": "EMEA represented 27% of revenue and increased 31% year over year."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:16:35",
+                                    "text": "APAC represented 16% of revenue and increased 50% year over year."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:41",
+                                    "text": "Turning to our customer metrics."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:16:43",
+                                    "text": "In the fourth quarter, we had approximately 332,000 paying customers, representing a record addition of nearly 37,000 paying customers sequentially and an increase of 40% year over year, driven again by an uptick in customers, including those graduating from the free tier to small paid accounts, particularly for our developer platform products."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:17:09",
+                                    "text": "We ended the quarter with roughly 4,300 large customers, representing an increase of 23% year over year."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:17:17",
+                                    "text": "Revenue contribution from large customers was 73% of revenue during the quarter, up from 69% in the fourth quarter last year."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:17:27",
+                                    "text": "For full year 2025, revenue from large customers represented 69% of total revenue compared with 67% in 2024 and 64% in 2023."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:17:41",
+                                    "text": "We, again, saw particular strength in our largest customer cohort."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:17:46",
+                                    "text": "We ended the year with 269 customers that spend over $1 million with us representing a 55% increase year over year and a record addition of 96 $1 million-plus customers in 2025."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:18:02",
+                                    "text": "For some perspective, we only had 96 $1 million-plus customers in total, just 2.5 years ago."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:18:09",
+                                    "text": "Now that is what Cloudflare is adding in a single year and is still just getting started moving upmarket into the enterprise."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:18:18",
+                                    "text": "This continued significant expansion with our largest customers drove an acceleration in our dollar-based net retention rate to 120% in Q4, up 1% sequentially and 9% year over year."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:18:33",
+                                    "text": "Moving to gross margin."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:18:35",
+                                    "text": "Fourth quarter gross margin was 74.9%, representing a decrease of 40 basis points sequentially and a decrease of 270 basis points year over year."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:18:46",
+                                    "text": "During the fourth quarter, paid versus free customer traffic again increased significantly both year over year and quarter to quarter, resulting in the highest allocation of network expenses to cost of goods sold versus sales and marketing ever."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:19:01",
+                                    "text": "The underlying economics of our network, driven by its inherent scalability and efficiency remained unchanged."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:19:09",
+                                    "text": "Our Workers developer platform also delivered another quarter of outsized growth."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:19:15",
+                                    "text": "While the relative revenue contribution across our four apps can impact near-term gross margin, the unit economic margin of our business remains very consistent."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:19:26",
+                                    "text": "Network CapEx represented 13% of revenue in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:30",
+                                    "text": "We expect network CapEx to be 12% to 15% of revenue for full year 2026."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:37",
+                                    "text": "Turning to operating expenses."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:39",
+                                    "text": "Fourth quarter operating expenses as a percentage of revenue decreased by 3% year over year to 60%."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:19:47",
+                                    "text": "Our total number of employees increased 21% year over year, bringing our total headcount to approximately 5,200 at the end of the quarter."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:19:57",
+                                    "text": "Sales and marketing expenses were $214.4 million for the quarter."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:20:02",
+                                    "text": "Sales and marketing as a percentage of revenue decreased to 35% from 36% in the same quarter last year."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:20:10",
+                                    "text": "Research and development expenses were $94.9 million in the quarter."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:20:15",
+                                    "text": "R&D as a percentage of revenue decreased to 15% from 16% in the same quarter last year."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:20:21",
+                                    "text": "General and administrative expenses were $61.2 million for the quarter."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:20:27",
+                                    "text": "G&A as a percentage of revenue remained consistent at 10% compared to the same quarter last year."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:20:34",
+                                    "text": "Operating income was $89.6 million, an increase of 33% year over year compared to $67.2 million in the same period last year."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:20:45",
+                                    "text": "Fourth quarter operating margin was 14.6%, consistent year over year."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:20:51",
+                                    "text": "These results highlight our continued commitment to operational excellence."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:20:57",
+                                    "text": "Turning to net income and the balance sheet."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:20:59",
+                                    "text": "Our net income in the quarter was $106.8 million or a diluted net income per share of $0.28. Free cash flow was $99.4 million in the quarter or 16% of revenue compared to $47.8 million or 10% of revenue in the same period last year."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:21:19",
+                                    "text": "We are comfortable with consensus free cash flow estimates for 2026."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:21:24",
+                                    "text": "We ended the fourth quarter with $4.1 billion in cash, cash equivalents and available-for-sale securities."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:21:32",
+                                    "text": "Remaining performance obligations, or RPO, came in at $2.496 billion, representing an increase of 16% sequentially and 48% year over year."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:21:45",
+                                    "text": "Current RPO was 63% of total RPO and grew 34% year over year."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:21:51",
+                                    "text": "Moving to guidance for the first quarter and full year 2026."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:21:55",
+                                    "text": "As a management team, we've always taken a disciplined data-driven approach to scaling Cloudflare and remain committed to creating significant long-term shareholder value with our focus on delivering durable revenue growth while maintaining the strong unit economics of our business."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:22:13",
+                                    "text": "As we transition into 2026, it is visibility into multiple independent growth vectors that give us confidence in our ability to continue to execute against this winning formula."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:22:26",
+                                    "text": "For the first quarter, we expect revenue in the range of $620 million to $621 million, representing an increase of 29% to 30% year over year."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:22:37",
+                                    "text": "We expect operating income in the range of $70 million to $71 million, and we expect an effective tax rate of 20%."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:22:46",
+                                    "text": "We expect diluted net income per share of $0.23, assuming approximately 377 million shares outstanding."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:22:55",
+                                    "text": "For the full year 2026, we expect revenue in the range of $2.785 billion to $2.795 billion, representing an increase of 28% to 29% year over year."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:23:10",
+                                    "text": "We anticipate revenue to be weighed at 46% in the first half of the fiscal year."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:23:16",
+                                    "text": "We expect operating income for the full year in the range of $378 million to $382 million."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:23:24",
+                                    "text": "We expect an effective tax rate of 20%."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:23:27",
+                                    "text": "We expect diluted net income per share over the period to be in the range of $1.11 to $1.12."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:23:35",
+                                    "text": "We expect approximately 377 million shares outstanding based on the assumption of a cash settlement of our 2026 convertible notes."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:23:44",
+                                    "text": "In closing, the strength in our fourth quarter and full year results reinforces our conviction in our strategy and our ability to deliver exceptional long-term value for our shareholders and customers as we continue to pursue the massive opportunity ahead of us."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:24:02",
+                                    "text": "And with that, operator, please poll for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:24:06",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:24:06",
+                                    "text": "Matt Hedberg, RBC."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewhedberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:24:08",
+                                    "text": "Congrats really on a stellar year."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:24:13",
+                                    "text": "It's been quite a year of acceleration."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:24:36",
+                                    "text": "I wanted to kind of wrap two questions in one, if I could."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:24:38",
+                                    "text": "It's obviously been a volatile start to 2026 from a tech perspective."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:24:42",
+                                    "text": "Obviously, the hyperscalers are spending more on CapEx and being punished for that."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:24:46",
+                                    "text": "And at the same time, SaaS vendors are being punished for AI disruption."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:24:50",
+                                    "text": "And I think part of that is we all hear the news around AI agents like OpenClaw and things like Claude Cowork."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:24:57",
+                                    "text": "So I guess, Matthew, my question is, in the short term, how do these agents impact Cloudflare?"
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:25:02",
+                                    "text": "But then also, is there a longer-term perspective on that?"
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:25:05",
+                                    "text": "And maybe as a related question, how are you guys providing the picks and shovels for this agentic infrastructure without absorbing all the GPU costs that some of the hyperscalers are?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:25:15",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:25:17",
+                                    "text": "Thanks, Matt."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:25:19",
+                                    "text": "I -- as I said on the call, there's not another CEO that I would trade places with."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:25:24",
+                                    "text": "I think that we're perfectly positioned for this moment, and the team is extremely excited for it."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:25:32",
+                                    "text": "Obviously, there's there -- I think there's kind of oftentimes the market, strong reactions in both directions."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:25:40",
+                                    "text": "And I don't think every SaaS company is dead."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:25:43",
+                                    "text": "But I do see just the rate at which entrepreneurs and developers are able to build new disruptive ways of taking on what have been legacy incumbents in a way that I've never seen before."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:25:56",
+                                    "text": "And what I'm proud of is a lot of them are building that on top of Cloudflare."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:26:00",
+                                    "text": "I think that on the other side of the equation, you've got a bunch of the agents of the world that are interacting with the Internet, and they're interacting with it at a volume that we've just never seen before."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:26:16",
+                                    "text": "And that's just driving more need for what are classically Cloudflare's services."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:26:22",
+                                    "text": "So the fact that more than 20% of the Internet sits behind us means that the agents have to interact with us, which means we have a seat at the table in defining exactly what the rules and the rails and the guardrails of the future of agentic commerce is going to look like and be, and we are sitting in the middle of that."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:26:43",
+                                    "text": "And so it's been amazing across our business."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:26:46",
+                                    "text": "We've seen, obviously, an enormous amount of strength from our Cloudflare Workers platform, but our Zero Trust platform is getting more and more adoption because it's built from a sense of agentic AI from the beginning."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:26:59",
+                                    "text": "Our standard application services platforms are getting more adoption because people need to be able to keep up with all this new traffic that's coming to the Internet."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:27:09",
+                                    "text": "And as we're thinking about really, what's the future business model of the Internet going to be, I think Cloudflare sits in a position to help define that."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:27:17",
+                                    "text": "And so that's been great."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:27:21",
+                                    "text": "In terms of the CapEx spend, I think we're in a different business in the hyperscalers."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:27:29",
+                                    "text": "The hyperscalers are in the business of buying machines and then renting them back so that they basically get 5x what they paid for them over the course of their useful life."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:27:40",
+                                    "text": "And again, it's a great business for them, but it's not the business that Cloudflare is in."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:27:44",
+                                    "text": "Cloudflare is in the business of getting work done."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:27:46",
+                                    "text": "And so what we are constantly doing is having research teams inside of Cloudflare figure out how you can run AI workloads significantly more efficiently."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:27:56",
+                                    "text": "The hyperscalers is actually have no incentive to do that."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:27:58",
+                                    "text": "They don't want AI workloads to be more efficient because that just means you have to lease fewer machines from them."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:28:07",
+                                    "text": "Whereas we -- because we only charge you for the actual work that's getting done, that means that we're just getting oftentimes as much as 10x the amount of work off of the same GPU that you might get with a hyperscaler."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:28:22",
+                                    "text": "That advantage is part of how we're able to just bring much more out of the CapEx that we spend than others are."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:28:31",
+                                    "text": "Our CapEx has ticked up a little bit, and I think that that's in response to the fact that we've seen an increase in terms of workers, but it's nowhere close to what we're seeing from the hyperscalers."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:28:41",
+                                    "text": "And we continue to think that we will be able to invest behind the demand."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:28:44",
+                                    "text": "And so I hope you'll -- I'm sitting in the Alps right now at the Olympics with Michelle actually."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:28:52",
+                                    "text": "And so I hope you'll forgive it."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:28:54",
+                                    "text": "But I do feel at times like we're kind of goldilocks where we have a business model, which is -- which I think is going to sustain whatever AI brings."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:29:03",
+                                    "text": "AI agents aren't going to replace the massive global network that we have."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:29:07",
+                                    "text": "But we've also done it in a way which is much more capital efficient than some of the hyperscalers."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:29:12",
+                                    "text": "And again, I feel very fortunate to be running this company right now and incredibly proud of our team."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:29:23",
+                                    "text": "Keith Weiss, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "keithweiss",
+                            "segments": [
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:29:31",
+                                    "text": "Congratulations on an amazing quarter and a really amazing year that you guys put together."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:29:38",
+                                    "text": "I think maybe to continue on the discussion you're just having, Matthew, a lot of what's happening with how agents are using the Internet, how Internet traffic is evolving, it's interesting because it involves the application services that you guys have had on board for a while, but also makes use of a lot of the newer capabilities coming on with Workers and what you're doing there."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:30:04",
+                                    "text": "Can you talk to us a little bit more about that how the -- you're seeing the evolution in that Internet traffic and where does it go next?"
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:30:14",
+                                    "text": "And where do some of those like newer acquisitions like Human Native and Astro, where do they fit into that vision?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:30:22",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:30:22",
+                                    "text": "So we're always on the lookout for really smart teams that have done great things to help bring them on board and incorporate them into Cloudflare."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:30:37",
+                                    "text": "And I think both with Human Native and Astro, they perfectly fit that model."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:30:43",
+                                    "text": "In Human Native case, they're really helping us think through what is the next business model of the Internet going to look like."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:30:51",
+                                    "text": "It's going to move, I think, away from advertisement."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:30:54",
+                                    "text": "It's going to move away from subscriptions."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:30:56",
+                                    "text": "It's going to move to something else."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:30:58",
+                                    "text": "And Human Native who came out of Google and we are just extraordinary in thinking about what that future business model looks like."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:31:08",
+                                    "text": "I think that you're going to see extraordinary things from them and they fit right in a Cloudflare and we're excited to have them."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:31:13",
+                                    "text": "In terms of Astro, Astro is one of these incredible developer platforms and frameworks, which underlies a lot of what is building kind of the next generation of the web."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:31:26",
+                                    "text": "And it is powering a lot of the vibe coding systems and targets that people are developing new applications for."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:31:36",
+                                    "text": "And again, it just made a ton of sense for them to sit in."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:31:40",
+                                    "text": "What I think is maybe -- what I think our role is at some level is both to help invent what the future looks like, but then also to take the Internet that we've had, the Internet that we've built over the last 40 years and bring it along with that."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:31:59",
+                                    "text": "And so what we're always trying to do is both work with great companies like Anthropic on their MCP protocols, work with everyone that's in the space, trying to define what that future looks like."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:32:13",
+                                    "text": "But then because our application services sit in front of people and one of the things that people don't understand is, there's a lot different than what people think of sort of just traditional CDNs or other things like that, is that we're actually able to rewrite the content that flows through us as it flows through."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:32:31",
+                                    "text": "So if it turns out that agents are better at speaking, I don't know, Latin than they are speaking English, we can literally rewrite the content that's behind Cloudflare in Latin rather than being in English."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:32:42",
+                                    "text": "Now that's not going to be what agents are good at, but they are going to be better probably at speaking code than they are going to be maybe speaking on other things that we might invent."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:32:53",
+                                    "text": "So I think that what we're able to do and part of the reason we think that our legacy business is going to be incredibly durable is that it's going to be able to automatically bring along all of the rest of the Internet that already sits behind us into whatever comes next."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:33:11",
+                                    "text": "And I think we're going to figure that out."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:33:13",
+                                    "text": "So one of the things I'm thinking a lot about is what happens to small businesses in a agentic commerce world."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:33:20",
+                                    "text": "There's a lot of ways where agents could be very consolidating and actually put a lot of pressure on small businesses."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:33:29",
+                                    "text": "And so I think us in combination with great companies that we're working with, like a Shopify or a Visa or PayPal or Mastercard, we've got to figure out how do we make sure that we bring all of these small business along, give them the right tools."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:33:44",
+                                    "text": "And that's exactly the sort of thing that we're thinking about as we think about Act 4 and it's not going to require you to have to go in and rebuild things."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:33:52",
+                                    "text": "We want to make it one click simple where as soon as we figure out this is what really works, you push a button in that just whatever you had as your old shopping marketplace, that just comes along with it and gets to support whatever agents are going to be providing in the future."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:34:10",
+                                    "text": "I don't know exactly what all those things are going to look like, but we've got an incredible team."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:34:14",
+                                    "text": "We're making smart acquisitions to augment that team and great partnerships with terrific companies to try to think about what that future is."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:34:22",
+                                    "text": "But one way or another, we're at the center of that future."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:34:34",
+                                    "text": "Jonathan Ho, William Blair."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jonathanho",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:34:38",
+                                    "text": "And hope you are enjoying the Olympics."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:34:41",
+                                    "text": "It seems like most of the vibe coding platforms are either built Cloudflare Workers or have Cloudflare as their preferred deployment target."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:34:49",
+                                    "text": "Can you give us maybe some examples of how companies are using Cloudflare Workers for their AI projects?"
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:34:55",
+                                    "text": "And why are these companies maybe picking Cloudflare versus alternative platforms on hyperscalers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:35:04",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:35:05",
+                                    "text": "I mean -- one of my favorite things is to sit down with Aly Cabral who used to run platform at Cloudflare that I want to get closer to customers and say she's actually running our go-to-market effort around our developer tools."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:35:19",
+                                    "text": "And she just had story after story of amazing examples."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:35:24",
+                                    "text": "And so some of the ones she shared with me recently, there's a Fortune 500 pharmaceutical company that literally built a vibe coding platform on Cloudflare where their internal developers are using Workers AI and Durable Objects to build AI-assisted tools, which again, I think, directly proves that some of the largest enterprise customers are trying to figure out how do we stay on top of that?"
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:35:47",
+                                    "text": "How do we give our teams the tools that we need, and they're turning to Cloudflare because it's so easy to incorporate everything that we have and go from idea to application faster than you can anywhere else and in a way that allows rapid prototyping that doesn't blow the budget, which is something that every company is trying to figure out."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:36:10",
+                                    "text": "Another publicly traded technology company is migrating their plug-in sandbox infrastructure to Cloudflare Containers for secure isolated execution of code at scale, which let their customers then prompt deployments directly to their system, but do it in a way which is secure because one of the things that's really scary sometimes about deploying AI tools, especially to customer-facing applications is there can be a lot of damage that they do if one of these agents goes rogue or something goes wrong, the way that we've architected sandboxes allows them to -- and containers allows them to do this secure isolated code deployment."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:36:56",
+                                    "text": "And again, it all comes as part of the toolkit of Cloudflare Workers, which is allowing them to go really quickly."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:37:05",
+                                    "text": "And another example, a leading financial services company has partnered with us to launch an official MCP server designed to allow AI agents like Claude, Cursor or OpenAI to interact directly with the company's payment services."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:37:20",
+                                    "text": "The whole thing is built on Cloudflare Workers."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:37:22",
+                                    "text": "And this allows merchants to manage commerce tasks, such as creating invoices, checking transactions, processing and payments using natural language command and using things that are running on Cloudflare."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:37:35",
+                                    "text": "So again, it's so fun to get the download from Aly where she's just listing a big company after a big company after a big company in addition to all of the startups and everyone else is building on the platform."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:37:48",
+                                    "text": "And I think what they like about us is, first, you get a complete toolkit."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:37:54",
+                                    "text": "Second, that toolkit has been architected in a modern way to build exactly what you need for agents and AI applications."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:38:02",
+                                    "text": "And then third, you get it in a way that can scale up infinitely if it becomes wildly popular and can scale down instantly to zero."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:38:10",
+                                    "text": "So you don't blow the budget if somebody is not actually using the system."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:38:14",
+                                    "text": "That's very different than the hyperscalers, which in order to be able to get access to a GPU at a hyperscaler, anything close to a competitive price, you also have to commit leasing that server for an entire year, which, again, if the project that you're leasing it for doesn't go well, that's out of your budget."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:38:34",
+                                    "text": "And so I think the fact that we've built, again, a complete toolbox which is a modern architecture, how developers want to build applications and then deliver it in an incredibly cost-effective way."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:38:45",
+                                    "text": "That's what is driving so much success from our Workers developer platform."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:38:56",
+                                    "text": "Gabriela Borges, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gabrielaborges",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:39:05",
+                                    "text": "Matthew and Thomas, I wanted to ask you a little bit more about the large deal that you closed this quarter and it reminds me a little bit of the $100 million-plus deal from last year."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:39:14",
+                                    "text": "Give us a sense on how the pipeline is trending for these types of deals?"
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:39:20",
+                                    "text": "What sort of engagement across the acts that you're able to convert when you have these larger deals?"
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:39:25",
+                                    "text": "And what are you learning from the two sort of large deals that you've closed so far, how do you apply those to get the conversion rate up for whatever is in the pipeline?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:39:35",
+                                    "text": "Yeah, I'll start, Gabriela, and then Thomas might have a little bit more to add."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:39:40",
+                                    "text": "What I'd say is we see incredibly strong pipeline."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:39:43",
+                                    "text": "And I think where that pipeline comes from is typically customers that are already using us, us getting to know them, often embedding developers directly with their teams to understand what their use cases and needs are and then figuring out where there are opportunities for us to be able to do something for them that maybe they had budgeted it with a hyperscaler or may be budgeted somewhere else, and they're all of a sudden able to realize that if they do it with Cloudflare, they can do it faster."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:40:18",
+                                    "text": "They can do it in a way which is much more scalable and they can do it in a way which is much, much, more cost effective."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:40:23",
+                                    "text": "And so I think that the work that we're doing to really embed with customers is driving success there."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:40:30",
+                                    "text": "And again, we're still not to a point where we're going to be doing a $100 million deal a quarter, but we will get to that point."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:40:38",
+                                    "text": "And I think we've seen an enormous total addressable market for the Cloudflare Workers platform."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:40:46",
+                                    "text": "And I think that will shift more and more spend away from what people are using the hyperscalers for."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:40:52",
+                                    "text": "So I feel very confident."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:40:54",
+                                    "text": "And again, I think with the success has really been how do we take all these amazing tools that we have, but how do we build those deep relationships with customers in a sophisticated go-to-market organization."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:41:08",
+                                    "text": "And I think you'll just see more and more success from that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:41:25",
+                                    "text": "Fatima Boolani, Citi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "fatimaboolani",
+                            "segments": [
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:41:28",
+                                    "text": "Matthew and Thomas, this is for both of you, I'd love to hear you both opine on this."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:41:34",
+                                    "text": "The pool of funds contracting and engagement vehicle have seen a tremendous amount of success."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:41:40",
+                                    "text": "You've only compounded the credibility and trust with that sales motion."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:41:45",
+                                    "text": "So I was hoping you could give us a sense of what the next phase and leg of pool of funds traction is for the business?"
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:41:55",
+                                    "text": "And Thomas, any sense of how we should think about higher variability, more usage-oriented revenue creating more volatility in the model or revenue forecasting rather?"
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:42:11",
+                                    "text": "And how we should think about that and internalize that as we think about the model over the next year or two?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:42:19",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:42:20",
+                                    "text": "Fatima, I'll start and then Thomas can answer the second question."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:42:24",
+                                    "text": "So I think what pool of funds really represents is customer trust and their commitment to knowing that they may not know exactly what features they're going to use."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:42:34",
+                                    "text": "They may not know exactly how much they're going to use."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:42:37",
+                                    "text": "But they know that they believe that Cloudflare is going to provide a series of tools and features that are going to be critical to their business, and they know that they want to have access to any of those tools regardless of what needs come up."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:42:52",
+                                    "text": "And so I think that the -- your question was sort of what's the next -- what's our next trick."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:42:59",
+                                    "text": "I think we've got a long way to go with this trick."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:43:02",
+                                    "text": "It still represents a relatively low percentage of revenue, although growing quickly."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:43:11",
+                                    "text": "And so I think that that's going to be something as we build deeper relationships with customers, as we make sure that they understand everything that we have to offer that we'll be able to deliver across that broader set of speakers."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:43:26",
+                                    "text": "And Thomas, I'll turn it over to you to talk about variability."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasseifert",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:43:30",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:43:31",
+                                    "text": "Maybe some more color on pool of funds in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:43:35",
+                                    "text": "It was about 20% of ACV in the fourth quarter booked."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:43:42",
+                                    "text": "Around mid-teens for all 2025."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:43:46",
+                                    "text": "With a higher share of pool of funds, we have a higher share of variable revenue in the overall number."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:43:52",
+                                    "text": "So there is some volatility that you might expect for that, and we are trying to compensate for that as we guide."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:44:00",
+                                    "text": "I think it's fair to say as revenue from pool of funds still has grown and continues to grow, we can expect that sequentially bigger Q4s and sequentially smaller Q1s, I think, as compared to just linear revenue recognition deals."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:44:29",
+                                    "text": "Gray Powell, BTIG."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "graypowell",
+                            "segments": [
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:44:32",
+                                    "text": "Congratulations on the really strong results."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:44:37",
+                                    "text": "So yes, look, I know there's a lot of excitement around the newer products, particularly developer services."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:44:44",
+                                    "text": "We've also been picking up good data points just around an increased need for things within core application services."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:44:52",
+                                    "text": "And I know you hit on this in the prepared remarks, but could you talk about -- can you just talk more about what you're seeing there, particularly as customers look to deploy AI."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:45:02",
+                                    "text": "How do you see the material pickup in Act 1 relative to prior quarters?"
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:45:07",
+                                    "text": "Just how should we think about the growth profile there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:45:09",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:45:11",
+                                    "text": "I think that -- so Gray, first of all, thank you for asking about some of the other products, the teams that work hard on them every day are proud of building the best products that they have in the world."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:45:24",
+                                    "text": "And even though they aren't the ones that always get the most attention, they still form a lot of the foundation of what we do at Cloudflare and they're still incredibly important to us."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:45:33",
+                                    "text": "I think in this particular case, the first place that we saw just demand was actually from a lot of the AI companies, where the AI companies would say to us, we can't continue to operate our systems unless we can have the security and ability to deal with the load, which Cloudflare provides by default."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:45:58",
+                                    "text": "Every time you run a query against an AI company, it's pretty expensive to deal with those queries."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:46:03",
+                                    "text": "And so being able to sort out who's a human and who's not a human, which is something we're the best in the world at, is really important for the AI companies, and that's driven actually just a lot of those initial relationships that are there."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:46:18",
+                                    "text": "What really took off in Q4, though, was where we saw other companies, media companies, e-commerce companies, companies that were just doing more traditional things online, seeing such an enormous uptick in how agents were interacting with their systems."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:46:39",
+                                    "text": "I mean if any of you have used a tool like a ChatGPT or a Grok or a Claude, and you just watch how many different things it is looking at for every query that you send out, that's just an order of magnitude increase in the volume of queries that are coming to the Internet."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:47:05",
+                                    "text": "And so the people who are providing what is that Internet that they're querying against, they need ways to do that in a way which is efficient and able to continue to scale."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:47:16",
+                                    "text": "And Cloudflare is -- and again, those application services functions that we have, the kind of Act 1 products that we have, are really critical of being able to deliver that."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:47:27",
+                                    "text": "But it goes beyond that."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:47:28",
+                                    "text": "If you look at something like the new agents that people are running on their own machines often, the amazing thing is that people are waking up very quickly."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:47:45",
+                                    "text": "We're sort of speedrunning all of the security challenges that are out there, where all of a sudden you say, I've just given my agent access to everything in my life, what could go wrong?"
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:47:56",
+                                    "text": "People are very quickly figuring out a lot could go wrong and so you got to put controls in place."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:48:01",
+                                    "text": "And that's exactly where our Act 2 or Zero Trust products come into play, where we've actually seen a real uptick even in a self-service business of the Zero Trust products."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:48:11",
+                                    "text": "Now that's not going to deliver huge revenue from people that are just self-service home customers."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:48:18",
+                                    "text": "But as we see those reps, as we become more familiar in the market for those products that we're able to provide, that's just going to help us sell even to a large enterprise business."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:48:29",
+                                    "text": "So again, across the AI spectrum, I know that AI is putting pressure on some companies that are out there."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:48:37",
+                                    "text": "It's not putting pressure on Cloudflare."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:48:39",
+                                    "text": "We are seeing it as nothing but a tailwind for us, both for our developer tools and kind of the Act 4 stuff that we're working on, but actually for even our legacy products like application services and Zero Trust as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:48:57",
+                                    "text": "Shrenik Kothari, Robert Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shrenikkothari",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:49:08",
+                                    "text": "Congrats on the great execution and really excited what the opportunity is ahead."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:49:13",
+                                    "text": "So Matthew, just double-clicking into Act 4, particularly in light of the wins, like the media company signing that $3.1 million contract for AI Crawl Control."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:49:25",
+                                    "text": "So as you're engaging with publishers, can you share early feedback around adoption towards this opt out controls to block scraping, but also the evolution of a structured marketplace model here."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:49:39",
+                                    "text": "And I had a quick follow-up."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:49:43",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:49:45",
+                                    "text": "So I think this is an exciting area."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:49:48",
+                                    "text": "It's an area that I think we've been leaders in."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:49:52",
+                                    "text": "And we're sort of in this -- we're in this interesting position because we're not an AI company."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:49:58",
+                                    "text": "We're not building a foundational model."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:49:59",
+                                    "text": "We're also not a media and content company but 80% of the AI companies use us."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:50:05",
+                                    "text": "So we know them."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:50:06",
+                                    "text": "We have deep relationships with them and then a huge percentage of the Internet users as well and increasingly more and more of the world's publishers use us."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:50:16",
+                                    "text": "And so I think we've been sort of that neutral honest broker between the two sides that can come together and say, okay, like in order for this to all work, the Internet needs to have a business model, like people who create content deserve to get paid."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:50:33",
+                                    "text": "And one of the things that actually surprised me to some extent, which might be relevant to a lot of you listening in, is we've actually been getting called not just from like the Associated Press and BBC and New York Times, but we've been getting calls increasingly from banks where their research teams are saying, we're actually seeing fewer people subscribe to and read our research because the AI companies, the people are just turning the AI companies, they're slurping all the data down and taking that intellectual property."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:51:01",
+                                    "text": "Again, I think journalists get deserved to get paid, but so do research analysts."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:51:05",
+                                    "text": "And so you all deserve to be able to monetize the work that you're creating, and we're going to have to create some new business to support that because AI bots don't click on ads, and it's going to be something which is different going forward."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:51:22",
+                                    "text": "The reaction from the content creator side has been just overwhelmingly positive."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:51:29",
+                                    "text": "And we come back to something pretty simple, which is just if you create content, it should be up to you who gets access to it and who doesn't, and we can provide the tools to do that."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:51:39",
+                                    "text": "On the AI company side, they also -- again, nobody wants to pay for something that they were getting for free."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:51:48",
+                                    "text": "But I think that they understand that we're a fair broker."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:51:51",
+                                    "text": "And when we walk them through what happens if we don't create some healthy ecosystem here, they say, we get it."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:51:58",
+                                    "text": "We just want to make sure that everyone is treated fairly."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:52:00",
+                                    "text": "And so I think that's a big piece of it."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:52:03",
+                                    "text": "We've seen a lot of other companies start to try and kind of follow in this trend."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:52:07",
+                                    "text": "Microsoft and Amazon have announced content marketplaces."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:52:10",
+                                    "text": "And they may be successful, but what we're hearing from both the AI companies and from the content creators is that because Cloudflare is that trusted neutral third-party that we can be that honest broker between them that they would rather us be the one that figure out what that future business model looks like as opposed to one of the hyperscalers, which is out there creating their own foundational model themselves and might have a very different incentives."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:52:38",
+                                    "text": "So I think 2026 will be the time that we start really talking about what this future business model looks like and how that is going to impact us financially."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:52:48",
+                                    "text": "But we are mostly focused on something which is really simple, which is believe the Internet is important."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:52:55",
+                                    "text": "We believe AI is incredible."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:52:57",
+                                    "text": "But in order for AI to be even more incredible, the Internet needs to be even more robust and full of great original content."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:53:05",
+                                    "text": "And in order for that to happen, there has to be a way for those content creators to get paid by AI companies."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:53:10",
+                                    "text": "And that's what we're trying to figure out."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:53:20",
+                                    "text": "Adam Borg, Stifel."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamborg",
+                            "segments": [
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:53:26",
+                                    "text": "It's great to see the continued go-to-market maturation."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:53:31",
+                                    "text": "And Matthew, so when maybe thinking about the channel mix, I think that ticks up to over 28.5%."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:53:36",
+                                    "text": "So it's a good ongoing momentum there."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:53:40",
+                                    "text": "If you think about the new fiscal year, maybe to provide a quick update on the channel priorities for '26, especially in the context of driving Act 2 and Act 3."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:53:50",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:53:50",
+                                    "text": "So I'll start and then Thomas may have a little more to add."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:53:55",
+                                    "text": "I think one of the things that was really important to Mark Anderson was that in order to really be able to scale and get leverage in a true enterprise sales team, you need the channel-first."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:54:08",
+                                    "text": "And so I think that's something that we really embarked on two years ago."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:54:14",
+                                    "text": "I think we had the willingness to do it."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:54:15",
+                                    "text": "I think we had the margin structure to be able to support it."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:54:20",
+                                    "text": "I think that we were thought of well and we're a good partner generally to channel partners and have been."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:54:28",
+                                    "text": "What I think was missing for a long time for us was, first, we -- our products for a long time were too simple."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:54:35",
+                                    "text": "It was like you -- tagline on our site used to be, give us 5 minutes and we'll supercharge your website."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:54:40",
+                                    "text": "Like there's not a lot of value the value-added reseller can add if they're doing that."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:54:46",
+                                    "text": "Today, when you look at the large value-added resellers, when you look at the giant systems integrators, they're seeing that there's an enormous amount of complexity."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:54:54",
+                                    "text": "There are places where there's integration with other products."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:54:57",
+                                    "text": "There's also, because of Workers with the developer platform an ability for them to actually create their own intellectual property and then sell that over and over again in specific verticals or specific industries, and that's really taken off."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:55:11",
+                                    "text": "I think we started to figure that out really two years ago."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:55:15",
+                                    "text": "I think what we've really focused on over the course of the last -- of 2025 was how do we now make it easier for channel partners."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:55:24",
+                                    "text": "How do we actually publish a price list where they can quote deals without having to check with our team and doing all of that work for us."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:55:34",
+                                    "text": "And that was complicated work but we did that in the second half of 2025."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:55:40",
+                                    "text": "And I think you're going to see the fruit of that through 2026."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:55:43",
+                                    "text": "So we just had our sales kickoff a couple of weeks ago in Las Vegas."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:55:48",
+                                    "text": "And it was just extraordinary to talk to and listen to partners who, again, I think for a long time, were like, hey, we want to work with you, but you don't quite understand us."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:55:59",
+                                    "text": "Well, now they're saying, you've got the team that understands us, you've made our jobs simpler, and we're going to go out there and just sell the hell out of Cloudflare's products."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:56:09",
+                                    "text": "And I think that is how you become again, a true enterprise sales company, and I think Mark Anderson and the rest of his team deserve an enormous amount of credit in teaching me and the rest of the organization how to do that."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:56:22",
+                                    "text": "And a big part of that is about channel and partners."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:56:29",
+                                    "text": "Jackson Ader, KeyBanc Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jacksonader",
+                            "segments": [
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:56:44",
+                                    "text": "Matthew, thank you for recognizing the plight of research analysts."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:56:48",
+                                    "text": "I'll make sure I pass that along."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:56:50",
+                                    "text": "You definitely deserve to eat."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:56:53",
+                                    "text": "Like, definitely, it's important."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:56:56",
+                                    "text": "AI should not take your job, Jackson."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jacksonader",
+                            "segments": [
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:57:00",
+                                    "text": "It's coming."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:57:01",
+                                    "text": "Yes, we'll see."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:57:03",
+                                    "text": "My question though is actually just following up on the channel discussion that you just went through."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:57:10",
+                                    "text": "And I'm curious, one of the only downsides to think about a channel presence is that it does make you a little less nimble, right?"
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:57:19",
+                                    "text": "Like you could -- if you wanted to add sales heads, you could do that a little faster than maybe trying to supercharge the channel."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:57:26",
+                                    "text": "And so I'm curious how you guys are thinking about hiring direct salespeople if you see further demand signals."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:57:33",
+                                    "text": "Like if we're going to continue to accelerate, how nimble can you be like really lean in on the go-to-market motion?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:57:43",
+                                    "text": "Yeah, I'll start and Thomas will say something smarter than I did."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:57:48",
+                                    "text": "But I think that the channel makes you more nimble, not less nimble."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:57:53",
+                                    "text": "We are going to continue to hire great people internally."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:57:58",
+                                    "text": "I think we are hiring and ramping at a rate, which is very, very healthy."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:58:05",
+                                    "text": "But then the channel gives you leverage to be able to do that and execute as well."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:58:11",
+                                    "text": "And so I don't think that that's -- I don't see it as a constraint on our nimbleness."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:58:15",
+                                    "text": "I actually see it as a way of offering leverage to our already very successful inside sales and field sales teams that then use the channel to be able to support themselves."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:58:31",
+                                    "text": "And again, I think it's been -- we've seen -- I think it's still early days, but we've seen through the growth, just real success there."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:58:39",
+                                    "text": "And I don't think we'll ever get to 90% plus of business going through the channel, like the old hardware companies of old, some of the software companies of old, even companies like Zscaler and Netskope that have gone there."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:58:56",
+                                    "text": "I think we will be less than that."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:58:59",
+                                    "text": "But I do think that we can do a lot more with the channel."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:59:03",
+                                    "text": "And I think we've got a lot of what had been the things that have held that back cleared out of the way."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:59:09",
+                                    "text": "And I think that will actually make us faster and more nimble rather than slow us down."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomasseifert",
+                            "segments": [
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:59:15",
+                                    "text": "The only thing I would add is, for us, this is not an either or from a capital allocation perspective, but how we stack both vectors on top of each other, so you can accelerate growth vectors independently, and we've been really successful at this."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:59:31",
+                                    "text": "With the productivity metrics that we shared, we are full speed ahead on adding sales capacity, and we do this early in the year just to get a head start."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:59:49",
+                                    "text": "This concludes the question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:59:52",
+                                    "text": "I'll turn the call to Matthew Prince for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewprince",
+                            "segments": [
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:59:56",
+                                    "text": "I just wanted to thank everyone in the Cloudflare team for an incredible 2025."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "01:00:00",
+                                    "text": "There is a ton of work that goes into having a quarter like the one that we just did, and I'm proud of everyone who helped achieve it."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "01:00:07",
+                                    "text": "We got 2026 ahead of us."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "01:00:09",
+                                    "text": "And again, as I said, I couldn't be more excited to be the CEO of Cloudflare and wouldn't trade places with anyone."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "01:00:14",
+                                    "text": "Thank you all."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "01:00:15",
+                                    "text": "See you back here next quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L431",
+                                    "time": "01:00:18",
+                                    "text": "This concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "01:00:20",
+                                    "text": "Thank you for joining."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "01:00:21",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

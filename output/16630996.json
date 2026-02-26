@@ -1,0 +1,34 @@
+{
+    "company": "Coinbase Global Inc",
+    "date": "2026-02-12 22:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 1,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 1
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Brian Armstrong (organizer)",
+            "quote": "\"Base set a new transaction all-time high with AI agents adopting stablecoin wallets. Base is quickly establishing itself as the onchain home for AI.\"",
+            "interpretation": "AI is referenced as a source of ecosystem activity and adoption (positive/strategic context), not as a risk to jobs or the workforce."
+        },
+        {
+            "speaker": "Brian Armstrong (organizer)",
+            "quote": "\"We're even seeing these AI agents adopt stablecoins for payment, and I believe that stablecoins will be the default payment method for AI agents.\"",
+            "interpretation": "Frames AI agents as a growth driver for stablecoin payments, with no threat language related to employment or operating model disruption."
+        },
+        {
+            "speaker": "Brian Armstrong (organizer)",
+            "quote": "\"we put out some really useful tools for developers to just get any AI agent a crypto wallet and begin to make stablecoin payments and begin to complete agentic commerce essentially.\"",
+            "interpretation": "Signals early product/tooling efforts to enable AI-agent commerce (an opportunity), but without discussing material business-model threat or workforce displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

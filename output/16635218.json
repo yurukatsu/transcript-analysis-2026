@@ -1,0 +1,44 @@
+{
+    "company": "Qualys Inc",
+    "date": "2026-02-05 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Sumedh Thakar (organizer)",
+            "quote": "we believe the next phase of pre-breach risk management will be defined by an agentic AI-driven risk fabric with out-of-the-box business quantification, automated remediation",
+            "interpretation": "Management positions agentic AI as a core product/platform direction (opportunity framing) rather than a threat to Qualys\u2019 business model."
+        },
+        {
+            "speaker": "Sumedh Thakar (organizer)",
+            "quote": "with the element of AI, which is demoralizing cybercrime and enabling adversaries to operate with unprecedented speed and sophistication",
+            "interpretation": "AI is described as increasing attacker capability; this is a mild/implicit threat context (industry threat), not explicitly a threat to Qualys\u2019 jobs or business model."
+        },
+        {
+            "speaker": "Sumedh Thakar (organizer)",
+            "quote": "enabling security and IT teams to quickly augment their existing workforce with highly specialized autonomous experts that significantly reduce time to remediation, increase accuracy, and reduce costs",
+            "interpretation": "Direct workforce-structure implication: AI agents are framed as augmenting teams and reducing effort/costs, implying efficiency impacts, but without explicit headcount reduction/layoffs."
+        },
+        {
+            "speaker": "Sumedh Thakar (organizer)",
+            "quote": "as you look at how customers are thinking of headcount, et cetera, in the agentic AI world, these really help them get to those outcomes pretty quickly",
+            "interpretation": "Signals customers may use agentic AI to address headcount constraints; still framed as enablement/augmentation rather than job displacement."
+        },
+        {
+            "speaker": "Sumedh Thakar (organizer)",
+            "quote": "you cannot show up for the AI fight today with your JIRA tickets and your ServiceNow tickets. You got to be able to do automation and autonomous decision-making to get things fixed",
+            "interpretation": "Positions AI-driven automation as necessary to compete in security operations (strategic imperative), but not described as internal job loss at Qualys."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

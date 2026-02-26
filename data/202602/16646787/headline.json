@@ -1,0 +1,64 @@
+{
+    "EventId": 16646787,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Palo Alto Networks Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-18T04:41:10.540000",
+    "Duration": {
+        "StartDateTime": "2026-02-17T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-17T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2DEAD9D3-D26F-4078-B8C7-9FE4010364F1",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Palo Alto Networks Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PANW.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-17T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CCFC6091-8DFD-48DC-B7C3-13C63CB571FA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-17T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1B9A96E8-5614-401B-AD97-9A796F211D2F"
+    },
+    "Transcript": {
+        "TranscriptId": "5CB4010A-5302-4A9C-8133-3840B138A85D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

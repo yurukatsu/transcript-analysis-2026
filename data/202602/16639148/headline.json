@@ -1,0 +1,71 @@
+{
+    "EventId": 16639148,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Madison Square Garden Entertainment Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-03T21:39:50.570000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Madison Square Garden Entertainment Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MSGE.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8886606386",
+        "Password": "8020251 ",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8FAF554D-BA95-4987-9B94-539F023B9D8F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EB304881-3306-4D5D-A291-65D031E4EC72"
+    },
+    "Transcript": {
+        "TranscriptId": "D0E80968-556E-4457-B458-BFD81D72B078",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

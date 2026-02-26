@@ -1,0 +1,39 @@
+{
+    "company": "Intercontinental Exchange Inc",
+    "date": "2026-02-09 16:20:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "there's certainly a lot of opportunity with AI and our data services... quality data sets that will feed into those large language models over time.",
+            "interpretation": "Frames generative AI primarily as a revenue opportunity (demand for ICE proprietary datasets as inputs to LLMs), not as a threat to the business model or jobs."
+        },
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "investments in terms of employee productivity, bringing some of these models to our -- rolling out across our employee base to really drive increased productivity",
+            "interpretation": "Signals internal GenAI adoption for productivity, but does not explicitly connect to headcount reduction or restructuring."
+        },
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "I don't know that you can have that confidence with maybe an AI model or something on those lines",
+            "interpretation": "Mild competitive/quality caveat versus AI-generated outputs, but positioned as reinforcing ICE\u2019s differentiation (trusted data) rather than a strategic threat."
+        },
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "we're going to be building... a bunch of AI tools that we're going to be plugging into those networks... to really bring the greater efficiency",
+            "interpretation": "Shows a structured product roadmap to embed AI tools into mortgage workflows; described as efficiency/product enhancement, not job displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

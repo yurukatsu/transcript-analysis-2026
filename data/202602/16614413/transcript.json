@@ -1,0 +1,1654 @@
+{
+    "event_id": "16614413",
+    "last_edited": "2026-02-06T03:00:09",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137267743755\nEvent Name: Q4 2025 VeriSign, Inc Earnings Call\nEvent Date: 2026-02-05T21:30:00 UTC\n\nP: Operator;;\nC: David Atchley;VeriSign, Inc;Investor Relations, Corporate Treasurer\nC: D. James Bidzos;VeriSign, Inc;Executive Chairman of the Board, President, Chief Executive Officer\nC: John Calys;VeriSign, Inc;Executive Vice President, Chief Financial Officer\nP: Rob Oliver;Robert W. Baird & Co Inc;Analyst\nP: Jamesmichael Sherman-Lewis;Citigroup Inc.;Analyst\nP: Alexei Gogolev;JPMorgan Chase & Co;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "davidatchley": {
+                "id": "davidatchley",
+                "first_name": "David",
+                "last_name": "Atchley",
+                "company_name": "VeriSign, Inc",
+                "position": "Investor Relations, Corporate Treasurer",
+                "identified": true,
+                "organizer": true
+            },
+            "d.jamesbidzos": {
+                "id": "d.jamesbidzos",
+                "first_name": "D. James",
+                "last_name": "Bidzos",
+                "company_name": "VeriSign, Inc",
+                "position": "Executive Chairman of the Board, President, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "johncalys": {
+                "id": "johncalys",
+                "first_name": "John",
+                "last_name": "Calys",
+                "company_name": "VeriSign, Inc",
+                "position": "Executive Vice President, Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "roboliver": {
+                "id": "roboliver",
+                "first_name": "Rob",
+                "last_name": "Oliver",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jamesmichaelshermanlewis": {
+                "id": "jamesmichaelshermanlewis",
+                "first_name": "Jamesmichael",
+                "last_name": "Sherman-Lewis",
+                "company_name": "Citigroup Inc.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "alexeigogolev": {
+                "id": "alexeigogolev",
+                "first_name": "Alexei",
+                "last_name": "Gogolev",
+                "company_name": "JPMorgan Chase & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:28",
+                                    "text": "Good day everyone."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:35",
+                                    "text": "Welcome to Verisign's fourth quarter in full year 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:40",
+                                    "text": "Today's conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:43",
+                                    "text": "Recording of this call is not permitted unless pre-authorized."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:47",
+                                    "text": "At this time, I would like to turn the conference over to Mr. David Atchley, Vice President of Investor Relations and Corporate Treasurer."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:55",
+                                    "text": "Please go ahead, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidatchley",
+                            "segments": [
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:57",
+                                    "text": "Thank you operator."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:58",
+                                    "text": "Welcome to Verisign's fourth quarter and full year 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:02",
+                                    "text": "Joining me are Jim Bidzos, Executive Chairman, President and CEO; and John Calys , Executive Vice President and CFO."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:10",
+                                    "text": "This call and presentation are being webcast from the investor relations website, which is available under about Verisign on verisign.com."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:18",
+                                    "text": "There you'll also find our earnings release."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:21",
+                                    "text": "At the end of this call, the presentation will be available on that site, and within a few hours, the replay of the call will be posted."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:28",
+                                    "text": "Financial results in our earnings release are unaudited, and our remarks include forward-looking statements that are subject to the risks and uncertainties that we discuss in detail in our documents filed with the SEC, specifically the most recent reports on Form 10-K and 10-Q."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:45",
+                                    "text": "Verisign does not update financial performance or guidance during the quarter unless it is done through a public disclosure."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:51",
+                                    "text": "The financial results in today's call and the matters we will be discussing today include GAAP results and two non-GAAP measures used by Verisign, adjusted EBITDA, and free cash flow."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:03",
+                                    "text": "GAAP to non-GAAP reconciliation information is appended to the slide presentation, which can be found on the investor relations section of our website available after this call."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:13",
+                                    "text": "Jim and John will provide some prepared remarks, and afterward, we will open the call for your questions."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:18",
+                                    "text": "With that, I would like to turn the call over to Jim."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:21",
+                                    "text": "Thank you, David."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:22",
+                                    "text": "Good afternoon to everyone and thank you for joining us. 2025 marked another solid year for Verisign, as we continue to deliver on our mission by extending our record of 100% service delivery for the dotcom and net DNS to an unparalleled 28 years, even as utilization of our services increased significantly."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:41",
+                                    "text": "New registrations during 2025 totaled 41.7 million names, the largest we have seen since 2021."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:48",
+                                    "text": "During the year, the domain name base grew by 4.5 million names or 2.6%, leading to a 2025 ending.com.net domain name base of 173.5 million names."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:02",
+                                    "text": "Our revenue grew 6.4% year over year while EPS grew by 10.1%."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:09",
+                                    "text": "In 2025, we returned $1.1 billion to shareholders through share repurchases and quarterly dividends which were initiated in the second quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:19",
+                                    "text": "The positive domain name-based trends we saw developing in late 2024, gained strength and continued throughout 2025."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:28",
+                                    "text": "During the year, we saw sustained strength and new registrations, renewal rates, and domain name-based growth across our three main regions, the US, EMEA, and APAC."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:39",
+                                    "text": "It is clear to us that end users are seeing value in domain names, and the domain name system, as evidenced by our strong domain name metrics, and the increasing utilization of our infrastructure."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:50",
+                                    "text": "Net registrations added during the fourth quarter were 1.58 million names driven by the strength of new registrations of 10.7 million, which is up from 9.5 million in Q4 of 2024, and a preliminary Q4 renewal rate of 75% compared to 74% a year ago."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:12",
+                                    "text": "We continue to see solid demand for our domain names during the fourth quarter and ongoing registrar engagement with our programs."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:19",
+                                    "text": "As we look to 2026, we're encouraged by the continued strength as we exited 2025 and registrar feedback on our 2026 marketing efforts."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:29",
+                                    "text": "For 2026, we expect a domain name-base growth rate of between 1.5% and 3.5%."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:36",
+                                    "text": "As a reminder, you can monitor the progression of the domain name base which is updated daily on our website."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:42",
+                                    "text": "Our financial and liquidity position remains stable with $581 million in cash equivalents, and marketable securities at the end of the quarter."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:52",
+                                    "text": "There was $1.08 billion remaining available at the end of the quarter under the current share repurchase program, which has no expiration."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:00",
+                                    "text": "As announced in today's earnings release, Verisign's Board of Directors declared a cash dividend of $0.81 per share of Verisign's outstanding common stock to stockholders of record as of the close of business on February 19, 2026, payable on February 27, 2026."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:19",
+                                    "text": "This quarterly amount is an increase of 5.2%, which is consistent with the increase in net income we saw during 2025."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:27",
+                                    "text": "Verisign intends to continue to pay a cash dividend on a quarterly basis, subject to market conditions and approval by Verisign's Board of Directors."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:36",
+                                    "text": "Now I'd like to turn the call over to John."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:38",
+                                    "text": "I'll return when John has completed his financial report with closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johncalys",
+                            "segments": [
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:43",
+                                    "text": "Thank you, Jim, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:46",
+                                    "text": "For the year ended December 31, 2025, the company generated revenues of $1.66 billion up 6.4% year over year."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:56",
+                                    "text": "Operating income totaled $1.12 billion in 2025, up 5.9% from the previous year."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:06",
+                                    "text": "Full year EPS was $8.81. In 2025, free cash flow was $1.07 billion."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:15",
+                                    "text": "For the quarter ended December 31, 2025, the company generated revenue of $425 million, up 7.5% from the same quarter a year ago."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:27",
+                                    "text": "Operating expense in Q4 2025 totaled $140 million, which compares to $135 million last quarter, and $132 million for the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:41",
+                                    "text": "During the fourth quarter, we recorded an impairment charge on real estate we intend to sell, which accounted for a majority of the sequential quarter increase in operating expenses."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:54",
+                                    "text": "Net income in the fourth quarter totaled $206 million, compared to $213 million last quarter, and $191 million in the fourth quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:05",
+                                    "text": "Fourth quarter diluted earnings per share was $2.23 compared to $2.27 last quarter and $2 for the same quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:19",
+                                    "text": "Net income reflects a higher income tax expense booked during the fourth quarter, primarily due to foreign-based income taxes."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:28",
+                                    "text": "Operating cash flow for the fourth quarter of 2025 was $290 million and free cash flow was $285 million compared with $232 million and $222 million respectively in the year ago quarter."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:46",
+                                    "text": "The increase in our free cash flow is partly due to higher quarterly earnings, increased cash from working capital, and lower cash tax payments."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:56",
+                                    "text": "I will now discuss our full year 2026 guidance."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:01",
+                                    "text": "Revenue is expected to be between $1.715 billion and $1.735 billion."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:11",
+                                    "text": "Operating income is expected to be between $1.160 billion and $1.180 billion."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:20",
+                                    "text": "The midpoint of our revenue range and operating income range reflecting expected operating margin more consistent with our long-term trend as compared with the level we saw during fourth quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:35",
+                                    "text": "Interest expense and nonoperating income, net, which includes interest income estimates, is expected to be an expense of between $57 million and $67 million, as our expectations for interest income are lower due to lower short-term rates, and lower cash balances."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:55",
+                                    "text": "Capital expenditures are expected to be between $55 million and $65 million, which is higher than our typical range primarily for two reasons."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:05",
+                                    "text": "First, we have a larger amount of end-of-life equipment that we are replacing in 2026, along with planned capacity expansion both of which are facing significantly higher costs, largely attributable to intense AI industry-driven demand and supply constraints."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:27",
+                                    "text": "Additionally, we are planning a few capital improvement projects to our corporate headquarters."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:32",
+                                    "text": "The GAAP effective tax rate is expected to be between 22% and 25% and as we are seeing a slight increase in forward taxes."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:43",
+                                    "text": "In summary, Verisign continued to demonstrate sound financial discipline during the fourth quarter and throughout 2025, and as you can see from our guidance, we expect continued solid financial performance during 2026."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:58",
+                                    "text": "I will now turn the call back to Jim for his closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:10:03",
+                                    "text": "Thank you, John."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:04",
+                                    "text": "We're pleased with the progress we made during 2025 and look forward to delivering on our mission during 2026."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:10",
+                                    "text": "I've said over the years that while we divested what we considered non-core businesses, we would continue seeking and evaluating ways to offer enhanced functionality or security services that are consistent with our mission."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:22",
+                                    "text": "We've continued this evaluation, and we now believe we have strong candidates for new services that can help reduce known and unknown vulnerabilities and contribute significantly to information trust."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:10:33",
+                                    "text": "These potential new services are strongly aligned with our core mission, leverage our long history of pioneering DNS and security technology, and can be offered to new or existing customers throughout our channel."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:10:45",
+                                    "text": "We'll share more in the coming months."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:47",
+                                    "text": "Thanks for your attention today."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:10:48",
+                                    "text": "This concludes our prepared remarks, and now we'll open the call for your questions."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:10:52",
+                                    "text": "Operator, we're ready for the first question."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:04",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:11:04",
+                                    "text": "Rob Oliver, Robert W. Baird & Co Inc."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "roboliver",
+                            "segments": [
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:11:13",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:11:14",
+                                    "text": "Good afternoon."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:11:15",
+                                    "text": "Jim, on the last quarterly call, you talked at some length about your view on AI and its impact on the domain base and that it actually was driving some benefit."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:11:27",
+                                    "text": "Clearly, there's a lot of concern in the market around the open web and AI's impact on the web structure."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:35",
+                                    "text": "So can you talk a little bit about -- give us an update on what you're seeing there?"
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:11:39",
+                                    "text": "How much you think an uptick in activity on AI is contributing to some of this domain resurgence and what you're seeing among the domain base?"
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:11:48",
+                                    "text": "And then I had a couple of follow-ups."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:11:52",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:53",
+                                    "text": "So the impact of AI on our business it's certainly having some impact, but it's one of several components that we've talked about before."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:12:01",
+                                    "text": "We've talked about the utility of a donate name and its value."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:12:05",
+                                    "text": "We've talked about the domain name as a digital trust anchor."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:12:10",
+                                    "text": "We've talked about the reliability of our services, 28 years of uninterrupted service and uptime availability, all significant contributors."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:12:20",
+                                    "text": "Internet use is growing."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:22",
+                                    "text": "Traffic is expanding."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:23",
+                                    "text": "We believe with confidence that a good portion of that is due to AI, and AI is benefiting us, as we've said, in several different ways."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:32",
+                                    "text": "I mean, one interesting way is that the registrars are putting AI to work and developing tools that users find easier to build a website and also to select a good domain name."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:43",
+                                    "text": "But we're also seeing that AI, building LLMs are -- we've all read about how they're basically scraping the internet and collecting data."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:53",
+                                    "text": "We see that in the increase in our in our queries."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:57",
+                                    "text": "That's an indication that there's increased activity in traffic."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:13:01",
+                                    "text": "No doubt a portion that we -- difficult to measure with precision, but no doubt that a portion of that is AI."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:13:08",
+                                    "text": "And that just means a greater dependence on the DNS."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:12",
+                                    "text": "AIs are going to have to, especially agentic AIs, obviously, conducting multiple tasks for people are going to have to navigate."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:21",
+                                    "text": "They're going to have to refresh data, collect current data."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:23",
+                                    "text": "They're going to be using the DNS to do that."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:26",
+                                    "text": "So increased dependence on it, increase value and utility of domain names."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:31",
+                                    "text": "The established governance structure that exists for the DNS, a secured, trusted anchor that's supported across most of the world's countries in a well-governed system by ICANN, I think, is just proving its value as the load on this infrastructure grows."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:48",
+                                    "text": "And AI is undoubtedly a huge part of that."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:50",
+                                    "text": "And I think it's probably safe to say that it's going to continue to grow or well into the foreseeable future."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "roboliver",
+                            "segments": [
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:59",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:00",
+                                    "text": "Really helpful."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:01",
+                                    "text": "And then I wanted to pivot to the marketing programs. you called out going back to '24, when you guys made the call that you were going to pursue some new strategic marketing programs."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:14",
+                                    "text": "Those have definitely had an impact and are playing up really nicely."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:18",
+                                    "text": "I was wondering if you could just address where in particular, you're seeing that impact?"
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:24",
+                                    "text": "Is it across the Board?"
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:25",
+                                    "text": "Is it more nontraditional channels?"
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:27",
+                                    "text": "And then are there any tweaks you guys are making to the marketing programs coming into '26."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:14:35",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:14:36",
+                                    "text": "Let me first say this."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:14:37",
+                                    "text": "I think we can sort of break this into two pieces."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:14:40",
+                                    "text": "One is the registrar channel, of course, to engage with these programs and actually make the sales."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:14:44",
+                                    "text": "First, I'll say that over the years, that channel has evolved."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:14:48",
+                                    "text": "Their business models have evolved."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:14:51",
+                                    "text": "There have been some that have gone public, some that have gone private, some that have changed management, some that have changed business strategies."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:14:58",
+                                    "text": "And so, it took us a little while, but in 2024, we began to adjust and develop programs that met their needs far better."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:15:06",
+                                    "text": "We're kind of a slow, careful, deliberate company."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:15:09",
+                                    "text": "Our priority is our infrastructure, its secure operation."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:15:12",
+                                    "text": "But give us credit, we did catch up."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:15:14",
+                                    "text": "And I think one of the most significant changes that we made was simply giving this evolving, changing channel, the flexibility to choose from a basket of programs that we began to provide."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:15:26",
+                                    "text": "That allowed them to engage in the ones that are most effective for them."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:15:31",
+                                    "text": "We also included some aspects of the program that sort of incentivized shall we say, registrations in the categories that tend to have stronger renewal rates."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:15:43",
+                                    "text": "And so I think all of that is paying off."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "roboliver",
+                            "segments": [
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:15:49",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:15:50",
+                                    "text": "Really helpful."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:15:50",
+                                    "text": "And then last quick one for me."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:15:52",
+                                    "text": "I couldn't resist since you threw out the teaser at the end there, Jim."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:15:56",
+                                    "text": "You mentioned how you think AI is going to drive sort of increased dependence on that sort of trusted, secure, anchored DNS system that you guys play a critical role in."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:16:09",
+                                    "text": "You mentioned some new services."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:16:10",
+                                    "text": "I know we're going to get more information in the future, but just in the interest of trying to mitigate any surprises on any conference calls nowadays."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:16:18",
+                                    "text": "Any color around that would be helpful, like I\u00e2\u0080\u0099ve been around long enough to remember when you guys sold Verisign Security Solutions."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:16:25",
+                                    "text": "And I'd just be curious for any more color you can provide around what those additional services might be."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:16:30",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:16:32",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:16:32",
+                                    "text": "Rob."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:16:32",
+                                    "text": "Thanks for all those questions."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:16:34",
+                                    "text": "I guess what I can say is this."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:16:36",
+                                    "text": "Yes, we did divest kind of ending in 2015, a number of services that proved to be more distraction for us than real benefit, and maybe even sort of complicated matters in our core mission."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:16:50",
+                                    "text": "We focused exclusively on our core missions starting in 2015."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:16:54",
+                                    "text": "However, I've said consistently, maybe not every earnings call, not every year, but sporadically throughout the last 10 years that we don't stop looking for ways to enhance things."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:17:04",
+                                    "text": "And let me start by saying that we are constantly doing R&D."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:17:08",
+                                    "text": "We are constantly improving our own infrastructure."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:17:10",
+                                    "text": "We are supporting IETF standards."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:17:13",
+                                    "text": "We are working to bring innovations and new technologies."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:17:18",
+                                    "text": "A lot of them are made available at no cost if they in our sort of stewardship were all as stewards of .com and .net, two of the 13 routes that we run, managing the root zone in all of these areas, we see ourselves as having stewardship responsibilities."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:17:33",
+                                    "text": "And so we're always looking to enhance security and stability."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:17:36",
+                                    "text": "That's literally what we're about."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:17:38",
+                                    "text": "If we find things that may be of interest to a broader community, either in a stewardship role or as a commercial product, they'd have to meet a number of different tests."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:17:48",
+                                    "text": "It-- we're not going to become a sales organization."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:17:53",
+                                    "text": "We're staying in our wheelhouse."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:17:55",
+                                    "text": "And I think given the increased dependence on the internet, given the increased usage, given further dependence on the internet itself and all of the infrastructure that it sits on, including ours."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:18:09",
+                                    "text": "If there are small enhancements that we've made that we think that add value and benefit folks either in functionality or particularly in security and stability."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:18:18",
+                                    "text": "At some level, some of those appear as if they may have value to folks through our channel."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:18:25",
+                                    "text": "And that's what I was alluding to."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:18:27",
+                                    "text": "So we'll have more to say about that in a few months."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "roboliver",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:18:31",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:18:31",
+                                    "text": "Very helpful."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:18:32",
+                                    "text": "Thank you, Jim."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:18:32",
+                                    "text": "Appreciate it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:18:37",
+                                    "text": "Jamesmichael Sherman-Lewis, Citigroup Inc."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesmichaelshermanlewis",
+                            "segments": [
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:18:42",
+                                    "text": "Hi there."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:18:43",
+                                    "text": "Good afternoon."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:18:44",
+                                    "text": "Thank you for taking my questions."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:18:46",
+                                    "text": "Two, if I may, First, on the 2026 domain guidance."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:18:51",
+                                    "text": "Can you unpack your assumptions, either macro or operational that could drive domain growth to the lower or the high end of the guide, the high end implies continued acceleration in domain growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johncalys",
+                            "segments": [
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:19:06",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:19:07",
+                                    "text": "So our guidance really reflects what we've seen trend-wise over the last year."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:19:19",
+                                    "text": "We've been encouraged by the trends."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:19:21",
+                                    "text": "I think each of our major regions showed growth during the year, and we monitor those trends."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:19:30",
+                                    "text": "We also meet and talk regularly with our channel to see what trends they're seeing and to hear what their plans are."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:19:39",
+                                    "text": "So, we think our range encompasses the most likely outcome and our best estimate at the time."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:19:50",
+                                    "text": "And as the year progresses, we'll continue to update on that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesmichaelshermanlewis",
+                            "segments": [
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:19:56",
+                                    "text": "Helpful."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:19:57",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:19:58",
+                                    "text": "Any expectations then for maybe the ICANN auction?"
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:20:04",
+                                    "text": "In the context of the domain growth acceleration we've seen, but also some emerging TLDs that have begun to scale faster."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:20:09",
+                                    "text": "Just any insights into your approach there would be helpful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:20:14",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:20:14",
+                                    "text": "I'm sorry, I missed -- I didn't quite catch the last part of that."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:20:17",
+                                    "text": "The first part was about the upcoming ICANN auction, you said?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesmichaelshermanlewis",
+                            "segments": [
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:20:21",
+                                    "text": "Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:20:23",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:20:23",
+                                    "text": "You mean their next round of new generic top-level domains."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:20:31",
+                                    "text": "There may be auctions where they may have contention for domain names, but it isn't an open auction."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:20:37",
+                                    "text": "It's an application process."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:20:39",
+                                    "text": "I think that's what you're referring to, right?"
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:20:41",
+                                    "text": "The one that opens in April."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesmichaelshermanlewis",
+                            "segments": [
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:20:44",
+                                    "text": "Yes, absolutely."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:20:45",
+                                    "text": "Oh, okay."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:20:46",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:20:46",
+                                    "text": "So they're opening a round of new gTLDs like we did roughly 15 years -- 14, 15 years ago."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:20:56",
+                                    "text": "And we -- are you asking us what our participation would be?"
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:21:00",
+                                    "text": "Or did you want some general comments on how we view ICANN\u00e2\u0080\u0099s new round."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:21:06",
+                                    "text": "I apologize, some of your question broke up just a little bit."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesmichaelshermanlewis",
+                            "segments": [
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:21:11",
+                                    "text": "Yes. poles are breaking up."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:21:13",
+                                    "text": "Curious how you're thinking about new TLDs and your portfolio here?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:21:21",
+                                    "text": "Well, we're studying -- ICANN hasn't opened around yet, but we are studying it."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:21:27",
+                                    "text": "We are looking for any opportunities that may present themselves."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:21:30",
+                                    "text": "I think we would be an interested party if there were something specific that would contribute to our strategic role as a critical infrastructure provider."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:21:40",
+                                    "text": "I think of it that way."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:21:43",
+                                    "text": "We do, of course, have .com and .net, and there is web as well from the last round that we have an interest in, but nothing more really to say about that, other than that the round opens up in April, there is a -- there is a process that could include auctions depending on contention."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:22:02",
+                                    "text": "Then there's a lot of process behind that to launch a new gTLD."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:22:05",
+                                    "text": "But yes, we're familiar with it."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:22:07",
+                                    "text": "We're studying it, and we don't have anything to say with respect to how we may view our own applications at this point."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesmichaelshermanlewis",
+                            "segments": [
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:22:16",
+                                    "text": "Perfect."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:22:16",
+                                    "text": "All of them will be visible shortly after the round opens."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:22:21",
+                                    "text": "There will be a period -- there would be a period in time in which everyone's applications will be public and visible."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:22:33",
+                                    "text": "Alexei Gogolev, JPMorgan Chase & Co."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexeigogolev",
+                            "segments": [
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:22:39",
+                                    "text": "Hello, everyone."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:22:42",
+                                    "text": "Maybe first question, either Jim or John, could you double-click a bit more on the guidance."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:22:50",
+                                    "text": "Obviously, I appreciate the range that you provided -- would it be possible to give a bit more granularity in your assumptions?"
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:23:00",
+                                    "text": "How much the domain growth are you assuming for .com and what sort of directional trend that you're assuming for net."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johncalys",
+                            "segments": [
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:23:13",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:23:13",
+                                    "text": "Typically, we don't guide to common net specifically."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:23:17",
+                                    "text": "We guide to the DMB base of that is the combination of those two."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:23:25",
+                                    "text": "I think over the recent years, .net has had a little bit of a decrease in its size."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:23:36",
+                                    "text": "We've obviously implemented programs, some of which target .net and hopefully will have a positive impact."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:23:45",
+                                    "text": "Our other programs, as Jim mentioned, our some of them, some of them are focused on specific use cases that we believe will drive better retention rates."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:24:03",
+                                    "text": "So we're pleased with what we saw last year."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:24:06",
+                                    "text": "We've made some adjustments this year to those."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:24:09",
+                                    "text": "So we do think we have good momentum coming out of 2025 and starting the year right now."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:24:18",
+                                    "text": "I think we've talked in the past that while our renewal rates have improved, year during 2025."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:24:27",
+                                    "text": "We have mentioned that we will have a higher mix of first-time renewal rates during 2026."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:24:36",
+                                    "text": "So that will -- that potentially will pull down our overall renewal rate."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:24:44",
+                                    "text": "But while I say that, during 2025, both our first-time renewal rates and previous renewal rates have improved."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:24:55",
+                                    "text": "So, several positive trends throughout 2025, that seemed to gain steam as the year progressed."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:25:03",
+                                    "text": "And obviously, we're doing the types of things that we think are important to continue that momentum and continue to build on it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:25:14",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:25:14",
+                                    "text": "And Alexei, I would say, we do treat the zone as a combination of .com and .net, but the daily report that we get, I'm sure you're aware, does show you what has happened in each of those, and you can track that as it progresses, that\u00e2\u0080\u0099s helpful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexeigogolev",
+                            "segments": [
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:25:31",
+                                    "text": "Thank you, Jim and John."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:25:33",
+                                    "text": "And maybe just a follow up on that."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:25:35",
+                                    "text": "So it just seems like the midpoint of the guidance being a little bit conservative, considering the trend that we're seeing for .com at the moment."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:25:48",
+                                    "text": "And I was just wondering if your assumptions, at least at the midpoint of the guide are implying that the growth will taper off in the second half of the year."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:25:59",
+                                    "text": "Is that the logic?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johncalys",
+                            "segments": [
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:26:04",
+                                    "text": "We exited, what at 2.6% growth for 2025 over '24, midpoint of 2.5% I feel like I'd be splitting hairs to explain that one tenth of a percent."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:26:19",
+                                    "text": "But certainly, if you look at the trend of our new registrations during 2025, they might be a little bit more back second half loaded, which like I said will impact our first-time renewal rates."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:26:38",
+                                    "text": "But we tend not to guide to quarterly numbers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:26:42",
+                                    "text": "Well, the other factor, Alexei, obviously, I know you're aware of this, I just want to point it out for some who may be new and just to remind everyone as well, that we don't sell directly."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:26:51",
+                                    "text": "We sell through a channel, and it's a very, very diverse channel."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:26:54",
+                                    "text": "There are many, many registrars with different business models."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:26:58",
+                                    "text": "They are engaged in different programs."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:27:00",
+                                    "text": "There's been quite a bit of change in the channel."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:27:02",
+                                    "text": "There's been some M&A activity."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:27:04",
+                                    "text": "So I kind of feel as if we're being -- given those factors, I think we're being pretty precise given all the things that we don't control in that particular channel."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:27:16",
+                                    "text": "So we try to tighten that range up as much as we can."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:27:19",
+                                    "text": "And John, as John said, a tenth of a percent, if we can be that close, I'm going to feel like we pretty much hit the bull's eye."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexeigogolev",
+                            "segments": [
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:27:28",
+                                    "text": "I hear you, Jim."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:27:29",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:27:30",
+                                    "text": "And a final question, maybe if you could comment on your intention to raise prices for .com."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:27:43",
+                                    "text": "Have you made the decision, are you going to raise prices this year?"
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:27:48",
+                                    "text": "And when do you think you may announce that?."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:27:52",
+                                    "text": "So we don't guide to pricing."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:27:54",
+                                    "text": "But again, for those new or unfamiliar."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:27:57",
+                                    "text": "We do have the ability to raise prices in every six-year period in the back four years, 7% each of those back four years."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:28:04",
+                                    "text": "It requires six months' notice."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:28:06",
+                                    "text": "The first available price increase will come at the end of October of 2026."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:28:11",
+                                    "text": "And therefore, if we choose to execute some level of price increase, the first opportunity to take advantage of that would be an announcement made in April."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:28:20",
+                                    "text": "But we don't guide to it, but April isn't that far away."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:28:23",
+                                    "text": "So, you won't have to wait long to see what we're doing, but I can't answer your question directly because it's our policy not to guide to price increases."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexeigogolev",
+                            "segments": [
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:28:33",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:28:34",
+                                    "text": "I appreciate the answers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "d.jamesbidzos",
+                            "segments": [
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:28:35",
+                                    "text": "You're welcome."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:28:39",
+                                    "text": "This does conclude today's question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:28:43",
+                                    "text": "I would now like to turn the call back to David Atchley for final comments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidatchley",
+                            "segments": [
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:28:48",
+                                    "text": "Thank you, operator."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:28:49",
+                                    "text": "Please call the Investor Relations department with any follow-up questions from this call."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:28:53",
+                                    "text": "Thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:28:55",
+                                    "text": "This concludes our call."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:28:57",
+                                    "text": "Have a good evening."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:29:00",
+                                    "text": "This does conclude today's call."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:29:02",
+                                    "text": "Thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:29:04",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

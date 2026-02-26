@@ -1,0 +1,71 @@
+{
+    "EventId": 16634740,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Workiva Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T04:40:33.437000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Workiva Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8336301956",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-20T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7300A32C-D33B-47B3-B07D-1D1B4BBD4C24"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-20T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AC86BE09-A545-42EB-8CA5-CB2EAB8766FC"
+    },
+    "Transcript": {
+        "TranscriptId": "831B0B23-760D-4296-A5FD-4B5F8C429143",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

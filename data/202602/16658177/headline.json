@@ -1,0 +1,60 @@
+{
+    "EventId": 16658177,
+    "EventType": "ConferencePresentations",
+    "Name": "Planet Labs PBC at Citi Global Industrial Tech and Mobility Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T03:17:31.483000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T16:20:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T16:20:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Planet Labs PBC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T16:20:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T18:20:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5C6ACC29-E27C-430B-9C7B-FB2379A08B89"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T18:20:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FE6AC38B-7590-44DD-995E-EDF4690D2A6B"
+    },
+    "Transcript": {
+        "TranscriptId": "1A6B7ED0-58A1-4FAE-A9AF-C0CE1E1D67DA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

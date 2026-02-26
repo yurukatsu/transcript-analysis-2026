@@ -1,0 +1,44 @@
+{
+    "company": "Ziff Davis Inc",
+    "date": "2026-02-24 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Vivek Shah (organizer)",
+            "quote": "Our AI-powered data activation tool, Halo, has now become a standard part of all of our pharma RFPs.",
+            "interpretation": "Positions AI as an internal product capability and competitive enhancer in the Health & Wellness segment (opportunity framing; not about job loss)."
+        },
+        {
+            "speaker": "Vivek Shah (organizer)",
+            "quote": "VIPRE integrated e-mail security, which is powered by an AI engine that detects threats such as e-mail compromise.",
+            "interpretation": "AI is framed as product functionality that improves cybersecurity offerings (opportunity framing; no workforce threat language)."
+        },
+        {
+            "speaker": "Vivek Shah (organizer)",
+            "quote": "I know there's a great interest in updates regarding AI content licensing... We are actively engaged in discussions with key players... Both use cases require proper licensing.",
+            "interpretation": "Shows a structured commercial approach to AI/LLM licensing as a new revenue stream and rights-protection topic; strategic seriousness is elevated, but not job-threat related."
+        },
+        {
+            "speaker": "Vivek Shah (organizer)",
+            "quote": "The market is still defining the framework for appropriate compensation... distinguishing between content used for model training versus content used for retrieval augmented generation or RAG.",
+            "interpretation": "Acknowledges AI-driven market uncertainty and business-model implications for publishers (content value/cannibalization risk), but framed mainly around monetization/compensation rather than existential threat or labor displacement."
+        },
+        {
+            "speaker": "Vivek Shah (organizer)",
+            "quote": "I certainly believe that physicians like pretty much everyone else are using these AI tools in their day-to-day... that will present, I imagine, marketing opportunities.",
+            "interpretation": "AI adoption is treated as creating engagement/marketing opportunities, not as a threat to Ziff Davis' workforce."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

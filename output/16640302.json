@@ -1,0 +1,39 @@
+{
+    "company": "Taboola.com Ltd",
+    "date": "2026-02-25 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Adam Singolda (organizer)",
+            "quote": "We're investing heavily in AI-driven optimization, predictive targeting, onboarding automation, and stronger measurement and attribution to make the platform even more intelligent and easier to adopt",
+            "interpretation": "Frames AI primarily as a product/platform investment and automation lever to improve performance and adoption, not as a jobs threat."
+        },
+        {
+            "speaker": "Adam Singolda (organizer)",
+            "quote": "As we think about our partners and the open web in the context of AI, this is one of Taboola's greatest structural advantages. AI is a commodity anyone can download... Without proprietary data and distribution, it is a very powerful engine with no fuel.",
+            "interpretation": "Positions AI as ubiquitous/commoditized; competitive differentiation is framed around data/distribution rather than AI threatening Taboola\u2019s business model."
+        },
+        {
+            "speaker": "Adam Singolda (organizer)",
+            "quote": "I think in a world of AI... I really want anyone that has a chance like that should succeed with Taboola to almost automatically succeed with Taboola... our good people that we have at the company can spend more of their time on strategy",
+            "interpretation": "Mentions automation shifting employee time toward higher-value work (strategy/creative). Implies productivity impacts but does not discuss headcount reduction."
+        },
+        {
+            "speaker": "Adam Singolda (organizer)",
+            "quote": "We have a product called Deeper Dive which is essentially bringing ChatGPT type technology to those bigger publishers... I think there's a big... revenue generation opportunity for publishers when they actually adopt AI on their own sites.",
+            "interpretation": "Highlights AI as a new product/revenue opportunity for publishers and Taboola, not a workforce/job threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "Medium"
+}

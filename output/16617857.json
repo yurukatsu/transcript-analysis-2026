@@ -1,0 +1,34 @@
+{
+    "company": "Q4 2025 Blue Owl Capital Corp Earnings Call",
+    "date": "2026-02-19 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Logan Nicholson (organizer)",
+            "quote": "Our 40-person technology investment team reviewed our exposures again through an AI lens and confirm the fundamental health of our assets.",
+            "interpretation": "AI is explicitly referenced as an analytical lens for assessing portfolio exposure (primarily software), but not discussed as a direct threat to Blue Owl\u2019s workforce or operating model."
+        },
+        {
+            "speaker": "Craig Packer (organizer)",
+            "quote": "We think we're one of the largest investors and have the capacity to differentiate between a software business that's going to be well protected in an AI world, and one that's going to be more vulnerable.",
+            "interpretation": "Frames AI as a factor that can create winners/losers among borrowers (investment/credit risk lens), implying some sector vulnerability but not characterizing it as a major existential risk to Blue Owl itself."
+        },
+        {
+            "speaker": "Craig Packer (organizer)",
+            "quote": "We're certainly not taking lightly the potential impact for AI.",
+            "interpretation": "Acknowledges potential impact (risk awareness) without specifying job loss, headcount reduction, or business-model disruption at the company level."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

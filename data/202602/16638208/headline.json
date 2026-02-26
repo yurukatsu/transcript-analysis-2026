@@ -1,0 +1,64 @@
+{
+    "EventId": 16638208,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Kyndryl Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-09T18:16:20.910000",
+    "Duration": {
+        "StartDateTime": "2026-02-09T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-09T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F5450BBB-3474-4E3A-999C-1C1710D7892F",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Kyndryl Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KD.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-09T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9510281E-DAE5-42E8-A0D5-9F734C233AD3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "228F8B4C-2262-45BC-BBAE-FC3E9AC9AA47"
+    },
+    "Transcript": {
+        "TranscriptId": "8D5E84BF-15A1-4D6E-AFDE-E94232F07722",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

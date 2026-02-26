@@ -1,0 +1,39 @@
+{
+    "company": "Yelp Inc",
+    "date": "2026-02-12 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Jeremy Stoppelman (organizer)",
+            "quote": "We introduced more than 55 new products and features, many powered by AI as we continue to transform the experience for consumers and businesses.",
+            "interpretation": "Positions AI as a product innovation driver and part of a company transformation (opportunity framing)."
+        },
+        {
+            "speaker": "Jeremy Stoppelman (organizer)",
+            "quote": "Over the past year, we meaningfully increased our focus on transforming Yelp with AI... presents a significant opportunity to redefine how people connect with local businesses.",
+            "interpretation": "Explicitly frames AI as a significant opportunity and strategic transformation, not as a job threat."
+        },
+        {
+            "speaker": "Jeremy Stoppelman (organizer)",
+            "quote": "Obviously, AI is a very disruptive force for a lot of companies out there, and so we're really riding that wave.",
+            "interpretation": "Acknowledges broad disruption from AI, but frames Yelp\u2019s posture as benefiting from it rather than being threatened."
+        },
+        {
+            "speaker": "David Schwarzbach (organizer)",
+            "quote": "Excluding the recently integrated Hatch team, we expect headcount growth to again remain approximately flat year over year in 2026, reflecting... our team's ability to deliver operational efficiency using AI.",
+            "interpretation": "Links AI to operational efficiency and leverage; implies potential labor-efficiency effects but does not explicitly discuss job cuts or restructuring due to AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

@@ -1,0 +1,34 @@
+{
+    "company": "Alarm.com Holdings Inc",
+    "date": "2026-02-19 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Stephen Trundle (organizer)",
+            "quote": "The equity markets have recently become fearful that all SaaS businesses will be pressured by AI, impacting seat-based pricing models and performing tasks that could relegate incumbents.",
+            "interpretation": "Management acknowledges a market narrative that AI could pressure SaaS pricing models and threaten incumbents, but frames it as an external concern rather than an acute company-specific threat."
+        },
+        {
+            "speaker": "Stephen Trundle (organizer)",
+            "quote": "We will continue to leverage AI for both internal productivity gains, and to augment our capabilities with products like the AI-based deterrents and monitoring capabilities we already have in market. However, we do not see AI driving a change to our fundamental business model structure.",
+            "interpretation": "AI is positioned primarily as a productivity and product-enhancement lever; management explicitly downplays business-model disruption risk."
+        },
+        {
+            "speaker": "Stephen Trundle (organizer)",
+            "quote": "we're simultaneously doing a lot of work to get all of the goodness of what's going on in AI at the same time. So if there were a place where there's some surge, it would be attempting to basically spend both of those wheels at the same time.",
+            "interpretation": "Indicates a structured, active effort to incorporate AI alongside existing R&D commitments (seriousness), without tying it to job reductions or restructuring."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

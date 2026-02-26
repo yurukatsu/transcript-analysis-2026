@@ -1,0 +1,39 @@
+{
+    "company": "C3.ai Inc",
+    "date": "2026-02-25 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 4,
+        "management_seriousness": 4
+    },
+    "overall_label": "Threat",
+    "key_evidence": [
+        {
+            "speaker": "Stephen Ehikian (organizer)",
+            "quote": "\"In the past 5 weeks, I have restructured products, engineering, sales, marketing and customer services to leverage state-of-the-art agentic AI across these business entities to dramatically increase the productivity of our people.\"",
+            "interpretation": "Management explicitly ties deploying agentic AI internally to large productivity gains across functions, setting up workforce restructuring/efficiency actions."
+        },
+        {
+            "speaker": "Stephen Ehikian (organizer)",
+            "quote": "\"Considering these productivity enhancements, my management team and I have identified expense reductions of $135 million in non-GAAP operating expenses in the coming year. Headcount-related changes are $60 million, which represents approximately a 26% reduction in head count.\"",
+            "interpretation": "Direct linkage between AI-driven productivity enhancements and a concrete headcount reduction\u2014strong job/workforce impact signal."
+        },
+        {
+            "speaker": "Stephen Ehikian (organizer)",
+            "quote": "\"As we move forward, we'll be disciplined about taking additional costs out of the business across all functions by applying AI directly to our operations, including leveraging our own technology to automate work and simplify processes.\"",
+            "interpretation": "Frames AI-driven automation as an ongoing cost-out lever across the company, implying continuing pressure on labor needs beyond the completed restructuring."
+        },
+        {
+            "speaker": "Hitesh Lath (organizer)",
+            "quote": "\"Included within our plan is reduction of our global workforce by about 26% or approximately 280 employees... This reduction in global workforce is substantially complete\"",
+            "interpretation": "CFO confirms a concrete workforce reduction as part of the restructuring plan (aligned with the CEO\u2019s AI/productivity narrative)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

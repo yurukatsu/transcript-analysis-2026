@@ -1,0 +1,44 @@
+{
+    "company": "A10 Networks Inc",
+    "date": "2026-02-19 23:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Dhrupad Trivedi",
+            "quote": "we help customers secure and deploy new AI applications.",
+            "interpretation": "Frames AI primarily as a customer-driven growth catalyst and product adoption driver, not as a threat to A10\u2019s jobs or business model."
+        },
+        {
+            "speaker": "Dhrupad Trivedi",
+            "quote": "we are extending these capabilities... With our AI prompt and traffic routing solution... [and] an AI inference security offering.",
+            "interpretation": "Shows a concrete product roadmap built around AI, indicating strategic intent (opportunity framing)."
+        },
+        {
+            "speaker": "Dhrupad Trivedi",
+            "quote": "we are very optimistic... highly engaged with customers who have ambitious plans to use AI for business gains... we certainly see... AI infrastructure in outer years as potentially tailwinds to our growth trajectory.",
+            "interpretation": "Explicitly calls AI a tailwind and emphasizes customer adoption as a growth driver."
+        },
+        {
+            "speaker": "Dhrupad Trivedi",
+            "quote": "we are using it... in our software engineering team... for code inspection... quality assurance... testing... [and] in our support organization to... service our customers faster",
+            "interpretation": "Mentions internal productivity uses of AI, without tying it to headcount reduction or restructuring."
+        },
+        {
+            "speaker": "Sean Pike",
+            "quote": "you're now 10x-ing the efficiency of all of the folks that work in your organization... [and] now you're asking them to understand and control... infrastructure that's 10x or 100x what it used to be. becomes a massive need for us.",
+            "interpretation": "Suggests AI increases output and operational demands; discusses people/scale strain but does not state job loss\u2014more like skills/capacity pressure."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

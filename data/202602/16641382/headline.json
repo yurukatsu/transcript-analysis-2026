@@ -1,0 +1,60 @@
+{
+    "EventId": 16641382,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 AMC Entertainment Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T02:04:29.927000",
+    "Duration": {
+        "StartDateTime": "2026-02-24T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-24T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "AMC Entertainment Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A8D83EAA-52FA-4DF5-AE79-E04CDA9C5B87"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CC661A53-DBDB-469A-9B95-E219B521A9F4"
+    },
+    "Transcript": {
+        "TranscriptId": "E8B3F640-8990-4CA2-8741-A2DDC8DA8301",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

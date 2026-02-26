@@ -1,0 +1,44 @@
+{
+    "company": "Workday Inc",
+    "date": "2026-02-24 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Aneel Bhusri (organizer)",
+            "quote": "Now we have the opportunity to transform it again by reimaging HR and finance with AI, and taking advantage of this new vector of growth.",
+            "interpretation": "Frames AI primarily as a growth/innovation opportunity for Workday rather than a near-term existential threat."
+        },
+        {
+            "speaker": "Aneel Bhusri (organizer)",
+            "quote": "You've all heard the narrative out there that HR and ERP will be replaced or relocated to the background by AI. I personally just don't see that happening.",
+            "interpretation": "Directly addresses an external displacement narrative and dismisses it, indicating management does not view genAI as replacing Workday\u2019s core domains."
+        },
+        {
+            "speaker": "Gerrit Kazmaier (organizer)",
+            "quote": "Our strategy is to build new business processes designed around virtually unlimited AI reasoning to automate entire business processes into the background with AI agents",
+            "interpretation": "Signals aggressive automation intent; while presented as product strategy, it implies meaningful substitution of human-performed process work."
+        },
+        {
+            "speaker": "Gerrit Kazmaier (organizer)",
+            "quote": "More than 75% of our software engineers are using AI coding assistance and more than 50% of the committed code is AI generated.",
+            "interpretation": "Shows large-scale internal adoption that could reshape how engineering work is done (workforce structure/skills), though not tied to layoffs."
+        },
+        {
+            "speaker": "Aneel Bhusri (organizer)",
+            "quote": "What what can agents do to replace human labor. And then obviously, longer term, we've got to figure out what we're going to do with those the humans that are displaced.",
+            "interpretation": "Explicitly acknowledges potential labor displacement from agentic AI, a clear workforce-impact signal even without quantified headcount actions."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

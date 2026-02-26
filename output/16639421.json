@@ -1,0 +1,39 @@
+{
+    "company": "Synopsys Inc",
+    "date": "2026-02-25 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Sassine Ghazi (organizer)",
+            "quote": "AI's rapid progress is also prompting healthy debate about whether it will disrupt established software companies... AI isn't disrupting our business. It's amplifying our strategic advantage.",
+            "interpretation": "Management explicitly acknowledges a broader market narrative of AI disruption, but frames AI as not disruptive to Synopsys and as strategically beneficial (opportunity/defensive reassurance rather than threat)."
+        },
+        {
+            "speaker": "Sassine Ghazi (organizer)",
+            "quote": "We're pioneering AI-driven design capabilities in our products that deliver orders of magnitude, productivity gains for our customers and pave the way for agent engineers with increasing levels of autonomy.",
+            "interpretation": "Signals AI-driven automation/agentic workflows; while not stated as job cuts, increasing autonomy implies potential workflow/workforce-structure change on the customer side (and possibly internally), but is framed positively as productivity."
+        },
+        {
+            "speaker": "Shelagh Glaser (organizer)",
+            "quote": "we mapped out L1 through 5... into a full autonomy of orchestration where the human engineer will be dramatically augmented and the workflow will change on how to design the chip.",
+            "interpretation": "Clear statement that AI will change engineering workflows and augment humans; indicates workforce-structure impact as a change in how work is done, without explicit headcount reduction."
+        },
+        {
+            "speaker": "Shelagh Glaser (organizer)",
+            "quote": "what we do, our agents cannot hallucinate. They have to be 100% accurate... We have a number of the tasks agents and we have multiple orchestration layer...",
+            "interpretation": "Shows a structured, technically grounded program (agent roadmap and orchestration) rather than experimentation, supporting high seriousness of management response."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

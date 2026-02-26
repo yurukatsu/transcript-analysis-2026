@@ -1,0 +1,49 @@
+{
+    "company": "RingCentral Inc",
+    "date": "2026-02-19 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Vladimir Shmunis",
+            "quote": "This perspective will be invaluable as we scale RingCentral through the next phase of our AI-led evolution.",
+            "interpretation": "Management frames AI as a core direction for the company\u2019s evolution (opportunity/strategy), not as a destabilizing threat."
+        },
+        {
+            "speaker": "Vladimir Shmunis",
+            "quote": "Far from being outdated by forthcoming AI agents, RingCentral's platform is a natural bedrock for emerging agentic voice AI.",
+            "interpretation": "Explicitly rejects the idea that AI agents undermine the business model; positions AI as additive and supportive of competitive moat."
+        },
+        {
+            "speaker": "Kira Makagon",
+            "quote": "Agentic Voice AI is our strategic priority that is delivering clear ROI.",
+            "interpretation": "AI is presented as a top strategic priority with measurable returns (strong opportunity framing)."
+        },
+        {
+            "speaker": "Kira Makagon",
+            "quote": "Each plays a distinct role in driving automation, productivity, and insights.",
+            "interpretation": "Signals automation/productivity benefits for customers; however, it does not explicitly discuss job loss\u2014only potential efficiency implications."
+        },
+        {
+            "speaker": "Kira Makagon",
+            "quote": "With a usage-based model, AIR revenue scales directly with our customers' business activity and is not subject to potential reduction in seat counts.",
+            "interpretation": "Acknowledges a risk that AI could reduce customer \u201cseat counts\u201d (a workforce-structure implication), but frames RingCentral\u2019s monetization as insulated from that risk."
+        },
+        {
+            "speaker": "Vaibhav Agarwal",
+            "quote": "Revenue growth again outpaced operating expense growth, reflecting disciplined hiring, expanded offshoring, vendor consolidation, increased internal use of AI...",
+            "interpretation": "Links internal AI use to operating efficiency alongside other levers; implies potential workforce/opex efficiency impact without stating headcount reductions from AI."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

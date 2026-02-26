@@ -1,0 +1,49 @@
+{
+    "company": "StepStone Group Inc",
+    "date": "2026-02-05 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Scott Hart (organizer)",
+            "quote": "\"Before I conclude, I want to highlight how StepStone is positioned for the continued evolution of artificial intelligence and the significant value creation we expect to drive for our clients and for our firm.\"",
+            "interpretation": "Frames AI primarily as value-creating and investable across the ecosystem (opportunity framing)."
+        },
+        {
+            "speaker": "Scott Hart (organizer)",
+            "quote": "\"While we anticipate AI will be a huge creator of value, it will undoubtedly be disruptive, creating winners and losers, presenting risks and opportunities.\"",
+            "interpretation": "Explicitly acknowledges disruption and business-model risk/benefit dynamics, but not in job/workforce terms."
+        },
+        {
+            "speaker": "Scott Hart (organizer)",
+            "quote": "\"...disruptions, like this one.\"",
+            "interpretation": "Treats AI as a meaningful market disruption requiring risk management (via diversification)."
+        },
+        {
+            "speaker": "Scott Hart (organizer)",
+            "quote": "\"...if you're an individual SaaS company...that maybe lacks...proprietary data streams, you know, a strong AI strategy in place. That's probably an uncomfortable place to be at the moment.\"",
+            "interpretation": "Identifies AI as a competitive threat to certain software businesses that are not well-positioned."
+        },
+        {
+            "speaker": "Scott Hart (organizer)",
+            "quote": "\"...understanding where are their AI-driven opportunities and where are their AI disruption risks.\"",
+            "interpretation": "Shows AI risk/opportunity is embedded in GP due diligence and underwriting, indicating a structured management response."
+        },
+        {
+            "speaker": "Scott Hart (organizer)",
+            "quote": "\"...software GPs...have sort of a playbook they've developed and task force...to develop their AI strategy and product roadmap.\"",
+            "interpretation": "Signals active, organized responses in the ecosystem StepStone evaluates, supporting management seriousness (though not StepStone-specific restructuring)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

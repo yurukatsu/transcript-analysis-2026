@@ -1,0 +1,60 @@
+{
+    "EventId": 16641414,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 LegalZoom.com Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T07:14:36.110000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "LegalZoom.com Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LZ.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-19T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C1BF25BD-49C8-4FB2-BD39-C582F4230D0F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-20T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1903587F-43D0-4A92-959C-C4EF7536EBA8"
+    },
+    "Transcript": {
+        "TranscriptId": "4F7C7C16-B96B-4CF6-B1BB-29A17637E383",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

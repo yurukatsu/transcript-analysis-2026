@@ -1,0 +1,34 @@
+{
+    "company": "GCM Grosvenor Inc",
+    "date": "2026-02-11 16:20:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Michael Sacks",
+            "quote": "\"...we all haven't known AI was coming and was going to bring about it a lot of change and hopefully a lot of efficiency.\"",
+            "interpretation": "Acknowledges AI-driven change and frames it positively (efficiency), without indicating job loss, restructuring, or business-model threat to GCMG."
+        },
+        {
+            "speaker": "Michael Sacks",
+            "quote": "\"...we have more net -- we have direct long AI exposure, and we think that we have more net long AI and AI beneficiary exposure than we have exposure to SaaS or software. We're long the disruptors.\"",
+            "interpretation": "Frames AI primarily as an investment opportunity/beneficiary exposure rather than an operational or labor threat."
+        },
+        {
+            "speaker": "Michael Sacks",
+            "quote": "\"...it's a lot of change and it's a lot of opportunity, and it's probably beneficial, I think, for investors over time.\"",
+            "interpretation": "Overall positive/constructive positioning on AI; no explicit concerns raised about workforce displacement or internal job impacts."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

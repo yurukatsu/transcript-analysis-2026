@@ -1,0 +1,64 @@
+{
+    "EventId": 16658104,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Omnicom Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-19T05:15:37.300000",
+    "Duration": {
+        "StartDateTime": "2026-02-18T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-18T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2C50D2C5-D979-4387-98AB-6C351403107E",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Omnicom Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OMC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-18T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9704652A-6F6C-4FF0-9241-1C112C2B945F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-18T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-19T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "97C517D6-339F-4487-A4FE-09BA60F3BBC7"
+    },
+    "Transcript": {
+        "TranscriptId": "C716D88F-64CA-4FD0-AC09-BB8AF7B280B7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,29 @@
+{
+    "company": "StoneX Group Inc",
+    "date": "2026-02-05 14:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Philip Smith (organizer)",
+            "quote": "And thirdly, we are actively digitizing the business... and utilizing AI to significantly increase broker capacity and automate tasks.",
+            "interpretation": "Management explicitly discusses using AI for automation and productivity/capacity gains, framing it as an operational lever rather than a job-loss threat."
+        },
+        {
+            "speaker": "Philip Smith (organizer)",
+            "quote": "These actions not only improve efficiency, but strengthen client engagement and reduce friction onto our platform.",
+            "interpretation": "Positions AI-enabled automation as efficiency and client-experience improvement (opportunity framing), without explicit mention of layoffs or role displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

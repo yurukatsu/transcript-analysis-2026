@@ -1,0 +1,60 @@
+{
+    "EventId": 16654323,
+    "EventType": "ConferencePresentations",
+    "Name": "Victory Capital Holdings Inc at UBS Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T22:14:07.570000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T17:10:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T17:10:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Victory Capital Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VCTR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T17:10:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T19:10:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A348DFA5-A3CE-4F90-B93A-9368030B5F92"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T19:10:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5B254FC0-461D-47B3-A859-ECF123553B5A"
+    },
+    "Transcript": {
+        "TranscriptId": "90E51C40-E252-4EE7-9CB8-C89C0705DFE1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

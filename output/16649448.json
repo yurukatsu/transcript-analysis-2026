@@ -1,0 +1,39 @@
+{
+    "company": "Cinemark Holdings Inc",
+    "date": "2026-02-18 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Sean Gamble",
+            "quote": "\"we're optimistic and enthused about the potential AI has in a number of areas... the ability to both drive efficiencies as well as support our revenue growth objectives\"",
+            "interpretation": "Management frames AI primarily as a positive tool for internal efficiency and growth rather than a threat."
+        },
+        {
+            "speaker": "Sean Gamble",
+            "quote": "\"We're already incorporating it into pricing optimization... our app development work... We've even got it going in our hiring activities within HR and our guest services.\"",
+            "interpretation": "Shows active experimentation/deployment across functions (pricing, software development, HR), implying productivity focus but without explicit headcount reduction language."
+        },
+        {
+            "speaker": "Sean Gamble",
+            "quote": "\"on the content creation side... efficiencies... which could lead to an increased volume of movies being made...\"",
+            "interpretation": "AI is positioned as potentially increasing film supply/volume (a tailwind for exhibitors), reinforcing opportunity framing."
+        },
+        {
+            "speaker": "Sean Gamble",
+            "quote": "\"there's quite a bit of risk regarding IP and copyright infringement\"",
+            "interpretation": "Acknowledges risk, but it is legal/IP-related rather than workforce/job-displacement risk."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

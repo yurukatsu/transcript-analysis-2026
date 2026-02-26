@@ -1,0 +1,60 @@
+{
+    "EventId": 16643889,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Hut 8 Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T17:58:26.127000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Hut 8 Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HUT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FBEF83AA-0309-451C-A8AC-4FCE3C82E09B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D328C3EE-5289-4E47-BEF8-85264F0CD101"
+    },
+    "Transcript": {
+        "TranscriptId": "A4AB7C10-6CCF-4057-988C-D31C91A9B102",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

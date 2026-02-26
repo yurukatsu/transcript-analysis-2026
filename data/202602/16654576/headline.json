@@ -1,0 +1,64 @@
+{
+    "EventId": 16654576,
+    "EventType": "ConferencePresentations",
+    "Name": "CACI International Inc at TD Cowen Aerospace & Defense Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T23:40:34.643000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T15:45:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T15:45:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "04005E61-1FF0-4F94-8EA8-26068777ECD0",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "CACI International Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CACI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T15:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T17:45:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BACBFA1E-3A33-4AA4-B5E6-2A7DB01C7B88"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T17:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-14T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6C08CBD0-08BA-4264-8261-9BF129FE6816"
+    },
+    "Transcript": {
+        "TranscriptId": "751AC6D8-5BF6-43EA-88F2-A39E3D8B23DB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16646789,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2026 Workday Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T03:55:28.397000",
+    "Duration": {
+        "StartDateTime": "2026-02-24T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-24T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "47060BDF-9635-4359-A072-343FEDB62B0E",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Workday Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WDAY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-24T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "230A23BC-0AF9-4CB2-8FB5-F3BA3C2B2C5B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-24T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T06:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "15CB1D4D-8F98-4A75-A201-B8E64FF8F58E"
+    },
+    "Transcript": {
+        "TranscriptId": "E33DB6E0-7ED8-4E3C-B4F0-C1408F0B1B08",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16640379,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Perella Weinberg Partners Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-09T04:37:11.333000",
+    "Duration": {
+        "StartDateTime": "2026-02-06T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-06T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Perella Weinberg Partners",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PWP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002453047",
+        "Password": "PWPQ425",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "625C3E0C-5C55-4120-A319-30C35DC98D42"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-07T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "23C71DF9-5DA0-4491-BB94-FD2036A0D4A9"
+    },
+    "Transcript": {
+        "TranscriptId": "D883F998-5B27-4304-8EAC-C7992827B094",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

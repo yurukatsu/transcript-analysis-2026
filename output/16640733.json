@@ -1,0 +1,44 @@
+{
+    "company": "Ibotta Inc",
+    "date": "2026-02-25 21:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Bryan Leach",
+            "quote": "We believe this way of working is fundamentally incompatible with the goal of harnessing the full power of artificial intelligence.",
+            "interpretation": "Management frames AI as a capability that requires changes in clients\u2019 planning/budgeting processes\u2014positioning AI as an industry opportunity and a driver of \u201coutcomes era\u201d workflows, not as a jobs threat."
+        },
+        {
+            "speaker": "Bryan Leach",
+            "quote": "This is what artificial intelligence is especially good at doing.",
+            "interpretation": "AI is described as beneficial for testing many offer permutations and optimizing toward defined outcomes\u2014an opportunity framing."
+        },
+        {
+            "speaker": "Bryan Leach",
+            "quote": "As we continue to improve the models that power LiveLift and work towards greater automation, we expect that more and more clients will take advantage of these features over time.",
+            "interpretation": "AI/automation is linked to scaling product capabilities (LiveLift) and customer adoption, not to workforce displacement."
+        },
+        {
+            "speaker": "Bryan Leach",
+            "quote": "I think now there's a lot of focus on what does the acceleration of AI mean for the industry? How does it present opportunities for these companies to think differently and to gain a competitive advantage",
+            "interpretation": "Explicitly frames AI as creating opportunities and competitive advantage for clients; no threat-to-jobs language."
+        },
+        {
+            "speaker": "Bryan Leach",
+            "quote": "we want to continue to automate our systems so that when we create these readouts, it doesn't require the amount of time and manual effort that it does right now.",
+            "interpretation": "Signals internal automation to improve scalability/efficiency of delivery, but does not mention headcount reduction, layoffs, or job replacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

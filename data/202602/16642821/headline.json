@@ -1,0 +1,64 @@
+{
+    "EventId": 16642821,
+    "EventType": "ConferencePresentations",
+    "Name": "State Street Corp at Bank of America Financial Services Conference",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T22:51:10.717000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T18:50:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T18:50:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4F947B68-40ED-4C4E-B5CE-F0436A995BD4",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "State Street Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "STT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T18:50:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T20:50:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7E40AA5D-56DF-40B1-9363-4ECBAF774461"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T20:50:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "493E85DE-DF06-4A34-973C-3459A013E4EF"
+    },
+    "Transcript": {
+        "TranscriptId": "45E19B19-DB90-4CF8-BA8A-4581B2716E42",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

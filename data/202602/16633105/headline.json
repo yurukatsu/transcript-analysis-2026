@@ -1,0 +1,71 @@
+{
+    "EventId": 16633105,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 FuboTV Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-03T16:03:44.473000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "FuboTV Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FUBO.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "9023485",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "803087D7-9988-4444-99ED-A118C3CCD52E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D19F7746-BF8F-4A41-9760-097D81422562"
+    },
+    "Transcript": {
+        "TranscriptId": "9C75AB12-D552-4720-91DE-95C071B8439D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

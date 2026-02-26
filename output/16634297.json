@@ -1,0 +1,34 @@
+{
+    "company": "eToro Group Ltd",
+    "date": "2026-02-17 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 2,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Yoni Assia (organizer)",
+            "quote": "We're now an AI-first company. We're embedding AI across our business to accelerate product development to improve efficiency and enhance how we operate at scale.",
+            "interpretation": "Positions AI as a core operational capability (primarily opportunity framing) with explicit efficiency/operating-model implications."
+        },
+        {
+            "speaker": "Yoni Assia (organizer)",
+            "quote": "AI means we can move 10 times faster. It is accelerating our growth, enabling us to innovate more rapidly without a corresponding increase in complexity or headcount.",
+            "interpretation": "Direct signal that AI-driven productivity reduces the need for headcount growth (implicit workforce displacement/structure impact)."
+        },
+        {
+            "speaker": "Yoni Assia (organizer)",
+            "quote": "We did do about a month ago, an adjustment to headcount as well. And I believe as we're using more and more AI, we will be able to scale the business significantly over time without the need to basically increase adjusted cost basis.",
+            "interpretation": "Explicitly links AI adoption to scaling without cost-base growth and references a recent headcount adjustment, indicating real workforce-structure impact (though not described as a major threat)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

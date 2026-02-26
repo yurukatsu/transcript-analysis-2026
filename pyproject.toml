@@ -1,0 +1,20 @@
+[project]
+name = "transcript-analysis-202602"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.3.1",
+    "langchain>=1.2.10",
+    "langchain-openai>=1.1.10",
+    "lsegkd>=0.1.0",
+    "python-dotenv>=1.2.1",
+]
+
+[dependency-groups]
+dev = [
+    "poethepoet>=0.42.0",
+    "ruff>=0.15.2",
+    "ty>=0.0.18",
+]

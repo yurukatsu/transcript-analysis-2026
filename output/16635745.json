@@ -1,0 +1,29 @@
+{
+    "company": "Regis Corp",
+    "date": "2026-02-05 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Jim Lain (organizer)",
+            "quote": "We are also taking a disciplined forward-looking approach to AI. An AI task force has been established with a clearly defined charter, ensuring the responsible and productive use of AI across the organization.",
+            "interpretation": "Clear management discussion of AI and a structured governance approach; frames AI as something to be managed and used responsibly (not as an existential threat)."
+        },
+        {
+            "speaker": "Jim Lain (organizer)",
+            "quote": "Our focus is practical, leveraging AI to improve process efficiency, enhance data analysis and support better decision-making across our portfolio of brands.",
+            "interpretation": "AI is framed as an internal productivity/decision-support opportunity. \u201cProcess efficiency\u201d hints at automation benefits but does not explicitly tie AI to job cuts or workforce displacement."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

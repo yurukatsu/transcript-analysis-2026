@@ -1,0 +1,71 @@
+{
+    "EventId": 16644158,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Insperity Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T04:50:47.233000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Insperity Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NSP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "397771",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C9E93546-EFB5-477E-A3F6-A7C95413B537"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-02-11T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7811846E-F08C-4609-A400-A6A95F741D37"
+    },
+    "Transcript": {
+        "TranscriptId": "1FD4A7DE-E0A0-4982-9918-BA5AB37D45E2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

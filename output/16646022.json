@@ -1,0 +1,34 @@
+{
+    "company": "DLH Holdings Corp",
+    "date": "2026-02-10 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Zachary Parker (organizer)",
+            "quote": "federal health agencies continue to prioritize system interoperability, cybersecurity, including Zero Trust applications, cloud migration and AI adoption, which positions DLH competitively well for modernization-driven awards.",
+            "interpretation": "Frames AI adoption as a customer priority that benefits DLH competitively (opportunity framing, not job threat)."
+        },
+        {
+            "speaker": "Zachary Parker (organizer)",
+            "quote": "we've been implementing new measures to drive efficiencies, applying some of the tools we do for our customers, AI, ML and things of that nature to drive efficiencies in executing not only for our customers, but also for our enterprise.",
+            "interpretation": "AI/ML discussed as an internal productivity/efficiency lever; no explicit linkage to headcount reduction or workforce displacement."
+        },
+        {
+            "speaker": "Zachary Parker (organizer)",
+            "quote": "We've got a project or two that has some of that running out through this -- the remainder of this fiscal year where we can enhance and augment the caliber of services by our folks using some of these tools.",
+            "interpretation": "Suggests limited, project-based deployment/pilots to augment staff work rather than replace it (early-stage seriousness)."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

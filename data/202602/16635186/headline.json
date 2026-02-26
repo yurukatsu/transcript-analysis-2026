@@ -1,0 +1,71 @@
+{
+    "EventId": 16635186,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Consensus Cloud Solutions Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T17:19:05.073000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Consensus Cloud Solutions Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CCSI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334920037",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8CB7AA09-9DAF-4889-B4AD-D53382BECC26"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B3D5405F-7334-4498-8DCE-0D6F1276F962"
+    },
+    "Transcript": {
+        "TranscriptId": "34C34462-9227-47EC-8D66-D138E1FFCF13",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

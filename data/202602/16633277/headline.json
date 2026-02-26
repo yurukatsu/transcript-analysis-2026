@@ -1,0 +1,60 @@
+{
+    "EventId": 16633277,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Upwork Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-10T01:23:47.503000",
+    "Duration": {
+        "StartDateTime": "2026-02-09T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-09T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Upwork Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UPWK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-09T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-10T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FD08F269-C510-4768-8C18-3F4955DFF014"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-02-10T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D966B6F6-B0A4-4C46-8F9F-D7F41F984FD6"
+    },
+    "Transcript": {
+        "TranscriptId": "682CE8E0-272C-49C0-94F9-E1413CCC1A21",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

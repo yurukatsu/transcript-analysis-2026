@@ -1,0 +1,49 @@
+{
+    "company": "Appian Corp",
+    "date": "2026-02-19 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Matthew Calkins (organizer)",
+            "quote": "Recent market moves show investors are concerned that AI poses an existential threat to software firms, including Appian. There are two main worries.",
+            "interpretation": "Management explicitly acknowledges the external narrative that AI could threaten software firms\u2019 business models, but frames it as a concern to rebut rather than an internal concession of threat."
+        },
+        {
+            "speaker": "Matthew Calkins (organizer)",
+            "quote": "In the coming years, AI will do a lot of work and write a lot of software, but it's not going to do it alone. Where AI goes process must also go.",
+            "interpretation": "AI is framed as expanding work performed by AI, with Appian positioned as the necessary governance/process layer\u2014an opportunity framing rather than a displacement/decline scenario for Appian."
+        },
+        {
+            "speaker": "Matthew Calkins (organizer)",
+            "quote": "AI has been an unalloyed positive for us in our relations with our customers... We're benefiting in all dimensions from AI.",
+            "interpretation": "Directly characterizes AI as wholly beneficial to sales motion (TAM/access/win rate), signaling opportunity not threat."
+        },
+        {
+            "speaker": "Matthew Calkins (organizer)",
+            "quote": "we've been embedding AI actors, you call them agents, in our software, in our processes for about a decade doing jobs as digital workers",
+            "interpretation": "Mentions AI agents doing \u201cjobs as digital workers,\u201d but does not connect this to layoffs or workforce reduction; the emphasis is product capability and governance."
+        },
+        {
+            "speaker": "Matthew Calkins (organizer)",
+            "quote": "we're using it thoroughly... We're expecting major increases in all of our development capabilities this year because we're making a prolific use of AI.",
+            "interpretation": "Internal use is framed as productivity gains; no explicit headcount reduction or restructuring linked to AI."
+        },
+        {
+            "speaker": "Matthew Calkins (organizer)",
+            "quote": "Credit these efficiency improvements to tighter resource allocation... and back-office AI enhancements.",
+            "interpretation": "Signals operational efficiency from AI in back-office, but without explicit linkage to job cuts or workforce restructuring."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

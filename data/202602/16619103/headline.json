@@ -1,0 +1,64 @@
+{
+    "EventId": 16619103,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 BROOKFIELD ASSET MANAGEMENT LTD Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T22:14:24.323000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "5EC74D6D-B8BE-4172-8780-6E713EBABAC2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "BROOKFIELD ASSET MANAGEMENT LTD",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BAM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1CE81922-61D6-4584-A990-4BAF0172808E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-06T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "694828B1-7024-4086-A066-6A09BAEDB032"
+    },
+    "Transcript": {
+        "TranscriptId": "13B5BB6C-9779-4665-976C-740D3A6DCB94",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

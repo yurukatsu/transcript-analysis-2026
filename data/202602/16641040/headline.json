@@ -1,0 +1,64 @@
+{
+    "EventId": 16641040,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 HubSpot Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-12T01:36:10.157000",
+    "Duration": {
+        "StartDateTime": "2026-02-11T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-11T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "56F26E21-A72D-4A28-B975-A6D12187F1BB",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "HubSpot Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HUBS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "182135DA-1724-4A25-968B-BE12969AC54C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-12T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1E91594E-5F8A-408F-A9A3-A17730F56B06"
+    },
+    "Transcript": {
+        "TranscriptId": "EC37B1E3-1963-4B5B-A5BC-01192CF46A5C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,49 @@
+{
+    "company": "S&P Global Inc",
+    "date": "2026-02-10 13:30:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 3,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Martina Cheung (organizer)",
+            "quote": "2025 was truly a leap forward for S&P Global in AI. We launched new AI products and features in every division... Using a platform-agnostic approach to GenAI solutions, we have announced collaborations with several major technology partners.",
+            "interpretation": "Positions GenAI as a major strategic initiative and product push (opportunity framing; high prominence)."
+        },
+        {
+            "speaker": "Martina Cheung (organizer)",
+            "quote": "we're scaling out additional enterprise capabilities through process engineering, upskilling and training our people on new technologies and leveraging leading AI solutions, including those we built ourselves.",
+            "interpretation": "Frames AI as an enterprise capability amplifier; focuses on upskilling rather than displacement language."
+        },
+        {
+            "speaker": "Martina Cheung (organizer)",
+            "quote": "we see AI, really, is a net tailwind for the business.",
+            "interpretation": "Explicitly characterizes AI as beneficial rather than a business-model threat."
+        },
+        {
+            "speaker": "Martina Cheung (organizer)",
+            "quote": "we would certainly expect, over the next several years, that revenue growth will outstrip headcount growth... we've reached peak headcount growth, and we'll see that continue to decline in certain areas over time where we've accelerated the application of these functions.",
+            "interpretation": "Clear signal that AI-driven productivity changes workforce growth trajectory (implicit job/workforce impact; not framed as near-term layoffs)."
+        },
+        {
+            "speaker": "Eric Aboaf (organizer)",
+            "quote": "we described those as pools of human resources that comprise about a third of our total 40,000-plus headcount... Researchers... save $10 million-plus... [EDO] over the next two years, we see about a 20% reduction in that cost base in that area... because we have these AI tools.",
+            "interpretation": "Connects AI/tooling to concrete cost-base reduction and process change across large employee pools\u2014strong workforce-structure implications, though not stated as direct layoffs."
+        },
+        {
+            "speaker": "Eric Aboaf (organizer)",
+            "quote": "we'll also continue scaling internal GenAI initiatives, which are improving throughput and speed in a meaningful way... pairing these tools with end-to-end process reengineering, so the productivity gains are sustainable",
+            "interpretation": "Indicates a structured, enterprise-wide program (not just pilots), suggesting high management seriousness."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

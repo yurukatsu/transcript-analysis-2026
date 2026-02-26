@@ -1,0 +1,29 @@
+{
+    "company": "KKR & Co Inc",
+    "date": "2026-02-10 19:40:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 1,
+        "management_seriousness": 2
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Robert Lewin (organizer)",
+            "quote": "...the big variable, and frankly, an unknown variable of AI in both its impact to the portfolio on the negative side, and there certainly could be some losers across our portfolio...",
+            "interpretation": "Management explicitly acknowledges AI as an uncertain factor that could negatively impact parts of its portfolio (business-model risk at investee companies), but does not characterize it as an existential threat."
+        },
+        {
+            "speaker": "Robert Lewin (organizer)",
+            "quote": "...we think we've got more opportunities across our portfolio and the software names we have to get the benefit of AI, where we can make these businesses better and improve margin.",
+            "interpretation": "AI is also framed as a way to improve margins/productivity at portfolio companies\u2014an opportunity framing that offsets the risk language, contributing to an overall neutral/mixed stance."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

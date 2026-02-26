@@ -1,0 +1,60 @@
+{
+    "EventId": 16634197,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Cerence Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T13:05:36.177000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cerence Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CRNC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A577D5A8-24A5-470F-B345-4F20A6218E9B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8DE10BEC-A84F-4349-BB4A-5ADB57E3B9AF"
+    },
+    "Transcript": {
+        "TranscriptId": "C11435E8-9669-4594-92E5-D033B5D6CC63",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

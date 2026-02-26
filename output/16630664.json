@@ -1,0 +1,34 @@
+{
+    "company": "Capital Southwest Corp",
+    "date": "2026-02-03 16:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Neutral",
+    "key_evidence": [
+        {
+            "speaker": "Michael Sarner (organizer)",
+            "quote": "\"We formed an AI committee and then actually created a segment in our investment committee process, which rates the various aspects of a company in terms of the AI risk...\"",
+            "interpretation": "Management explicitly discusses generative AI as an underwriting/portfolio risk factor and has formalized evaluation inside the investment committee process."
+        },
+        {
+            "speaker": "Michael Sarner (organizer)",
+            "quote": "\"We just saw a deal maybe two weeks ago that we couldn't get comfortable with because the advent of AI... would impact the business in five, and therefore, the concern of how it's going to get sold and at what valuation would that cover the debt.\"",
+            "interpretation": "AI is treated as a real medium-term business model/exit-valuation risk that can be deal-blocking, indicating moderate threat concern (to portfolio companies\u2019 durability), though not framed as an immediate existential threat."
+        },
+        {
+            "speaker": "Michael Sarner (organizer)",
+            "quote": "\"Internally, we're looking to see how we can utilize AI as well to become more efficient as an organization...\"",
+            "interpretation": "AI is also framed as an internal efficiency lever, but without explicit linkage to headcount reduction or restructuring; workforce threat signal remains low."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

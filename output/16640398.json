@@ -1,0 +1,44 @@
+{
+    "company": "Intercontinental Exchange Inc",
+    "date": "2026-02-10 18:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 1,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "\"data in a world of AI is going to be, I think, in high demand. Quality data is going to be very much in high demand\"",
+            "interpretation": "Frames AI primarily as a demand tailwind for ICE\u2019s proprietary data, not as a threat to jobs or the business model."
+        },
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "\"the explosion you've seen in volumes and messaging and demand for good quality data have been important, but also somewhat, I think, connected is just the AI and demands that, that's going to put on people for power and for data\"",
+            "interpretation": "Positions AI-driven compute/data needs as supporting growth in ICE\u2019s connectivity/data-center/network business."
+        },
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "\"it's a core -- very core system of record for our customers... And so from our perspective, that's about as durable as it gets in software before or after or during AI.\"",
+            "interpretation": "Explicitly argues ICE\u2019s mortgage software is resilient in an AI world, downplaying business-model disruption risk."
+        },
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "\"the opportunity for us in mortgage is really to take those core systems of record... to build AI tools on top of and bring greater efficiency... AI... is just going to help us do that better\"",
+            "interpretation": "AI is discussed as an internal/product efficiency enabler; he does not connect this to headcount reductions or workforce displacement."
+        },
+        {
+            "speaker": "Warren Gardiner (organizer)",
+            "quote": "\"we're just being very cognizant about wanting to be sure we're protective of the data we have... It's very proprietary to us.\"",
+            "interpretation": "Signals strategic seriousness around data rights/monetization with AI players; concern is about protecting IP/value capture, not job loss."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

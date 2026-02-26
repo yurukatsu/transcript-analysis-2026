@@ -1,0 +1,29 @@
+{
+    "company": "SLR Investment Corp",
+    "date": "2026-02-25 15:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 2,
+        "workforce_impact": 0,
+        "management_seriousness": 0
+    },
+    "overall_label": "Threat",
+    "key_evidence": [
+        {
+            "speaker": "Michael Gross (organizer)",
+            "quote": "For investors concerned about the uncertainty of technology obsolescence risk and enterprise value destruction for the software industry, the burgeoning threat of artificial intelligence, SLRC's portfolio with its lack of software exposure can be viewed as a safe haven.",
+            "interpretation": "Management characterizes AI as a \u201cburgeoning threat\u201d in the context of technology obsolescence and value destruction (business-model/valuation risk), not as a productivity tool or growth opportunity."
+        },
+        {
+            "speaker": "Bruce Spohler (organizer)",
+            "quote": "Furthermore, the integration of AI technology holds the promise of shortening the drug development time line and create a more dynamic investment opportunity set, although we acknowledge that this will take time to evolve.",
+            "interpretation": "AI is also mentioned as an industry tailwind/opportunity (life sciences efficiency), which tempers the overall framing but does not introduce workforce/job-threat language."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

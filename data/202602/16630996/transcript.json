@@ -1,0 +1,2507 @@
+{
+    "event_id": "16630996",
+    "last_edited": "2026-02-16T02:46:40",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138506103212\nEvent Name: Q4 2025 Coinbase Global Inc Earnings Call\nEvent Date: 2026-02-12T22:30:00 UTC\n\nC: Anil Gupta;Coinbase Global Inc;Vice President, Investor Relations\nC: Brian Armstrong;Coinbase Global Inc;Chairman of the Board, Chief Executive Officer\nC: Alesia Haas;Coinbase Global Inc;Chief Financial Officer\nC: Emilie Choi;Coinbase Global Inc;Chief Operating Officer\n  ",
+    "transcript": {
+        "speakers": {
+            "anilgupta": {
+                "id": "anilgupta",
+                "first_name": "Anil",
+                "last_name": "Gupta",
+                "company_name": "Coinbase Global Inc",
+                "position": "Vice President, Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "brianarmstrong": {
+                "id": "brianarmstrong",
+                "first_name": "Brian",
+                "last_name": "Armstrong",
+                "company_name": "Coinbase Global Inc",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "alesiahaas": {
+                "id": "alesiahaas",
+                "first_name": "Alesia",
+                "last_name": "Haas",
+                "company_name": "Coinbase Global Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "emiliechoi": {
+                "id": "emiliechoi",
+                "first_name": "Emilie",
+                "last_name": "Choi",
+                "company_name": "Coinbase Global Inc",
+                "position": "Chief Operating Officer",
+                "identified": true,
+                "organizer": true
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:02:50",
+                                    "text": "Good afternoon, and welcome to the Coinbase fourth quarter and full-year 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:02:55",
+                                    "text": "My name is Anil Gupta, and I'm Vice President of Investor Relations at Coinbase."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:02:59",
+                                    "text": "Joining me on today's call are Brian Armstrong, Co-Founder and CEO; Emilie Choi, President and COO; Alesia Haas, CFO; and Paul Grewal, Chief Legal Officer."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:03:10",
+                                    "text": "During today's call, we may make forward-looking statements, which may vary materially from actual results."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:03:15",
+                                    "text": "Information concerning risks, uncertainties, and other factors that could cause these results to differ is included in our SEC filings."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:03:23",
+                                    "text": "Our discussion today will also include certain non-GAAP financial measures."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:03:27",
+                                    "text": "Reconciliations to the most directly comparable GAAP financial measures are provided in the shareholder letter on our Investor Relations website."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:03:35",
+                                    "text": "Non-GAAP financial measures should be considered in addition to, not as a substitute for, GAAP measures."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:03:42",
+                                    "text": "We'll start today's call with comments from Brian and Alesia and then take questions."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:03:45",
+                                    "text": "And with that, I'll turn it over to Brian."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianarmstrong",
+                            "segments": [
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:03:46",
+                                    "text": "(technical difficulty) crypto prices, but Bitcoin remains the best-performing asset class of the past decade."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:03:56",
+                                    "text": "We've been through cycles like this many times at Coinbase, and adoption continues to grow, regulatory clarity is on the horizon and more bullish than ever."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:04:04",
+                                    "text": "Moreover, we've successfully diversified the business where stablecoins, subscription and services revenue, and now trading of other asset classes like stocks, prediction markets, and commodities means our revenue is less correlated to crypto price fluctuations."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:04:18",
+                                    "text": "We launched the Everything Exchange in Q4 and are seeing early signs of success."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:04:22",
+                                    "text": "Global trading volume and market share doubled year over year, reaching new all-time highs."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:04:27",
+                                    "text": "Just last week, as crypto prices fell, gold and silver futures drove record notional volume on our exchange."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:04:33",
+                                    "text": "We hit our highest 24-hour trading volume in over a year, in fact, and Base set a new transaction all-time high with AI agents adopting stablecoin wallets."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:04:43",
+                                    "text": "Base is quickly establishing itself as the onchain home for AI."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:04:47",
+                                    "text": "So looking ahead, our strong balance sheet and progress on the Everything Exchange gives us the ability to continue investing in these market conditions."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:04:54",
+                                    "text": "We'll keep buying Bitcoin."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:04:55",
+                                    "text": "We'll continue to buy our stock back, and we won't stop building."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:04:59",
+                                    "text": "Now I want to talk about how we're going to win in 2026."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:05:03",
+                                    "text": "Financial services is a massive industry, and there's multiple trillions of dollars of revenue up for grabs."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:05:09",
+                                    "text": "Crypto is updating the financial system from trading to payments to lending, and Coinbase is the best positioned company in the world to capitalize on this transformation."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:05:18",
+                                    "text": "Here are four reasons why."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:05:20",
+                                    "text": "Number one, we store more crypto than any other company."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:05:24",
+                                    "text": "We're the most trusted brand in crypto, and we work with thousands of institutions, including 5 G-SIB banks and 150 government agencies."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:05:32",
+                                    "text": "Just as one example, we store 12% of all crypto in the world, more than the next four competitors combined."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:39",
+                                    "text": "Assets on platform has grown about 3x over the past three years, and these assets are very sticky as we connect more products into them."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:05:48",
+                                    "text": "So that's the first reason."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:49",
+                                    "text": "Number two, we've doubled our trading volume and market share year over year."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:54",
+                                    "text": "We started off as the leader in the US."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:56",
+                                    "text": "And now, as regulatory clarity has emerged around the world, we're growing our share internationally as well."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:06:02",
+                                    "text": "Number three, we've diversified our revenue streams so that it's not just trading specific."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:06:08",
+                                    "text": "We now have 12 products doing over $100 million in annualized revenue."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:12",
+                                    "text": "Subscription and services revenue hit all-time highs, up 5.5x from the peak in 2021, and we generated positive adjusted EBITDA in any market condition and consistently profitable on the adjusted EBITDA and adjusted net income basis over the last two years."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:27",
+                                    "text": "And finally, number four, we have deep crypto expertise at Coinbase."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:33",
+                                    "text": "This manifests in the unique products that we've been able to offer."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:35",
+                                    "text": "So for example, we were early to offer DEX trading, which now allows us to have millions of crypto assets available to trade."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:42",
+                                    "text": "We were early on DeFi borrow or lend."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:45",
+                                    "text": "We were early on building out the base chain."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:48",
+                                    "text": "We've even migrated to our multiparty computation cold storage system, the next generation of it, which has allowed us to accelerate the speed at which customers can complete transactions."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:58",
+                                    "text": "So this deep crypto expertise really is one of our core strengths."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:03",
+                                    "text": "So for these reasons, we're best positioned to win this transformation as more and more financial services are updated by crypto in this big secular trend."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:12",
+                                    "text": "Now in 2026, we have three top priorities that we're focused on, and I'll quickly run through those."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:18",
+                                    "text": "So the first one is to grow the Everything Exchange."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:21",
+                                    "text": "In Q2, last year, we introduced our Everything Exchange vision, which is one platform for all tradable assets, whether that's crypto, equities, prediction markets, commodities and more."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:32",
+                                    "text": "Now thesis here is simple."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:33",
+                                    "text": "For customers, the ideal experience is to have access to every investment and trading product that they want in one trusted place, wherever their assets reside."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:43",
+                                    "text": "Stocks and prediction markets are natural extensions of our core business, providing a clear path to increasing product stickiness and revenue generation, and it's working."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:51",
+                                    "text": "Early feedback from our customers is very positive."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:54",
+                                    "text": "And we see a number of users crossing over to trade commodities and equities alongside their crypto."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:59",
+                                    "text": "We hit all-time highs in derivatives volume and revenue in Q4."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:03",
+                                    "text": "A few weeks ago, we rolled out prediction markets to 100% of our customers."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:07",
+                                    "text": "Soon, we'll add more markets and a dedicated sports hub for prediction markets."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:13",
+                                    "text": "Equities have rolled out."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:14",
+                                    "text": "We'll have almost 10,000 tickers live this month."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:17",
+                                    "text": "In Q4, we even acquired Echo to enable more efficient onchain capital formation."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:22",
+                                    "text": "This can offer unique investment products to our customers on our Everything Exchange from the private market."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:28",
+                                    "text": "We're working on shipping tokenized equities, which will be a major positive change to the financial system."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:33",
+                                    "text": "And with the crypto forward leadership of the SEC, we believe there's a path to get there."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:37",
+                                    "text": "We'll also be expanding the Everything Exchange to more countries around the world."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:40",
+                                    "text": "So that's -- our number one priority in 2026 is growing the Everything Exchange."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:46",
+                                    "text": "Our second priority is that we're scaling stablecoins in payments."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:51",
+                                    "text": "Stablecoins are the second killer app in crypto, and most are still underestimating the potential of a digital dollar."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:57",
+                                    "text": "In Q4, we hit an all-time high in USDC stored in Coinbase products which helped USDC reach an all-time high market cap of about $75 billion."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:06",
+                                    "text": "In 2026, we're focused on expanding stablecoin utility with deeper product integrations, scaling out our payments infrastructure in Coinbase developer platform and Coinbase business."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:18",
+                                    "text": "We're even protecting the ability to pay rewards to customers using stablecoin to ensure customers can benefit from this and that regulated US stablecoins remain competitive with offshore or unregulated offerings."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:30",
+                                    "text": "If you were designing money from scratch today, you'd get crypto and stablecoins where you can transfer funds anywhere in the world and under a second for less than $0.01. With the unrivaled efficiency gains, all signs point to stablecoins continuing to grow."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:42",
+                                    "text": "We're even seeing these AI agents adopt stablecoins for payment, and I believe that stablecoins will be the default payment method for AI agents."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:50",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:51",
+                                    "text": "So that's our second priority, stablecoins and payments."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:54",
+                                    "text": "Our third and final priority in this 2026 timeframe is to bring the world onchain."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:00",
+                                    "text": "Now onchain is a key part of our business strategy and our mission, and this is the broad term that we use for DeFi, self-custodial wallets, and full adoption of decentralized technology as opposed to centralized intermediaries."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:14",
+                                    "text": "We're seeing growing adoption of self-custodial wallets around the world, which let people store their funds and instead of trusting a third party."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:21",
+                                    "text": "With just a smartphone and an Internet connection, anyone can get access to more financial services, improved financial services, and participate in the global economy."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:30",
+                                    "text": "We have a winning onchain strategy."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:32",
+                                    "text": "And in 2026, you'll see more DeFi integrations in the Coinbase app."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:36",
+                                    "text": "You'll see scaled adoption of the base app with its new focus on trading."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:40",
+                                    "text": "We'll continue to increase transaction volume on the base chain, and all of the above will increase the percentage of onchain activity powered by Coinbase infrastructure."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:50",
+                                    "text": "So in closing, as crypto continues to update the financial system, Coinbase is the best positioned company to capitalize on this transition and bring more economic freedom to the world."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:00",
+                                    "text": "Now I'll turn it over to Alesia."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alesiahaas",
+                            "segments": [
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:03",
+                                    "text": "Thanks, Brian."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:04",
+                                    "text": "Good afternoon, everyone. 2025 was a strong year for Coinbase, both operationally, as Brian just highlighted, and financially."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:13",
+                                    "text": "We executed consistently against our goals."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:16",
+                                    "text": "We delivered or outperformed our revenue and expense guidance that we provided every quarter."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:22",
+                                    "text": "Our 2025 total revenue was $7.2 billion, a 9% year-over-year increase."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:29",
+                                    "text": "Subscription and services revenue reached $2.8 billion, up 23% year over year and more than 5.5 times higher than the prior cycle peak in 2021."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:43",
+                                    "text": "As Brian noted, we are pleased to see the growth of the number of products generating $100 million of annualized revenue."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:11:52",
+                                    "text": "And equally, if not more, pleased to see many of these products scale."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:11:57",
+                                    "text": "And we are working hard to see more products join the $250 million, $500 million and $1 billion annualized revenue club."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:06",
+                                    "text": "Turning to our Q4 results."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:09",
+                                    "text": "I'm going to start with some highlights."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:11",
+                                    "text": "We did have quarter-over-quarter softer market conditions."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:14",
+                                    "text": "Crypto market cap was down 11% quarter over quarter."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:12:18",
+                                    "text": "However, we outperformed the market on total trading volume, driven by strong derivatives volume growth."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:12:25",
+                                    "text": "Deribit saw another all-time high quarter."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:12:29",
+                                    "text": "Q4 marked our ninth consecutive quarter of native unit inflows."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:12:34",
+                                    "text": "This is inflows to our assets on platform, where customers then in turn stake, they custody, they engage in USDC."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:12:41",
+                                    "text": "So we're seeing growth in native units despite the price headwinds."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:12:45",
+                                    "text": "It was our 12th consecutive quarter of adjusted EBITDA profitability."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:12:49",
+                                    "text": "We are a business that is prepared for volatility."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:12:52",
+                                    "text": "We have diversified over the last four years."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:12:54",
+                                    "text": "Our transaction revenue is diversified and will continue as we execute against the Everything Exchange."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:13:00",
+                                    "text": "As we mentioned, we have 12 products with over $100 million of annualized revenue, and we are scaling them."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:13:06",
+                                    "text": "Half of those are over $250 million."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:13:09",
+                                    "text": "As we enter the first quarter and see even more volatility, what we are pleased to see is that our retail customers are HODL-ing like they always have; but those who are in the market, they are buying the dip."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:13:21",
+                                    "text": "Every week, we've seen net buying versus selling on our platform as we've entered this year."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:13:28",
+                                    "text": "And as Brian mentioned, Coinbase is buying the dip."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:13:31",
+                                    "text": "We've deployed $1.7 billion to repurchase shares."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:13:34",
+                                    "text": "We fully offset our 2025 dilution from stock-based compensation, and we're buying Bitcoin."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:13:41",
+                                    "text": "So let's dive into the details."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:13:43",
+                                    "text": "Q4 total revenue was $1.8 billion, down 5% quarter over quarter."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:13:48",
+                                    "text": "Q4 transaction revenue was $983 million, down 6% quarter over quarter, while subscription and services revenue was $727 million, down 3% quarter over quarter."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:13:59",
+                                    "text": "Turning to expenses."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:14:01",
+                                    "text": "Total operating expenses were $1.5 billion, up 9% quarter over quarter and in line with our outlook."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:14:08",
+                                    "text": "Technology and development, general and administrative, and sales and marketing expenses collectively increased 14% quarter over quarter, primarily driven by costs associated with the recently closed acquisitions of Deribit and Echo and higher USDC rewards, reflecting the record USDC balances held in Coinbase products."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:14:27",
+                                    "text": "When you exclude deal-related costs associated with our M&A activity in 2025, tech and dev, G&A plus sales and marketing would have increased 11% on a quarter-over-quarter basis."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:14:38",
+                                    "text": "We ended the year with 4,951 full-time employees, up 3% quarter over quarter, as we continue to invest in product team development, customer support, and compliance infrastructure."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:14:51",
+                                    "text": "Adjusted EBITDA in the fourth quarter was $566 million, and adjusted net income was $178 million."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:14:59",
+                                    "text": "On a GAAP basis, we reported a net loss of $667 million, primarily driven by a $718 million unrealized loss on our crypto investment portfolio and a $395 million loss on strategic investments, which includes our investment in Circle."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:15:17",
+                                    "text": "As I mentioned, we're adding to our crypto investment portfolio on a weekly basis."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:15:22",
+                                    "text": "We've modestly increased the size of our weekly purchase to build positions in these price markets."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:15:28",
+                                    "text": "Importantly, we remain in a very strong capital and liquidity position."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:15:32",
+                                    "text": "We ended the year with $11.3 billion in cash and cash equivalents and total available resources of approximately $14.1 billion when you include our crypto assets held for investments and collateral."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:15:44",
+                                    "text": "As our stock price declined during Q4 and through early February, we took the opportunity to begin repurchasing our stock within our previously approved authorization."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:15:54",
+                                    "text": "As of today, we have repurchased $1.7 billion of our common stock, fully offsetting dilution from stock-based compensation for the year 2025."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:16:03",
+                                    "text": "We secured an $815 million notional discount to the average price we issued that stock-based compensation in 2025."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:16:09",
+                                    "text": "In January, our Board approved an additional $2 billion share repurchase authorization, which we plan to continue to deploy opportunistically when we see price dislocations and to manage down our future dilution from stock-based compensation."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:16:27",
+                                    "text": "Now I'm going to touch briefly on our Q1 outlook."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:16:30",
+                                    "text": "Through February 10, we have generated approximately $420 million of transaction revenue."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:16:36",
+                                    "text": "Markets have experienced heightened volatility as we began the year."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:16:39",
+                                    "text": "And so, while we always caution extrapolation, it's even more important when we see volatility spikes."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:16:45",
+                                    "text": "For the first quarter, we expect subscription and services revenue to be in the range of $550 million to $630 million, reflecting the lower average crypto price environment we are in, lower interest rates, and lower staking protocol rewards rates compared to the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:17:00",
+                                    "text": "On the expense side, we expect technology and development plus general and administrative expenses to be flat quarter over-quarter in the same range we guided last quarter in the range of $925 million to $975 million."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:17:14",
+                                    "text": "Similarly, we expect sales and marketing expenses to be flat to down quarter over quarter in the range of $215 million to $315 million, with our performance in the range largely depending on performance marketing opportunities and the USDC balances on our platform."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:17:31",
+                                    "text": "Overall, while crypto markets remain cyclical, we believe Coinbase enters 2026 from a position of strength."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:17:38",
+                                    "text": "We have a more diversified revenue base."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:17:39",
+                                    "text": "We have a scaled global platform and with the balance sheet that we can be flexible to continue and invest through the cycle."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:17:46",
+                                    "text": "With that, let's go to questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:17:49",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:17:50",
+                                    "text": "We'll take our first questions submitted to us on X. Our first one comes from @MikePovey65, who asks, are you making any headway on positive outcomes regarding the CLARITY Act?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianarmstrong",
+                            "segments": [
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:17:59",
+                                    "text": "Yeah, I can take that one."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:18:03",
+                                    "text": "So the answer is yes."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:18:06",
+                                    "text": "I'm actually quite optimistic that we'll get something through here in the next few months."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:18:10",
+                                    "text": "And I just want to say a big shout out of appreciation to everyone in the Senate and the administration."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:18:14",
+                                    "text": "I think they're doing all the hard work here really to help bring this to a good place."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:18:20",
+                                    "text": "And there's lots of constituents around the table."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:18:22",
+                                    "text": "I'd say the crypto industry is united in their asks and the things that are important to them."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:18:29",
+                                    "text": "Other constituents are around the table, of course, as well."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:18:31",
+                                    "text": "And I think there's an opportunity to make a win-win outcome here for everyone, for banks and crypto companies and the US citizen and everyone."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:18:39",
+                                    "text": "And so, what we've really focused on is what matters most to our customers, preserving the benefits of crypto, making sure that there's not any kind of protectionism happening for incumbents, but we just want to have a good level playing field."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:18:54",
+                                    "text": "And I think that everyone understands that, and they're all leaning in to try to create a good outcome here."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:19:00",
+                                    "text": "The GENIUS Act was just passed six months ago."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:19:02",
+                                    "text": "So we're careful to make sure that nothing is being relitigated there."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:19:06",
+                                    "text": "But I think there's a good path to get something through."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:19:09",
+                                    "text": "And really, others are doing the majority of the work here, and we try to add in commentary where helpful, but hopefully, we'll get to a good outcome in the next few months."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:19:20",
+                                    "text": "Our second question is from @internet_token, who asks, with Base TVL and sequencer revenue growing strongly in late 2025, what percentage of overall subscription and services revenue do you expect Layer 2 activity from Base and partners to contribute in 2026?"
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:19:37",
+                                    "text": "And are there plans to further incentivize builders there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alesiahaas",
+                            "segments": [
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:19:42",
+                                    "text": "I'll start with this one, Brian, and then hand it over to you."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:19:44",
+                                    "text": "So first, I just want to a little bit correct the question."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:19:49",
+                                    "text": "Base revenue, we monetize both directly and indirectly."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:19:52",
+                                    "text": "Directly, we're monetizing Base through sequencer fees."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:19:56",
+                                    "text": "And those sequencer fees are recorded in other transaction revenue, not in our subscription and services revenue."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:20:03",
+                                    "text": "However, Base benefits us indirectly as well."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:20:06",
+                                    "text": "And indirectly, we are using Base to monetize throughout our stack, both for Coinbase builders and our own products."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:20:13",
+                                    "text": "And so for example, USDC on Base does drive USDC revenue through subscription and services."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:20:22",
+                                    "text": "We don't have a forecast that we're offering today, but our goal throughout all of our products and services is to continue to drive quality, drive users to our platform to monetize through the stack of products and services we offer."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:20:35",
+                                    "text": "But Brian, do you want to touch on incentives?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianarmstrong",
+                            "segments": [
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:20:38",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:20:38",
+                                    "text": "So for the second part of the question about what incentives we're putting out there to build -- for builders on Base."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:20:45",
+                                    "text": "So we're doing this in a number of different ways."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:20:47",
+                                    "text": "We do give out grants called Base grants for builders."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:20:51",
+                                    "text": "We're improving our developer tools all the time just to make it simple for folks to onboard."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:20:57",
+                                    "text": "And we're getting distribution from any of these builders through our apps."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:21:02",
+                                    "text": "So an example of this recently is like these AI agents that have been spinning up, we put out some really useful tools for developers to just get any AI agent a crypto wallet and begin to make stablecoin payments and begin to complete agentic commerce essentially."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:21:19",
+                                    "text": "And that started to get quite a good amount of traction."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:21:23",
+                                    "text": "We're exploring a Base token as well, which we've mentioned in the past."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:21:27",
+                                    "text": "And then the Base app itself, which is taking this more trading-focused approach, we think it can help driving distribution for builders on Base."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:21:37",
+                                    "text": "So yeah, these are all ways that we're growing adoption."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:21:40",
+                                    "text": "And the Base chain itself works well across payments, trading, DeFi, a multitude of use cases."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:21:46",
+                                    "text": "So our goal is to help it be really like the primary utility layer for crypto, all built on Ethereum."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:21:55",
+                                    "text": "And our third and final question from X comes from @ChiefSkurp, who asks, what product or platform initiative are you most excited about that investors may be underestimating today?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianarmstrong",
+                            "segments": [
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:22:06",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:22:06",
+                                    "text": "Well, I think the two I'd draw folks' attention to are the Everything Exchange, right?"
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:22:11",
+                                    "text": "I think it's a big vision that how do we get all tradable assets onchain."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:22:16",
+                                    "text": "And the end state of this is that we'd want to see 24/7 global markets, anybody can come in and participate."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:22:24",
+                                    "text": "There's a more level playing field, democratizes access to a lot of this."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:22:28",
+                                    "text": "And it will just make it much easier to do capital formation, price discovery."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:22:34",
+                                    "text": "I think the ideal outcome here is we'd be one of the top exchanges in the whole world across any asset class."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:22:40",
+                                    "text": "That's really the vision for the Everything Exchange."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:22:44",
+                                    "text": "And because we have this deep crypto expertise, I think, and crypto is the most important technology updating the financial system right now, I think we'll have an advantage there."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:22:53",
+                                    "text": "The second one I'd point people to are stablecoin payments."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:22:56",
+                                    "text": "I mean, I think we're still in the very early days of this."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:22:59",
+                                    "text": "Stablecoins have already gotten pretty big, but I think that we're just scratching the surface."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:23:05",
+                                    "text": "And payments globally would -- they flow to the path of least resistance."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:23:09",
+                                    "text": "And stablecoin rails are just -- they're faster, they're cheaper, more global."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:23:14",
+                                    "text": "And so today, about half of 1% of global GDP runs on crypto rails."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:23:17",
+                                    "text": "I don't see any reason why that couldn't be 10% or 20% in the next decade."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:23:22",
+                                    "text": "And so we think there's a lot of room to run there as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:23:27",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:23:27",
+                                    "text": "We'll now take questions from our research analysts."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:23:30",
+                                    "text": "Questions were submitted to us in writing, and we'll take one question per analyst and optimize to cover as broad a range of topics as possible without being repetitive."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:23:39",
+                                    "text": "Our first question comes from Andrew Jeffrey at William Blair, who asks, please discuss line of sight to Everything Exchange monetization."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:23:47",
+                                    "text": "What are your thoughts on the timing about revenue diversification?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alesiahaas",
+                            "segments": [
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:23:51",
+                                    "text": "Thank you for this."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:23:52",
+                                    "text": "Diversification has long been a focus of ours."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:23:56",
+                                    "text": "So when I look at 2026, what I would focus on is diversification of tradable assets under the Everything Exchange."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:24:03",
+                                    "text": "Derivatives will be a big growth driver, we believe, in 2026."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:24:06",
+                                    "text": "We have good momentum both across the US and our international markets."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:24:10",
+                                    "text": "We have momentum coming from the integration of options into our platform from the Deribit acquisition that we did in late 2025."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:24:18",
+                                    "text": "So we believe that this can be a large part of our future story and strategy."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:24:24",
+                                    "text": "In addition, within the last few weeks, as Brian shared, we have rolled out prediction markets and we have rolled out equities."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:24:32",
+                                    "text": "There's early encouraging signals, but we don't want to get ahead of ourselves."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:24:35",
+                                    "text": "So we will share more updates at the end of Q1 when we have more than weeks and days of data under our belt."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:24:41",
+                                    "text": "We're really proud that historically, we've had achievements in driving diversification."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:24:46",
+                                    "text": "We have 12 products, as we mentioned, with over $100 million of annualized revenue."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:24:50",
+                                    "text": "Derivatives is included in that."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:24:52",
+                                    "text": "We're working hard to scale, and we see more and more of these products able to graduate and hope that they will join the $250 million tier of the annualized revenue where we already have 6 of those 12 products."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:25:04",
+                                    "text": "Ultimately, the goal of all of these products is that we are driving assets on platform on our platform."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:25:10",
+                                    "text": "We are growing those native units, driving that flywheel."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:25:14",
+                                    "text": "Where customers hold their assets, we hope they will trade more products."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:25:18",
+                                    "text": "And the more tradable products we give to them, that will drive the monetization on trading."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:25:23",
+                                    "text": "And underpinning that with our subscription and services, we store those assets."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:25:27",
+                                    "text": "We provide platforms like USDC, which is a clear benefit to be able to trade in and out of various markets and other horizontals that will really support that trading growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:25:39",
+                                    "text": "Next question is from Ken Worthington at JPMorgan, who asks, could your economic relationship with Circle change depending upon language in a market structure bill?"
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:25:48",
+                                    "text": "In particular, could passage of a bill such as CLARITY that eliminates promotional payments to stablecoin holders directly eliminate or directly curtail Coinbase's participation in Circle reserve fee income?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianarmstrong",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:26:01",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:26:01",
+                                    "text": "So the short answer to your question is no."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:26:03",
+                                    "text": "We don't see any way that this market structure legislation would change our economic relationship with Circle."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:26:09",
+                                    "text": "The part that's being debated in the Senate draft for clarity is actually the House draft already received a strong bipartisan vote and didn't have any restrictions on these stablecoin rewards."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:26:22",
+                                    "text": "But some drafts we saw, actually more like amendments, I would say, in the Senate banking draft, were contemplating that and thus prohibiting rewards essentially in various ways."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:26:36",
+                                    "text": "And the irony actually is if that were to go into law, it would actually make us more profitable because we would just continue to receive the economics from Circle, but today, we pass the majority of that along to the customer."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:26:48",
+                                    "text": "If we were prohibited from doing that, ironically, it would just make us more profitable."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:26:52",
+                                    "text": "But we actually don't want that to happen for a number of reasons."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:26:55",
+                                    "text": "One is that we think it's better for customers."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:26:58",
+                                    "text": "We think it's better for the United States of America so that these regulated stablecoins can be competitive on a global stage."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:27:05",
+                                    "text": "And it's already allowed under the GENIUS Act, which just became law five months ago."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:27:09",
+                                    "text": "So our strong point of view is that that should continue to be allowed, and we'll keep fighting for that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:27:17",
+                                    "text": "Our next question is from Owen Lau at Clear Street, who asks, the valuation of the whole sector, including tokens and equities has come down."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:27:24",
+                                    "text": "How does Coinbase think about the opportunities in larger-scale buybacks and M&A?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alesiahaas",
+                            "segments": [
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:27:30",
+                                    "text": "Thanks for the question, Owen."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:27:32",
+                                    "text": "So we're very focused on it."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:27:33",
+                                    "text": "As I mentioned in my opening comments, we ended the year in a strong financial position with over $11 billion in cash and cash equivalents."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:27:41",
+                                    "text": "We are focused on buybacks."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:27:42",
+                                    "text": "As I mentioned in my prior comments, we've deployed $1.7 billion to repurchase 8.2 million shares under our buyback program."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:27:49",
+                                    "text": "That includes Q4 through February 10."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:27:53",
+                                    "text": "2025 was an incredible year for us on the M&A front."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:27:56",
+                                    "text": "We completed 10 acquisitions/acqui-hires, and each one helped us enable acceleration in our product roadmap, including Deribit, which is the largest crypto deal of all times."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:28:08",
+                                    "text": "We're deploying our money into Bitcoin purchases."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:28:10",
+                                    "text": "We significantly grew our portfolio in 2025."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:28:13",
+                                    "text": "We doubled the number of BTC native units we held in our investment portfolio."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:28:19",
+                                    "text": "So we are going to continue down all those paths."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:28:21",
+                                    "text": "We're going to continue buying Bitcoin, continue buying back, continue to look at opportunistic M&A, and continue to really dynamically manage the opportunities that we see ahead of us."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:28:32",
+                                    "text": "We feel very proud that we've delivered 12 consecutive quarters of positive adjusted EBITDA."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:28:37",
+                                    "text": "And so we've proven that we can drive profits in any market environment."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:28:41",
+                                    "text": "We will continue to do so in 2026 and then allocate that capital with the highest ROI to our business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:28:49",
+                                    "text": "Our next question is from Patrick Moley at Piper Sandler, who asks, what have you seen in terms of prediction market adoption to date among Coinbase customers?"
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:28:57",
+                                    "text": "Do you have plans to build your own prediction market venue?"
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:29:00",
+                                    "text": "Or are you comfortable continuing to act as a retail distribution for existing venues?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianarmstrong",
+                            "segments": [
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:29:05",
+                                    "text": "Yeah, I can take that one."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:29:06",
+                                    "text": "So our prediction markets really just rolled out to 100% of customers about a couple of weeks ago."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:29:13",
+                                    "text": "So it's early days, but so far, the interest has been great."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:29:16",
+                                    "text": "Super Bowl weekend was a really great moment where a lot of customers got to experience it for the first time."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:29:22",
+                                    "text": "And we're making lots of improvements rapidly on both the UX, adding more markets, having a dedicated sports hub where people can see live scores and things like that."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:29:32",
+                                    "text": "And frankly, just marketing and getting the word out."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:29:34",
+                                    "text": "I think a lot of Coinbase customers are delighted to find out that this is available in the app because they already store quite a lot of assets with us."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:29:44",
+                                    "text": "And so we just need to make them aware of it, and I think it's going to be a really good outcome."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:29:49",
+                                    "text": "We launched it with our partnership with Kalshi, and they've been a great partner."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:29:55",
+                                    "text": "It's not an exclusive arrangement."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:29:57",
+                                    "text": "We also have the ability to launch our own markets."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:30:01",
+                                    "text": "Nothing to announce on that at the moment, but we're keeping all options open."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:30:07",
+                                    "text": "Our next question is from James Yaro at Goldman Sachs."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:30:10",
+                                    "text": "Do you think we're heading into another crypto winter?"
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:30:12",
+                                    "text": "How long until the cycle could begin to recover?"
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:30:14",
+                                    "text": "And how should investors think about the KPIs suggesting that the cycle could begin to turn?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianarmstrong",
+                            "segments": [
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:30:20",
+                                    "text": "Yeah, I can touch on that."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:30:21",
+                                    "text": "So in general, we don't try to predict the future too much here."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:30:26",
+                                    "text": "We see our job as just building great products and services for our customers, and then we leave the investment decisions to them."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:30:34",
+                                    "text": "I will say that in general, I kind of enjoy these periods sometimes when the market is down ironically just because it allows us to keep building."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:30:41",
+                                    "text": "There's opportunities in every market, whether it's up and down."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:30:46",
+                                    "text": "And so it gives us a chance to buy Bitcoin."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:30:47",
+                                    "text": "It gives us a chance to buy back our stock."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:30:49",
+                                    "text": "And we've been through so many cycles like this in crypto."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:30:52",
+                                    "text": "I actually don't think it's that connected to core KPIs like you asked about or some sort of fundamentals."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:31:00",
+                                    "text": "There's a lot of kind of Monday morning quarterbacking happening where people will look backwards and say, oh, it must be because of Kevin Warsh is an inflation hawk or quantum computing is on the horizon or something."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:31:10",
+                                    "text": "And I actually think markets are a little bit more like psychological things where people think someone else is going to think something, so they try to get ahead of it."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:31:19",
+                                    "text": "And I don't think this market correction is that connected to any fundamentals."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:31:23",
+                                    "text": "We're still seeing good growth of stablecoin adoption and other kind of indicators."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:31:29",
+                                    "text": "So I'd say in this environment, we are seeing traders on our -- like at these prices, we're seeing people on our platform who are net buyers."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:31:39",
+                                    "text": "But I would leave the investment decisions to you all on this call."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:31:46",
+                                    "text": "Next question is from Ben Budish at Barclays."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:31:49",
+                                    "text": "Can you talk about your 2026 spending plans?"
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:31:51",
+                                    "text": "Given a variety -- given a wide variety of potential top-line outcomes in 2026, how do you think about need to spend versus want to spend?"
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:32:00",
+                                    "text": "And where is there most flex in the cost base?"
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:32:03",
+                                    "text": "Is it marketing, venture moonshot type investments, et cetera?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alesiahaas",
+                            "segments": [
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:32:07",
+                                    "text": "Thanks, Ben."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:32:08",
+                                    "text": "I love the way you frame this as need to spend versus want to spend because I would definitely say there's lots of employees who want to spend."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:32:15",
+                                    "text": "Well, that's our job to figure out the right investments for the company and making sure that we're deploying our capital prudently."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:32:21",
+                                    "text": "So 2025 was an investment year."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:32:24",
+                                    "text": "We included a chart in our shareholder letter that showed that the majority of our year-over-year increase went into, first and foremost, sales and marketing."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:32:32",
+                                    "text": "USDC rewards were the single largest contributor to year-over-year expense growth in connection to the year-over-year all-time high we saw in USDC held in Coinbase products."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:32:43",
+                                    "text": "Another 16% of the year-over-year increase was driven by M&A, the majority of which was deal-related expenses and not core to our operations."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:32:52",
+                                    "text": "When you look at our Q1 expense outlook, the range in the outlook is flat to our Q4 expense outlook."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:32:59",
+                                    "text": "So while we had growth in 2025, right now, as we enter 2026, we are focused on flat for the first quarter."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:33:07",
+                                    "text": "While we take into consideration the conditions we operate in, it's very dynamic as we've just rolled out a number of new products and services."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:33:14",
+                                    "text": "And so we are going to be nimble as we go through the year and look at the opportunities that we have ahead of ourselves versus our expenses."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:33:22",
+                                    "text": "And so we are keeping our eye on the ball."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:33:23",
+                                    "text": "But right now, for Q1, flat to Q4."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:33:29",
+                                    "text": "Our next question is from Robbie Bamberger at Baird."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:33:32",
+                                    "text": "Yesterday, a Wall Street Journal article said that BlockFill was suspending customer withdrawals."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:33:37",
+                                    "text": "And today, Coinbase has reportedly had issues with customers trying to buy, sell and transfer."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:33:42",
+                                    "text": "Was the Coinbase issue just a tech mishap and not a more severe issue?"
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:33:46",
+                                    "text": "Does the amount of leverage in the crypto ecosystem increase the risk that we may be more prone to customer freezes during quick pullbacks?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alesiahaas",
+                            "segments": [
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:33:53",
+                                    "text": "I'll take this one."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:33:54",
+                                    "text": "If anyone wants to add, please jump in."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:33:57",
+                                    "text": "We did have an event yesterday where some users briefly experienced interruptions in their ability to buy, sell, and transfer crypto on our retail and prime platform."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:34:06",
+                                    "text": "Derivatives and equities trading remain undefected."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:34:09",
+                                    "text": "This was a result of a technical issue, unrelated to trading volume, unrelated to any market conditions."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:34:16",
+                                    "text": "The issue is now resolved."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:34:18",
+                                    "text": "We've made significant investments in our platform to hopefully mitigate these types of events and outages that historically have been driven by volume changes and feel very proud of our investments, but we will still have technical bumps at points in time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:34:34",
+                                    "text": "Next one is from Alex Markgraff at KeyBanc Capital Markets."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:34:38",
+                                    "text": "As you work to scale the Everything Exchange, can you describe the strategy for bringing customer assets to Coinbase?"
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:34:43",
+                                    "text": "To what extent do you believe -- do you expect equities and prediction markets to act as a front door to net new users?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianarmstrong",
+                            "segments": [
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:34:50",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:34:51",
+                                    "text": "So our strategy overall, we call it the asset accumulation flywheel."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:34:55",
+                                    "text": "And it starts with being the most trusted brand in crypto."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:34:59",
+                                    "text": "That causes people to store more assets with us."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:35:03",
+                                    "text": "We store more crypto than any other company in the world, as I mentioned in my opening comments."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:35:07",
+                                    "text": "So when people are storing their assets with us because of this trust, we have an opportunity to connect more and more products into those assets, right?"
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:35:16",
+                                    "text": "And whether that's Coinbase card or they have a loan or they're earning rewards on staking or USDC, and they're also getting access to more and more trading products through the Everything Exchange, we see that the more products people connect into those assets, the more sticky they are."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:35:34",
+                                    "text": "And we use the monetization from that to really complete the flywheel, and we invest back in being the more trusted brand and adding more products."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:35:42",
+                                    "text": "And so, as we've added in some of these asset classes like equities and prediction markets and commodities into the Everything Exchange, the first step is it just makes the product more valuable for our existing users, but we're also seeing it help attract more traditional investors who want to come in and onboard and just have an easiest place to trade every asset class in one spot, maybe get better rewards on their credit card, maybe get a better rate lending out their money."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:36:13",
+                                    "text": "And ultimately, crypto is going to be here to update financial services more broadly and just make better financial services."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:36:19",
+                                    "text": "So that's a little bit about our asset accumulation flywheel strategy."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:36:25",
+                                    "text": "Next one is from Ramsey El-Assal at Cantor Fitzgerald."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:36:29",
+                                    "text": "You guys have made some key acquisitions in 2025."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:36:31",
+                                    "text": "Can you help us think through your M&A strategy at this point?"
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:36:33",
+                                    "text": "What parts of the business are you looking to bolster with M&A?"
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:36:36",
+                                    "text": "And what types of assets are you looking at?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "emiliechoi",
+                            "segments": [
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:36:39",
+                                    "text": "I can take this."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:36:41",
+                                    "text": "Yeah, I think 2025 was a fantastic year for M&A at Coinbase and included some great marquee pickups, Deribit and Echo and others."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:36:52",
+                                    "text": "We made 10 acquisitions and acqui-hires, and each of them accelerates our product roadmap."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:36:58",
+                                    "text": "In 2026, we're obviously being very selective as usual, but we're going to be aggressive where assets meaningfully pull forward the roadmap."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:37:05",
+                                    "text": "And thematically, we're looking for incremental M&A opportunities in advancing the Everything Exchange, owning more onchain infrastructure, and bundling stablecoins and payments infrastructure."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:37:17",
+                                    "text": "Our next one is from Pete Christiansen at Citi."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:37:23",
+                                    "text": "There's a recent debate that the original version of L2s as branded shards for scaling is no longer entirely valid as Ethereum L1 is improving its own capacity and L2 decentralization has been slower than expected."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:37:37",
+                                    "text": "The debate further argues that L2s should focus on value-added features, including AI, privacy, et cetera."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:37:44",
+                                    "text": "What's Coinbase's view on the Base L2 value prop going forward in this respect?"
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:37:48",
+                                    "text": "And how might potential DeFi regulations shape Base's future?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianarmstrong",
+                            "segments": [
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:37:54",
+                                    "text": "Yeah, sure."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:37:54",
+                                    "text": "So Vitalik had a great post on this recently."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:37:57",
+                                    "text": "And I think in some ways, he's right, Ethereum doesn't need dozens or hundreds of different L2s."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:38:06",
+                                    "text": "We've seen that Base has rapidly become the number one L2 on Ethereum."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:38:10",
+                                    "text": "And it's really -- it's a broad utility that makes it attractive to developers, right?"
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:38:16",
+                                    "text": "It's really great for payments."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:38:18",
+                                    "text": "It's great for trading."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:38:18",
+                                    "text": "It's great for DeFi."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:38:20",
+                                    "text": "People wanting to build different types of applications can come in."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:38:23",
+                                    "text": "And Base, it does have amazing scale, right?"
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:38:27",
+                                    "text": "It's been able to move really fast, have great speed of execution and frankly, move a little faster than the Ethereum L1, which is by design, I mean, they should be a little bit -- they're probably even more decentralized, a little more cautious, right?"
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:38:41",
+                                    "text": "But we can inherit a lot of the security constraints from the L1 and then the L2 can move a bit faster."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:38:47",
+                                    "text": "So the scale, speed of execution on Base has been really good."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:38:50",
+                                    "text": "We're also working on adding novel features like you mentioned privacy."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:38:54",
+                                    "text": "I think private transactions or optional private transactions will be a big differentiator."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:39:00",
+                                    "text": "And the Base app is good for distribution, like the Base token we're exploring, et cetera."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:39:05",
+                                    "text": "So there's a lot that we can do there."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:39:08",
+                                    "text": "Longer term, I do think the line between L1s and L2s could be a little blurry."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:39:13",
+                                    "text": "And it's not entirely clear that there's a definition -- a hard definition of one versus the other."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:39:20",
+                                    "text": "So anyway, we'll continue to build Base in rapid succession and just -- I think we can attract a lot of development activity and adoption."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:39:31",
+                                    "text": "Next question is from Devin Ryan at Citizens."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:39:34",
+                                    "text": "Stablecoin adoption is a 2026 priority, but we've seen market cap flatline for the last couple of months."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:39:40",
+                                    "text": "Why has that been?"
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:39:41",
+                                    "text": "And what gives you confidence around growth in 2026?"
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:39:44",
+                                    "text": "And can you give any color around incremental adoption trends?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alesiahaas",
+                            "segments": [
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:39:49",
+                                    "text": "I'll start here, Brian, if you want to add on."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:39:51",
+                                    "text": "So I think there's two things that are happening."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:39:53",
+                                    "text": "One is we've seen risk appetite be relatively range bound."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:39:57",
+                                    "text": "And when you think about stablecoins, first and foremost, product market fit was as a trading pair to enable global traders to move money across the exchange ecosystem."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:40:09",
+                                    "text": "They used it against the longer tail of assets."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:40:13",
+                                    "text": "We've seen a shift now where there's not as much risk appetite for those longer tail."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:40:18",
+                                    "text": "And so we've seen speculation activity come down a little bit."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:40:22",
+                                    "text": "And as a result, stablecoin market cap has not been expanding because there was no risk and leverage expansion."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:40:29",
+                                    "text": "The second thing that we see is higher velocity of stablecoin payments, settlements, remittances."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:40:35",
+                                    "text": "So we've seen more transaction volume, but not necessarily a higher market cap as a result of that."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:40:40",
+                                    "text": "So we're monetizing stablecoins in incremental and new ways."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:40:43",
+                                    "text": "I think we still have confidence and optimism for 2026 because we are more deeply embedding stablecoins in our products and services."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:40:50",
+                                    "text": "What we've demonstrated is that we have been a key driver of USDC's market cap growth and a key driver of our growth in assets on our platform due to our ability to embed and create differentiated experience with USDC and our products and services."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:41:05",
+                                    "text": "And so we're excited about our ability to continue to do so and to more deeply create value through the payments priorities that Brian articulated as our second growth area and through just the growth of the Everything Exchange, where we believe that using USDC on our platform will become a great experience for our users."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianarmstrong",
+                            "segments": [
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:41:19",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:41:19",
+                                    "text": "I guess the only thing I'd add is that one of the things that gives me confidence about continued growth is just the GENIUS Act passing in the US."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:41:28",
+                                    "text": "And we saw, I think, 150 companies in the three months following that piece of legislation going into law that came out and announced stablecoin integrations."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:41:37",
+                                    "text": "I mean, it's just -- it's faster, it's cheaper, it's more global."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:41:40",
+                                    "text": "There's no company in the world that wants to pay more money for moving their money, right?"
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:41:44",
+                                    "text": "So I think that, that's an incredible tailwind to the continued adoption of stablecoins."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:41:50",
+                                    "text": "And in particular, it's important that these stablecoins preserve the ability to have rewards programs."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:41:58",
+                                    "text": "The US regulated stablecoins don't exist in a vacuum."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:42:02",
+                                    "text": "In fact, today, they're the minority of all dollar-issued stablecoins globally."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:42:07",
+                                    "text": "And now that we have this legislation, we need to make sure that the US regulated ones can actually remain competitive, right?"
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:42:12",
+                                    "text": "Like the Chinese Central Bank digital currency came out and said they're going to pay interest on stablecoins."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:42:19",
+                                    "text": "Some of the offshore regulated ones would love it if the regulated ones in the US couldn't pay rewards just because it would make them preserve their profit margins, right?"
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:42:30",
+                                    "text": "And so for the US regulated stablecoins to be competitive, bring this industry -- repatriate those reserves and bring it within the US regulatory perimeter, they're going to have to be competitive and paying rewards is a big part of that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:42:44",
+                                    "text": "Our next question is from John Todaro at Needham."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:42:47",
+                                    "text": "Can you provide an update on how much USDC market cap is currently on the Coinbase platform, i.e., a January average or February number?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alesiahaas",
+                            "segments": [
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:42:57",
+                                    "text": "We don't provide January, February data on the USDC balances."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:43:02",
+                                    "text": "So I'd point to our Shareholder Letter for our end of year balance in our products as well as any details on the revenue that we earned on USDC in that period."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:43:12",
+                                    "text": "Next one is from Bo Pei at US Tiger."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:43:15",
+                                    "text": "Can you quantify the effective take rate compression from simple to advanced and Coinbase One users?"
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:43:21",
+                                    "text": "Structurally, where do you see normalized consumer take rates settling over the next two to three years?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alesiahaas",
+                            "segments": [
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:43:29",
+                                    "text": "Thank you, Bo, for my quarterly take rate question."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:43:33",
+                                    "text": "What we saw in the quarter was a mix shift with more volume going to our advanced product and more trading volume coming from Coinbase One users."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:43:42",
+                                    "text": "So as we grow our Coinbase One members, an increasing amount of trading volume we expect to shift under the Coinbase One membership umbrella."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:43:50",
+                                    "text": "And they benefit from up to no trading fees, although we do still generate a spread on those transactions, which is showing up recorded as retail transaction revenue."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:44:00",
+                                    "text": "So I don't have a view, and I can't tell you when the take rates will need to compress from simple to advanced."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:44:06",
+                                    "text": "What I can say is we are very focused on growing Coinbase One membership."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:44:10",
+                                    "text": "And I think with the growth of Coinbase One membership, what you will see is more and more trading occur under that membership umbrella."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:44:19",
+                                    "text": "Our next one is from Gus Gala at Monness, Crespi, Hardt."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:44:23",
+                                    "text": "Adoption on commerce and developer rails, you talked about on page 19 of the Shareholder Letter."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:44:28",
+                                    "text": "How do you work with Circle and USDC on real-world volume commercialization?"
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:44:32",
+                                    "text": "Can you give us an update on the time you expect it takes to get up the S-curve in B2B payments?"
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:44:38",
+                                    "text": "How is this different from potential revenue S-curve?"
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:44:42",
+                                    "text": "Contrast that with USDC on Base for more consumer-centric volumes via x402."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alesiahaas",
+                            "segments": [
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:44:52",
+                                    "text": "So what I will share with you is that we work on our own products as it relates to driving payments on USDC."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:45:02",
+                                    "text": "We partner with Circle on overall items, but we also compete with them."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:45:08",
+                                    "text": "And our goal is to drive a payments vertical, as Brian shared in our goals for 2026, where we create the best place for businesses to come transact in USDC on Base to enable their payments businesses."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:45:24",
+                                    "text": "You'll see more about this as we go through the year."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:45:26",
+                                    "text": "This is early in our product journey, but we're really pleased with the advancements in Q4 to build out the product set and APIs, and now we're working on go-to-market and driving customer growth and adoption."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:45:41",
+                                    "text": "And our final question comes from Dan Dolev at Mizuho."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:45:44",
+                                    "text": "How should we think about the strength of the casual crypto trader in this winter?"
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:45:48",
+                                    "text": "Any pattern you can call out for when they come back eventually?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alesiahaas",
+                            "segments": [
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:45:54",
+                                    "text": "I guess I will take that one, too."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:45:58",
+                                    "text": "I think that we -- I've been in this seat now, it will be eight years, come April."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:46:04",
+                                    "text": "Emilie has been here in over eight years."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:46:06",
+                                    "text": "Brian has been here 12-plus."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:46:08",
+                                    "text": "We've seen lots of crypto market price cycles at this point in time."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:46:13",
+                                    "text": "What continues to be true for at least the last 8 years is that the majority of retail consumers on our platform HODL through price declines."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:46:23",
+                                    "text": "They tend to be more active in periods of high volatility."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:46:27",
+                                    "text": "What we're pleased to see in Q1 is for those who are active, they are in a net buy versus sell position."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:46:34",
+                                    "text": "Consumers are tending to be buying a dip right now."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:46:37",
+                                    "text": "But we are seeing more pullback as markets move to a risk off."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:46:41",
+                                    "text": "We've seen this before."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:46:43",
+                                    "text": "It speaks to our goals of diversification, both in the growth of our subscription and services business, but also in diversifying the assets so they can trade anything under the sun and not limited to crypto assets."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:46:53",
+                                    "text": "We're really pleased with what we've released so far."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:46:55",
+                                    "text": "And as we go through the year, we're hoping to demonstrate to you that we can continue to diversify those revenue streams."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anilgupta",
+                            "segments": [
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:47:03",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:47:03",
+                                    "text": "Well, that does it for today."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:47:04",
+                                    "text": "Thank you for joining us, and we look forward to speaking to you again on our next call."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

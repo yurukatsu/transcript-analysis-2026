@@ -1,0 +1,60 @@
+{
+    "EventId": 16625369,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Freshworks Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-11T01:00:13.010000",
+    "Duration": {
+        "StartDateTime": "2026-02-10T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-10T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Freshworks Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FRSH.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-10T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-11T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B30F422B-6E06-4128-A65E-D150C0293F2A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-11T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D7E4F035-04C5-451B-8228-4EBBCDC8A813"
+    },
+    "Transcript": {
+        "TranscriptId": "C6455991-B3C1-4D89-A0FB-5EA7B0E29636",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

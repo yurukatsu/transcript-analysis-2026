@@ -1,0 +1,39 @@
+{
+    "company": "Twilio Inc",
+    "date": "2026-02-12 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Khozema Shipchandler (organizer)",
+            "quote": "...becoming a foundational infrastructure layer in the age of AI. Revenue from our voice channel continues to accelerate, aided in part by voice AI...",
+            "interpretation": "Frames AI primarily as a growth/positioning opportunity (AI-enabled demand for Twilio\u2019s products), not as a threat to jobs or the business model."
+        },
+        {
+            "speaker": "Thomas Wyatt (organizer)",
+            "quote": "...a lot of use cases specifically around customer care and sales automation that's voice as being a big part of internal AI assistants that are being built there.",
+            "interpretation": "Discusses AI-driven automation use cases, but does not connect them to Twilio workforce reductions or internal job displacement; focus is on customer demand."
+        },
+        {
+            "speaker": "Thomas Wyatt (organizer)",
+            "quote": "...Twilio is the platform where AI agents can get infrastructure services... the ability to communicate across any channel... customer memory... identity and security products.",
+            "interpretation": "Indicates a structured platform strategy for \u201cagentic AI\u201d enablement, suggesting management is treating AI as a strategic product/platform initiative."
+        },
+        {
+            "speaker": "Thomas Wyatt (organizer)",
+            "quote": "...self-service channel... more efficient marketing. It's using AI to help us make onboarding and activating customers more seamless than ever.",
+            "interpretation": "Mentions internal use of AI for operational efficiency, but without explicit headcount/job-impact language."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

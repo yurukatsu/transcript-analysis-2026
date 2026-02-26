@@ -1,0 +1,2284 @@
+{
+    "event_id": "16645943",
+    "last_edited": "2026-02-09T22:39:30",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137522705223\nEvent Name: Interactive Brokers Group Inc at UBS Financial Services Conference\nEvent Date: 2026-02-09T18:50:00 UTC\n\nC: Paul Brody;Interactive Brokers Group Inc;Chief Financial Officer, Treasurer, Secretary, Director\nP: Michael Brown;UBS AG;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "paulbrody": {
+                "id": "paulbrody",
+                "first_name": "Paul",
+                "last_name": "Brody",
+                "company_name": "Interactive Brokers Group Inc",
+                "position": "Chief Financial Officer, Treasurer, Secretary, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "michaelbrown": {
+                "id": "michaelbrown",
+                "first_name": "Michael",
+                "last_name": "Brown",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:00",
+                                    "text": "Hello, everyone."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:01",
+                                    "text": "I'm Mike Brown, the senior analyst covering brokers and asset managers here at UBS."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:06",
+                                    "text": "I'm pleased to introduce our next guest, Paul Brody, the of Interactive Brokers."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:12",
+                                    "text": "Interactive Brokers continues to distinguish itself as one of the most scaled and technologically advanced electronic brokerages globally serving clients in over 200 countries and territories, executing more than 4 million trades per day and managing nearly $780 billion in client equity."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:32",
+                                    "text": "Paul, thank you so much for joining."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:34",
+                                    "text": "Thanks for having me."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:35",
+                                    "text": "So I wanted to start with a kind of high-level macro questions."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:38",
+                                    "text": "So what are your thoughts on the current market environment with markets kind of near historic highs, but certainly a little bit of angst in the market."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:47",
+                                    "text": "And then what are your kind of current thoughts on account growth here as we think about maybe the next 12 to 24 months?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:00:56",
+                                    "text": "Well, we do a lot of things if market prognostication is not really one of them."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:00",
+                                    "text": "We follow along with the markets, and we now have a client base that's big enough that it tends to reflect what the market is doing."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:07",
+                                    "text": "When things get active, our clients get active and that drives commission revenue and all sorts of things, margin lending."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:18",
+                                    "text": "And then you ask me a client base."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:21",
+                                    "text": "So we have five segments."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:24",
+                                    "text": "They are all growing pretty rapidly, very healthy environment."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:32",
+                                    "text": "Our individual segment, which has our most clients for obvious reasons grows very well organically."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:01:41",
+                                    "text": "There's a lot of word of mouth by which we attract new customers."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:01:46",
+                                    "text": "We are slowly ramping up our advertising there."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:01:50",
+                                    "text": "And we've gone from -- I mean, our advertising spend is still small compared to many of the large brokers, but we've probably ramped it up 50% in the last couple of years."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:03",
+                                    "text": "The Introducing Broker segment is also going quite well."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:07",
+                                    "text": "We track large banks from around the world and a lot of smaller introducing brokers to bring us their clients, financial advisers."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:14",
+                                    "text": "We don't compete with -- we don't have in-house advisers that compete with the external and our hedge fund segment is going nicely."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:25",
+                                    "text": "We've stepped up with a high-touch service and that give them a level that makes us competitive with some of the larger offerings out there and proprietors rounds out the thing."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:02:39",
+                                    "text": "So they're all growing a base it's a good environment for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:02:45",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:02:46",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:02:48",
+                                    "text": "Clearly, Interactive Brokers, very well known for continuing to innovate, continuing to invest."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:02:54",
+                                    "text": "If you maybe zoom out and you think about the next 5 to 10 years, what are you working on currently?"
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:01",
+                                    "text": "Where do you kind of focus your efforts?"
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:03",
+                                    "text": "And how do you make sure you don't become complacent in the marketplace?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:06",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:03:07",
+                                    "text": "Well, one thing is we have a technological advantage."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:03:11",
+                                    "text": "We're a technology firm."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:03:12",
+                                    "text": "We've been doing this from the very beginning."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:03:14",
+                                    "text": "And that takes continual work to keep pushing ahead."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:03:19",
+                                    "text": "We expand our offerings geographically all the time."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:03:25",
+                                    "text": "And by doing that, we can attract customers from a locale who can then connect to us and trade the whole world."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:03:34",
+                                    "text": "So that's been a business model of ours for a long time."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:03:37",
+                                    "text": "In terms of what's new and exciting, forecast contracts are new and exciting."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:03:41",
+                                    "text": "We're putting a lot of effort in there."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:03:43",
+                                    "text": "We have our own exchange forecast X and our own offering on the broker side is called our forecast trader."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:03:50",
+                                    "text": "And it's just a -- it's a fascinating new world that has just a huge potential."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:03:59",
+                                    "text": "Our Chairman likes to say, to become a multiple of what the equities markets are because really, if you think about the possible things that institutional users and industrial users and speculators might want to participate in forecast contracts, event contracts, touch literally every part of life."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:04:25",
+                                    "text": "And it's quite exciting."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:04:28",
+                                    "text": "This will take a while because new ways of thinking do take a while, and options have only been around the US since the 70s, I say only, but things really didn't pick up until the '80s when financial futures became a big thing."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:04:44",
+                                    "text": "So this is more of a sea change."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:04:46",
+                                    "text": "So I guess maybe double-click on that a little bit, what inning do you think we are in?"
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:04:53",
+                                    "text": "And what's kind of the next steps for broader adoption in this space?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:04:57",
+                                    "text": "I think we're in the top of the first."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:05:00",
+                                    "text": "We rolled this thing out in August of 2024."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:05:08",
+                                    "text": "First big participation turned out to be the election that year, and there were a lot of things going on around that allowed us to participate."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:05:16",
+                                    "text": "But the development of markets simply takes a while."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:05:22",
+                                    "text": "It has to soak into the psyche of participants and investors and it has to be advertised so that industrial users understand the value of hedging, the farm operators can now enter into contracts on rainfall which clearly affects crop production or various other things that solar wind speed things that will affect property disruption, which affects insurance."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:05:59",
+                                    "text": "And so all these underlying contracts, very interesting ones will be attractive to different segments of eventual marketplace out there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:08",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:06:08",
+                                    "text": "So if we think about some of the other areas that you've been investing as well."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:12",
+                                    "text": "So you've been adding some crypto capabilities."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:06:15",
+                                    "text": "You got the US DC funding, you plan to continue to expand in the prediction markets."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:06:21",
+                                    "text": "Can you maybe just speak to how all these initiatives fit into the broader IBKR ecosystem and then why other areas such as sports betting do not."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:06:32",
+                                    "text": "So in crypto, we responded to customer demand really."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:06:37",
+                                    "text": "We did not enter the custody part of the chain."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:06:41",
+                                    "text": "We consider it risky and not fully -- you can't really nail it down at least with our knowledge."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:06:50",
+                                    "text": "So we entered into it by partnering with platforms that can do the execution on behalf of our joint clients."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:06:56",
+                                    "text": "And that has worked pretty well."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:06:58",
+                                    "text": "It allows us to make the offering so that a financial adviser saying, might be able to bring their business over without saying, I could only bring -- I can bring it over if only you could do the crypto along with it because I want to put 5% into crypto."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:07:13",
+                                    "text": "So we've solved that."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:07:18",
+                                    "text": "The stable coin offering is interesting."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:07:22",
+                                    "text": "What we allow is a customer who is already holding their asset in the form of stable coin can transfer it to our partner platform, which will then immediately convert it into US dollars and send the dollars to us."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:07:35",
+                                    "text": "So as a broker, we're just seeing a $1 deposit, but it was an easier transaction for the client who may have started their asset lifetime in stable coin."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:07:45",
+                                    "text": "And that's sort of one of many different things we've done along the funding spectrum to just make it easier and easier for clients all around the world to fund in whatever currency they started."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:08:00",
+                                    "text": "So if I take a step back, and you touched on this in the sense that IBKR serves the active retail advisers, small institutions and pros."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:08:10",
+                                    "text": "What's the strategic choice that you made on the platform in terms of who is ultimately built for?"
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:08:14",
+                                    "text": "And what are the product decisions that you've said no to because they may have diluted that product offering?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:08:22",
+                                    "text": "So we have always targeted the professional trader and investor that's in our DNA."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:08:28",
+                                    "text": "We used to be market makers for a long time."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:08:29",
+                                    "text": "We were the largest options market-making firm."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:08:32",
+                                    "text": "We turned it into a brokerage offering, now one of the largest."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:08:36",
+                                    "text": "So we understand what's going to attract that client."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:08:42",
+                                    "text": "It doesn't mean that we are offering a product or a feature and not offering another one."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:08:51",
+                                    "text": "Obviously, we have to prioritize our long list of projects, but we listen to customer demand."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:08:56",
+                                    "text": "We listen to the smart customers."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:08:57",
+                                    "text": "If things make sense to us, we build them."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:09:00",
+                                    "text": "It's always a software project."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:09:02",
+                                    "text": "And we do stay away from -- we have had instances where we have been asked or we think about things like order types."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:09:12",
+                                    "text": "There are a lot of complex order types for getting an execution some order types based on our long experience would not be particularly good for the market."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:09:21",
+                                    "text": "Maybe they chase the market around and create excess volatility for no economic benefit."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:09:26",
+                                    "text": "So we, in the past, have not built those."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:09:30",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:09:30",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:09:32",
+                                    "text": "And then when you think about the next leg of growth geographically, whether it's Europe, Asia, Latin America, what's maybe the hardest constraint for that next leg."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:09:45",
+                                    "text": "We're always pushing on all geographies at the same time."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:09:48",
+                                    "text": "There's no particular constraint."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:09:51",
+                                    "text": "Now I mean, obviously, in certain places, there are heavy regulatory environments."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:09:57",
+                                    "text": "There are political environments."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:10:01",
+                                    "text": "China, for example, has a lot of restrictions on how their own population interact with the financial world."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:10:09",
+                                    "text": "But we managed to operate within all of those constraints around the world."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:10:16",
+                                    "text": "We spend a lot of effort building out compliance and automating those functions and staying within the regulations."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:10:25",
+                                    "text": "And that's, quite frankly, one of the advantages we have is that we've spent years and years at the left glamorous side of the business, which is building all that underlying infrastructure."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:10:39",
+                                    "text": "And then within each of the regions, any that you would -- how would you kind of rank the growth potential for each Europe, Asia, Latin America?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:10:49",
+                                    "text": "They're really all the same."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:10:52",
+                                    "text": "So we've seen good growth in all those regions."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:10:56",
+                                    "text": "We've added some markets."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:10:58",
+                                    "text": "Part of our modeling is they had a local market to get the local clients who are going to trade the rest of the world with us."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:11:04",
+                                    "text": "As a matter of fact, the general model is they like to trade 70%-plus in US products."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:11:11",
+                                    "text": "But last year, we added Malaysia."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:11:12",
+                                    "text": "And Malaysia has some local features products that are interesting and now we can -- we had Malaysian customers before, and now we have more."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:11:20",
+                                    "text": "And so that's the kind of targeting that we do, we try to go to where the demand is."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:11:29",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:11:30",
+                                    "text": "If we change gears to net interest income."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:11:34",
+                                    "text": "What's the split between client credit balances versus margin lending versus other sources when we think about the key knobs that you can really turn to defend NII if spreads compress."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:11:48",
+                                    "text": "Well, they all contribute."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:11:50",
+                                    "text": "And in terms of the customer side of the net interest income, it does actually have to be combined."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:11:58",
+                                    "text": "So for example, here in the US, where our biggest operations and more of the client money resides, we're taking in client credits and partially lending them to other clients against their own marginable securities."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:12:14",
+                                    "text": "So you really have to combine those too."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:12:17",
+                                    "text": "And then with the excess portion that we're not lending to clients, we're putting it in segregated places like banks and treasuries."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:12:24",
+                                    "text": "And so you really have to add up all those things."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:12:28",
+                                    "text": "But our model is fixed spread, which is very transparent."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:12:34",
+                                    "text": "Our website's got all of our interest rate tiers on it."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:12:36",
+                                    "text": "Anybody can check in and that's the rate they're going to get."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:12:39",
+                                    "text": "It doesn't move around."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:12:40",
+                                    "text": "It's always in relation to the published benchmark in each currency."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:12:46",
+                                    "text": "And so, for example, in the US, eligible balances would earn Fed funds less 50 basis points, which is a tremendous rate compared to banks and many other brokers."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:12:58",
+                                    "text": "And likewise, they can borrow money at, say, Fed funds plus 1% to 1.5% or less for larger balances."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:13:08",
+                                    "text": "Again, that's a spread that's fairly locked in for us as those balances grow."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:13:13",
+                                    "text": "Right."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:13:15",
+                                    "text": "And how do you model client cash as maybe a function of market conditions?"
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:13:19",
+                                    "text": "Are there specific cohorts, retail versus adviser versus Pro where cash is stickier?"
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:13:24",
+                                    "text": "And what have you been observing in terms of sweet behavior versus migration into T-bills or money funds?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:13:32",
+                                    "text": "So they're all fungible."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:13:36",
+                                    "text": "We won't really break it down by segment."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:13:38",
+                                    "text": "They don't really behave differently, things that we do find because there are a lot of moving parts inside of the cash balances is as we grow larger, obviously, with account growth, we take on more deposits, so that drives part of it."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:13:53",
+                                    "text": "But also market conditions drive a good part of it."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:13:58",
+                                    "text": "If the market takes a dive, people are largely getting out of their securities positions and generating cash."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:14:06",
+                                    "text": "So we're sort of getting commission revenue off of those trades."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:14:11",
+                                    "text": "But there's no longer positions there, instead, there's cash, and now we earn net interest income off the cash."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:14:17",
+                                    "text": "It's a balanced business model for us."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:14:21",
+                                    "text": "And the market part, we're just there sort of supporting it as opposed to driving it."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:14:28",
+                                    "text": "The clients all decide what to buy and sell."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:14:33",
+                                    "text": "So let's maybe change gears to the topic [du jour]: AI."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:14:38",
+                                    "text": "So artificial intelligence is beginning to really reshape trading portfolio construction and certainly client service."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:14:45",
+                                    "text": "Where is IBKR actively deploying AI today?"
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:14:49",
+                                    "text": "And maybe where are you kind of cautious about its potential?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:14:52",
+                                    "text": "We are cautious, but it can be very powerful."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:14:56",
+                                    "text": "We've deployed it in a number of different areas."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:14:58",
+                                    "text": "For some time, we've devoted it to responding to client inquiries."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:15:04",
+                                    "text": "We have a ticket system, and they put through inquiries of any nature."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:15:10",
+                                    "text": "We started with several AI engines some time ago."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:15:14",
+                                    "text": "And what we find is we'll use the tool to generate responses."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:15:20",
+                                    "text": "A person always has to review the responses."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:15:22",
+                                    "text": "That's a regulatory thing, but also common sense thing before they get sent out back to the customer."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:15:30",
+                                    "text": "And what we find is that over time, the AI responses as trained on our own data, get better and better to the point where a larger percentage of them don't need to be edited at all before they're sent out to the clients."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:15:44",
+                                    "text": "So that's a big efficiency gain for us because we can service more clients faster accurately without increasing the staff."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:15:51",
+                                    "text": "So it scales extremely well."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:15:54",
+                                    "text": "In a broader sense, we've made AI engines starting last year available to all of our staff worldwide and encourage everybody to participate to try it out to play with it, to figure out how they can make their own jobs more efficient."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:16:10",
+                                    "text": "And we're collecting up all the ideas and starting to build things in all sorts of areas, and it is very interesting."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:16:17",
+                                    "text": "And with regard to software development itself, which is a big part of what we do, programmers have their own desires."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:16:31",
+                                    "text": "So some of them like using it as a tool, might generate some basic piece of code and then they edit it to try to get to the finished product."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:16:39",
+                                    "text": "Others would say they are well capable of generating -- of writing their own code because reviewing and editing the AI code will probably take them just as long."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:16:50",
+                                    "text": "So we leave it up to them."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:16:52",
+                                    "text": "We've got a lot of smart people out there, and we're just encouraging them to use those tools."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:16:58",
+                                    "text": "And over time, they'll undoubtedly be used more and more."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:17:02",
+                                    "text": "That's really interesting."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:17:03",
+                                    "text": "Maybe just a quick follow-up there."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:17:06",
+                                    "text": "When you're using AI alongside some of the coding, is that an internally developed AI tool?"
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:17:12",
+                                    "text": "Or is that one of the third-party tools that we would"
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:17:14",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:17:14",
+                                    "text": "We start with the third-party tools."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:17:16",
+                                    "text": "So we have a number of them to figure out which ones work better on different things."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:17:20",
+                                    "text": "So when we roll out the staff, not particularly for making code, but certain AI engines are better at [punching] numbers and making models and certain AI engines are better at writing text and responses to clients and things like that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:17:35",
+                                    "text": "Right."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:17:37",
+                                    "text": "So on the noninterest income side of the income statement, where do you think you can be kind of structurally larger."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:17:45",
+                                    "text": "Would it be market data, commissions, payment for order flow, stock flow and borrower fees, FX and what would kind of be -- need to be true to see a mix shift play out?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:17:56",
+                                    "text": "Well, primarily, the commission business."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:17:59",
+                                    "text": "Some of the other things you mentioned like market data, it grows with our customer base, but the customers sign up for market data, and we're largely paying for it and passing it through to them."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:18:08",
+                                    "text": "So it's not a material revenue generator."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:18:13",
+                                    "text": "But obviously, the commissions we spend a lot of time on."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:18:16",
+                                    "text": "And that's -- our bread and butter is providing really best execution for our customers."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:18:23",
+                                    "text": "Our revenue model has proven itself because of all of the so-called 0 commission fee providers there."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:18:36",
+                                    "text": "So we have a 0 commission offering, which does less than 5% of our business."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:18:42",
+                                    "text": "So clearly, the clients that we attract place the value in the quality of our trade executions because they are happy to pay our commissions and probably do better by getting a better price."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:18:55",
+                                    "text": "So that's where our focus is."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:18:59",
+                                    "text": "I mean, net interest income speaks for itself."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:19:03",
+                                    "text": "But the other line items in our revenue are largely either pass through or kind of incidental."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:19:13",
+                                    "text": "Got you."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:19:14",
+                                    "text": "So prime brokerage and the hedge fund services side, that's a smaller but strategic part of IBKR."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:19:21",
+                                    "text": "I mean how do you balance the requirements of this segment?"
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:19:25",
+                                    "text": "And maybe what are -- how do you balance the demands and growth potential in that segment with the demands of the more retail-orientated side of the business?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:19:34",
+                                    "text": "They are separate."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:19:37",
+                                    "text": "The retail growth is word-of-mouth in advertising."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:19:40",
+                                    "text": "As I said, the hedge funds we have targeted by -- I mean, obviously, we've grown in the rankings."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:19:48",
+                                    "text": "We're #4 in terms of number of hedge funds now."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:19:51",
+                                    "text": "We don't have the $5 billion hedge funds."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:19:53",
+                                    "text": "We've got the $10 million to $50 million hedge funds, but then they grow on their own."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:19:57",
+                                    "text": "We have started up some time ago, high-touch prime services desk, which combines the services of several different teams that we already were operating."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:20:10",
+                                    "text": "So for example, the securities finance team worked with hedge funds on financing arrangements and sometimes corporate actions and various things that they are interested in."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:20:22",
+                                    "text": "And then we combine that with a more operational aspect of a team we call Prime Surf, which is there to answer any questions that customer has."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:20:32",
+                                    "text": "And so by coordinating all that whole function, we can service those clients much better."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:20:42",
+                                    "text": "It's still a relatively small offering for us, but we're getting very good feedback from the clients who are making use of it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:20:49",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:20:51",
+                                    "text": "So IBKR is known for its low cost."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:20:54",
+                                    "text": "And I just wanted to ask a little bit about maybe where you do see pricing power?"
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:21:00",
+                                    "text": "Is it kind of the data, the margin lending?"
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:21:02",
+                                    "text": "Is it crypto, stock loan, technology services and what would maybe make you deliberately lean into higher take rates without really compromising the brand?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:21:14",
+                                    "text": "Nothing I can think of."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:21:16",
+                                    "text": "It has been our model from day 1."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:21:20",
+                                    "text": "We are the low-cost provider."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:21:22",
+                                    "text": "That is because we make a living at building technology."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:21:25",
+                                    "text": "Technology allows you to operate at much lower revenue levels and still turn in what might be a 79% profit margin."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:21:39",
+                                    "text": "it's very much in our DNA to operate that way."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:21:44",
+                                    "text": "We've always said that what we want to do is provide our customers with the best set of tools to make them successful, and that means low cost and we can deliver low cost based on our technology."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:21:54",
+                                    "text": "We have no reason to start to raise our rates just because they're still cheaper than everybody else."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:22:02",
+                                    "text": "."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:22:02",
+                                    "text": "And you just touched on the 79% margin."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:22:06",
+                                    "text": "Maybe just kind of unpack that a little bit."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:22:08",
+                                    "text": "Where is maybe the true fixed cost base versus the variable side?"
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:22:11",
+                                    "text": "And what would be kind of the level of incremental revenue that could give you even more margin expansion from here?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:22:19",
+                                    "text": "Hard to say."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:22:21",
+                                    "text": "So we have a concept we call gross transactional profit."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:22:28",
+                                    "text": "And that means that we executed trade, we generate commission revenue."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:22:33",
+                                    "text": "And against that, we have an expense, variable expense of having executed the next trade."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:22:39",
+                                    "text": "So that's execution and clearing costs, basically."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:22:42",
+                                    "text": "And that number is now up to 89%."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:22:48",
+                                    "text": "That means 89% of the next trade revenue is dropping to the bottom line, hasn't always been that high."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:22:53",
+                                    "text": "About a year ago, it was probably more like hovering around 80% for quite a while."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:22:59",
+                                    "text": "It's done better for a couple of reasons."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:23:03",
+                                    "text": "One reason is the SEC set their fees to 0 midyear last year."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:23:08",
+                                    "text": "Those will come back."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:23:10",
+                                    "text": "And those are a component of those costs, not the largest component, but they will come back."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:23:16",
+                                    "text": "."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:23:16",
+                                    "text": "Also, the more volume we get, the more we grow the customer base, the more kinds of trades we get, it allows our software, which is expert at order routing and getting the best execution for the customer to really come into its own, to provide more and more value."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:23:33",
+                                    "text": "And so that's going to list it all of it up."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:23:41",
+                                    "text": "And to the extent that we are routing orders to venues that may pay back liquidity rebates because many of them do, they want to attract liquidity on their platform, they want standing orders."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:23:52",
+                                    "text": "When we get a liquidity rebate, we pass it through to our customer."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:23:56",
+                                    "text": "So that reduces both the expense line and the revenue the commission line."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:24:01",
+                                    "text": "But from a margin standpoint, a fixed amount, reducing the expense line, reducing it by a greater percentage."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:24:10",
+                                    "text": "So it is going to expand that gross transactional profit even more."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:24:16",
+                                    "text": "Hard to believe it will go higher, but we also said that line, it was 80%."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:24:22",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:24:23",
+                                    "text": "And then what's your current view on margin loan growth potential?"
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:24:27",
+                                    "text": "And how do you kind of think about credit risk through a full cycle?"
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:24:30",
+                                    "text": "How do you think about loss rates or collateral haircuts, stress scenarios?"
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:24:35",
+                                    "text": "How do you think through maybe like the kind of 2020 type of drawdown situation?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:24:41",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:24:42",
+                                    "text": "So we're very conservative in risk management."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:24:44",
+                                    "text": "We -- it goes all the way back to our history as market makers, and we ran that as an automated risk management business, and we continue to do that for brokerage."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:24:55",
+                                    "text": "Margin loans are at or near our all-time high."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:24:58",
+                                    "text": "That's very much a market sentiment kind of thing."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:25:02",
+                                    "text": "Obviously, we offer great margin debit rate."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:25:08",
+                                    "text": "And so to the extent that the market is risk on and taking on more margin debt, a significant amount may come to us."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:25:18",
+                                    "text": "We run lots of risk scenarios."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:25:20",
+                                    "text": "We run stress testing, all sorts of things."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:25:23",
+                                    "text": "And when clients show that they have a certain risk that maybe didn't show up in the base margin amount, we charge them an overnight exposure fee that's an incentive to reduce their risk."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:25:35",
+                                    "text": "So we have these various levels that we execute risk management at."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:25:40",
+                                    "text": "But our history has shown that losses on bad debt -- our customer bad debt are miniscule quarter-over-quarter over quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:25:55",
+                                    "text": "So maybe how do you -- kind of related to that, how do you size your excess capital?"
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:25:59",
+                                    "text": "What do you kind of consider from a regulatory buffer?"
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:26:01",
+                                    "text": "How do you evaluate that trade-off between that stronger capital level and higher ROE?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:26:07",
+                                    "text": "Well, the first thing is that stronger capital allows us to attract much bigger clients, hedge funds and other institutions who don't have to worry."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:26:15",
+                                    "text": "They may know our name a lot better than they did 5 or 10 years ago."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:26:18",
+                                    "text": "But now they see there's $20 billion capital behind it and they don't have to worry there either."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:26:23",
+                                    "text": "They don't hedge fund doesn't have fill their investors, who we are."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:26:28",
+                                    "text": "So that's actually quite meaningful."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:26:30",
+                                    "text": "And the other thing is, of course, that capital is deployed in many different places around the world."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:26:35",
+                                    "text": "So it's fragmented."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:26:36",
+                                    "text": "And these affiliates are -- each one is under its own regulatory jurisdiction and stress testing and all sorts of things that end up using up capital and we really want to be there because when the market falls apart or gets extremely active in any way, we want to be there with business as usual."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:26:56",
+                                    "text": "And for that, it takes excess capital to absorb those times."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:27:02",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:27:03",
+                                    "text": "So tokenization is certainly a hot theme in the landscape these days."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:27:09",
+                                    "text": "What's kind of the approach here for IBKR?"
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:27:13",
+                                    "text": "How do you think about that?"
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:27:14",
+                                    "text": "How do you think about the industry?"
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:27:15",
+                                    "text": "What's kind of the pros and cons of of the tokenization type products?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:27:19",
+                                    "text": "We don't understand tokenization."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:27:22",
+                                    "text": "We don't understand the economic value."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:27:25",
+                                    "text": "We have open ears on anybody in the room or elsewhere that can tell us what it is."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:27:31",
+                                    "text": "Stocks have been traded for many decades as electronic book entry items in a fairly efficient manner."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:27:37",
+                                    "text": "They've brought in the settlement period from 5 days to 3 to 2 to 1 day, that's gone in a pretty good direction."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:27:47",
+                                    "text": "We don't understand why it would be advantageous to buy a token that a broker has issued that's not fungible with other tokens out there that may not have a liquid market."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:28:02",
+                                    "text": "To the extent that it's bought and sold, it's price is not -- is only loosely based on the price of the underlying according to some regulatory guidelines."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:28:09",
+                                    "text": "There's a significant amount of slippage there allowed."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:28:13",
+                                    "text": "And so -- and why introduce another layer in between yourself, the investor and the underlying asset."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:28:21",
+                                    "text": "So maybe there are some good answers to these questions."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:28:25",
+                                    "text": "But at the moment, we don't see it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:28:31",
+                                    "text": "And maybe, Paul, if you could talk a little bit about the OCC, the National Trust Charter Bank opportunity."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:28:36",
+                                    "text": "What could that ultimately mean?"
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:28:38",
+                                    "text": "And what's the latest there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:28:41",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:28:41",
+                                    "text": "So this is a natural expansion of the kind of business we're already doing."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:28:46",
+                                    "text": "We have fund customers, 40 Act funds and ETF issuers, who are under regulation that they must keep their securities in custody with a custody bank."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:28:59",
+                                    "text": "We don't have a bank yet."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:29:00",
+                                    "text": "So we already have these clients for whom we execute, maybe that's derivatives or even stocks."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:29:07",
+                                    "text": "And then the custody takes place in a tri-party arrangement."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:29:11",
+                                    "text": "So by having our own custody bank, we can make that a seamless offering to those customers who can do the custody side."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:29:18",
+                                    "text": "And then as well, we can offer them fully paid securities lending, which enhances their return because we're very good at we're very active in securities lending on the street."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:29:30",
+                                    "text": "So this is -- it's a very natural expansion for us, and we could attract new clients as well, obviously, with that kind of offering."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:29:40",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:29:41",
+                                    "text": "Just a reminder for those in the room, if you want to submit a question, you can do so through the app, and I'll happily read it here for Paul."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:29:51",
+                                    "text": "Why don't we switch to the European side."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:29:55",
+                                    "text": "So on the European bank is side."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:29:59",
+                                    "text": "Same thing."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:29:59",
+                                    "text": "What's kind of the latest there?"
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:30:01",
+                                    "text": "And what's the opportunity for you?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:30:03",
+                                    "text": "Well, we've had tentacles out for a long time, and we're still exploring it."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:30:09",
+                                    "text": "We would like to have that."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:30:10",
+                                    "text": "It's not our highest priority."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:30:12",
+                                    "text": "It has a different set of benefits than US Trust Bank."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:30:17",
+                                    "text": "Obviously, banks are freer than brokers to operate with client money while still protecting it."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:30:23",
+                                    "text": "It would be a more efficient use of capital for us."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:30:26",
+                                    "text": "So we have a number of reasons to want to do that."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:30:30",
+                                    "text": "And we're pretty much always in the process of exploring it, and we're still exploring it right now."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:30:37",
+                                    "text": "I see what the best fit might be and what country and what region."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:30:42",
+                                    "text": "And we'll end up doing that at some point."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:30:46",
+                                    "text": "."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:30:46",
+                                    "text": "And if we go back to the kind of forecast contract discussion, maybe take us through the road map there."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:30:54",
+                                    "text": "What could be kind of next in terms of what we could see from a product offering."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:30:59",
+                                    "text": "So there's a big push to research and offer new forecast contracts because it's completely unlimited in terms of what it might -- what parts of life and industry and business that might touch."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:31:16",
+                                    "text": "If you just open up the forecast ex website, you'll see all the popular contracts, the most popular ones, it's very transparent."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:31:22",
+                                    "text": "You can see how much money is on each one, you can see the pricing and the probabilities that people believe things will happen or not happen."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:31:32",
+                                    "text": "And it's very much in -- it's also categorized and some of the most interesting products turn out to be environmental like temperature and rainfall and things like that because they have obvious impacts for businesses right now."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:31:50",
+                                    "text": "."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:31:50",
+                                    "text": "So maybe if we kind of go back to maybe the first question, we talk a little bit more about the account growth."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:31:58",
+                                    "text": "And I guess, a common debate from the investor community is just about how you can continue to grow at such a strong pace?"
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:32:06",
+                                    "text": "And so maybe just unpack that a bit more in terms of, again, which segments you could see growth either stay the same or accelerate?"
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:32:14",
+                                    "text": "And maybe just think about kind of the puts and takes in '26 versus '25."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:32:20",
+                                    "text": "Hard to predict."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:32:21",
+                                    "text": "It was 32% for 2025 larger than we thought it would have been, and we're very happy with that."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:32:29",
+                                    "text": "They are -- the segments are all growing at fairly similar rates for different reasons."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:32:37",
+                                    "text": "Individual side is word of mouth at advertising and then so forth as I talked about before."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:32:45",
+                                    "text": "But we're quite happy with the account growth."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:32:49",
+                                    "text": "We wouldn't count on it remaining at 32%."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:32:55",
+                                    "text": "But we also didn't think it would be much higher than 25% over last year and it was."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:33:00",
+                                    "text": "So there's a lot of factors, and we're focusing more on advertising now, as I said, and that will grow the individual client base."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:33:08",
+                                    "text": "And we're putting a lot of efforts into these IBrokers and onboarding."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:33:12",
+                                    "text": "So these things, some of them are a more lengthy pipeline."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:33:17",
+                                    "text": "But when it comes to fruition, then you see them all come out in the numbers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:33:23",
+                                    "text": "Maybe talk a little bit more about the advertising."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:33:25",
+                                    "text": "You guys seem to be doing a bit more."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:33:27",
+                                    "text": "I kind of heard some of it."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:33:29",
+                                    "text": "How do you decide where you want to kind of target some of that spend?"
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:33:33",
+                                    "text": "And how do you track the ROI on where you've been putting those dollars to work?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:33:38",
+                                    "text": "We're very quantitative about it."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:33:41",
+                                    "text": "A lot of it is online, banner ads and click-throughs and so forth."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:33:46",
+                                    "text": "So what we do is we analyze a lot of the data, put more money into the sources that are producing more clients for us and less money into the others and monitoring and shifting that along the way."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:34:03",
+                                    "text": "That process has improved over time."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:34:07",
+                                    "text": "So we'll continue to do that."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:34:09",
+                                    "text": "And we continue to explore other types of advertising keep being told."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:34:16",
+                                    "text": "So we have some large physical sort of billboard kind of ads and it turns out that the one in the Hong Kong airport is really popular."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:34:26",
+                                    "text": "So who would know, but we learn these things along the way."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:34:31",
+                                    "text": "."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:34:31",
+                                    "text": "Some of your peers have kind of leaned a little more on the promotional side of investment dollars."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:34:38",
+                                    "text": "How long do you think that they could kind of continue to do it at the higher pace that they've been doing it?"
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:34:43",
+                                    "text": "And about shifting your approach to account growth by considering more promotional-type activity."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:34:54",
+                                    "text": "So we don't really do that. we have some promotional built in, which is really more about referrals and incentive there."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:35:06",
+                                    "text": "But we don't do promotions in the sense of we'll give you better prices now and then pull the rug out later on, just come in now."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:35:14",
+                                    "text": "We just don't do that."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:35:15",
+                                    "text": "We're transparent."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:35:16",
+                                    "text": "We have stable pricing."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:35:17",
+                                    "text": "We have great pricing, but it's very stable, and it's transparent."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:35:20",
+                                    "text": "It's out there on the website."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:35:23",
+                                    "text": "So to the extent that other brokers might offer big promotions and pull over customers, we think that's a temporary phenomenon."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:35:32",
+                                    "text": "It hasn't made a material impact anyway, but we would think it's temporary because in the long run, serious investors want a stable platform with stable pricing."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:35:42",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:35:44",
+                                    "text": "And maybe just one more to kind of wrap up on, Paul, I just wanted to talk a little bit about how you think about shareholder returns and the shareholder return framework?"
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:35:52",
+                                    "text": "How are you going to think through buybacks and dividends and just capital allocation broadly?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:35:59",
+                                    "text": "So we talked a little bit about capital allocation and wanting to maintain big buffers for running the business, but we acknowledge, we've gone over $20 billion, and that's a pretty big number for being able to attract the clients."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:36:11",
+                                    "text": "We are not thinking along the lines of a buyback because we're still only about 26% held by the public."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:36:17",
+                                    "text": "So there's not much point in doing that."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:36:19",
+                                    "text": "We'd rather grow that."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:36:22",
+                                    "text": "We have increased the dividend a couple of times in the last few years."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:36:26",
+                                    "text": "We would generally target a dividend return in the -- on the order of, say, 0.5% to 1% probably because we're still very much a growth stock, but we fully understand that sort of return on capital."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:36:41",
+                                    "text": "So that's likely as we grow more and more."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:36:46",
+                                    "text": "But we don't see any large deployments of capital on the horizon."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:36:53",
+                                    "text": "We keep looking in the M&A space, but people bring us things that are just not a great fit or not at the right price."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:37:03",
+                                    "text": "Maybe up back that a little bit."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:37:04",
+                                    "text": "When you're considering some of these M&A targets, what would be some of the opportunities that you would kind of look to fill at inorganic growth?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:37:13",
+                                    "text": "It's so tough because when we look at say, another electronic broker."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:37:18",
+                                    "text": "Well, we're already offering that, and we offer it better and we offer it cheaper, so why should we buy their clients and not their system."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:37:25",
+                                    "text": "It's not going to be worth much to us."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:37:26",
+                                    "text": "It will be worth much more to say private equity or doesn't have any of that."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:37:30",
+                                    "text": "So that's an obstacle."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:37:35",
+                                    "text": "Maybe there's some expansion regionally around the world."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:37:39",
+                                    "text": "We haven't really found the right fit yet."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:37:42",
+                                    "text": "We're not actively looking, as I said, we're actively engaged in growing our business all on our own."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:37:49",
+                                    "text": "."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:37:49",
+                                    "text": "Possibly it could be in the order of taking on something that is not our core strength, maybe building our institutional sales or something like that, but nothing has been on the table."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:38:02",
+                                    "text": "So instead, we have our hands full of growing the business organically all on its own."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelbrown",
+                            "segments": [
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:38:08",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:38:09",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:38:10",
+                                    "text": "Well, I'm sure everyone in the room will join me in thanking you, Paul, for all of your time."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:38:14",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paulbrody",
+                            "segments": [
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:38:14",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

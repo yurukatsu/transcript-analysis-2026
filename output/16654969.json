@@ -1,0 +1,24 @@
+{
+    "company": "Cipher Mining Inc (Cipher Digital)",
+    "date": "2026-02-24 13:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 0,
+        "management_seriousness": 2
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Gregory Mumford (organizer)",
+            "quote": "A deliberate repositioning of the company as a leading developer and operator of data centers purpose built for AI workloads.",
+            "interpretation": "Management explicitly frames AI as a demand driver for their HPC/data-center strategy (growth opportunity), not as a threat to jobs or the business model."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

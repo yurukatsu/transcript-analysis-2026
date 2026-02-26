@@ -1,0 +1,34 @@
+{
+    "company": "Freshworks Inc",
+    "date": "2026-02-10 22:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 0,
+        "management_seriousness": 4
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Dennis Woodside",
+            "quote": "\"Freddy AI is proving that AI at Freshworks is a tangible revenue engine.\"",
+            "interpretation": "Frames AI as a growth/product monetization opportunity, not as a job/workforce threat."
+        },
+        {
+            "speaker": "Dennis Woodside",
+            "quote": "\"AI is not just a feature in our products. It's a stand-alone revenue line...\"",
+            "interpretation": "Positions AI as a material commercial product line, indicating strategic importance and opportunity framing."
+        },
+        {
+            "speaker": "Dennis Woodside",
+            "quote": "\"I know there's a lot of talk about the impact of AI and how is AI going to affect seat-based pricing. For us, it's a share gain.\"",
+            "interpretation": "Acknowledges an industry concern that AI could erode seat-based pricing (a potential business-model threat), but explicitly downplays it for Freshworks and reframes it as share capture."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

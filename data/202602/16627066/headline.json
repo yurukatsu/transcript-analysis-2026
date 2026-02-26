@@ -1,0 +1,75 @@
+{
+    "EventId": 16627066,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Marketaxess Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-06T18:45:42.507000",
+    "Duration": {
+        "StartDateTime": "2026-02-06T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-06T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C5DE834E-2CDA-493B-8EB0-559A19D4FB99",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Marketaxess Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MKTX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "1832176",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-06T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "734B2EBD-E5F8-40C2-9207-928AA1E40578"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-06T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-08T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "218B0556-CD8E-4F4F-87DD-40766BA73843"
+    },
+    "Transcript": {
+        "TranscriptId": "C611BF01-C9B7-49D1-A547-2A4C82AF7AF8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16634442,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Tenable Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-05T01:10:56.870000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Tenable Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TENB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774079716",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "338895B8-9A0F-4C55-82B4-B0954CF4EC9E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8D95E983-442C-4778-9A50-9A8D7112530B"
+    },
+    "Transcript": {
+        "TranscriptId": "FDDB5469-517C-4D40-A8BE-01695584C436",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16626994,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Walt Disney Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-02T18:20:34.377000",
+    "Duration": {
+        "StartDateTime": "2026-02-02T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-02T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "9B36ADD6-3CC2-433E-979B-2A84E54A8667",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Walt Disney Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DIS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-02T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-02T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "674F4C6D-2F10-471D-A8D7-458149724C24"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-02T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-03T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EB73173B-8788-4C0D-BEE4-D23DAE1C09AF"
+    },
+    "Transcript": {
+        "TranscriptId": "7EA75474-81FE-4FB8-B24C-F5B9002A4A5B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

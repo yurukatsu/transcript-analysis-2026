@@ -1,0 +1,71 @@
+{
+    "EventId": 16638203,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 New Mountain Finance Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-25T22:42:49.617000",
+    "Duration": {
+        "StartDateTime": "2026-02-25T16:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-25T16:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "New Mountain Finance Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NMFC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T16:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774439109",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-25T18:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "13591E57-952E-4E2D-8AA0-7C0AA7A7F23C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-25T18:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-26T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "36366689-440B-4A0B-A0F3-C4F89B933734"
+    },
+    "Transcript": {
+        "TranscriptId": "3F1E24C6-9D7C-4237-B67A-5A71985249CA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16615523,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Oaktree Specialty Lending Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T20:09:51.540000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Oaktree Specialty Lending Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OCSL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2E8B38AC-41B5-4CDF-9288-2BA162E86191"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "999A30D7-3314-43F5-8879-4C029C40FD8A"
+    },
+    "Transcript": {
+        "TranscriptId": "F7E0D904-E2E2-4C42-B405-A937C9131BB2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

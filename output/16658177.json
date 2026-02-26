@@ -1,0 +1,44 @@
+{
+    "company": "Planet Labs PBC",
+    "date": "2026-02-19 16:20:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 2,
+        "ai_threat_level": 0,
+        "workforce_impact": 1,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Robert Cardillo (organizer)",
+            "quote": "\"...the compute and the computation that we're all living through and experiencing with artificial intelligence is now unlocking that latent value...\"",
+            "interpretation": "Frames AI as a positive enabler that increases the value extractable from Planet\u2019s imagery archive (opportunity framing, not threat)."
+        },
+        {
+            "speaker": "Robert Cardillo (organizer)",
+            "quote": "\"Will Marshall has been public with our partnership with Anthropic and experimentation that we're doing with large language models...\"",
+            "interpretation": "Clear management discussion of GenAI/LLMs and an active partnership, indicating a structured initiative rather than a casual mention."
+        },
+        {
+            "speaker": "Robert Cardillo (organizer)",
+            "quote": "\"...it's kind of elevating, and to your question, it's scaling potential users that we just couldn't before.\"",
+            "interpretation": "AI is positioned as a way to broaden the addressable user base via easier access to insights\u2014business-model upside, not job displacement."
+        },
+        {
+            "speaker": "Robert Cardillo (organizer)",
+            "quote": "\"...I've been very pleasantly surprised with it just -- it lowers many barriers to admission here.\"",
+            "interpretation": "Signals productivity/usability gains (lowering expertise barriers), but does not connect this to headcount reduction or workforce disruption."
+        },
+        {
+            "speaker": "Robert Cardillo (organizer)",
+            "quote": "\"There is definitely urgency to do so, yeah.\"",
+            "interpretation": "Indicates strategic urgency and prioritization to deploy AI into products/services."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": true,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

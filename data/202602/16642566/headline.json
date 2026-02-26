@@ -1,0 +1,64 @@
+{
+    "EventId": 16642566,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Dropbox Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-20T04:46:32.963000",
+    "Duration": {
+        "StartDateTime": "2026-02-19T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-19T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F7BF4F88-F133-4232-8F52-584D7A5E85CA",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Dropbox Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DBX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-19T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-20T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "ADD51A4C-8A40-43C0-A664-FA0F344EE07B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-20T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-20T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0F0FBEF4-AC82-416B-AAB8-43FD78D20C8F"
+    },
+    "Transcript": {
+        "TranscriptId": "68D7BCDE-1FFE-4C21-A1F1-EE0DEE00A388",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

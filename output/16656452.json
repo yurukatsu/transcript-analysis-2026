@@ -1,0 +1,44 @@
+{
+    "company": "Alkami Technology Inc",
+    "date": "2026-02-25 23:00:00",
+    "ai_mentioned": true,
+    "scores": {
+        "ai_mention": 3,
+        "ai_threat_level": 1,
+        "workforce_impact": 2,
+        "management_seriousness": 3
+    },
+    "overall_label": "Opportunity",
+    "key_evidence": [
+        {
+            "speaker": "Alex Shootman (organizer)",
+            "quote": "I'm often asked about the impact of AI on Alkami. I believe that AI's impact will be significant but not uniform across enterprise SaaS companies, and AI will be a net positive for Alkami.",
+            "interpretation": "Management explicitly discusses AI and frames it as a net positive overall, not primarily as a threat."
+        },
+        {
+            "speaker": "Alex Shootman (organizer)",
+            "quote": "Finally, AI will create leverage within Alkami. Over the last year, we've introduced GenAI models and agents into our organization.",
+            "interpretation": "Positions GenAI as an internal efficiency lever, indicating operational impact."
+        },
+        {
+            "speaker": "Alex Shootman (organizer)",
+            "quote": "...in December alone changed over 1 million lines of code, leading to an 18% increase in developer productivity.",
+            "interpretation": "Concrete productivity gains from GenAI in engineering; implies efficiency pressure but no explicit job-loss framing."
+        },
+        {
+            "speaker": "Alex Shootman (organizer)",
+            "quote": "We've been able to slow the growth of our support organization while still achieving a 9% increase in speed of ticket closures.",
+            "interpretation": "Signals workforce-structure implications (slower hiring) tied to AI-enabled productivity, but not layoffs or direct job replacement language."
+        },
+        {
+            "speaker": "Alex Shootman (organizer)",
+            "quote": "The pace of AI disruption will be relentless. And for a specialized vertical software provider in a highly regulated industry like Alkami, it will create new opportunities.",
+            "interpretation": "Acknowledges broad disruption but frames it as opportunity for Alkami rather than existential business-model threat."
+        }
+    ],
+    "analyst_vs_management": {
+        "analyst_raised_ai": false,
+        "management_raised_ai": true
+    },
+    "confidence": "High"
+}

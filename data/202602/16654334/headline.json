@@ -1,0 +1,60 @@
+{
+    "EventId": 16654334,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 NetSol Technologies Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-18T13:35:20.710000",
+    "Duration": {
+        "StartDateTime": "2026-02-12T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-12T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "NetSol Technologies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NTWK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-12T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E125C3A6-F183-4F55-AFD7-FE972209CEFC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-12T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C733C068-BCB7-447E-8979-F91A98FAB2A5"
+    },
+    "Transcript": {
+        "TranscriptId": "7543BF38-9B22-4305-ABEB-7A8C88791081",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

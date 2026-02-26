@@ -1,0 +1,75 @@
+{
+    "EventId": 16634865,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Equifax Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-04T23:21:54.953000",
+    "Duration": {
+        "StartDateTime": "2026-02-04T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-04T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "AE34FB20-3FBD-42F1-9C6E-23E11090A73B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Equifax Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EFX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8775591190 ",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-04T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BCF7B187-893D-405A-A30C-52DF0985942B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-04T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-05T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C5F51D5A-6596-4DA8-92A5-9DDEF4E2F6C0"
+    },
+    "Transcript": {
+        "TranscriptId": "DB5FE2B8-78A2-4F77-B586-45A120C2B416",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

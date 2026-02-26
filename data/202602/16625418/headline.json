@@ -1,0 +1,64 @@
+{
+    "EventId": 16625418,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Hamilton Lane Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-02-03T19:50:50.097000",
+    "Duration": {
+        "StartDateTime": "2026-02-03T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-02-03T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "D398F44C-917E-4BDF-9D22-4AD8F876EC0A",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Hamilton Lane Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HLNE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-02-03T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CED721A9-C893-42D1-B16A-87B0FD00ACB2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-02-03T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-03-04T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0565773D-3394-4FD2-B484-1582A2E7A952"
+    },
+    "Transcript": {
+        "TranscriptId": "CF8B7A36-7C2F-4D40-A95A-B7902047FCC0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}
